@@ -1,0 +1,13 @@
+name: Geo
+on:
+  workflow_dispatch:
+    inputs:
+      q: { description: "JSON list of place queries", required: true }
+jobs:
+  geo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u scripts/geo.py "$Q"
+        env: { Q: "${{ inputs.q }}" }

@@ -20,7 +20,7 @@ def main():
             sen = re.split(r'(?<=[.!?。])\s*(?=\S)', re.sub(r'\s+', ' ', pg.get('extract', '')))
             hit = [x[:220] for x in sen if KEY.search(x)]
             print('WIKI', it, '|', pg['title'], '|', c.get('lat'), c.get('lon'), '| touched', pg.get('touched', '')[:10])
-            for x in (sen[:1] + hit[:3] + hit[-4:]): print('   WIKI-', x[:220])
+            for x in (sen[:1] + list(dict.fromkeys(hit[:2] + hit[-2:]))): print('   WIKI-', x[:170])
         except Exception as e: print('WIKI', it, '| error', e)
         time.sleep(1)
 main()

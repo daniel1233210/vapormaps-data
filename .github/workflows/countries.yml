@@ -1,0 +1,39 @@
+name: Countries
+on:
+  workflow_dispatch:
+    inputs:
+      list: { description: 'JSON list of {code,path}', required: true }
+permissions:
+  contents: write
+jobs:
+  country:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        c: ${{ fromJson(inputs.list) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
+      - name: Download country file
+        run: curl -fsSL --retry 5 --retry-delay 30 -A "vapormaps-import/1.0" -o /tmp/c.osm.pbf "https://download.geofabrik.de/europe/${{ matrix.c.path }}-latest.osm.pbf" && ls -lh /tmp/c.osm.pbf
+      - name: Filter
+        run: |
+          osmium tags-filter /tmp/c.osm.pbf -o /tmp/f.osm.pbf \
+            nwr/abandoned=yes nwr/building=ruins,bunker nwr/ruins=yes nwr/disused=yes \
+            nwr/historic=ruins,fort,bunker,battery,fortification,military,castle,mine,mine_shaft,mine_adit,railway_station,village \
+            nwr/abandoned:building nwr/disused:building nwr/abandoned:amenity nwr/disused:amenity \
+            nwr/abandoned:man_made nwr/disused:man_made nwr/abandoned:railway=station nwr/disused:railway=station \
+            nwr/military=bunker,fort,barracks nwr/headframe=yes nwr/man_made=mineshaft nwr/railway=abandoned,disused nwr/abandoned:place
+          rm /tmp/c.osm.pbf
+          osmium export /tmp/f.osm.pbf -u type_id -f geojsonseq -o /tmp/f.geojsonseq
+          mkdir -p /tmp/out && python3 -u scripts/pbf_filter.py "${{ matrix.c.code }}" /tmp/f.geojsonseq /tmp/out
+      - name: Save to osm-data branch
+        run: |
+          git config user.name "vapormaps-bot"; git config user.email "bot@users.noreply.github.com"
+          git fetch origin osm-data && git checkout -B osm-data origin/osm-data
+          mkdir -p country && cp -r /tmp/out/* country/
+          git add country && git commit -m "Country: ${{ matrix.c.code }}"
+          for i in $(seq 1 15); do git push origin osm-data && exit 0; sleep $((RANDOM % 20 + 5)); git pull --rebase origin osm-data; done; exit 1

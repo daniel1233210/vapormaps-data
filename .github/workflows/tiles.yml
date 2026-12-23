@@ -1,0 +1,41 @@
+name: Tiles
+on:
+  workflow_dispatch:
+    inputs:
+      tiles: { description: "JSON list of {area,bbox}", required: true }
+      kinds: { description: "which queries: main,raw,big", required: false, default: "main,raw,big" }
+permissions:
+  contents: write
+jobs:
+  tile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        tile: ${{ fromJson(inputs.tiles) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Download
+        continue-on-error: true
+        run: |
+          mkdir -p /tmp/out
+          for k in main raw big; do
+            case ",${{ inputs.kinds }}," in *",$k,"*) ;; *) continue;; esac
+            s=osm_import.py; [ $k = raw ] && s=osm_raw.py; [ $k = big ] && s=osm_big.py
+            if python -u scripts/$s "${{ matrix.tile.area }}" ${{ matrix.tile.bbox }}; then mv osm_spots.json /tmp/out/$k.json; else echo "FAILED $k"; fi
+            sleep 20
+          done
+          ls -la /tmp/out
+      - name: Save to osm-data branch
+        run: |
+          A="${{ matrix.tile.area }}"
+          ls /tmp/out/*.json >/dev/null 2>&1 || { echo "nothing downloaded"; exit 1; }
+          git config user.name "vapormaps-bot"; git config user.email "bot@users.noreply.github.com"
+          git fetch origin osm-data && git checkout -B osm-data origin/osm-data
+          for k in main raw big; do [ -f /tmp/out/$k.json ] && mkdir -p data/$k && cp /tmp/out/$k.json data/$k/$A.json; done
+          git add data && git commit -m "OSM: $A"
+          for i in $(seq 1 15); do git push origin osm-data && break; sleep $((RANDOM % 20 + 5)); git pull --rebase origin osm-data; done

@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       list: { description: 'JSON list of {code,path}', required: true }
+      base: { description: 'download base url', required: false, default: 'https://download.geofabrik.de/europe' }
 permissions:
   contents: write
 jobs:
@@ -18,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
       - name: Download country file
-        run: curl -fsSL --retry 8 --retry-delay 45 --retry-all-errors -A "vapormaps-import/1.0" -o /tmp/c.osm.pbf "https://download.geofabrik.de/europe/${{ matrix.c.path }}-latest.osm.pbf" && ls -lh /tmp/c.osm.pbf
+        run: curl -fsSL --retry 8 --retry-delay 45 --retry-all-errors -A "vapormaps-import/1.0" -o /tmp/c.osm.pbf "${{ inputs.base }}/${{ matrix.c.path }}-latest.osm.pbf" && ls -lh /tmp/c.osm.pbf
       - name: Filter
         run: |
           osmium tags-filter /tmp/c.osm.pbf -o /tmp/f.osm.pbf \

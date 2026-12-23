@@ -1,0 +1,13 @@
+name: Wiki
+on:
+  workflow_dispatch:
+    inputs:
+      q: { description: "JSON list of lang:title", required: true }
+jobs:
+  wiki:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u scripts/wiki.py "$Q"
+        env: { Q: "${{ inputs.q }}" }

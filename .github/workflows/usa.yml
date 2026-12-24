@@ -25,7 +25,8 @@ jobs:
           osmium tags-filter /tmp/c.osm.pbf -o /tmp/f.osm.pbf nwr/name nwr/description nwr/note nwr/fixme nwr/old_name nwr/vacant nwr/abandoned nwr/disused nwr/building=abandoned,derelict,vacant nwr/shop=vacant,abandoned nwr/landuse=brownfield 'nwr/disused:*' 'nwr/abandoned:*' 'nwr/was:*' nwr/building:condition
           osmium export /tmp/f.osm.pbf -u type_id -f geojsonseq -o /tmp/f.geojsonseq
           python3 scripts/us_names.py /tmp/f.geojsonseq "/tmp/out/$(echo $AB | tr A-Z a-z)_names.json"
-      - run: |
+      - if: always()
+        run: |
           git config user.name "vapormaps-bot"; git config user.email "bot@users.noreply.github.com"
           git fetch origin osm-data && git checkout -B osm-data origin/osm-data
           mkdir -p us && cp -r /tmp/out/* us/

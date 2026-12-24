@@ -1,0 +1,16 @@
+name: Cook County parcels
+on: { workflow_dispatch: {} }
+permissions:
+  contents: write
+jobs:
+  chicago:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u scripts/cook.py /tmp/out
+      - run: |
+          git config user.name "vapormaps-bot"; git config user.email "bot@users.noreply.github.com"
+          git fetch origin osm-data && git checkout -B osm-data origin/osm-data
+          mkdir -p us && cp -r /tmp/out/* us/ && git add us && git commit -m "Cook County open data"
+          for i in $(seq 1 15); do git push origin osm-data && exit 0; sleep $((RANDOM % 20 + 5)); git pull --rebase origin osm-data; done; exit 1

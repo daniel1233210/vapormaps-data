@@ -1,0 +1,60 @@
+{
+"layers": [
+{
+"name": "foot_muncie",
+"url": "https://gisdata.in.gov/server/rest/services/Hosted/Imagery_Derived_Building_Footprints_2025/FeatureServer/1",
+"box": "-85.48,40.12,-85.30,40.26",
+"fields": [
+"objectid",
+"state_parcel_id",
+"dlgf_prop_class_code"
+],
+"page": 1000
+},
+{
+"name": "foot_indy",
+"url": "https://gisdata.in.gov/server/rest/services/Hosted/Imagery_Derived_Building_Footprints_2025/FeatureServer/1",
+"box": "-86.28,39.68,-86.02,39.87",
+"fields": [
+"objectid",
+"state_parcel_id",
+"dlgf_prop_class_code"
+],
+"page": 1000
+},
+{
+"name": "indy_cases",
+"url": "https://gis.indy.gov/server/rest/services/OpenData/OpenData_NonSpatial/MapServer/1",
+"where": "casetype IN ('Enforcement/Violation/Vacant Board Order/NA','Enforcement/Violation/Demolition/NA','Enforcement/Violation/Repair/NA','Enforcement/Violation/Repair No Hearing/NA','Enforcement/Investigation/Unsafe Buildings/NA','Enforcement/Violation/Vacancy/NA','Enforcement/Investigation/Vacancy/NA')",
+"geom": false,
+"page": 1000,
+"fields": [
+"OBJECTID",
+"casenumber",
+"casetype",
+"casestatus",
+"opendate",
+"streetaddress",
+"zip"
+]
+},
+{
+"name": "indy_parcels",
+"url": "https://gis.indy.gov/server/rest/services/MapIndy/MapIndyProperty/MapServer/10",
+"page": 1000,
+"box": "-86.28,39.68,-86.02,39.87",
+"fields": [
+"OBJECTID",
+"STATEPARCELNUMBER",
+"PARCEL_C",
+"STNUMBER",
+"FULL_STNAME",
+"PROPERTY_CLASS",
+"PROPERTY_SUB_CLASS",
+"PROPERTY_SUB_CLASS_DESCRIPTION",
+"ASSESSORYEAR_IMPTOTAL",
+"ESTSQFT"
+]
+}
+]
+}

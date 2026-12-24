@@ -1,0 +1,89 @@
+{
+"layers": [
+{
+"name": "ogle",
+"url": "https://services2.arcgis.com/yAa1Drbi9Pe26CQh/arcgis/rest/services/Ogle_County_HSS_Web_Layer/FeatureServer/0"
+},
+{
+"name": "carlinville",
+"url": "https://services2.arcgis.com/yAa1Drbi9Pe26CQh/arcgis/rest/services/Carlinville_HSS_Web_Layer/FeatureServer/0"
+},
+{
+"name": "pontiac",
+"url": "https://services2.arcgis.com/yAa1Drbi9Pe26CQh/arcgis/rest/services/Pontiac_HSS_Web_Layer/FeatureServer/1"
+},
+{
+"name": "mendota",
+"url": "https://services2.arcgis.com/yAa1Drbi9Pe26CQh/arcgis/rest/services/Mendota_HSS_Map/FeatureServer/10"
+},
+{
+"name": "olney",
+"url": "https://services2.arcgis.com/yAa1Drbi9Pe26CQh/arcgis/rest/services/Olney_HSS_Web_Layer/FeatureServer/3"
+},
+{
+"name": "danville",
+"url": "https://services2.arcgis.com/yAa1Drbi9Pe26CQh/arcgis/rest/services/Danville_Housing_Stock_Survey/FeatureServer/7"
+},
+{
+"name": "peoria_survey",
+"url": "https://gis.peoriagov.org/server/rest/services/CD/Property_Condition_Survey_Update/FeatureServer/0"
+},
+{
+"name": "peoria_demo",
+"url": "https://services1.arcgis.com/Vm4J3EDyqMzmDYgP/arcgis/rest/services/City_Lot___Demo_Map_WFL1/FeatureServer/0"
+},
+{
+"name": "muncie_scout",
+"url": "https://services.arcgis.com/VyRjdyMziYNF5Bwe/arcgis/rest/services/ScoutMuncie_Webpublish_Feb_24_2017/FeatureServer/0",
+"fields": [
+"OBJECTID_12",
+"StreetAddress",
+"PropertyClassNum",
+"PropertyClassDesc",
+"Occupied",
+"Condition",
+"Structure",
+"Blighted",
+"SurveyDate",
+"OccupancyType",
+"Rating",
+"Site_Use",
+"PIN",
+"Num"
+]
+},
+{
+"name": "lake_gary",
+"url": "https://services5.arcgis.com/8CXRnvSfSpwdf0R6/arcgis/rest/services/Lake_County_Parcels/FeatureServer/0",
+"where": "UPPER(Loccity) LIKE 'GARY%'",
+"page": 1000,
+"fields": [
+"OBJECTID",
+"PARCELID",
+"Situs_Add",
+"mpropertyclass",
+"mpropertyclasscode",
+"mdeduction",
+"mdeduction1",
+"mdeduction2",
+"mdeduction3",
+"mSPA",
+"mSPA1",
+"mSPA2",
+"mSPA3",
+"macres"
+]
+},
+{
+"name": "foot_gary",
+"url": "https://gisdata.in.gov/server/rest/services/Hosted/Imagery_Derived_Building_Footprints_2025/FeatureServer/1",
+"box": "-87.44,41.50,-87.20,41.65",
+"fields": [
+"objectid",
+"state_parcel_id",
+"dlgf_prop_class_code"
+],
+"page": 1000
+}
+]
+}

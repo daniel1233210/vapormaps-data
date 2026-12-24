@@ -25,6 +25,7 @@ def layer(c):
     P = {"where": w, "returnIdsOnly": "true", "f": "json"}
     if c.get("box"): P.update({"geometry": c["box"], "geometryType": "esriGeometryEnvelope", "inSR": "4326", "spatialRel": "esriSpatialRelIntersects"})
     d = get(u + "/query", P); ids = sorted(d.get("objectIds") or []); oid = d.get("objectIdFieldName")
+    if not ids: print("  no ids:", json.dumps(d)[:200], get(u + "/query", {"where": "1=1", "outFields": "*", "returnGeometry": "false", "resultRecordCount": 1, "f": "json"}).get("features", [None])[0], flush=True)
     F = [f["name"] for f in m.get("fields", []) if not any(k in f["name"].lower() for k in ("owner", "own_", "ownf", "owna", "ownc", "owns", "ownz", "taxbill", "mail", "deed", "note", "remark", "fileurl", "filename", "billing", "seller", "buyer", "shape", "globalid", "phone", "email", "editor", "creat"))]
     F = c.get("fields") or F; k = min(c.get("page", 500), m.get("maxRecordCount") or 1000)
     if c.get("geom") is False: g = {"returnGeometry": "false"}

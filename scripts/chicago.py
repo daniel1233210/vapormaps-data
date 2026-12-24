@@ -33,8 +33,8 @@ for r in q("syp8-uezg"):
     g = r.get("the_geom") or r.get("geom")
     if not g: continue
     c = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]; a = area(c)
-    if a < 350: continue
-    pts = c[0][0]; B.append({"id": r.get("bldg_id"), "c": c, "m2": round(a), "la": sum(p[1] for p in pts) / len(pts), "lo": sum(p[0] for p in pts) / len(pts), **{k: r.get(k) for k in ("bldg_status", "bldg_name1", "bldg_name2", "comments", "stories", "no_of_unit", "bldg_condi", "vacancy_st", "year_built", "f_add1", "t_add1", "pre_dir1", "st_name1", "st_type1", "demolished") if r.get(k) not in (None, "0", "")}})
+    if a < 350 or (r.get('bldg_statu') or 'ACTIVE').upper() not in ('ACTIVE', 'PROPOSED'): continue
+    pts = c[0][0]; B.append({"id": r.get("bldg_id"), "c": c, "m2": round(a), "la": sum(p[1] for p in pts) / len(pts), "lo": sum(p[0] for p in pts) / len(pts), **{k: r.get(k) for k in ("bldg_statu", "bldg_name1", "bldg_name2", "comments", "stories", "no_of_unit", "bldg_condi", "vacancy_st", "year_built", "f_add1", "t_add1", "pre_dir1", "st_name1", "st_type1", "demolished") if r.get(k) not in (None, "0", "")}})
 print("big footprints", len(B), collections.Counter(b.get("bldg_condi") for b in B).most_common(9), collections.Counter(b.get("vacancy_st") for b in B).most_common(9), flush=True)
 G = collections.defaultdict(list)
 for b in B:
@@ -65,11 +65,27 @@ def add(kind, r, date, addr, info=""):
     if b: ev[b["id"]][kind].append(((date or "")[:10], (addr or "")[:60], str(info)[:140]))
 for r in q("kc9i-wq85"): add("violation", r, r.get("issued_date") or r.get("violation_date") or r.get("last_hearing_date"), r.get("property_address") or r.get("address"), r.get("disposition_description") or "")
 for r in q("v6vf-nfxy", select="sr_type,status,created_date,street_address,latitude,longitude", where="sr_type like '%Vacant/Abandoned Building%' and created_date > '2021-01-01'"): add("complaint", r, r.get("created_date"), r.get("street_address"), r.get("status"))
+for r in q("22u3-xenr", select="violation_date,violation_code,violation_description,violation_inspector_comments,address,latitude,longitude,inspection_status", where="violation_date > '2021-06-01' and (upper(violation_description) like '%VACANT%' or upper(violation_inspector_comments) like '%VACANT%')"):
+    add("inspector", r, r.get("violation_date"), r.get("address"), (r.get("violation_code") or "") + "|" + (r.get("violation_description") or "")[:40] + "|" + (r.get("violation_inspector_comments") or ""))
 for r in q("ydr8-5enu", select="permit_type,issue_date,street_number,street_direction,street_name,latitude,longitude,reported_cost,work_description", where="issue_date > '2008-06-01' and (permit_type like '%WRECK%' or reported_cost > 150000)"):
     add("wreck" if "WRECK" in r["permit_type"] else "works", r, r.get("issue_date"), " ".join(str(r.get(k, "")) for k in ("street_number", "street_direction", "street_name")), r.get("work_description"))
 o = []
 for b in B:
     e = ev.get(b["id"], {}); bad = (b.get("bldg_condi") or "").upper().startswith(("UNINHAB", "NEEDS MAJ")) or "VACANT" in (b.get("vacancy_st") or "").upper()
-    if not (bad or "violation" in e or "complaint" in e) : continue
-    x = {k: v for k, v in b.items() if k not in ("c", "bb")}; x.update({k: sorted(v)[-4:] for k, v in e.items()}); x["n_v"] = len(e.get("violation", [])); x["n_c"] = len(e.get("complaint", [])); o.append(x)
+    if not (bad or "violation" in e or "complaint" in e or "inspector" in e) : continue
+    x = {k: v for k, v in b.items() if k not in ("c", "bb")}; x.update({k: sorted(v)[-4:] for k, v in e.items()}); x["n_v"] = len(e.get("violation", [])); x["n_c"] = len(e.get("complaint", [])); x["n_i"] = len(e.get("inspector", [])); o.append(x)
+H = "https://datacatalog.cookcountyil.gov/resource/"
+P = collections.defaultdict(list)
+for r in q("nj4t-kc8j", select="pin,class,lat,lon", where="year='2024' and not starts_with(class,'2') and lat between 41.62 and 42.05 and lon between -87.95 and -87.5"):
+    try: P[int(float(r["lat"]) * 500), int(float(r["lon"]) * 500)].append((float(r["lat"]), float(r["lon"]), r["class"]))
+    except Exception: pass
+by = {b["id"]: b for b in B}
+for x in o:
+    b = by[x["id"]]; cl = collections.Counter(); near = []
+    for i in range(int(x["la"] * 500) - 1, int(x["la"] * 500) + 2):
+        for j in range(int(x["lo"] * 500) - 1, int(x["lo"] * 500) + 2):
+            for la, lo, c in P.get((i, j), []):
+                if inside(lo, la, b["c"]): cl[c] += 1
+                else: near.append((math.hypot((la - x["la"]) * 111320, (lo - x["lo"]) * 82800), c))
+    x["class"] = [c for c, _ in cl.most_common(3)]; x["near"] = [(round(d), c) for d, c in sorted(near)[:2]]
 json.dump(o, open(OUT + "/il_chicago.json", "w")); print("candidates", len(o), "without wrecking", sum("wreck" not in x for x in o))

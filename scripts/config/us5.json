@@ -1,0 +1,1 @@
+{"layers": [{"name": "gary_rings", "url": "https://services5.arcgis.com/8CXRnvSfSpwdf0R6/arcgis/rest/services/Lake_County_Parcels/FeatureServer/0", "where": "UPPER(Loccity) LIKE 'GARY%'", "page": 800, "rings": true, "fields": ["OBJECTID", "PARCELID"]}]}

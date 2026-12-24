@@ -34,6 +34,7 @@ def layer(c):
         for f in r.get("features", []):
             p = cen(f.get("geometry")); a = {x: v for x, v in f["attributes"].items() if v not in (None, "", " ")}
             if p: a["_lo"], a["_la"], a["_m2"] = round(p[0], 6), round(p[1], 6), round(p[2])
+            if c.get("rings") and (f.get("geometry") or {}).get("rings"): a["_r"] = [[round(q[0], 6), round(q[1], 6)] for q in max(f["geometry"]["rings"], key=len)]
             o.append(a)
         return o
     with ThreadPoolExecutor(6) as ex: rows = [x for p in ex.map(page, [ids[i:i + k] for i in range(0, len(ids), k)]) for x in p]

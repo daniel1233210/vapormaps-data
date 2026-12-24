@@ -1,0 +1,24 @@
+name: Aerial photos
+on:
+  workflow_dispatch:
+    inputs:
+      file: { description: 'file name in country/big, e.g. us_il', required: true }
+permissions:
+  contents: write
+jobs:
+  sheets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy: { fail-fast: false, matrix: { k: [0, 1, 2, 3, 4] } }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git fetch -q --depth 1 origin osm-data && git show "FETCH_HEAD:country/big/$F.json" > "/tmp/$F.json"
+          pip -q install pillow && timeout 2400 python3 -u scripts/aerial.py "/tmp/$F.json" ${{ matrix.k }} 5 || true
+        env: { F: '${{ inputs.file }}' }
+      - run: |
+          mkdir /tmp/o && cp out/* /tmp/o/ && B="aerial-$F-${{ matrix.k }}"
+          git config user.name "vapormaps-bot"; git config user.email "bot@users.noreply.github.com"
+          git checkout -q --orphan "$B" && git rm -rfq . && rm -rf out && cp /tmp/o/* . && git add *.jpg
+          git commit -qm "Aerial photos (USGS, public domain)" && git push -f origin "$B"
+        env: { F: '${{ inputs.file }}' }

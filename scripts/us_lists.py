@@ -102,7 +102,7 @@ def acres():
         a = f["attributes"]; la, lo = xy(f.get("geometry") or {}); o.append({"n": a.get("PRIMARY_NAME"), "addr": a.get("LOCATION_ADDRESS"), "city": a.get("CITY_NAME"), "la": round(la, 6), "lo": round(lo, 6)})
     save("acres", o)
 def schools():
-    import subprocess; subprocess.run([sys.executable, "-m", "pip", "-q", "install", "openpyxl"], check=False); import openpyxl
+    import openpyxl
     def load(y):
         z = zipfile.ZipFile(io.BytesIO(get(f"https://nces.ed.gov/programs/edge/data/EDGE_GEOCODE_PUBLICSCH_{y}.zip"))); print(y, z.namelist())
         x = [f for f in z.namelist() if f.lower().endswith(".xlsx")]; f = x[0] if x else [f for f in z.namelist() if f.lower().endswith((".txt", ".csv"))][0]
@@ -119,4 +119,29 @@ def schools():
                 o[str(r["NCESSCH"])] = {"n": r["NAME"], "addr": r["STREET"], "city": r["CITY"], "la": la, "lo": lo, "last": y}
         except Exception as e: print("schools", y, e)
     save("schools", list(o.values()))
-for f in (wikidata, gnis, nrhp, acres, schools, wikipedia): part(f)
+CAPI = "https://commons.wikimedia.org/w/api.php?format=json&formatversion=2&"
+def commons():
+    """Dated, geotagged photos on Wikimedia Commons whose title, text or category says abandoned / ruins / vacant."""
+    la, lo = (S + N) / 2, (WE + EA) / 2; km = math.ceil(math.hypot((N - S) * 111 / 2, (EA - WE) * 111 * math.cos(math.radians(la)) / 2)); ids = {}
+    for w in ("abandoned", "derelict", "ruins", "vacant", "dilapidated", '"ghost town"', '"boarded up"', "disused", "urbex", '"closed school"', '"former school"', '"former hospital"', '"dead mall"'):
+        for q in (f"nearcoord:{km}km,{la:.4f},{lo:.4f} {w}", f'"{NAME}" {w}'):
+            off = 0
+            while off < 2000:
+                d = json.loads(get(CAPI + f"action=query&list=search&srnamespace=6&srlimit=500&srprop=&sroffset={off}&srsearch=" + urllib.parse.quote(q)))
+                for x in d.get("query", {}).get("search", []): ids.setdefault(x["pageid"], w)
+                if "continue" not in d: break
+                off = d["continue"]["sroffset"]; time.sleep(1)
+    L = list(ids); o = []; print("commons files", len(L), flush=True)
+    for i in range(0, len(L), 50):
+        d = json.loads(get(CAPI + "action=query&prop=coordinates|categories|imageinfo&cllimit=max&clshow=!hidden&colimit=max&coprimary=primary&iiprop=extmetadata&iiextmetadatafilter=DateTimeOriginal|ImageDescription&pageids=" + "|".join(map(str, L[i:i + 50]))))
+        for p in d["query"]["pages"]:
+            c = (p.get("coordinates") or [{}])[0]; m = ((p.get("imageinfo") or [{}])[0].get("extmetadata") or {}); cats = [x["title"][9:] for x in p.get("categories", [])]
+            if "lat" in c and not inbox(c["lat"], c["lon"]): continue
+            de = re.sub(r"<[^>]+>|\s+", " ", m.get("ImageDescription", {}).get("value", ""))[:300]
+            if "lat" not in c and NAME not in p["title"] + de + " ".join(cats): continue
+            o.append({"n": p["title"][5:], "la": c.get("lat"), "lo": c.get("lon"), "date": re.sub(r"<[^>]+>", "", m.get("DateTimeOriginal", {}).get("value", ""))[:20], "desc": de, "cats": cats[:12], "w": ids[p["pageid"]]})
+        time.sleep(.3)
+    save("commons", o)
+PARTS = os.environ.get("PARTS", "").split()
+for f in (wikidata, gnis, nrhp, acres, schools, commons, wikipedia):
+    if not PARTS or f.__name__ in PARTS: part(f)

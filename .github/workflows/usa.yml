@@ -4,6 +4,8 @@ on:
     inputs:
       ab: { description: 'state abbreviation', required: true }
       name: { description: 'state name', required: true }
+      parts: { description: 'only these parts', required: false, default: '' }
+      path: { description: 'geofabrik state name', required: true }
       box: { description: 'south west north east', required: true }
 permissions:
   contents: write
@@ -13,8 +15,16 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - run: mkdir -p /tmp/out && python3 -u scripts/us_lists.py "$AB" "$NAME" $BOX /tmp/out
-        env: { AB: '${{ inputs.ab }}', NAME: '${{ inputs.name }}', BOX: '${{ inputs.box }}' }
+      - run: pip -q install --break-system-packages openpyxl; mkdir -p /tmp/out && python3 -u scripts/us_lists.py "$AB" "$NAME" $BOX /tmp/out
+        env: { AB: '${{ inputs.ab }}', NAME: '${{ inputs.name }}', BOX: '${{ inputs.box }}', PARTS: '${{ inputs.parts }}' }
+      - name: OpenStreetMap names
+        env: { AB: '${{ inputs.ab }}', P: '${{ inputs.path }}' }
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
+          curl -fsSL --retry 8 --retry-delay 45 --retry-all-errors -A "vapormaps-import/1.0" -o /tmp/c.osm.pbf "https://download.geofabrik.de/north-america/us/$P-latest.osm.pbf"
+          osmium tags-filter /tmp/c.osm.pbf -o /tmp/f.osm.pbf nwr/name nwr/description nwr/note nwr/fixme nwr/old_name nwr/vacant nwr/abandoned nwr/disused nwr/building=abandoned,derelict,vacant nwr/shop=vacant,abandoned nwr/landuse=brownfield 'nwr/disused:*' 'nwr/abandoned:*' 'nwr/was:*' nwr/building:condition
+          osmium export /tmp/f.osm.pbf -u type_id -f geojsonseq -o /tmp/f.geojsonseq
+          python3 scripts/us_names.py /tmp/f.geojsonseq "/tmp/out/$(echo $AB | tr A-Z a-z)_names.json"
       - run: |
           git config user.name "vapormaps-bot"; git config user.email "bot@users.noreply.github.com"
           git fetch origin osm-data && git checkout -B osm-data origin/osm-data

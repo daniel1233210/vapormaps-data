@@ -40,6 +40,14 @@ def layer(c):
     fn = f"{OUT}/lay_{n}.json.gz"
     with gzip.open(fn, "wt") as f: json.dump(rows, f)
     print(n, "ids", len(ids), "rows", len(rows), os.path.getsize(fn) // 1000, "kB", json.dumps(rows[0])[:330] if rows else m.get("error"), flush=True)
+for u in C.get("describe", []):
+    m = get(u + "?f=json", n=2)
+    if m.get("layers"):
+        for l in m["layers"]: print("D", u[-70:], l["id"], l["name"], flush=True)
+    if m.get("fields"): print("D", u[-70:], m.get("name"), get(u + "/query?where=1%3D1&returnCountOnly=true&f=json", n=2).get("count"), [f["name"] for f in m["fields"]], flush=True)
+for u, f in C.get("distinct", []):
+    r = get(u + "/query?" + urllib.parse.urlencode({"where": "1=1", "groupByFieldsForStatistics": f, "outStatistics": json.dumps([{"statisticType": "count", "onStatisticField": "OBJECTID", "outStatisticFieldName": "n"}]), "f": "json"}), n=2)
+    print("V", f, sorted([[x["attributes"].get("n") or x["attributes"].get("N"), x["attributes"].get(f)] for x in r.get("features", [])], key=lambda t: -(t[0] or 0))[:60], flush=True)
 for q in C.get("search", []):
     d = get("https://www.arcgis.com/sharing/rest/search?" + urllib.parse.urlencode({"q": q, "num": 60, "f": "json", "sortField": "modified", "sortOrder": "desc"}))
     for r in d.get("results", []):

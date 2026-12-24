@@ -1,0 +1,1 @@
+{"layers": [{"name": "indy_dir", "url": "https://gis.indy.gov/server/rest/services/MapIndy/MapIndyProperty/MapServer/10", "page": 1000, "geom": false, "box": "-86.28,39.68,-86.02,39.87", "where": "PRE_DIR IS NOT NULL AND PRE_DIR <> ' '", "fields": ["OBJECTID", "PRE_DIR"]}]}

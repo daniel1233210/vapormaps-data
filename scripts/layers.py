@@ -1,0 +1,49 @@
+"""Raw copies of public ArcGIS layers (centre point + fields, no owner names). Usage: layers.py <outdir> <config.json in scripts/config>"""
+import gzip, json, os, sys, time, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True); C = json.load(open("scripts/config/" + sys.argv[2]))
+def get(u, data=None, t=120, n=4):
+    for i in range(n):
+        try:
+            r = json.loads(urllib.request.urlopen(urllib.request.Request(u, data=urllib.parse.urlencode(data).encode() if data else None, headers={"User-Agent": "vapormaps-import/1.0"}), timeout=t).read())
+            if "error" in r: raise Exception(str(r["error"])[:200])
+            return r
+        except Exception as e: err = str(e)[:200]; time.sleep(4 * (i + 1))
+    print("  fail", u[-90:], err, flush=True); return {}
+def cen(g):
+    if not g: return None
+    if "x" in g: return g["x"], g["y"], 0
+    rs = g.get("rings")
+    if not rs: return None
+    r = max(rs, key=len); A = X = Y = 0; x0, y0 = r[0]
+    for (a, b), (c, d) in zip(r, r[1:]):
+        a, b, c, d = a - x0, b - y0, c - x0, d - y0; k = a * d - c * b; A += k; X += (a + c) * k; Y += (b + d) * k
+    if abs(A) < 1e-16: return x0, y0, 0
+    return x0 + X / (3 * A), y0 + Y / (3 * A), abs(A) / 2 * 111320 * 111320 * 0.755
+def layer(c):
+    n, u = c["name"], c["url"]; w = c.get("where", "1=1"); m = get(u + "?f=json")
+    P = {"where": w, "returnIdsOnly": "true", "f": "json"}
+    if c.get("box"): P.update({"geometry": c["box"], "geometryType": "esriGeometryEnvelope", "inSR": "4326", "spatialRel": "esriSpatialRelIntersects"})
+    d = get(u + "/query", P); ids = sorted(d.get("objectIds") or []); oid = d.get("objectIdFieldName")
+    F = [f["name"] for f in m.get("fields", []) if not any(k in f["name"].lower() for k in ("owner", "own_", "shape", "globalid", "phone", "email", "editor", "creat"))]
+    F = c.get("fields") or F; k = min(c.get("page", 500), m.get("maxRecordCount") or 1000)
+    if c.get("geom") is False: g = {"returnGeometry": "false"}
+    else: g = {"returnGeometry": "true", "outSR": "4326", "geometryPrecision": "6"}
+    def page(b):
+        r = get(u + "/query", {"objectIds": ",".join(map(str, b)), "outFields": ",".join(F), "f": "json", **g}); o = []
+        for f in r.get("features", []):
+            p = cen(f.get("geometry")); a = {x: v for x, v in f["attributes"].items() if v not in (None, "", " ")}
+            if p: a["_lo"], a["_la"], a["_m2"] = round(p[0], 6), round(p[1], 6), round(p[2])
+            o.append(a)
+        return o
+    with ThreadPoolExecutor(6) as ex: rows = [x for p in ex.map(page, [ids[i:i + k] for i in range(0, len(ids), k)]) for x in p]
+    fn = f"{OUT}/lay_{n}.json.gz"
+    with gzip.open(fn, "wt") as f: json.dump(rows, f)
+    print(n, "ids", len(ids), "rows", len(rows), os.path.getsize(fn) // 1000, "kB", json.dumps(rows[0])[:330] if rows else m.get("error"), flush=True)
+for q in C.get("search", []):
+    d = get("https://www.arcgis.com/sharing/rest/search?" + urllib.parse.urlencode({"q": q, "num": 60, "f": "json", "sortField": "modified", "sortOrder": "desc"}))
+    for r in d.get("results", []):
+        print("S", q[:34], "|", r["title"][:70], "|", r["owner"][:25], time.strftime("%Y-%m", time.gmtime(r["modified"] / 1000)), "|", r.get("url"), "|", [round(v, 1) for v in (r.get("extent") or [[0, 0]])[0]], flush=True)
+for c in C.get("layers", []):
+    try: layer(c)
+    except Exception as e: print(c["name"], "ERROR", repr(e)[:200], flush=True)

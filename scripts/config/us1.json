@@ -1,0 +1,119 @@
+{
+"search": [
+"\"Housing Stock Survey\" type:\"Feature Service\"",
+"owner:adonakowski_IHDA",
+"IHDA housing stock survey",
+"\"East St. Louis\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Rockford\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Peoria\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Springfield Illinois\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Decatur Illinois\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Danville Illinois\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Joliet\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Waukegan\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Kankakee\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Freeport Illinois\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Quincy Illinois\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Alton Illinois\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Cairo Illinois\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Hammond Indiana\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"East Chicago Indiana\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Michigan City\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Terre Haute\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Anderson Indiana\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Marion Indiana\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Kokomo\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Richmond Indiana\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Fort Wayne\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Evansville\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"South Bend\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Elkhart\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Lafayette Indiana\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"New Castle Indiana\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Connersville\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Muncie\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\"",
+"\"Gary Indiana\" (vacant OR abandoned OR demolition OR unsafe OR condemned OR blight) type:\"Feature Service\""
+],
+"layers": [
+{
+"name": "gary_unsafe",
+"url": "https://services7.arcgis.com/ZEo2rzqxSTElUpNo/arcgis/rest/services/COG_UNSAFE_BUILDING_WFL1/FeatureServer/0"
+},
+{
+"name": "gary_demo",
+"url": "https://services3.arcgis.com/XDUpBKj4F0SH0ZNJ/arcgis/rest/services/Demolition_Analysis/FeatureServer/0"
+},
+{
+"name": "indy_vacant",
+"url": "https://services.arcgis.com/tKsJAIiLjd90D5q2/arcgis/rest/services/Abandoned_And_Vacant_Housing/FeatureServer/0"
+},
+{
+"name": "muncie_vacant",
+"url": "https://services.arcgis.com/VyRjdyMziYNF5Bwe/arcgis/rest/services/VacantParcelsStructures/FeatureServer/0"
+},
+{
+"name": "in_brownfields",
+"url": "https://gisdata.in.gov/server/rest/services/Hosted/brownfields_v2/FeatureServer/0"
+},
+{
+"name": "evansville_lb",
+"url": "https://services1.arcgis.com/iZyBOluseC8ffQc2/arcgis/rest/services/LandBank_Owned_May2022/FeatureServer/0"
+},
+{
+"name": "corydon",
+"url": "https://services3.arcgis.com/fMN6jt9syV6oT40Y/arcgis/rest/services/Corydon_Dilapidated_Houses/FeatureServer/0"
+},
+{
+"name": "sb_vacant",
+"url": "https://services1.arcgis.com/0n2NelSAfR7gTkr1/arcgis/rest/services/AllVacantandAbandonedProperties/FeatureServer/3"
+},
+{
+"name": "sb_demo",
+"url": "https://services1.arcgis.com/0n2NelSAfR7gTkr1/arcgis/rest/services/Active_Demolition_Orders/FeatureServer/0"
+},
+{
+"name": "harvey",
+"url": "https://services1.arcgis.com/kZsOWCED80XbRyJ0/arcgis/rest/services/Harvey_Vacant_Properties_2023_Archive_view/FeatureServer/0"
+},
+{
+"name": "hazelcrest",
+"url": "https://services1.arcgis.com/kZsOWCED80XbRyJ0/arcgis/rest/services/Hazel_Crest_Vacant_Properties/FeatureServer/0"
+},
+{
+"name": "chiheights",
+"url": "https://services1.arcgis.com/kZsOWCED80XbRyJ0/arcgis/rest/services/Chicago_Heights_Vacant_Properties/FeatureServer/0"
+},
+{
+"name": "carbondale",
+"url": "https://services2.arcgis.com/lNrzIHYICuzkgTNM/arcgis/rest/services/Vacant_properties_WFL1/FeatureServer/6"
+},
+{
+"name": "metropolis",
+"url": "https://services2.arcgis.com/yAa1Drbi9Pe26CQh/arcgis/rest/services/Metropolis_HSS_Web_Layers/FeatureServer/0"
+},
+{
+"name": "galesburg",
+"url": "https://services1.arcgis.com/T5ar9pn3YeFZ47Wh/arcgis/rest/services/Galesburg_Residential_Demolition_and_Remediation/FeatureServer/0"
+},
+{
+"name": "ri_westend",
+"url": "https://services.arcgis.com/MnSL3OxrZYrc6w4v/arcgis/rest/services/West_End_Neighborhood_Informational_Map/FeatureServer/11"
+},
+{
+"name": "carbondale_demo",
+"url": "https://services2.arcgis.com/lNrzIHYICuzkgTNM/arcgis/rest/services/City_Owned_Demolitions_WFL1/FeatureServer/0"
+},
+{
+"name": "mattoon",
+"url": "https://services.arcgis.com/GL0fWlNkwysZaKeV/arcgis/rest/services/Mattoon_Layers/FeatureServer/0"
+},
+{
+"name": "mattoon",
+"url": "https://services.arcgis.com/GL0fWlNkwysZaKeV/arcgis/rest/services/Mattoon_Layers/FeatureServer/1"
+},
+{
+"name": "mattoon",
+"url": "https://services.arcgis.com/GL0fWlNkwysZaKeV/arcgis/rest/services/Mattoon_Layers/FeatureServer/2"
+}
+]
+}

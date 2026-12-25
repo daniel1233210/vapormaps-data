@@ -1,0 +1,13 @@
+name: Geo file
+on:
+  workflow_dispatch:
+    inputs:
+      config: { description: 'file in scripts/config', required: true }
+jobs:
+  geo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u scripts/geo_file.py "$CFG"
+        env: { CFG: '${{ inputs.config }}' }

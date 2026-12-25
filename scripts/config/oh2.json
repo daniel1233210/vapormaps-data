@@ -1,0 +1,198 @@
+{
+"layers": [
+{
+"name": "cle_cond",
+"url": "https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Current_Condemnations/FeatureServer/0"
+},
+{
+"name": "cle_demo",
+"url": "https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Demolition_Permits/FeatureServer/0",
+"fields": [
+"OBJECTID",
+"PERMIT_TYPE",
+"PERMIT_SUBTYPE",
+"PRIMARY_ADDRESS",
+"PRIMARY_PARCEL",
+"ISSUED_DATE",
+"CLOSED_DATE"
+]
+},
+{
+"name": "cle_viol",
+"url": "https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Complaint_Violation_Notices/FeatureServer/0",
+"where": "TYPE_OF_VIOLATION IN ('Condemnation - Main Structure','Vacate','Hazardous Conditions','Fire Damage')",
+"fields": [
+"OBJECTID",
+"FILE_DATE",
+"RECORD_STATUS",
+"RECORD_STATUS_DATE",
+"ACTIVE_VIOLATION",
+"ADDRESS",
+"PARCEL_NUMBER",
+"TYPE_OF_VIOLATION",
+"OCCUPANCY_OR_USE"
+]
+},
+{
+"name": "tol_survey",
+"url": "https://services.arcgis.com/2snQ88YUjP9CNEbe/arcgis/rest/services/2021ToledoSurvey/FeatureServer/0",
+"where": "Structure_='Yes' AND (Occupancy='Likely No' OR Structure='Collapsed' OR Fire LIKE 'Significant%')",
+"fields": [
+"OBJECTID",
+"address",
+"parcelnumb",
+"created_at",
+"Improved_k",
+"Roof",
+"Fire",
+"Walls",
+"Doors",
+"Windows",
+"Structure",
+"Occupancy",
+"usps_vacan",
+"usecode",
+"struct",
+"improvval",
+"yearbuilt",
+"numstories",
+"numunits",
+"ll_bldg_fo"
+]
+},
+{
+"name": "day_survey",
+"url": "https://services2.arcgis.com/3dDB2Kk6kuA2gIGw/arcgis/rest/services/Dayton_Housing_Condition_Survey_Parcels_2025/FeatureServer/0",
+"where": "STATUS_DESC LIKE 'VACANT%' OR STATUS_DESC='DEMO' OR GRADE=5",
+"fields": [
+"OBJECTID",
+"TAXPINNO",
+"PARCEL_ADDRESS",
+"LUC",
+"LUC_DESC",
+"APPRBLDG",
+"PTYPE",
+"STRUCTURE",
+"GRADE_2023",
+"GRADE",
+"GRADE_DESC",
+"STATUS_DESC",
+"FPU_DESC",
+"SURVEY_DATE",
+"NEIGHBORHOOD",
+"PARCELID"
+]
+},
+{
+"name": "yng",
+"url": "https://services7.arcgis.com/BdxVWim3RqQp6zGH/arcgis/rest/services/Youngstown_Cadastral_Layer/FeatureServer/0",
+"where": "VacantType='V' OR (Structure='Y' AND CodeViolation='Y')",
+"fields": [
+"OBJECTID",
+"ParcelID",
+"LocationAddress",
+"CodeViolation",
+"VacantType",
+"Structure",
+"YearSurveyed",
+"LandUseCode",
+"LandUseDescription",
+"StructureSqFeet",
+"MKT_Impr_Value",
+"Hmstd_Flag",
+"YearBuilt1"
+]
+},
+{
+"name": "yng_code",
+"url": "https://services7.arcgis.com/BdxVWim3RqQp6zGH/arcgis/rest/services/Open_Code_Violations/FeatureServer/16"
+},
+{
+"name": "eliv",
+"url": "https://services8.arcgis.com/234WKrCI77bh5yOY/arcgis/rest/services/East_Liverpool_Parcel_Map_WFL1/FeatureServer/0",
+"fields": [
+"OBJECTID",
+"PIN",
+"Address_of_Property_Condemned",
+"Date_Condemned",
+"propertyAc"
+]
+},
+{
+"name": "sandusky",
+"url": "https://services6.arcgis.com/A6HrctmycDo5p7UI/arcgis/rest/services/Sandusky_Vacant_Structures/FeatureServer/0",
+"fields": [
+"ObjectId",
+"address",
+"parcelnumb",
+"category",
+"VACANT",
+"Vacancy_Score",
+"usps_vacancy"
+]
+},
+{
+"name": "ecle_cond",
+"url": "https://services5.arcgis.com/Xti6g2pFdrO8EjbP/arcgis/rest/services/ECTA_PVLCondemn_20220201_Map/FeatureServer/32",
+"fields": [
+"OBJECTID",
+"parcelpin",
+"par_addr_a",
+"Status"
+]
+},
+{
+"name": "col_vac",
+"url": "https://maps2.columbus.gov/arcgis/rest/services/Schemas/BuildingZoning/MapServer/23",
+"where": "B1_PER_TYPE='Vacant Structure Inspection' OR B1_PER_SUB_TYPE IN ('Unoccupied Structure','Vacated') OR B1_PER_CATEGORY IN ('Emergency--Board Up','Emergency-Board-Up','Keep Vacant Required')",
+"page": 1000,
+"fields": [
+"OBJECTID",
+"B1_PER_TYPE",
+"B1_PER_SUB_TYPE",
+"B1_PER_CATEGORY",
+"B1_PARCEL_NBR",
+"SITE_ADDRESS",
+"B1_FILE_DD",
+"B1_APPL_STATUS",
+"INSP_LAST_DATE",
+"INSP_LAST_RESULT"
+]
+},
+{
+"name": "day_demo2024",
+"url": "https://services2.arcgis.com/3dDB2Kk6kuA2gIGw/arcgis/rest/services/Demolitions_since_January_1_2024/FeatureServer/0",
+"fields": [
+"TAXPINNO",
+"FID"
+]
+},
+{
+"name": "day_demo2025",
+"url": "https://services2.arcgis.com/3dDB2Kk6kuA2gIGw/arcgis/rest/services/Demolitions_since_January_1_2025/FeatureServer/0",
+"fields": [
+"TAXPINNO",
+"OBJECTID"
+]
+},
+{
+"name": "day_demo2026",
+"url": "https://services2.arcgis.com/3dDB2Kk6kuA2gIGw/arcgis/rest/services/Demolitions_since_January_1_2026/FeatureServer/0",
+"fields": [
+"TAXPINNO",
+"FID"
+]
+}
+],
+"soda": [
+[
+"data.cincinnati-oh.gov",
+"cncm-znd6",
+"cin_code",
+{
+"select": "comp_type_desc,sub_type_desc,data_status_display,status_class,entered_date,full_address,latitude,longitude,neighborhood,number_key",
+"where": "comp_type_desc in('Code Enforcement - Barricading Buildings','Code Enforcement - Demolitions') or sub_type_desc like '%Vacant%' or sub_type_desc like '%VACANT%' or data_status_display like '%Condemn%' or data_status_display like '%Vacant%' or data_status_display like '%Demol%' or data_status_display like '%Nuisance%'"
+}
+]
+]
+}

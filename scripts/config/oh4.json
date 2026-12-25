@@ -1,0 +1,49 @@
+{
+"layers": [
+{
+"name": "cle_survey",
+"url": "https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Citywide_Property_Survey_2022/FeatureServer/0",
+"where": "survey_property_cat='Vacant Structure' OR survey_grade='F'",
+"fields": [
+"OBJECTID",
+"parcelnumb_no_formatting",
+"survey_address",
+"survey_property_cat",
+"survey_property_use",
+"survey_grade",
+"survey_vacantcondition",
+"survey_OpenToTrespassing",
+"survey_condition_roof",
+"survey_condition_windows",
+"usedesc",
+"ext_luc_de",
+"location_name",
+"ll_bldg_footprint_sqft",
+"total_com_use_area",
+"total_res_liv_area",
+"lat",
+"lon"
+]
+}
+],
+"search": [
+"Lucas County Ohio building footprints",
+"Toledo demolitions",
+"Toledo vacant buildings",
+"Youngstown demolitions",
+"Mahoning County building footprints",
+"Columbus building footprints",
+"Cleveland vacant schools",
+"Akron vacant buildings",
+"Canton Ohio vacant demolition",
+"Mansfield Ohio demolition",
+"Lima Ohio vacant",
+"Springfield Ohio vacant",
+"Lorain Ohio condemned",
+"Warren Ohio vacant survey",
+"Trumbull land bank survey",
+"Portsmouth Ohio vacant",
+"Zanesville Ohio vacant",
+"Steubenville Ohio demolition"
+]
+}

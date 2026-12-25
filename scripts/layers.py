@@ -2,7 +2,7 @@
 import gzip, json, os, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True); C = json.load(open("scripts/config/" + sys.argv[2]))
-BAD = ("owner", "own_", "ownf", "owna", "ownc", "owns", "ownz", "taxbill", "mail", "deed", "note", "remark", "fileurl", "filename", "billing", "seller", "buyer", "shape", "globalid", "phone", "email", "editor", "creat", "applicant", "contact", "contractor", "collector", "printname", "ownrname")
+BAD = ("owner", "own_", "ownf", "owna", "ownc", "owns", "ownz", "taxbill", "mail", "deed", "note", "remark", "fileurl", "filename", "billing", "seller", "buyer", "shape", "globalid", "phone", "email", "editor", "creat", "applicant", "contact", "contractor", "collector", "printname", "ownrname", "cur_own", "pstl", "comment", "rps_", "cust", "firstname", "lastname", "first_name", "last_name", "taxpayer", "grantee", "c_o", "po_box", "path")
 def get(u, data=None, t=120, n=4):
     for i in range(n):
         try:
@@ -27,7 +27,7 @@ def layer(c):
     if c.get("box"): P.update({"geometry": c["box"], "geometryType": "esriGeometryEnvelope", "inSR": "4326", "spatialRel": "esriSpatialRelIntersects"})
     d = get(u + "/query", P); ids = sorted(d.get("objectIds") or []); oid = d.get("objectIdFieldName")
     if not ids: print("  no ids:", json.dumps(d)[:200], get(u + "/query", {"where": "1=1", "outFields": "*", "returnGeometry": "false", "resultRecordCount": 1, "f": "json"}).get("features", [None])[0], flush=True)
-    F = [f["name"] for f in m.get("fields", []) if not any(k in f["name"].lower() for k in ("owner", "own_", "ownf", "owna", "ownc", "owns", "ownz", "taxbill", "mail", "deed", "note", "remark", "fileurl", "filename", "billing", "seller", "buyer", "shape", "globalid", "phone", "email", "editor", "creat", "collector", "printname", "ownrname"))]
+    F = [f["name"] for f in m.get("fields", []) if not any(k in f["name"].lower() for k in ("owner", "own_", "ownf", "owna", "ownc", "owns", "ownz", "taxbill", "mail", "deed", "note", "remark", "fileurl", "filename", "billing", "seller", "buyer", "shape", "globalid", "phone", "email", "editor", "creat", "collector", "printname", "ownrname", "cur_own", "pstl", "comment", "rps_", "cust", "firstname", "lastname", "first_name", "last_name", "taxpayer", "grantee", "c_o", "po_box", "path"))]
     F = c.get("fields") or F; k = min(c.get("page", 500), m.get("maxRecordCount") or 1000)
     if c.get("geom") is False: g = {"returnGeometry": "false"}
     else: g = {"returnGeometry": "true", "outSR": "4326", "geometryPrecision": "6"}

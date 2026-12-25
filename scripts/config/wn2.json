@@ -1,0 +1,103 @@
+{
+"layers": [
+{
+"name": "chp",
+"url": "https://services8.arcgis.com/CA8ARnNe9LIVot5H/arcgis/rest/services/Chesapeake_Land_Bank_Authority_Inventory_Map_v5_WFL1_view/FeatureServer/1",
+"page": 400
+},
+{
+"name": "chf_uns",
+"url": "https://services3.arcgis.com/TsynfzBSE6sXfoLq/arcgis/rest/services/PublicSafety_ProdA/FeatureServer/0",
+"page": 400
+},
+{
+"name": "chf_his",
+"url": "https://services3.arcgis.com/TsynfzBSE6sXfoLq/arcgis/rest/services/Planning_ProdA/FeatureServer/1",
+"page": 400
+}
+],
+"describe": [
+"https://maps.cityofrochester.gov/server/rest/services/Open_Data/Tax_Parcels_Vacant_Land_Open_Data/FeatureServer/3",
+"https://maps.cityofrochester.gov/server/rest/services/Open_Data/Housing_Inventory_Parcels_Open_Data/FeatureServer"
+],
+"soda_show": [
+[
+"data.cityofnewyork.us",
+"n5xc-7jfa",
+{
+"select": "description,ocpcy_desc,count(*) as n,max(vac_date) as m",
+"group": "description,ocpcy_desc",
+"order": "n desc",
+"limit": "30"
+}
+],
+[
+"data.norfolk.gov",
+"agip-sqwc",
+{
+"select": "ordinance,status,count(*) as n,max(created_date) as m",
+"where": "upper(ordinance) like '%UNSAFE%' or upper(ordinance) like '%VACA%' or upper(ordinance) like '%DERELICT%' or upper(ordinance) like '%UNFIT%' or upper(ordinance) like '%DEMOL%' or upper(ordinance) like '%BOARD%' or upper(ordinance) like '%CLOSING%' or upper(ordinance) like '%CONDEMN%'",
+"group": "ordinance,status",
+"order": "n desc",
+"limit": "45"
+}
+],
+[
+"data.buffalony.gov",
+"ivrf-k9vm",
+{
+"select": "propclass,count(*) as n",
+"where": "status='ACTIVE' and (upper(description) like '%VACANT%' or upper(description) like '%ABANDON%') and date > '2021-01-01'",
+"group": "propclass",
+"order": "n desc",
+"limit": "40"
+}
+]
+],
+"soda": [
+[
+"data.cityofnewyork.us",
+"tb8q-a3ar",
+"nyc_vac",
+{
+"select": "boro_short_name,house_number,street_name,primary_vacate_reason,vacate_effective_date,latitude,longitude,bin",
+"where": "actual_rescind_date is null and vacate_type='Entire Building'"
+}
+],
+[
+"data.cityofnewyork.us",
+"n5xc-7jfa",
+"nyc_fd",
+{
+"select": "description,vac_date,bor,aka_address,bin,ocpcy_desc,lst_compl_insp_date,status_change_date"
+}
+],
+[
+"data.cityofnewyork.us",
+"3h2n-5cm9",
+"nyc_ub",
+{
+"select": "bin,boro,house_number,street,issue_date,violation_category",
+"where": "violation_type_code='UB' and violation_category in('V-DOB VIOLATION - ACTIVE','V%-DOB VIOLATION')"
+}
+],
+[
+"data.buffalony.gov",
+"ivrf-k9vm",
+"buf_vac",
+{
+"select": "date,address,status,description,sbl,propclass,neighborhood,latitude,longitude,case_type",
+"where": "status='ACTIVE' and (upper(description) like '%VACANT%' or upper(description) like '%ABANDON%' or upper(description) like '%UNFIT%' or upper(description) like '%DANGER%' or upper(description) like '%DEMOL%' or upper(description) like '%CONDEMN%')"
+}
+],
+[
+"data.norfolk.gov",
+"agip-sqwc",
+"nor_vio",
+{
+"select": "address,latitude,longitude,created_date,abatement_date,status,ordinance",
+"where": "upper(ordinance) like '%UNSAFE%' or upper(ordinance) like '%VACA%' or upper(ordinance) like '%DERELICT%' or upper(ordinance) like '%UNFIT%' or upper(ordinance) like '%DEMOL%' or upper(ordinance) like '%BOARD%' or upper(ordinance) like '%CONDEMN%'"
+}
+]
+]
+}

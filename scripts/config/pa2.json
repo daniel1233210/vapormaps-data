@@ -1,0 +1,128 @@
+{
+"describe": [
+"https://gis.dep.pa.gov/depgisprd/rest/services/emappa/eMapPA_External/MapServer/36",
+"https://gis.dep.pa.gov/depgisprd/rest/services/emappa/eMapPA_External/MapServer/73",
+"https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PERMITS/FeatureServer/0",
+"https://services1.arcgis.com/0DMNBNaacQNEfN4H/arcgis/rest/services/gisdb_gis_condemned_property/FeatureServer/0",
+"https://services1.arcgis.com/HmwnYiJTBZ4UkySc/arcgis/rest/services/Condemned_Buildings_Standing_Pgh_2026/FeatureServer/0",
+"https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/OPA_PROPERTIES_PUBLIC/FeatureServer/0",
+"https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/opa_properties_public/FeatureServer/0",
+"https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PZ_Vacant_Building_points/FeatureServer/0"
+],
+"distinct": [
+[
+"https://gis.dep.pa.gov/depgisprd/rest/services/emappa/eMapPA_External/MapServer/36",
+"PROBLEM_TYPE"
+],
+[
+"https://gis.dep.pa.gov/depgisprd/rest/services/emappa/eMapPA_External/MapServer/36",
+"FEATURE_TYPE"
+],
+[
+"https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PERMITS/FeatureServer/0",
+"typeofwork"
+],
+[
+"https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Vacant_Indicators_Bldg/FeatureServer/0",
+"bldg_desc"
+]
+],
+"search": [
+"owner:maps.phl.data properties",
+"owner:maps.phl.data OPA",
+"owner:maps.phl.data building footprints",
+"owner:gis_urap parcels",
+"Allegheny County parcel centroids",
+"Philadelphia vacant schools",
+"Pennsylvania historic resources vacant",
+"Erie Pennsylvania blighted property",
+"Reading Pennsylvania condemned",
+"Lackawanna land bank",
+"Luzerne repository"
+],
+"layers": [
+{
+"name": "phl_unsafe",
+"url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/UNSAFE/FeatureServer/0"
+},
+{
+"name": "phl_imm",
+"url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/IMM_DANG/FeatureServer/0"
+},
+{
+"name": "phl_vac",
+"url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Vacant_Indicators_Bldg/FeatureServer/0"
+},
+{
+"name": "phl_demo",
+"url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/DEMOLITIONS/FeatureServer/0"
+},
+{
+"name": "phl_vviol",
+"url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/VIOLATIONS/FeatureServer/0",
+"where": "violationcodetitle LIKE '%VACANT%' AND violationdate >= DATE '2022-01-01'"
+},
+{
+"name": "pgh_con",
+"url": "https://services1.arcgis.com/0DMNBNaacQNEfN4H/arcgis/rest/services/gisdb_gis_condemned_property/FeatureServer/0"
+},
+{
+"name": "pgh_con26",
+"url": "https://services1.arcgis.com/HmwnYiJTBZ4UkySc/arcgis/rest/services/Condemned_Buildings_Standing_Pgh_2026/FeatureServer/0"
+},
+{
+"name": "atn",
+"url": "https://services1.arcgis.com/WUqVDRuvIiIiH2Pl/arcgis/rest/services/Certified_Blight_Properties_Public_View/FeatureServer/0"
+},
+{
+"name": "punx",
+"url": "https://services3.arcgis.com/vY0vqavSob7ZsZD0/arcgis/rest/services/DemoListProperties_Punxsy/FeatureServer/12"
+},
+{
+"name": "punx2",
+"url": "https://services3.arcgis.com/vY0vqavSob7ZsZD0/arcgis/rest/services/PriorityDemolitionProperties_Copy/FeatureServer/39"
+},
+{
+"name": "citydem",
+"url": "https://services2.arcgis.com/I9stiqSyeuuB4a6G/arcgis/rest/services/City_Demolitions/FeatureServer/0"
+},
+{
+"name": "aml_pt",
+"url": "https://gis.dep.pa.gov/depgisprd/rest/services/emappa/eMapPA_External/MapServer/36"
+}
+],
+"csv": [
+[
+"wp_con",
+"https://data.wprdc.org/datastore/dump/0a963f26-eb4b-4325-bbbc-3ddf6a871410",
+null,
+null
+],
+[
+"wp_ass",
+"https://data.wprdc.org/dataset/2b3df818-601e-4f06-b150-643557229491/resource/9a1c60bd-f9f7-4aba-aeb7-af8c3aaa44e5/download/assessments.csv",
+[
+"PARID",
+"PROPERTYHOUSENUM",
+"PROPERTYADDRESS",
+"PROPERTYCITY",
+"MUNIDESC",
+"CLASSDESC",
+"USEDESC",
+"LOTAREA",
+"FAIRMARKETBUILDING",
+"STYLEDESC",
+"STORIES",
+"YEARBLT",
+"CONDITIONDESC",
+"CDUDESC",
+"FINISHEDLIVINGAREA",
+"SALEDATE",
+"HOMESTEADFLAG"
+],
+{
+"CONDITIONDESC": "(?i)unsound|very poor|derelict"
+}
+]
+]
+}

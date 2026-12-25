@@ -1,0 +1,245 @@
+{
+"layers": [
+{
+"name": "wv_ral",
+"url": "https://services9.arcgis.com/KpMczgynHDNPRX7w/arcgis/rest/services/830_Dilapidated_Structures/FeatureServer/0",
+"page": 400
+},
+{
+"name": "wv_mon",
+"url": "https://services9.arcgis.com/KpMczgynHDNPRX7w/arcgis/rest/services/Monroe_County_Dilapidated_Structures_WFL1/FeatureServer/0",
+"page": 400
+},
+{
+"name": "wv_sum",
+"url": "https://services9.arcgis.com/KpMczgynHDNPRX7w/arcgis/rest/services/Summers_County_Dilapidated_Structures/FeatureServer/0",
+"page": 400
+},
+{
+"name": "wv_wyo",
+"url": "https://services9.arcgis.com/KpMczgynHDNPRX7w/arcgis/rest/services/Wyoming_County_Dilapidated_Select/FeatureServer/0",
+"page": 400
+},
+{
+"name": "wv_mcd",
+"url": "https://services9.arcgis.com/KpMczgynHDNPRX7w/arcgis/rest/services/Form_4/FeatureServer/2",
+"page": 400
+},
+{
+"name": "wv_mer",
+"url": "https://services9.arcgis.com/KpMczgynHDNPRX7w/arcgis/rest/services/Mercer_County_Dilapidat_Select/FeatureServer/0",
+"page": 400
+},
+{
+"name": "wv_r4",
+"url": "https://services8.arcgis.com/aPNo3KjV6fgrbzfN/arcgis/rest/services/Abandoned_and_Dilapidated_Buildings/FeatureServer/0",
+"page": 400
+},
+{
+"name": "wv_oak",
+"url": "https://services5.arcgis.com/BDFOlyqRRLqzSDEj/arcgis/rest/services/survey123_932bdfe10872421d88064788bca6f8bb_stakeholder/FeatureServer/0",
+"page": 400
+},
+{
+"name": "syr_vac",
+"url": "https://services6.arcgis.com/bdPqSfflsdgFRVVM/arcgis/rest/services/Vacant_Properties/FeatureServer/0",
+"page": 400
+},
+{
+"name": "syr_unf",
+"url": "https://services6.arcgis.com/bdPqSfflsdgFRVVM/arcgis/rest/services/Unfit_Properties/FeatureServer/0",
+"page": 400
+},
+{
+"name": "roc_vac",
+"url": "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/Rochester_Abandoned_Locations_gdb/FeatureServer/1",
+"page": 400
+},
+{
+"name": "roc_dem",
+"url": "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/Rochester_Abandoned_Locations_gdb/FeatureServer/2",
+"page": 400
+},
+{
+"name": "ny_vp24",
+"url": "https://services1.arcgis.com/npLnRW3gAaK3foIj/arcgis/rest/services/Vacant_Properties/FeatureServer/24",
+"page": 400
+},
+{
+"name": "wgl",
+"url": "https://services9.arcgis.com/wGGTeQ7ADSSKDWnb/arcgis/rest/services/VacantBuildingsVillWG0626/FeatureServer/0",
+"page": 400
+},
+{
+"name": "pok",
+"url": "https://services9.arcgis.com/YD2sA8eXQ59j39cU/arcgis/rest/services/vacancypermitoct2024tooct2025/FeatureServer/0",
+"page": 400
+},
+{
+"name": "ric26",
+"url": "https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/Vacant_Buildings/FeatureServer/0",
+"page": 400
+},
+{
+"name": "ric22",
+"url": "https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/VacantBuildingsApril2022/FeatureServer/23",
+"page": 400
+},
+{
+"name": "hop0",
+"url": "https://services6.arcgis.com/qoizQNHtOUcG4soU/arcgis/rest/services/Nuisance_Blight_Map_WFL1/FeatureServer/0",
+"page": 400
+},
+{
+"name": "hop1",
+"url": "https://services6.arcgis.com/qoizQNHtOUcG4soU/arcgis/rest/services/Nuisance_Blight_Map_WFL1/FeatureServer/1",
+"page": 400
+}
+],
+"describe": [
+"https://maps.cityofrochester.gov/server/rest/services?f=json"
+],
+"search": [
+"Roanoke Virginia vacant buildings registry",
+"Petersburg Virginia blighted structures",
+"Danville Virginia condemned",
+"Newport News derelict",
+"Portsmouth Virginia derelict",
+"Lynchburg vacant structures",
+"Huntington WV vacant",
+"Charleston WV vacant structures",
+"Wheeling WV demolition",
+"Albany NY vacant buildings",
+"Schenectady vacant",
+"Troy NY vacant",
+"Utica NY vacant",
+"Niagara Falls NY vacant",
+"Binghamton vacant buildings",
+"Rochester NY parcels vacant",
+"Jamestown NY condemned"
+],
+"soda_show": [
+[
+"data.cityofnewyork.us",
+"tb8q-a3ar",
+{
+"select": "primary_vacate_reason,vacate_type,count(*) as n,max(vacate_effective_date) as m",
+"where": "actual_rescind_date is null",
+"group": "primary_vacate_reason,vacate_type",
+"order": "n desc",
+"limit": "30"
+}
+],
+[
+"data.cityofnewyork.us",
+"tb8q-a3ar",
+{
+"limit": "1"
+}
+],
+[
+"data.cityofnewyork.us",
+"n5xc-7jfa",
+{
+"limit": "2"
+}
+],
+[
+"data.cityofnewyork.us",
+"n5xc-7jfa",
+{
+"select": "count(*)"
+}
+],
+[
+"data.cityofnewyork.us",
+"3h2n-5cm9",
+{
+"select": "violation_type_code,violation_category,count(*) as n,max(issue_date) as m",
+"where": "violation_type_code like 'UB%'",
+"group": "violation_type_code,violation_category",
+"order": "n desc",
+"limit": "20"
+}
+],
+[
+"data.cityofnewyork.us",
+"3h2n-5cm9",
+{
+"where": "violation_type_code='UB'",
+"limit": "1"
+}
+],
+[
+"data.cityofnewyork.us",
+"eabe-havv",
+{
+"select": "status,disposition_code,count(*) as n",
+"where": "complaint_category='29' or complaint_category='38'",
+"group": "status,disposition_code",
+"order": "n desc",
+"limit": "12"
+}
+],
+[
+"data.cityofnewyork.us",
+"eabe-havv",
+{
+"where": "complaint_category='29'",
+"limit": "1"
+}
+],
+[
+"data.buffalony.gov",
+"ivrf-k9vm",
+{
+"select": "description,status,count(*) as n,max(date) as m",
+"where": "upper(description) like '%VACANT%' or upper(description) like '%ABANDON%' or upper(description) like '%UNFIT%' or upper(description) like '%DANGER%' or upper(description) like '%CONDEMN%' or upper(description) like '%DEMOL%'",
+"group": "description,status",
+"order": "n desc",
+"limit": "30"
+}
+],
+[
+"data.buffalony.gov",
+"ivrf-k9vm",
+{
+"limit": "1"
+}
+],
+[
+"data.norfolk.gov",
+"agip-sqwc",
+{
+"select": "ordinance,count(*) as n",
+"group": "ordinance",
+"order": "n desc",
+"limit": "60"
+}
+],
+[
+"data.norfolk.gov",
+"agip-sqwc",
+{
+"limit": "1"
+}
+],
+[
+"data.norfolk.gov",
+"mxtv-99gh",
+{
+"select": "complaint_type,count(*) as n",
+"group": "complaint_type",
+"order": "n desc",
+"limit": "40"
+}
+],
+[
+"data.norfolk.gov",
+"mxtv-99gh",
+{
+"limit": "1"
+}
+]
+]
+}

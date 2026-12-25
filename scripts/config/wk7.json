@@ -1,0 +1,19 @@
+{
+"describe": [
+"https://services1.arcgis.com/xkOPDyh2DVxtFEGe/arcgis/rest/services/McCracken_County_Listings/FeatureServer/100"
+],
+"layers": [
+{
+"name": "pad100",
+"url": "https://services1.arcgis.com/xkOPDyh2DVxtFEGe/arcgis/rest/services/McCracken_County_Listings/FeatureServer/100"
+},
+{
+"name": "pad_hist",
+"url": "https://services1.arcgis.com/xkOPDyh2DVxtFEGe/arcgis/rest/services/Historic_Building_Inventory/FeatureServer/0"
+},
+{
+"name": "pad_own",
+"url": "https://services1.arcgis.com/xkOPDyh2DVxtFEGe/arcgis/rest/services/CityOfPaducahOwnedProperties/FeatureServer/0"
+}
+]
+}

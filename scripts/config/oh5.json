@@ -1,14 +1,15 @@
 {
+"describe": [
+"https://services3.arcgis.com/T8dczfwPixv79EgZ/arcgis/rest/services/Parcels_General_Land_Use_Classification_view/FeatureServer/0",
+"https://services3.arcgis.com/T8dczfwPixv79EgZ/arcgis/rest/services/Land_Bank/FeatureServer/0",
+"https://services3.arcgis.com/T8dczfwPixv79EgZ/arcgis/rest/services/Parcels__Cadastre_/FeatureServer/0",
+"https://maps2.columbus.gov/arcgis/rest/services/Schemas/BuildingZoning/MapServer/23"
+],
 "layers": [
 {
 "name": "foot_cle",
 "url": "https://services3.arcgis.com/tk2EhRiv7NXvQFY3/arcgis/rest/services/CuyahogaBuildingFootprints2023Spring/FeatureServer/0",
-"box": [
--81.88,
-41.39,
--81.53,
-41.61
-],
+"box": "-81.88,41.39,-81.53,41.61",
 "fields": [
 "FID"
 ]
@@ -16,37 +17,12 @@
 {
 "name": "foot_cin",
 "url": "https://services.arcgis.com/JyZag7oO4NteHGiq/arcgis/rest/services/Open_Data_Feature_Collection/FeatureServer/58",
-"box": [
--84.72,
-39.05,
--84.36,
-39.23
-],
+"box": "-84.72,39.05,-84.36,39.23",
 "fields": [
 "OBJECTID",
 "STATUS",
 "EST_H_FEET"
 ]
-},
-{
-"name": "foot_col",
-"url": "https://maps2.columbus.gov/arcgis/rest/services/Schemas/RegionalLayers/MapServer/4",
-"page": 1000,
-"fields": [
-"OBJECTID",
-"STATUS",
-"YEAR_DEMO",
-"STRUC_TYPE"
-]
 }
-],
-"search": [
-"owner:LCAO20 buildings",
-"owner:LCAO20 footprint",
-"owner:JasonClay Toledo",
-"owner:LucasCountyLandBank",
-"Toledo nuisance",
-"Toledo code enforcement",
-"Lucas County Land Bank"
 ]
 }

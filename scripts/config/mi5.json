@@ -1,0 +1,132 @@
+{
+"describe": [
+"https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_building_permits/FeatureServer/0"
+],
+"distinct": [
+[
+"https://services.arcgis.com/sLe4VrKqV1JxToKz/arcgis/rest/services/Vacant_Properties_in_Flint/FeatureServer/57",
+"Class"
+],
+[
+"https://services.arcgis.com/sLe4VrKqV1JxToKz/arcgis/rest/services/Vacant_Properties_in_Flint/FeatureServer/57",
+"PropClass"
+],
+[
+"https://services.arcgis.com/sLe4VrKqV1JxToKz/arcgis/rest/services/Vacant_Properties_in_Flint/FeatureServer/57",
+"ParcelStat"
+],
+[
+"https://services.arcgis.com/sLe4VrKqV1JxToKz/arcgis/rest/services/Vacant_Properties_in_Flint/FeatureServer/57",
+"Land_Usex"
+],
+[
+"https://services5.arcgis.com/uZSnuwEa6FV4eYFk/arcgis/rest/services/LandBank_Properties_2026/FeatureServer/0",
+"PROP_CLASS"
+],
+[
+"https://services5.arcgis.com/uZSnuwEa6FV4eYFk/arcgis/rest/services/LandBank_Properties_2026/FeatureServer/0",
+"PROP_CLAS2"
+],
+[
+"https://services5.arcgis.com/uZSnuwEa6FV4eYFk/arcgis/rest/services/LandBank_Properties_2026/FeatureServer/0",
+"LANDBANK_S"
+],
+[
+"https://services1.arcgis.com/pNPbgWy7hpfFGWoZ/arcgis/rest/services/Public_and_Vacant/FeatureServer/0",
+"struct"
+],
+[
+"https://services1.arcgis.com/pNPbgWy7hpfFGWoZ/arcgis/rest/services/Public_and_Vacant/FeatureServer/0",
+"usedesc"
+],
+[
+"https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/Vacant_Buildings/FeatureServer/0",
+"vacant"
+],
+[
+"https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/Vacant_Buildings/FeatureServer/0",
+"Condition"
+],
+[
+"https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/Vacant_Structures_CityDDA/FeatureServer/0",
+"VACANT1"
+],
+[
+"https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/Vacant_Structures_CityDDA/FeatureServer/0",
+"Condition"
+],
+[
+"https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/Vacant_Structure_Land_Bank_Treasury/FeatureServer/0",
+"VACANT1"
+],
+[
+"https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/Vacant_Structure_Land_Bank_Treasury/FeatureServer/0",
+"Condition"
+],
+[
+"https://services5.arcgis.com/H4JyfiG0O7ktUvEd/arcgis/rest/services/DLBA_Vacant_Structures/FeatureServer/0",
+"status"
+],
+[
+"https://services5.arcgis.com/H4JyfiG0O7ktUvEd/arcgis/rest/services/DLBA_Vacant_Structures/FeatureServer/0",
+"program"
+],
+[
+"https://services5.arcgis.com/H4JyfiG0O7ktUvEd/arcgis/rest/services/DLBA_Vacant_Structures/FeatureServer/0",
+"property_class"
+],
+[
+"https://services5.arcgis.com/H4JyfiG0O7ktUvEd/arcgis/rest/services/DLBA_Vacant_Structures/FeatureServer/0",
+"sale_status"
+],
+[
+"https://services5.arcgis.com/H4JyfiG0O7ktUvEd/arcgis/rest/services/DLBA_Vacant_Structures/FeatureServer/0",
+"activity_status"
+],
+[
+"https://services1.arcgis.com/xQo6zoNjmy3NNfkT/arcgis/rest/services/Core_District_Vacant_Buildings_WFL1/FeatureServer/0",
+"vacancy"
+],
+[
+"https://services1.arcgis.com/xQo6zoNjmy3NNfkT/arcgis/rest/services/Core_District_Vacant_Buildings_WFL1/FeatureServer/0",
+"landuse"
+],
+[
+"https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_building_permits/FeatureServer/0",
+"permit_type"
+],
+[
+"https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_building_permits/FeatureServer/0",
+"work_type"
+],
+[
+"https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_building_permits/FeatureServer/0",
+"status"
+]
+],
+"search": [
+"Flint condemned",
+"Flint demolition list",
+"Flint blight",
+"Genesee County Michigan demolition",
+"Genesee County parcels",
+"Flint building footprints",
+"Saginaw vacant",
+"Saginaw demolition",
+"Pontiac Michigan blight",
+"Muskegon Heights vacant",
+"Benton Harbor vacant",
+"Highland Park Michigan blight",
+"Inkster vacant",
+"Jackson Michigan condemned",
+"Lansing red tag",
+"Kalamazoo vacant abandoned",
+"Battle Creek dangerous buildings",
+"Grand Rapids vacant abandoned",
+"Hamtramck parcel survey",
+"Ecorse River Rouge vacant",
+"Michigan mine shaft ruins",
+"Keweenaw historic ruins",
+"Houghton County abandoned"
+]
+}

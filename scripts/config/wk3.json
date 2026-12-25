@@ -1,0 +1,119 @@
+{
+"describe": [
+"https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/property/parcels_mprop/MapServer/2",
+"https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/property/parcels_mprop/MapServer/13",
+"https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/StrongNeighborhood/StrongNeighborhood/MapServer/1",
+"https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataBase/MapServer",
+"https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataBase/MapServer/8",
+"https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataDevelopment/MapServer",
+"https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataParcels/MapServer",
+"https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataLandRecords/MapServer",
+"https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/2021_Present_Demolitions/FeatureServer/0",
+"https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/active_construction_permits/FeatureServer/0",
+"https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/LFD_Property_Damage/FeatureServer/0",
+"https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/planimetric/planimetric/MapServer",
+"https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/Permits/MapServer",
+"https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/DNS/MapServer"
+],
+"distinct": [
+[
+"https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/StrongNeighborhood/StrongNeighborhood/MapServer/0",
+"RECSTATUS"
+],
+[
+"https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/StrongNeighborhood/StrongNeighborhood/MapServer/0",
+"LANDUSE"
+],
+[
+"https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/PM_SiteVisit_Violations/FeatureServer/0",
+"VIOLATION_CODE"
+],
+[
+"https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/PM_SiteVisit_Violations/FeatureServer/0",
+"G6A_G6_STATUS"
+],
+[
+"https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/pm_occupancy/FeatureServer/0",
+"Status"
+],
+[
+"https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/lien_notification_final_orders/FeatureServer/0",
+"final_order_state"
+],
+[
+"https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/lien_notification_final_orders/FeatureServer/0",
+"insp_result"
+]
+],
+"layers": [
+{
+"name": "mke_vac",
+"url": "https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/StrongNeighborhood/StrongNeighborhood/MapServer/0"
+},
+{
+"name": "mke_reg",
+"url": "https://services1.arcgis.com/5ly0cVV70qsN8Soc/arcgis/rest/services/Potential_Missing_Middle_Locations/FeatureServer/11"
+},
+{
+"name": "mke_city",
+"url": "https://services1.arcgis.com/5ly0cVV70qsN8Soc/arcgis/rest/services/Potential_Missing_Middle_Locations/FeatureServer/8"
+},
+{
+"name": "lou_occ",
+"url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/pm_occupancy/FeatureServer/0",
+"where": "Occupancy not in ('Occupied Structure','Parking Lot')"
+},
+{
+"name": "lou_occ_ok",
+"url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/pm_occupancy/FeatureServer/0",
+"where": "Occupancy='Occupied Structure'",
+"fields": [
+"Address",
+"Inspection_Date",
+"LATITUDE",
+"LONGITUDE",
+"Case_Inspection_ID"
+]
+},
+{
+"name": "lou_viol",
+"url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/PM_SiteVisit_Violations/FeatureServer/0",
+"where": "OccupancyStatus<>'Occupied Structure'"
+},
+{
+"name": "lou_final",
+"url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/lien_notification_final_orders/FeatureServer/0",
+"fields": [
+"b1_alt_id",
+"b1_appl_status",
+"final_order_state",
+"date_of_notification",
+"stno",
+"predir",
+"stname",
+"suffix",
+"longitude",
+"latitude",
+"insp_result",
+"insp_date",
+"hearing_result"
+]
+},
+{
+"name": "lou_demo",
+"url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/2021_Present_Demolitions/FeatureServer/0"
+},
+{
+"name": "lou_fire",
+"url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/LFD_Property_Damage/FeatureServer/0"
+},
+{
+"name": "lou_permit",
+"url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/active_construction_permits/FeatureServer/0"
+},
+{
+"name": "lou_nthp",
+"url": "https://services3.arcgis.com/8mRVhBBtAu5eqZUu/arcgis/rest/services/Vacant_Structures/FeatureServer/0"
+}
+]
+}

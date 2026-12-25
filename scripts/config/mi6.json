@@ -1,0 +1,48 @@
+{
+"layers": [
+{
+"name": "det_bpermit",
+"url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_building_permits/FeatureServer/0",
+"where": "issued_date>=DATE '2022-01-01'",
+"fields": [
+"ObjectId",
+"parcel_id",
+"issued_date",
+"permit_type",
+"is_open_to_elements",
+"is_vacant"
+]
+},
+{
+"name": "flint",
+"url": "https://services.arcgis.com/sLe4VrKqV1JxToKz/arcgis/rest/services/Vacant_Properties_in_Flint/FeatureServer/57",
+"where": "Class IN ('RI','CI','II','UI')",
+"fields": [
+"OBJECTID",
+"PID",
+"Prop_Addr",
+"Class",
+"SEV",
+"ZONING",
+"Land_Usex",
+"Homestead"
+]
+},
+{
+"name": "saginaw",
+"url": "https://services5.arcgis.com/uZSnuwEa6FV4eYFk/arcgis/rest/services/LandBank_Properties_2026/FeatureServer/0",
+"where": "PROP_CLASS LIKE '%IMPROVED%'",
+"fields": [
+"OBJECTID",
+"Tax_ID",
+"PROP_ADDRE",
+"PROP_CLASS",
+"YEAR_BUILT",
+"SEV"
+]
+}
+],
+"describe": [
+"https://services2.arcgis.com/PrYwGqAi1wKjoFb1/arcgis/rest/services/Parcels2025County/FeatureServer/0"
+]
+}

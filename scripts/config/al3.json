@@ -1,0 +1,9 @@
+{
+"describe": [
+"https://gisweb.birminghamal.gov/arcgis/rest/services/Essentials/Essentials_PEP_Map/MapServer",
+"https://gisweb.birminghamal.gov/arcgis/rest/services/Essentials/Essentials_PEP_Map/MapServer/0",
+"https://gisweb.birminghamal.gov/arcgis/rest/services/Essentials/Essentials_Housing_Map/MapServer",
+"https://gisweb.birminghamal.gov/arcgis/rest/services/Essentials/Essentials_Housing_Map/MapServer/0",
+"https://gisweb.birminghamal.gov/arcgis/rest/services/Essentials/PrimaryMapLayers_Upgrade/MapServer/124"
+]
+}

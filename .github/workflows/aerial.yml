@@ -1,4 +1,5 @@
 name: Aerial photos
+run-name: "${{ inputs.file }}"
 on:
   workflow_dispatch:
     inputs:

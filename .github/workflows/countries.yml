@@ -1,7 +1,9 @@
 name: Countries
+run-name: "${{ inputs.label }}"
 on:
   workflow_dispatch:
     inputs:
+      label: { description: 'label', required: false, default: 'countries' }
       list: { description: 'JSON list of {code,path}', required: true }
       base: { description: 'download base url', required: false, default: 'https://download.geofabrik.de/europe' }
 permissions:

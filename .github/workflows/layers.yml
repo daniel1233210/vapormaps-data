@@ -1,4 +1,5 @@
 name: Copy public map layers
+run-name: "${{ inputs.config }}"
 on:
   workflow_dispatch:
     inputs:

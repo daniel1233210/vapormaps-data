@@ -1,4 +1,5 @@
 name: Find open data
+run-name: "${{ inputs.st }}"
 on:
   workflow_dispatch:
     inputs:

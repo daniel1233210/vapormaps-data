@@ -1,0 +1,563 @@
+{
+"al": {
+"name": "Alabama",
+"fips": "01",
+"path": "alabama",
+"box": [
+30.14,
+-88.48,
+35.01,
+-84.88
+]
+},
+"ak": {
+"name": "Alaska",
+"fips": "02",
+"path": "alaska",
+"box": [
+51.2,
+-179.2,
+71.4,
+-129.9
+]
+},
+"az": {
+"name": "Arizona",
+"fips": "04",
+"path": "arizona",
+"box": [
+31.33,
+-114.82,
+37.01,
+-109.04
+]
+},
+"ar": {
+"name": "Arkansas",
+"fips": "05",
+"path": "arkansas",
+"box": [
+33.0,
+-94.62,
+36.5,
+-89.64
+]
+},
+"ca": {
+"name": "California",
+"fips": "06",
+"path": "california",
+"box": [
+32.53,
+-124.42,
+42.01,
+-114.13
+]
+},
+"co": {
+"name": "Colorado",
+"fips": "08",
+"path": "colorado",
+"box": [
+36.99,
+-109.06,
+41.01,
+-102.04
+]
+},
+"ct": {
+"name": "Connecticut",
+"fips": "09",
+"path": "connecticut",
+"box": [
+40.95,
+-73.73,
+42.05,
+-71.78
+]
+},
+"de": {
+"name": "Delaware",
+"fips": "10",
+"path": "delaware",
+"box": [
+38.44,
+-75.8,
+39.85,
+-74.98
+]
+},
+"fl": {
+"name": "Florida",
+"fips": "12",
+"path": "florida",
+"box": [
+24.4,
+-87.64,
+31.01,
+-79.97
+]
+},
+"ga": {
+"name": "Georgia",
+"fips": "13",
+"path": "georgia",
+"box": [
+30.35,
+-85.61,
+35.01,
+-80.78
+]
+},
+"hi": {
+"name": "Hawaii",
+"fips": "15",
+"path": "hawaii",
+"box": [
+18.86,
+-160.3,
+22.3,
+-154.75
+]
+},
+"id": {
+"name": "Idaho",
+"fips": "16",
+"path": "idaho",
+"box": [
+41.98,
+-117.25,
+49.01,
+-111.04
+]
+},
+"il": {
+"name": "Illinois",
+"fips": "17",
+"path": "illinois",
+"box": [
+36.97,
+-91.52,
+42.51,
+-87.0
+]
+},
+"in": {
+"name": "Indiana",
+"fips": "18",
+"path": "indiana",
+"box": [
+37.77,
+-88.1,
+41.77,
+-84.78
+]
+},
+"ia": {
+"name": "Iowa",
+"fips": "19",
+"path": "iowa",
+"box": [
+40.37,
+-96.64,
+43.51,
+-90.14
+]
+},
+"ks": {
+"name": "Kansas",
+"fips": "20",
+"path": "kansas",
+"box": [
+36.99,
+-102.06,
+40.01,
+-94.58
+]
+},
+"ky": {
+"name": "Kentucky",
+"fips": "21",
+"path": "kentucky",
+"box": [
+36.49,
+-89.58,
+39.15,
+-81.96
+]
+},
+"la": {
+"name": "Louisiana",
+"fips": "22",
+"path": "louisiana",
+"box": [
+28.9,
+-94.05,
+33.02,
+-88.81
+]
+},
+"me": {
+"name": "Maine",
+"fips": "23",
+"path": "maine",
+"box": [
+42.97,
+-71.09,
+47.46,
+-66.94
+]
+},
+"md": {
+"name": "Maryland",
+"fips": "24",
+"path": "maryland",
+"box": [
+37.88,
+-79.49,
+39.73,
+-75.04
+]
+},
+"ma": {
+"name": "Massachusetts",
+"fips": "25",
+"path": "massachusetts",
+"box": [
+41.23,
+-73.51,
+42.89,
+-69.92
+]
+},
+"mi": {
+"name": "Michigan",
+"fips": "26",
+"path": "michigan",
+"box": [
+41.69,
+-90.42,
+47.5,
+-82.4
+]
+},
+"mn": {
+"name": "Minnesota",
+"fips": "27",
+"path": "minnesota",
+"box": [
+43.49,
+-97.24,
+49.39,
+-89.48
+]
+},
+"ms": {
+"name": "Mississippi",
+"fips": "28",
+"path": "mississippi",
+"box": [
+30.17,
+-91.66,
+35.0,
+-88.09
+]
+},
+"mo": {
+"name": "Missouri",
+"fips": "29",
+"path": "missouri",
+"box": [
+35.99,
+-95.78,
+40.62,
+-89.09
+]
+},
+"mt": {
+"name": "Montana",
+"fips": "30",
+"path": "montana",
+"box": [
+44.35,
+-116.06,
+49.01,
+-104.03
+]
+},
+"ne": {
+"name": "Nebraska",
+"fips": "31",
+"path": "nebraska",
+"box": [
+39.99,
+-104.06,
+43.01,
+-95.3
+]
+},
+"nv": {
+"name": "Nevada",
+"fips": "32",
+"path": "nevada",
+"box": [
+35.0,
+-120.01,
+42.01,
+-114.03
+]
+},
+"nh": {
+"name": "New Hampshire",
+"fips": "33",
+"path": "new-hampshire",
+"box": [
+42.69,
+-72.56,
+45.31,
+-70.6
+]
+},
+"nj": {
+"name": "New Jersey",
+"fips": "34",
+"path": "new-jersey",
+"box": [
+38.92,
+-75.57,
+41.36,
+-73.88
+]
+},
+"nm": {
+"name": "New Mexico",
+"fips": "35",
+"path": "new-mexico",
+"box": [
+31.33,
+-109.06,
+37.01,
+-103.0
+]
+},
+"ny": {
+"name": "New York",
+"fips": "36",
+"path": "new-york",
+"box": [
+40.49,
+-79.77,
+45.02,
+-71.85
+]
+},
+"nc": {
+"name": "North Carolina",
+"fips": "37",
+"path": "north-carolina",
+"box": [
+33.75,
+-84.33,
+36.59,
+-75.4
+]
+},
+"nd": {
+"name": "North Dakota",
+"fips": "38",
+"path": "north-dakota",
+"box": [
+45.93,
+-104.06,
+49.01,
+-96.55
+]
+},
+"oh": {
+"name": "Ohio",
+"fips": "39",
+"path": "ohio",
+"box": [
+38.4,
+-84.82,
+41.98,
+-80.52
+]
+},
+"ok": {
+"name": "Oklahoma",
+"fips": "40",
+"path": "oklahoma",
+"box": [
+33.61,
+-103.01,
+37.01,
+-94.43
+]
+},
+"or": {
+"name": "Oregon",
+"fips": "41",
+"path": "oregon",
+"box": [
+41.99,
+-124.6,
+46.3,
+-116.46
+]
+},
+"pa": {
+"name": "Pennsylvania",
+"fips": "42",
+"path": "pennsylvania",
+"box": [
+39.71,
+-80.53,
+42.28,
+-74.68
+]
+},
+"ri": {
+"name": "Rhode Island",
+"fips": "44",
+"path": "rhode-island",
+"box": [
+41.14,
+-71.91,
+42.02,
+-71.12
+]
+},
+"sc": {
+"name": "South Carolina",
+"fips": "45",
+"path": "south-carolina",
+"box": [
+32.03,
+-83.36,
+35.22,
+-78.54
+]
+},
+"sd": {
+"name": "South Dakota",
+"fips": "46",
+"path": "south-dakota",
+"box": [
+42.47,
+-104.06,
+45.95,
+-96.43
+]
+},
+"tn": {
+"name": "Tennessee",
+"fips": "47",
+"path": "tennessee",
+"box": [
+34.98,
+-90.32,
+36.68,
+-81.64
+]
+},
+"tx": {
+"name": "Texas",
+"fips": "48",
+"path": "texas",
+"box": [
+25.83,
+-106.65,
+36.51,
+-93.5
+]
+},
+"ut": {
+"name": "Utah",
+"fips": "49",
+"path": "utah",
+"box": [
+36.99,
+-114.06,
+42.01,
+-109.04
+]
+},
+"vt": {
+"name": "Vermont",
+"fips": "50",
+"path": "vermont",
+"box": [
+42.72,
+-73.44,
+45.02,
+-71.46
+]
+},
+"va": {
+"name": "Virginia",
+"fips": "51",
+"path": "virginia",
+"box": [
+36.54,
+-83.68,
+39.47,
+-75.24
+]
+},
+"wa": {
+"name": "Washington",
+"fips": "53",
+"path": "washington",
+"box": [
+45.54,
+-124.85,
+49.01,
+-116.91
+]
+},
+"wv": {
+"name": "West Virginia",
+"fips": "54",
+"path": "west-virginia",
+"box": [
+37.2,
+-82.65,
+40.64,
+-77.71
+]
+},
+"wi": {
+"name": "Wisconsin",
+"fips": "55",
+"path": "wisconsin",
+"box": [
+42.49,
+-92.9,
+47.1,
+-86.8
+]
+},
+"wy": {
+"name": "Wyoming",
+"fips": "56",
+"path": "wyoming",
+"box": [
+40.99,
+-111.06,
+45.01,
+-104.05
+]
+},
+"dc": {
+"name": "District of Columbia",
+"fips": "11",
+"path": "district-of-columbia",
+"box": [
+38.79,
+-77.12,
+39.0,
+-76.91
+]
+}
+}

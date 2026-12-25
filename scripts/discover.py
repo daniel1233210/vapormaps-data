@@ -32,7 +32,11 @@ CITY["de"] = "Wilmington Delaware;New Castle County;Dover Delaware;Kent County D
 BOX["de"] = "-75.8,38.44,-74.98,39.85"
 CITY["nj"] = "Newark New Jersey;Camden New Jersey;Trenton;Paterson;Jersey City;Atlantic City;Elizabeth New Jersey;Irvington New Jersey;East Orange;Orange New Jersey;Passaic;Asbury Park;Plainfield New Jersey;Bridgeton;Salem New Jersey;Vineland;Millville New Jersey;Perth Amboy;New Brunswick;Gloucester County New Jersey;Camden County New Jersey;Mercer County New Jersey;Essex County New Jersey;Cumberland County New Jersey;Atlantic County;Burlington County New Jersey;Pleasantville New Jersey;New Jersey abandoned properties;New Jersey historic;New Jersey brownfields;New Jersey parcels"
 BOX["nj"] = "-75.57,38.92,-73.88,41.36"
-if ST: BOX = {ST: BOX[ST]}
+HX = {}
+if ST:  # new states: box from scripts/states.json, cities and Socrata hosts from scripts/config/cities_<st>.json
+    b = json.load(open("scripts/states.json"))[ST]["box"]; BOX.setdefault(ST, f"{b[1]},{b[0]},{b[3]},{b[2]}")
+    if os.path.exists(f"scripts/config/cities_{ST}.json"): q = json.load(open(f"scripts/config/cities_{ST}.json")); CITY[ST] = ";".join(q["cities"]); HX = {ST: q.get("hosts", [])}
+    BOX = {ST: BOX[ST]}
 S = {}
 for st, box in BOX.items():
     for w in WORDS:
@@ -64,6 +68,7 @@ def desc(r):
 with ThreadPoolExecutor(12) as ex: list(ex.map(desc, S.values()))
 json.dump(S, open(OUT + f"/discover{"_" + ST if ST else ""}.json", "w"), indent=0)
 HOSTS = dict(oh=("data.cincinnati-oh.gov", "data.columbus.gov", "opendata.dayton.gov"), wi=("data.cityofmadison.com",), ky=("data.louisvilleky.gov", "data.lexingtonky.gov"), ny=("data.cityofnewyork.us", "data.buffalony.gov", "data.ny.gov", "data.syrgov.net"), va=("data.norfolk.gov", "data.richmondgov.com", "data.virginia.gov"), md=("opendata.maryland.gov", "data.montgomerycountymd.gov", "data.princegeorgescountymd.gov", "data.howardcountymd.gov"), nc=("data.townofcary.org", "data.buncombecounty.org"), de=("data.delaware.gov",), nj=("data.nj.gov", "data.jerseycitynj.gov"))
+HOSTS.update({k: v for k, v in HX.items() if v})
 if ST in HOSTS:
     for host in HOSTS[ST]:
         for w in ("vacant", "condemned", "code enforcement", "demolition", "abandoned", "unsafe building", "vacate order", "derelict"):

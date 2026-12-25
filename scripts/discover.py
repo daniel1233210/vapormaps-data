@@ -24,6 +24,14 @@ CITY["ny"] = "Buffalo;Rochester New York;Syracuse;Albany;Schenectady;Troy New Yo
 BOX["ny"] = "-79.77,40.49,-71.85,45.02"
 CITY["va"] = "Richmond Virginia;Petersburg Virginia;Norfolk;Portsmouth Virginia;Newport News;Hampton Virginia;Roanoke;Danville Virginia;Lynchburg;Martinsville Virginia;Hopewell Virginia;Suffolk Virginia;Chesapeake Virginia;Virginia Beach;Staunton;Winchester Virginia;Bristol Virginia;Wise County;Buchanan County;Henrico;Chesterfield County;Fairfax County;Virginia abandoned mine;Virginia historic;Virginia brownfields;Charlottesville;Emporia Virginia"
 BOX["va"] = "-83.68,36.54,-75.24,39.47"
+CITY["md"] = "Baltimore;Baltimore County;Cumberland Maryland;Hagerstown;Frederick Maryland;Salisbury Maryland;Cambridge Maryland;Annapolis;Prince George's County;Montgomery County Maryland;Anne Arundel;Harford County;Cecil County;Allegany County Maryland;Garrett County;Washington County Maryland;Wicomico;Dorchester County Maryland;Somerset County Maryland;Maryland historic;Maryland brownfields;Maryland abandoned mine;Maryland land bank"
+BOX["md"] = "-79.49,37.88,-75.04,39.73"
+CITY["nc"] = "Charlotte;Raleigh;Durham North Carolina;Greensboro;Winston-Salem;Fayetteville North Carolina;Wilmington North Carolina;High Point;Asheville;Gastonia;Rocky Mount;Wilson North Carolina;Goldsboro;Kinston;Greenville North Carolina;New Bern;Burlington North Carolina;Salisbury North Carolina;Lumberton;Laurinburg;Henderson North Carolina;Elizabeth City;Statesville;Hickory North Carolina;Concord North Carolina;Kannapolis;Eden North Carolina;Reidsville;Lexington North Carolina;Thomasville North Carolina;Roanoke Rapids;Buncombe County;Mecklenburg County;Robeson County;Forsyth County North Carolina;Guilford County;Edgecombe County;North Carolina historic;North Carolina brownfields"
+BOX["nc"] = "-84.33,33.75,-75.4,36.59"
+CITY["de"] = "Wilmington Delaware;New Castle County;Dover Delaware;Kent County Delaware;Sussex County Delaware;Newark Delaware;Seaford Delaware;Laurel Delaware;Milford Delaware;Delaware historic;Delaware brownfields;Delaware land bank"
+BOX["de"] = "-75.8,38.44,-74.98,39.85"
+CITY["nj"] = "Newark New Jersey;Camden New Jersey;Trenton;Paterson;Jersey City;Atlantic City;Elizabeth New Jersey;Irvington New Jersey;East Orange;Orange New Jersey;Passaic;Asbury Park;Plainfield New Jersey;Bridgeton;Salem New Jersey;Vineland;Millville New Jersey;Perth Amboy;New Brunswick;Gloucester County New Jersey;Camden County New Jersey;Mercer County New Jersey;Essex County New Jersey;Cumberland County New Jersey;Atlantic County;Burlington County New Jersey;Pleasantville New Jersey;New Jersey abandoned properties;New Jersey historic;New Jersey brownfields;New Jersey parcels"
+BOX["nj"] = "-75.57,38.92,-73.88,41.36"
 if ST: BOX = {ST: BOX[ST]}
 S = {}
 for st, box in BOX.items():
@@ -55,7 +63,7 @@ def desc(r):
         r["layers"].append([u, l.get("name"), c, [x["name"] for x in f][:45]])
 with ThreadPoolExecutor(12) as ex: list(ex.map(desc, S.values()))
 json.dump(S, open(OUT + f"/discover{"_" + ST if ST else ""}.json", "w"), indent=0)
-HOSTS = dict(oh=("data.cincinnati-oh.gov", "data.columbus.gov", "opendata.dayton.gov"), wi=("data.cityofmadison.com",), ky=("data.louisvilleky.gov", "data.lexingtonky.gov"), ny=("data.cityofnewyork.us", "data.buffalony.gov", "data.ny.gov", "data.syrgov.net"), va=("data.norfolk.gov", "data.richmondgov.com", "data.virginia.gov"))
+HOSTS = dict(oh=("data.cincinnati-oh.gov", "data.columbus.gov", "opendata.dayton.gov"), wi=("data.cityofmadison.com",), ky=("data.louisvilleky.gov", "data.lexingtonky.gov"), ny=("data.cityofnewyork.us", "data.buffalony.gov", "data.ny.gov", "data.syrgov.net"), va=("data.norfolk.gov", "data.richmondgov.com", "data.virginia.gov"), md=("opendata.maryland.gov", "data.montgomerycountymd.gov", "data.princegeorgescountymd.gov", "data.howardcountymd.gov"), nc=("data.townofcary.org", "data.buncombecounty.org"), de=("data.delaware.gov",), nj=("data.nj.gov", "data.jerseycitynj.gov"))
 if ST in HOSTS:
     for host in HOSTS[ST]:
         for w in ("vacant", "condemned", "code enforcement", "demolition", "abandoned", "unsafe building", "vacate order", "derelict"):

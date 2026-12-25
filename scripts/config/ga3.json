@@ -1,0 +1,44 @@
+{
+"layers": [
+{
+"name": "ga_ep",
+"url": "https://services7.arcgis.com/CPLm4MuWYjfnA2R9/arcgis/rest/services/Vacant_Map_WFL1/FeatureServer/1",
+"where": "1=1",
+"fields": [
+"ObjectID",
+"USER_Address__",
+"USER_Street_Name",
+"USER_Program_Phase",
+"USER_Court_Order",
+"USER_Boarded___or_Secured",
+"USER_Unsecured",
+"USER_Vacant",
+"USER_Occupied",
+"USER_Renovated",
+"USER_Demolished_by_City"
+]
+},
+{
+"name": "ga_col",
+"url": "https://services2.arcgis.com/hKwZvjnqryeqGRIt/arcgis/rest/services/Demolition_Tax_Map_WFL1/FeatureServer/2",
+"where": "1=1",
+"fields": [
+"ObjectID",
+"USER_Address",
+"USER_City",
+"USER_Code_Case_Opened_Date",
+"USER_Code_Case_Type",
+"EditDate"
+]
+},
+{
+"name": "ga_colx",
+"url": "https://services2.arcgis.com/hKwZvjnqryeqGRIt/arcgis/rest/services/Demolition_Tax_Map_WFL1/FeatureServer/1",
+"where": "1=1",
+"fields": [
+"ObjectID",
+"Match_addr"
+]
+}
+]
+}

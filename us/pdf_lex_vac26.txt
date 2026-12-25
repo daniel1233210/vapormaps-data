@@ -1,0 +1,46 @@
+    Parcel                 Address              StatusName
+23137950     106 THOMPSON RD             Certified
+15998400     1100 FERN AVE               Certified
+10369400     121 W MAXWELL ST            Certified
+11155500     128 CARLISLE AVE            Certified
+34763600     136 FAIRLAWN AVE            Certified
+43280700     136 LOCUST AVE              Certified
+46719100     1405 MARTIN CT              Certified
+13146200     159 E SIXTH ST              Certified
+22672190     181 ROSEMONT GARDEN         Certified
+22797975     1894 ALEXANDRIA DR          Certified
+12051200     196 EDDIE ST                Certified
+26997000     2219 CIRCLE DR              Certified
+14007700     239 E LOUDON AVE            Certified
+15277350     246 DRISCOLL ST             Certified
+13532800     268 OSAGE CT                Certified
+24597500     3031 OLD TODDS RD           Certified
+12817400     318-320 E SECOND ST         Certified
+15361800     319 NELSON AVE              Certified
+42639700     324 BLUE GRASS AVE          Certified
+13837540     338 CAMPSIE CT              Certified
+20993200     3390 LEESTOWN RD            Certified
+21760400     3412 LEESTOWN RD            Certified
+21760600     3422 LEESTOWN RD            Certified
+25144700     3434 LEESTOWN RD            Certified
+43498200     350 PRESTON AVE             Certified
+11355400     359 KING ARTHUR CT          Certified
+16017500     364 OHIO ST                 Certified
+16821600     407 ROOSEVELT BLVD          Certified
+10745700     424 DOUGLAS AVE             Certified
+10172600     427-429 E FIFTH ST          Certified
+10706600     431 GEORGETOWN ST           Certified
+12663900     442 BRADLEY CT              Certified
+11904700     507 GEORGETOWN ST           Certified
+22983900     521 THURMAN DR              Certified
+26430100     568 ST ANTHONY DR           Certified
+10492650     601 CHESTNUT ST             Certified
+26239900     6367 ATHENS BOONESBORO RD   Certified
+21754900     6434 ATHENS BOONESBORO RD   Certified
+16097800     706 WHITNEY AVE             Certified
+10094450     707 BROOKS AVE              Certified
+14140350     708 CHARLES AVE             Certified
+16324600     733 CHARLES AVE             Certified
+11469100     820 IDLEWILD CT             Certified
+24046400   995 MAYWICK DR   Certified
+

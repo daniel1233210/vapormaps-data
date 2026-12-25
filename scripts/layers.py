@@ -58,7 +58,7 @@ for h, i, n, p in C.get("soda", []):
     while True:
         d = get(f"https://{h}/resource/{i}.json?" + urllib.parse.urlencode({**{"$" + k: v for k, v in p.items()}, "$limit": 50000, "$offset": off, "$order": ":id"}))
         if not isinstance(d, list): break
-        o += d; off += 50000
+        o += [{k: v for k, v in r.items() if not any(b in k.lower() for b in BAD + ("inspector", "licno"))} for r in d]; off += 50000
         if len(d) < 50000: break
     with gzip.open(f"{OUT}/lay_{n}.json.gz", "wt") as f: json.dump(o, f)
     print(n, "ids", len(o), "rows", len(o), flush=True)

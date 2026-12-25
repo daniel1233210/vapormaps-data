@@ -1,0 +1,124 @@
+{
+"layers": [
+{
+"name": "al_ope",
+"url": "https://services7.arcgis.com/rJ3cjDyDh65fslIZ/arcgis/rest/services/Energov_Basemap_WFL1/FeatureServer/8",
+"where": "1=1",
+"fields": [
+"OBJECTID",
+"Code",
+"Descriptio",
+"DemoStatus"
+]
+},
+{
+"name": "al_b4",
+"url": "https://services2.arcgis.com/Z4oonA9tfgNvnlIk/arcgis/rest/services/Condition_4_Extreme_Blight/FeatureServer/1",
+"where": "1=1",
+"fields": [
+"OBJECTID",
+"STHSNUM",
+"STDIR",
+"STSTNAME",
+"STSUFFIX",
+"STCITY",
+"USECDSTDSC",
+"YRBLT",
+"Condition"
+]
+},
+{
+"name": "al_b3",
+"url": "https://services2.arcgis.com/Z4oonA9tfgNvnlIk/arcgis/rest/services/Condition_3_Blighted/FeatureServer/1",
+"where": "1=1",
+"fields": [
+"OBJECTID",
+"STHSNUM",
+"STDIR",
+"STSTNAME",
+"STSUFFIX",
+"STCITY",
+"USECDSTDSC",
+"YRBLT",
+"Condition"
+]
+},
+{
+"name": "al_p4",
+"url": "https://services2.arcgis.com/Z4oonA9tfgNvnlIk/arcgis/rest/services/P2_Condition_4_Extreme_Blight/FeatureServer/1",
+"where": "1=1",
+"fields": [
+"OBJECTID",
+"STHSNUM",
+"STDIR",
+"STSTNAME",
+"STSUFFIX",
+"STCITY",
+"USECDSTDSC",
+"YRBLT",
+"Grade_Description",
+"DESCRIPTION"
+]
+},
+{
+"name": "al_mgm",
+"url": "https://gis.montgomeryal.gov/server/rest/services/HostedDatasets/Code_Violations/FeatureServer/0",
+"where": "CaseType IN ('OPEN VACANT','DEMOLITION') AND CaseStatus='OPEN'",
+"fields": [
+"OBJECTID",
+"OffenceNum",
+"CaseDate",
+"CaseType",
+"CaseStatus",
+"Address1",
+"Year"
+]
+},
+{
+"name": "al_mgmv",
+"url": "https://services7.arcgis.com/xNUwUjOJqYE54USz/arcgis/rest/services/Vacant_Properties/FeatureServer/2",
+"where": "1=1",
+"fields": [
+"OBJECTID",
+"Address",
+"Current_U"
+]
+},
+{
+"name": "al_besc",
+"url": "https://services3.arcgis.com/SDcIl6cLonwsLfu4/arcgis/rest/services/demolished_and_condemned_property/FeatureServer/0",
+"where": "1=1",
+"fields": [
+"OBJECTID",
+"address_nu",
+"Address",
+"status"
+]
+},
+{
+"name": "al_besd",
+"url": "https://services3.arcgis.com/SDcIl6cLonwsLfu4/arcgis/rest/services/demolished_and_condemned_property/FeatureServer/1",
+"where": "1=1",
+"fields": [
+"OBJECTID",
+"house_numb",
+"Adderess"
+]
+}
+],
+"distinct": [
+[
+"https://gis.montgomeryal.gov/server/rest/services/HostedDatasets/Code_Violations/FeatureServer/0",
+"Year",
+"CaseType IN ('OPEN VACANT','DEMOLITION') AND CaseStatus='OPEN'"
+],
+[
+"https://services2.arcgis.com/Z4oonA9tfgNvnlIk/arcgis/rest/services/P2_Condition_4_Extreme_Blight/FeatureServer/1",
+"Grade_Description"
+],
+[
+"https://services2.arcgis.com/Z4oonA9tfgNvnlIk/arcgis/rest/services/Condition_4_Extreme_Blight/FeatureServer/1",
+"Condition"
+]
+]
+}

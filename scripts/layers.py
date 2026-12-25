@@ -28,7 +28,8 @@ def layer(c):
     d = get(u + "/query", P); ids = sorted(d.get("objectIds") or []); oid = d.get("objectIdFieldName")
     if not ids: print("  no ids:", json.dumps(d)[:200], get(u + "/query", {"where": "1=1", "outFields": "*", "returnGeometry": "false", "resultRecordCount": 1, "f": "json"}).get("features", [None])[0], flush=True)
     F = [f["name"] for f in m.get("fields", []) if not any(k in f["name"].lower() for k in ("owner", "own_", "ownf", "owna", "ownc", "owns", "ownz", "taxbill", "mail", "deed", "note", "remark", "fileurl", "filename", "billing", "seller", "buyer", "shape", "globalid", "phone", "email", "editor", "creat", "collector", "printname", "ownrname", "cur_own", "pstl", "comment", "rps_", "cust", "firstname", "lastname", "first_name", "last_name", "taxpayer", "grantee", "c_o", "po_box", "path", "applic", "inspector", "ownname", "agent", "tenant", "occupant", "complain", "citedto", "violator", "defendant", "respons"))]
-    F = c.get("fields") or F; k = min(c.get("page", 500), m.get("maxRecordCount") or 1000)
+    if not c.get("fields"): print("ERROR", n, 'not copied: add "fields" with only the columns you need (never people or owners). Columns:', [f["name"] for f in m.get("fields", [])], flush=True); return
+    F = c["fields"]; k = min(c.get("page", 500), m.get("maxRecordCount") or 1000)
     if c.get("geom") is False: g = {"returnGeometry": "false"}
     else: g = {"returnGeometry": "true", "outSR": "4326", "geometryPrecision": "6"}
     def page(b):
@@ -48,6 +49,13 @@ for u in C.get("describe", []):
     if m.get("layers"):
         for l in m["layers"]: print("D", u[-70:], l["id"], l["name"], flush=True)
     if m.get("fields"): print("D", u[-70:], m.get("name"), get(u + "/query?where=1%3D1&returnCountOnly=true&f=json", n=2).get("count"), [f["name"] for f in m["fields"]], flush=True)
+def app(i, d=0):
+    x = get(f"https://www.arcgis.com/sharing/rest/content/items/{i}/data?f=json", n=2); t = json.dumps(x); import re
+    for l in x.get("operationalLayers", []): print("D", i[:8], l.get("title"), l.get("url"), l.get("itemId"), flush=True)
+    if d < 2:
+        for j in sorted(set(re.findall(r'(?i)"(?:webmap|itemId|mapItemId|portalItemId)": ?"([0-9a-f]{32})"', t)))[:8]: app(j, d + 1)
+    print("D", i[:8], "urls", sorted(set(re.findall(r'https://[^"\\ ]+/(?:Feature|Map)Server(?:/\d+)?', t)))[:20], flush=True)
+for i in C.get("apps", []): app(i)
 for u, f, *wh in C.get("distinct", []):
     r = get(u + "/query?" + urllib.parse.urlencode({"where": (wh or ["1=1"])[0], "groupByFieldsForStatistics": f, "outStatistics": json.dumps([{"statisticType": "count", "onStatisticField": f, "outStatisticFieldName": "n"}]), "f": "json"}), n=2)
     print("V", f, sorted([[x["attributes"].get("n") or x["attributes"].get("N"), x["attributes"].get(f)] for x in r.get("features", [])], key=lambda t: -(t[0] or 0))[:60], flush=True)
@@ -75,7 +83,7 @@ for n, u, F, keep in C.get("csv", []):  # public CSV files; owner fields always 
 for n, page, rx, keep in C.get("sheet", []):  # spreadsheet linked from a public web page; only the columns matching keep are saved
     try:
         import io, re, subprocess
-        subprocess.run("pip -q install --break-system-packages openpyxl xlrd pandas", shell=True); import pandas as pd
+        subprocess.run([sys.executable, "-m", "pip", "-q", "install", "--break-system-packages", "openpyxl", "xlrd", "pandas"]); import importlib, site; importlib.invalidate_caches(); sys.path += [site.getusersitepackages()]; import pandas as pd
         H = {"User-Agent": "Mozilla/5.0 (vapormaps-import)"}; h = urllib.request.urlopen(urllib.request.Request(page, headers=H), timeout=90).read().decode("utf-8", "replace")
         L = [(u, re.sub("<.*?>", "", t).strip()) for u, t in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', h, re.S) if re.search(rx, u + " " + t)]; print("D", n, "links", L[:8], flush=True)
         r = urllib.request.urlopen(urllib.request.Request(urllib.parse.urljoin(page, L[0][0].replace("&amp;", "&")), headers=H), timeout=120); b = r.read(); print("D", n, r.headers.get("Content-Type"), len(b), r.headers.get("Last-Modified"), r.headers.get("Content-Disposition"), flush=True)

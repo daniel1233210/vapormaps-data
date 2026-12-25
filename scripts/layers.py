@@ -48,8 +48,8 @@ for u in C.get("describe", []):
     if m.get("layers"):
         for l in m["layers"]: print("D", u[-70:], l["id"], l["name"], flush=True)
     if m.get("fields"): print("D", u[-70:], m.get("name"), get(u + "/query?where=1%3D1&returnCountOnly=true&f=json", n=2).get("count"), [f["name"] for f in m["fields"]], flush=True)
-for u, f in C.get("distinct", []):
-    r = get(u + "/query?" + urllib.parse.urlencode({"where": "1=1", "groupByFieldsForStatistics": f, "outStatistics": json.dumps([{"statisticType": "count", "onStatisticField": f, "outStatisticFieldName": "n"}]), "f": "json"}), n=2)
+for u, f, *wh in C.get("distinct", []):
+    r = get(u + "/query?" + urllib.parse.urlencode({"where": (wh or ["1=1"])[0], "groupByFieldsForStatistics": f, "outStatistics": json.dumps([{"statisticType": "count", "onStatisticField": f, "outStatisticFieldName": "n"}]), "f": "json"}), n=2)
     print("V", f, sorted([[x["attributes"].get("n") or x["attributes"].get("N"), x["attributes"].get(f)] for x in r.get("features", [])], key=lambda t: -(t[0] or 0))[:60], flush=True)
 for h, i, p in C.get("soda_show", []):
     print("Q", i, json.dumps(get(f"https://{h}/resource/{i}.json?" + urllib.parse.urlencode({"$" + k: v for k, v in p.items()})))[:3500], flush=True)
@@ -72,6 +72,18 @@ for n, u, F, keep in C.get("csv", []):  # public CSV files; owner fields always 
         with gzip.open(f"{OUT}/lay_{n}.json.gz", "wt") as f: json.dump(o, f)
         print(n, "ids", len(o), json.dumps(o[:2])[:600], flush=True)
     except Exception as e: print(n, "ERROR", repr(e)[:200], flush=True)
+for n, page, rx, keep in C.get("sheet", []):  # spreadsheet linked from a public web page; only the columns matching keep are saved
+    try:
+        import io, re, subprocess
+        subprocess.run("pip -q install --break-system-packages openpyxl xlrd pandas", shell=True); import pandas as pd
+        H = {"User-Agent": "Mozilla/5.0 (vapormaps-import)"}; h = urllib.request.urlopen(urllib.request.Request(page, headers=H), timeout=90).read().decode("utf-8", "replace")
+        L = [(u, re.sub("<.*?>", "", t).strip()) for u, t in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', h, re.S) if re.search(rx, u + " " + t)]; print("D", n, "links", L[:8], flush=True)
+        r = urllib.request.urlopen(urllib.request.Request(urllib.parse.urljoin(page, L[0][0].replace("&amp;", "&")), headers=H), timeout=120); b = r.read(); print("D", n, r.headers.get("Content-Type"), len(b), r.headers.get("Last-Modified"), r.headers.get("Content-Disposition"), flush=True)
+        df = pd.read_excel(io.BytesIO(b), header=None, dtype=str); i = next((k for k in range(min(12, len(df))) if df.iloc[k].notna().sum() >= 3), 0); df.columns = [str(c).strip() for c in df.iloc[i]]; df = df.iloc[i + 1:]; print("D", n, "columns", list(df.columns), len(df), flush=True)
+        F = [c for c in df.columns if re.search(keep, c) and not any(k in c.lower() for k in BAD)]; o = [{c: v for c, v in zip(F, r) if isinstance(v, str)} for r in df[F].values.tolist()]
+        with gzip.open(f"{OUT}/lay_{n}.json.gz", "wt") as f: json.dump(o, f)
+        print(n, "ids", len(o), json.dumps(o[:3]), flush=True)
+    except Exception as e: print(n, "ERROR", repr(e)[:300], flush=True)
 for n, p in C.get("batch", []):  # Census batch geocoder; file lines: id,street,city,state,zip
     import csv, io
     T = open("scripts/config/" + p).read().strip().split("\n"); o = []

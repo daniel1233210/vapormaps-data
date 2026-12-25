@@ -1,0 +1,34 @@
+{
+"describe": [
+"https://maps.memphistn.gov/mapping/rest/services/PublicWorks/NeighborhoodImprovement_PROD/MapServer",
+"https://maps.memphistn.gov/mapping/rest/services/PublicWorks",
+"https://services3.arcgis.com/8mRVhBBtAu5eqZUu/arcgis/rest/services/MR_Demolitions/FeatureServer/0"
+],
+"distinct": [
+[
+"https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Property_Standards_Violations_2/FeatureServer/0",
+"Subtype_Description"
+],
+[
+"https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Property_Standards_Violations_2/FeatureServer/0",
+"Status"
+],
+[
+"https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Property_Standards_Violations_2/FeatureServer/0",
+"Last_Act__Result"
+],
+[
+"https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Property_Standards_Violations_2/FeatureServer/0",
+"Violations_Noted"
+]
+],
+"search": [
+"Memphis AND (blight OR condemned OR vacant OR demolition OR \"code enforcement\") AND type:\"Feature Service\"",
+"\"Shelby County\" AND (blight OR \"land bank\" OR condemned OR \"tax sale\") AND type:\"Feature Service\"",
+"Knoxville AND (blighted OR condemned OR unfit OR demolition OR \"codes enforcement\")",
+"Chattanooga AND (condemned OR demolition OR dilapidated OR \"code enforcement\" OR blight)",
+"Nashville AND (demolition OR abandoned OR \"vacant building\" OR condemned) AND type:\"Feature Service\"",
+"(condemned OR blight OR \"unfit\" OR dilapidated) AND (Jackson OR Clarksville OR Kingsport OR \"Johnson City\" OR Murfreesboro OR Cleveland OR Morristown) AND Tennessee",
+"owner:NashvilleOpenData AND (demolition OR permits OR vacant OR abandoned)"
+]
+}

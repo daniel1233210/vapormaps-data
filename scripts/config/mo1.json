@@ -1,0 +1,60 @@
+{
+"describe": [
+"https://services6.arcgis.com/HZXbCkpCSqbGd0vK/arcgis/rest/services/Demolitions/FeatureServer/82",
+"https://gisportal.indepmo.org/giscoi/rest/services/Public/Properties_and_Records_Public/FeatureServer"
+],
+"distinct": [
+[
+"https://services.arcgis.com/4o5uMWTHuOhUVJPd/arcgis/rest/services/KC_Vacant_Property_Scores_Points_/FeatureServer/0",
+"TIER"
+],
+[
+"https://services.arcgis.com/4o5uMWTHuOhUVJPd/arcgis/rest/services/KC_Vacant_Property_Scores_Points_/FeatureServer/0",
+"F_DANGEROUS"
+],
+[
+"https://services.arcgis.com/4o5uMWTHuOhUVJPd/arcgis/rest/services/KC_Vacant_Property_Scores_Points_/FeatureServer/0",
+"F_BOARDUP"
+],
+[
+"https://services.arcgis.com/4o5uMWTHuOhUVJPd/arcgis/rest/services/KC_Vacant_Property_Scores_Points_/FeatureServer/0",
+"F_VACREG"
+],
+[
+"https://services.arcgis.com/4o5uMWTHuOhUVJPd/arcgis/rest/services/KC_Vacant_Property_Scores_Points_/FeatureServer/0",
+"LANDUSECODE"
+],
+[
+"https://services.arcgis.com/4o5uMWTHuOhUVJPd/arcgis/rest/services/KC_Vacant_Property_Scores_Points_/FeatureServer/0",
+"SCORED_ON"
+],
+[
+"https://services2.arcgis.com/w657bnjzrjguNyOy/arcgis/rest/services/Vacancy_Parcels_2022/FeatureServer/0",
+"USER_STATUS"
+],
+[
+"https://services2.arcgis.com/yL7v93RXrxlqkeDx/arcgis/rest/services/Data_2020SPR/FeatureServer/0",
+"Status"
+],
+[
+"https://services2.arcgis.com/yL7v93RXrxlqkeDx/arcgis/rest/services/Saint_Louis_Vacancies_and_Demolitions_by_Neighborhood/FeatureServer/0",
+"Status"
+]
+],
+"soda_show": [
+[
+"data.kcmo.org",
+"ax3m-jhxx",
+{
+"limit": 3
+}
+]
+],
+"search": [
+"orgid:HZXbCkpCSqbGd0vK AND (vacant OR condemned OR demolition OR LRA)",
+"owner:Alec.Sithole_KCMO",
+"(dangerous buildings) AND (Missouri OR Springfield OR Joplin OR Independence OR \"St. Joseph\")",
+"\"St. Louis County\" AND (vacant OR problem properties OR demolition) AND type:\"Feature Service\"",
+"(condemned OR \"dangerous building\" OR \"vacant building\") AND (Joplin OR \"Cape Girardeau\" OR Sedalia OR Hannibal OR \"Jefferson City\" OR \"St. Joseph\" OR Columbia) AND Missouri"
+]
+}

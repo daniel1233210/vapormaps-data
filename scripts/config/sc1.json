@@ -1,0 +1,56 @@
+{
+"describe": [
+"https://services.arcgis.com/4B9WU9185SohZnyi/arcgis/rest/services/Dilapidated_House_Survey_2021_view/FeatureServer/0"
+],
+"distinct": [
+[
+"https://services.arcgis.com/4B9WU9185SohZnyi/arcgis/rest/services/VacantPropertyPoint/FeatureServer/0",
+"CONDITION"
+],
+[
+"https://services.arcgis.com/4B9WU9185SohZnyi/arcgis/rest/services/VacantPropertyPoint/FeatureServer/0",
+"CONDITIONCODE"
+],
+[
+"https://services.arcgis.com/4B9WU9185SohZnyi/arcgis/rest/services/VacantPropertyPoint/FeatureServer/0",
+"YEAR"
+],
+[
+"https://services.arcgis.com/4B9WU9185SohZnyi/arcgis/rest/services/VacantPropertyPoint/FeatureServer/0",
+"DEMOLISHED"
+],
+[
+"https://services.arcgis.com/4B9WU9185SohZnyi/arcgis/rest/services/VacantPropertyPoint/FeatureServer/0",
+"TR2022"
+],
+[
+"https://services.arcgis.com/4B9WU9185SohZnyi/arcgis/rest/services/VacantPropertyPoint/FeatureServer/0",
+"YR2018"
+],
+[
+"https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0",
+"Problem"
+],
+[
+"https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0",
+"CaseStatus"
+],
+[
+"https://services1.arcgis.com/40L6yX6OtdCifNez/arcgis/rest/services/Vacant_Properties/FeatureServer/0",
+"Type"
+],
+[
+"https://services9.arcgis.com/HoRra3ATPLGmyjn6/arcgis/rest/services/City_Owned_and_Vacant_Properties/FeatureServer/0",
+"Problem"
+]
+],
+"search": [
+"owner:ColaCityGIS",
+"orgid:4B9WU9185SohZnyi AND (vacant OR dilapidated OR demolition OR abandoned)",
+"(Columbia OR Charleston OR Greenville OR Spartanburg OR \"Rock Hill\" OR Anderson OR Florence OR Greenwood OR Orangeburg) AND \"South Carolina\" AND (unsafe OR condemned OR demolition OR dilapidated OR \"vacant building\" OR abandoned)",
+"\"North Charleston\" AND (vacant OR abandoned OR demolition OR unsafe)",
+"(Richland OR Horry OR Greenville OR Spartanburg OR Charleston OR Anderson OR York) AND County AND (unsafe OR derelict OR \"abandoned\" OR demolition) AND \"South Carolina\" AND type:\"Feature Service\"",
+"owner:CitySpartanburg OR owner:nzhou_CitySpartanb",
+"textile mill South Carolina (abandoned OR vacant OR historic)"
+]
+}

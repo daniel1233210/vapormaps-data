@@ -1,0 +1,1 @@
+{"soda": [["data.nola.gov", "gjzc-adg8", "la_no", {"select": "the_geom,caseno,geoaddress,stage,o_c,casefiled,initinspresult,prevhearingresult,statdate,permittype,permitfiling,permitstatus"}], ["data.nola.gov", "e3wd-h7q2", "la_nodem", {"select": "full_address,demolition_complete,program", "where": "demolition_complete>'2020-01-01'"}]]}

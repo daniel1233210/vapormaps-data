@@ -1,0 +1,34 @@
+{
+"distinct": [
+[
+"https://services3.arcgis.com/T8dczfwPixv79EgZ/arcgis/rest/services/Parcels_General_Land_Use_Classification_view/FeatureServer/0",
+"class"
+],
+[
+"https://services3.arcgis.com/T8dczfwPixv79EgZ/arcgis/rest/services/Parcels_General_Land_Use_Classification_view/FeatureServer/0",
+"luc"
+],
+[
+"https://services3.arcgis.com/T8dczfwPixv79EgZ/arcgis/rest/services/Parcels_General_Land_Use_Classification_view/FeatureServer/0",
+"rolltype"
+],
+[
+"https://services3.arcgis.com/T8dczfwPixv79EgZ/arcgis/rest/services/Parcels_General_Land_Use_Classification_view/FeatureServer/0",
+"taxyr"
+]
+],
+"layers": [
+{
+"name": "tol_parcels",
+"url": "https://services3.arcgis.com/T8dczfwPixv79EgZ/arcgis/rest/services/Parcels_General_Land_Use_Classification_view/FeatureServer/0",
+"fields": [
+"objectid",
+"parid",
+"assessor_num",
+"class",
+"luc",
+"taxyr"
+]
+}
+]
+}

@@ -1,0 +1,59 @@
+{
+"distinct": [
+[
+"https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Louisville_Metro_KY_Boarding_and_Cleaning_Cases_Resolved/FeatureServer/0",
+"MaintenanceType"
+]
+],
+"layers": [
+{
+"name": "lou_board",
+"url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Louisville_Metro_KY_Boarding_and_Cleaning_Cases_Resolved/FeatureServer/0",
+"where": "MaintenanceType like '%oard%'"
+},
+{
+"name": "lou_use",
+"url": "https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataDevelopment/MapServer/6",
+"where": "LANDUSE_NAME in ('COMMERCIAL','INDUSTRY','MULTI-FAMILY','PUBLIC AND SEMI-PUBLIC')",
+"rings": true,
+"fields": [
+"LANDUSE_NAME"
+]
+},
+{
+"name": "lou_gov",
+"url": "https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataDevelopment/MapServer/17",
+"fields": [
+"PARCELID",
+"PROP_ADDRESS",
+"CUR_IMPROVEMENT",
+"GOV_TYPE",
+"PROP_CLASS"
+]
+}
+],
+"search": [
+"Lexington Kentucky vacant property",
+"Lexington code enforcement condemned",
+"Covington Kentucky blight",
+"Owensboro Kentucky blight",
+"Paducah condemned",
+"Ashland Kentucky dilapidated",
+"Hopkinsville Kentucky condemned",
+"Kentucky historic preservation endangered",
+"Racine blight properties",
+"Kenosha raze order",
+"Superior Wisconsin blight",
+"Beloit condemned",
+"Green Bay vacant building registry",
+"Janesville vacant building",
+"La Crosse vacant building",
+"Kentucky vacant schools",
+"Kentucky abandoned buildings",
+"Wisconsin abandoned buildings",
+"Wisconsin vacant commercial buildings",
+"Bowling Green Kentucky dilapidated",
+"Harlan County Kentucky blight",
+"Pike County Kentucky dilapidated"
+]
+}

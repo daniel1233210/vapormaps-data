@@ -1,0 +1,16 @@
+{
+"describe": [
+"https://services.arcgis.com/sFnw0xNflSi8J0uh/arcgis/rest/services/Structure_Violations_Map_WFL1/FeatureServer/0"
+],
+"distinct": [
+[
+"https://services.arcgis.com/sFnw0xNflSi8J0uh/arcgis/rest/services/Structure_Violations_Map_WFL1/FeatureServer/0",
+"description",
+"UPPER(description) LIKE '%VACANT%' OR UPPER(description) LIKE '%ABANDON%' OR UPPER(description) LIKE '%UNSAFE%' OR UPPER(description) LIKE '%BOARD%' OR UPPER(description) LIKE '%UNFIT%' OR UPPER(description) LIKE '%CONDEMN%'"
+],
+[
+"https://services.arcgis.com/sFnw0xNflSi8J0uh/arcgis/rest/services/Structure_Violations_Map_WFL1/FeatureServer/0",
+"status"
+]
+]
+}

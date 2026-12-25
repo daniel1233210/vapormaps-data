@@ -48,8 +48,19 @@ for u in C.get("describe", []):
         for l in m["layers"]: print("D", u[-70:], l["id"], l["name"], flush=True)
     if m.get("fields"): print("D", u[-70:], m.get("name"), get(u + "/query?where=1%3D1&returnCountOnly=true&f=json", n=2).get("count"), [f["name"] for f in m["fields"]], flush=True)
 for u, f in C.get("distinct", []):
-    r = get(u + "/query?" + urllib.parse.urlencode({"where": "1=1", "groupByFieldsForStatistics": f, "outStatistics": json.dumps([{"statisticType": "count", "onStatisticField": "OBJECTID", "outStatisticFieldName": "n"}]), "f": "json"}), n=2)
+    r = get(u + "/query?" + urllib.parse.urlencode({"where": "1=1", "groupByFieldsForStatistics": f, "outStatistics": json.dumps([{"statisticType": "count", "onStatisticField": f, "outStatisticFieldName": "n"}]), "f": "json"}), n=2)
     print("V", f, sorted([[x["attributes"].get("n") or x["attributes"].get("N"), x["attributes"].get(f)] for x in r.get("features", [])], key=lambda t: -(t[0] or 0))[:60], flush=True)
+for h, i, p in C.get("soda_show", []):
+    print("Q", i, json.dumps(get(f"https://{h}/resource/{i}.json?" + urllib.parse.urlencode({"$" + k: v for k, v in p.items()})))[:3500], flush=True)
+for h, i, n, p in C.get("soda", []):
+    o, off = [], 0
+    while True:
+        d = get(f"https://{h}/resource/{i}.json?" + urllib.parse.urlencode({**{"$" + k: v for k, v in p.items()}, "$limit": 50000, "$offset": off, "$order": ":id"}))
+        if not isinstance(d, list): break
+        o += d; off += 50000
+        if len(d) < 50000: break
+    with gzip.open(f"{OUT}/lay_{n}.json.gz", "wt") as f: json.dump(o, f)
+    print(n, "ids", len(o), "rows", len(o), flush=True)
 for q in C.get("search", []):
     d = get("https://www.arcgis.com/sharing/rest/search?" + urllib.parse.urlencode({"q": q, "num": 60, "f": "json", "sortField": "modified", "sortOrder": "desc"}))
     for r in d.get("results", []):

@@ -1,0 +1,158 @@
+{
+"describe": [
+"https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Citywide_Property_Survey_2022/FeatureServer/0",
+"https://services.arcgis.com/2snQ88YUjP9CNEbe/arcgis/rest/services/2021ToledoSurvey/FeatureServer/0",
+"https://services2.arcgis.com/3dDB2Kk6kuA2gIGw/arcgis/rest/services/Dayton_Housing_Condition_Survey_Parcels_2025/FeatureServer/0",
+"https://services7.arcgis.com/BdxVWim3RqQp6zGH/arcgis/rest/services/Youngstown_Cadastral_Layer/FeatureServer/0"
+],
+"distinct": [
+[
+"https://services.arcgis.com/2snQ88YUjP9CNEbe/arcgis/rest/services/2021ToledoSurvey/FeatureServer/0",
+"Structure"
+],
+[
+"https://services.arcgis.com/2snQ88YUjP9CNEbe/arcgis/rest/services/2021ToledoSurvey/FeatureServer/0",
+"Occupancy"
+],
+[
+"https://services.arcgis.com/2snQ88YUjP9CNEbe/arcgis/rest/services/2021ToledoSurvey/FeatureServer/0",
+"Structure_"
+],
+[
+"https://services.arcgis.com/2snQ88YUjP9CNEbe/arcgis/rest/services/2021ToledoSurvey/FeatureServer/0",
+"Improved_k"
+],
+[
+"https://services.arcgis.com/2snQ88YUjP9CNEbe/arcgis/rest/services/2021ToledoSurvey/FeatureServer/0",
+"usps_vacan"
+],
+[
+"https://services.arcgis.com/2snQ88YUjP9CNEbe/arcgis/rest/services/2021ToledoSurvey/FeatureServer/0",
+"Fire"
+],
+[
+"https://services2.arcgis.com/3dDB2Kk6kuA2gIGw/arcgis/rest/services/Dayton_Housing_Condition_Survey_Parcels_2025/FeatureServer/0",
+"GRADE"
+],
+[
+"https://services2.arcgis.com/3dDB2Kk6kuA2gIGw/arcgis/rest/services/Dayton_Housing_Condition_Survey_Parcels_2025/FeatureServer/0",
+"GRADE_DESC"
+],
+[
+"https://services2.arcgis.com/3dDB2Kk6kuA2gIGw/arcgis/rest/services/Dayton_Housing_Condition_Survey_Parcels_2025/FeatureServer/0",
+"STATUS_DESC"
+],
+[
+"https://services2.arcgis.com/3dDB2Kk6kuA2gIGw/arcgis/rest/services/Dayton_Housing_Condition_Survey_Parcels_2025/FeatureServer/0",
+"FPU_DESC"
+],
+[
+"https://services2.arcgis.com/3dDB2Kk6kuA2gIGw/arcgis/rest/services/Dayton_Housing_Condition_Survey_Parcels_2025/FeatureServer/0",
+"PTYPE"
+],
+[
+"https://services2.arcgis.com/3dDB2Kk6kuA2gIGw/arcgis/rest/services/Dayton_Housing_Condition_Survey_Parcels_2025/FeatureServer/0",
+"STRUCTURE"
+],
+[
+"https://services7.arcgis.com/BdxVWim3RqQp6zGH/arcgis/rest/services/Youngstown_Cadastral_Layer/FeatureServer/0",
+"VacantType"
+],
+[
+"https://services7.arcgis.com/BdxVWim3RqQp6zGH/arcgis/rest/services/Youngstown_Cadastral_Layer/FeatureServer/0",
+"Structure"
+],
+[
+"https://services7.arcgis.com/BdxVWim3RqQp6zGH/arcgis/rest/services/Youngstown_Cadastral_Layer/FeatureServer/0",
+"CodeViolation"
+],
+[
+"https://services7.arcgis.com/BdxVWim3RqQp6zGH/arcgis/rest/services/Youngstown_Cadastral_Layer/FeatureServer/0",
+"YearSurveyed"
+],
+[
+"https://maps2.columbus.gov/arcgis/rest/services/Schemas/BuildingZoning/MapServer/23",
+"B1_PER_SUB_TYPE"
+],
+[
+"https://maps2.columbus.gov/arcgis/rest/services/Schemas/BuildingZoning/MapServer/23",
+"B1_PER_CATEGORY"
+],
+[
+"https://maps2.columbus.gov/arcgis/rest/services/Schemas/BuildingZoning/MapServer/23",
+"B1_PER_TYPE"
+],
+[
+"https://maps2.columbus.gov/arcgis/rest/services/Schemas/BuildingZoning/MapServer/23",
+"B1_APPL_STATUS"
+],
+[
+"https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Complaint_Violation_Notices/FeatureServer/0",
+"TYPE_OF_VIOLATION"
+],
+[
+"https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Current_Condemnations/FeatureServer/0",
+"Active_Condemnation"
+],
+[
+"https://services6.arcgis.com/A6HrctmycDo5p7UI/arcgis/rest/services/Sandusky_Vacant_Structures/FeatureServer/0",
+"VACANT"
+]
+],
+"soda_show": [
+[
+"data.cincinnati-oh.gov",
+"cncm-znd6",
+{
+"select": "sub_type_desc,count(*)",
+"group": "sub_type_desc",
+"order": "count(*) desc",
+"limit": 40
+}
+],
+[
+"data.cincinnati-oh.gov",
+"cncm-znd6",
+{
+"select": "comp_type_desc,count(*)",
+"group": "comp_type_desc",
+"order": "count(*) desc",
+"limit": 40
+}
+],
+[
+"data.cincinnati-oh.gov",
+"cncm-znd6",
+{
+"select": "data_status_display,count(*)",
+"group": "data_status_display",
+"order": "count(*) desc",
+"limit": 60
+}
+],
+[
+"data.cincinnati-oh.gov",
+"w3jp-dfxy",
+{
+"select": "sub_type_desc,data_status_display,count(*)",
+"group": "sub_type_desc,data_status_display",
+"order": "count(*) desc",
+"limit": 40
+}
+],
+[
+"data.cincinnati-oh.gov",
+"w3jp-dfxy",
+{
+"limit": 2
+}
+],
+[
+"data.cincinnati-oh.gov",
+"cncm-znd6",
+{
+"limit": 2
+}
+]
+]
+}

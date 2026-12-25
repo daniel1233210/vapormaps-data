@@ -11,6 +11,10 @@ WORDS = ["vacant abandoned", "vacant buildings", "vacant structures", "vacant ho
 CITY = {"oh": "Cleveland;Cincinnati;Columbus Ohio;Toledo;Akron;Dayton;Youngstown;Canton Ohio;Lima Ohio;Mansfield Ohio;Springfield Ohio;Zanesville;Portsmouth Ohio;Warren Ohio;Lorain;Elyria;Middletown Ohio;Hamilton Ohio;Sandusky;Marion Ohio;Steubenville;East Cleveland;Euclid;Cuyahoga;Mahoning;Trumbull;Lucas County;Montgomery County Ohio;Ohio"}
 CITY["mi"] = "Detroit;Flint Michigan;Saginaw;Pontiac Michigan;Highland Park Michigan;Hamtramck;Lansing Michigan;Grand Rapids Michigan;Kalamazoo;Benton Harbor;Battle Creek;Jackson Michigan;Muskegon;Bay City Michigan;Inkster;River Rouge;Ecorse;Wayne County Michigan;Genesee County;Port Huron;Marquette Michigan;Calumet Michigan;Houghton County;Adrian Michigan;Monroe Michigan;Ypsilanti;Michigan land bank;SEMCOG"
 BOX["mi"] = "-90.42,41.69,-82.4,47.5"
+CITY["wi"] = "Milwaukee;Racine;Kenosha;Beloit;Janesville;Madison Wisconsin;Green Bay;Superior Wisconsin;Sheboygan;Oshkosh;La Crosse Wisconsin;Wausau;Fond du Lac;Appleton;Eau Claire;Waukesha;West Allis;Manitowoc;Marinette;Ashland Wisconsin;Wisconsin historic;Wisconsin brownfields"
+BOX["wi"] = "-92.9,42.49,-86.8,47.1"
+CITY["ky"] = "Louisville;Jefferson County Kentucky;Lexington Kentucky;Covington Kentucky;Newport Kentucky;Owensboro;Bowling Green Kentucky;Paducah;Ashland Kentucky;Hopkinsville;Henderson Kentucky;Frankfort Kentucky;Richmond Kentucky;Middlesboro;Harlan Kentucky;Hazard Kentucky;Pikeville;Kentucky coal;Kentucky brownfields;Kentucky historic;Kenton County"
+BOX["ky"] = "-89.58,36.49,-81.96,39.15"
 BOX["oh"] = "-84.82,38.40,-80.52,41.98"
 if ST: BOX = {ST: BOX[ST]}
 S = {}
@@ -43,11 +47,18 @@ def desc(r):
         r["layers"].append([u, l.get("name"), c, [x["name"] for x in f][:45]])
 with ThreadPoolExecutor(12) as ex: list(ex.map(desc, S.values()))
 json.dump(S, open(OUT + f"/discover{"_" + ST if ST else ""}.json", "w"), indent=0)
-if ST == "oh":
-    for host in ("data.cincinnati-oh.gov", "data.columbus.gov", "opendata.dayton.gov"):
+HOSTS = dict(oh=("data.cincinnati-oh.gov", "data.columbus.gov", "opendata.dayton.gov"), wi=("data.cityofmadison.com",), ky=("data.louisvilleky.gov", "data.lexingtonky.gov"))
+if ST in HOSTS:
+    for host in HOSTS[ST]:
         for w in ("vacant", "condemned", "code enforcement", "demolition"):
             d = get("https://api.us.socrata.com/api/catalog/v1?" + urllib.parse.urlencode({"domains": host, "q": w, "limit": 20}))
             for x in d.get("results", []): print("SOC", host, x["resource"]["name"], x["resource"]["id"], x["resource"].get("updatedAt", "")[:10], x["resource"].get("columns_field_name", [])[:40], flush=True)
+if ST == "wi":
+    d = get("https://data.milwaukee.gov/api/3/action/package_list"); print("MKE", d.get("result"), flush=True)
+    for q in ("vacant", "code violation", "foreclosed", "demolition", "property"):
+        d = get("https://data.milwaukee.gov/api/3/action/package_search?" + urllib.parse.urlencode({"q": q, "rows": 20}))
+        for p in (d.get("result") or {}).get("results", []):
+            for x in p.get("resources", []): print("CKAN", q, "|", p["title"][:60], "|", x.get("format"), "|", x.get("id"), "|", (x.get("last_modified") or "")[:10], "|", x.get("url"), flush=True)
 if ST: sys.exit()
 import re
 G = OUT + "/gary.zip"

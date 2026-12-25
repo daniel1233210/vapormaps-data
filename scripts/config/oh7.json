@@ -1,0 +1,30 @@
+{
+"layers": [
+{
+"name": "day_survey",
+"url": "https://services2.arcgis.com/3dDB2Kk6kuA2gIGw/arcgis/rest/services/Dayton_Housing_Condition_Survey_Parcels_2025/FeatureServer/0",
+"where": "STATUS_DESC LIKE 'VACANT%' OR STATUS_DESC='DEMO' OR GRADE=5",
+"fields": [
+"OBJECTID",
+"TAXPINNO",
+"PARCEL_ADDRESS",
+"PARCEL_STREET_DIR",
+"PARCEL_STREET",
+"PARCEL_SUFFIX",
+"LOC_STREET",
+"LOC_SUFFIX",
+"LUC",
+"LUC_DESC",
+"APPRBLDG",
+"STRUCTURE",
+"GRADE_2023",
+"GRADE",
+"GRADE_DESC",
+"STATUS_DESC",
+"FPU_DESC",
+"SURVEY_DATE",
+"NEIGHBORHOOD"
+]
+}
+]
+}

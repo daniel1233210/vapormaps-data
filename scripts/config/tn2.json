@@ -1,0 +1,13 @@
+{
+"describe": [
+"https://maps.memphistn.gov/mapping/rest/services/PublicWorks/NeighborhoodImprovement_PROD/MapServer",
+"https://services2.arcgis.com/saWmpKJIUAjyyNVc/arcgis/rest/services/SCLB/FeatureServer",
+"https://services2.arcgis.com/saWmpKJIUAjyyNVc/arcgis/rest/services/SCLB/FeatureServer/0",
+"https://services2.arcgis.com/cclAu9OKhOfjeUdr/arcgis/rest/services/Chatt_permits_06_to_23_Res_AAR_Demo_New/FeatureServer/0"
+],
+"search": [
+"orgid:saWmpKJIUAjyyNVc AND (blight OR vacant OR condemn OR demolition OR code)",
+"Knoxville AND (blight OR codes OR demolition OR \"unfit\") AND type:\"Feature Service\"",
+"Tennessee AND (abandoned OR vacant OR dilapidated) AND (buildings OR structures OR houses) AND type:\"Feature Service\""
+]
+}

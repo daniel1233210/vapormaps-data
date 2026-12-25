@@ -1,0 +1,43 @@
+{
+"describe": [
+"https://services2.arcgis.com/nDUwca5saxXkqCRZ/arcgis/rest/services/Union_Heights/FeatureServer",
+"https://services2.arcgis.com/nDUwca5saxXkqCRZ/arcgis/rest/services/Union_Heights/FeatureServer/0"
+],
+"layers": [
+{
+"name": "sc_sum",
+"url": "https://services.arcgis.com/4B9WU9185SohZnyi/arcgis/rest/services/VacantPropertyPoint/FeatureServer/0",
+"fields": [
+"CONDITION",
+"PROPERYADD",
+"LONGITUDE",
+"LATITUDE",
+"YEAR",
+"DEMOLISHED",
+"PARCELNO",
+"YR2010",
+"YR2014",
+"YR2018",
+"TR2022"
+]
+},
+{
+"name": "sc_col",
+"url": "https://services1.arcgis.com/Mnt8FoJcogKtoVBs/arcgis/rest/services/CodeViolationProperty/FeatureServer/0",
+"where": "Problem LIKE '%Vacant%' OR Problem LIKE '%Unsafe%' OR Problem LIKE '%Demol%' OR Problem LIKE '%Board%' OR Problem LIKE '%Condemn%' OR Problem LIKE '%Structure%'",
+"fields": [
+"CaseNum",
+"ResolvDate",
+"OpenedDate",
+"Problem",
+"CaseStatus",
+"ADDRESS",
+"USER_CITY"
+]
+}
+],
+"search": [
+"South Carolina AND (abandoned OR vacant OR dilapidated OR unsafe) AND (buildings OR structures OR houses) AND type:\"Feature Service\"",
+"(Greenville OR Spartanburg OR Anderson OR Greenwood OR \"Rock Hill\" OR Orangeburg OR Florence) AND (blight OR \"code enforcement\" OR demolition OR \"unsafe structures\") AND type:\"Feature Service\""
+]
+}

@@ -1,0 +1,107 @@
+{
+"describe": [
+"https://services.arcgis.com/4o5uMWTHuOhUVJPd/arcgis/rest/services/KCMO_Conditions_dangerous/FeatureServer/0"
+],
+"soda": [
+[
+"data.kcmo.org",
+"ax3m-jhxx",
+"mo_kcdb",
+{}
+]
+],
+"layers": [
+{
+"name": "mo_kcvac",
+"url": "https://services.arcgis.com/4o5uMWTHuOhUVJPd/arcgis/rest/services/KC_Vacant_Property_Scores_Points_/FeatureServer/0",
+"where": "F_DANGEROUS=1 OR F_BOARDUP=1 OR F_VACREG=1 OR TIER LIKE 'High%'",
+"fields": [
+"PIN",
+"ADDRESS",
+"LANDUSECODE",
+"VAC_SCORE",
+"TIER",
+"F_DANGEROUS",
+"F_BOARDUP",
+"F_FIRE",
+"F_VACREG",
+"F_LANDBANK",
+"F_WATER",
+"N_PERMIT",
+"LAT",
+"LON",
+"SCORED_ON"
+]
+},
+{
+"name": "mo_kcdem",
+"url": "https://services.arcgis.com/4o5uMWTHuOhUVJPd/arcgis/rest/services/KCMO_Conditions_demolitions/FeatureServer/0",
+"fields": [
+"address",
+"completed",
+"year"
+]
+},
+{
+"name": "mo_stl",
+"url": "https://services5.arcgis.com/2bPTjr1FZZnRyO2d/arcgis/rest/services/St__Louis_Vacancy_Analysis_Project_WFL1/FeatureServer/2",
+"fields": [
+"Handle",
+"StAddrNum",
+"StNameFull",
+"NhdName",
+"Lat",
+"Lng",
+"Type",
+"Type2",
+"BldgAge",
+"VacancyCat",
+"BoardUp",
+"IsLRA",
+"VacRegMonths",
+"VioMajor",
+"Condemned",
+"CSBVacancy"
+],
+"page": 1000
+},
+{
+"name": "mo_stldem",
+"url": "https://services6.arcgis.com/HZXbCkpCSqbGd0vK/arcgis/rest/services/Demolitions/FeatureServer/82",
+"fields": [
+"HANDLE",
+"SITEADDR",
+"Status",
+"CompleteDa",
+"CalYrComp",
+"IssueDate"
+]
+},
+{
+"name": "mo_stldem2",
+"url": "https://services.arcgis.com/HdtZMT2FmI4wPzTM/arcgis/rest/services/STL_Demolitions/FeatureServer/1",
+"fields": [
+"ParcelID",
+"ADDRESS",
+"PermitStatus",
+"DateIssued",
+"DateClosed",
+"StructureDescription"
+]
+},
+{
+"name": "mo_stlco",
+"url": "https://services2.arcgis.com/w657bnjzrjguNyOy/arcgis/rest/services/Vacancy_Parcels_2022/FeatureServer/0",
+"fields": [
+"StAddr",
+"City",
+"USER_STATUS",
+"USER_INSPECTION_DATE",
+"YEARBLT",
+"RESQFT",
+"Over50Demo",
+"LOCATOR"
+]
+}
+]
+}

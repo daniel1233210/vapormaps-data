@@ -1,0 +1,36 @@
+{
+"describe": [
+"https://services7.arcgis.com/rJ3cjDyDh65fslIZ/arcgis/rest/services/Energov_Basemap_WFL1/FeatureServer/8",
+"https://services2.arcgis.com/Z4oonA9tfgNvnlIk/arcgis/rest/services/Condition_4_Extreme_Blight/FeatureServer/1",
+"https://services2.arcgis.com/Z4oonA9tfgNvnlIk/arcgis/rest/services/P2_Condition_4_Extreme_Blight/FeatureServer/1",
+"https://services2.arcgis.com/Z4oonA9tfgNvnlIk/arcgis/rest/services/Condition_3_Blighted/FeatureServer/1",
+"https://services2.arcgis.com/Z4oonA9tfgNvnlIk/arcgis/rest/services/Vacant_Properties_21/FeatureServer/1",
+"https://gis.montgomeryal.gov/server/rest/services/HostedDatasets/Code_Violations/FeatureServer/0",
+"https://services7.arcgis.com/xNUwUjOJqYE54USz/arcgis/rest/services/Vacant_Properties/FeatureServer/2",
+"https://services3.arcgis.com/SDcIl6cLonwsLfu4/arcgis/rest/services/demolished_and_condemned_property/FeatureServer/0",
+"https://services1.arcgis.com/WUxqOZ70v5sx9tgs/arcgis/rest/services/SHP_ABANDONEDSTRUCTURES/FeatureServer/0",
+"https://services6.arcgis.com/W0IQygz2Zoj6oRux/arcgis/rest/services/Final_Final_Project_WFL1/FeatureServer/0"
+],
+"distinct": [
+[
+"https://gis.montgomeryal.gov/server/rest/services/HostedDatasets/Code_Violations/FeatureServer/0",
+"CaseType"
+],
+[
+"https://gis.montgomeryal.gov/server/rest/services/HostedDatasets/Code_Violations/FeatureServer/0",
+"CaseStatus"
+],
+[
+"https://services3.arcgis.com/SDcIl6cLonwsLfu4/arcgis/rest/services/demolished_and_condemned_property/FeatureServer/0",
+"status"
+],
+[
+"https://services7.arcgis.com/rJ3cjDyDh65fslIZ/arcgis/rest/services/Energov_Basemap_WFL1/FeatureServer/8",
+"DemoStatus"
+],
+[
+"https://services7.arcgis.com/xNUwUjOJqYE54USz/arcgis/rest/services/Vacant_Properties/FeatureServer/2",
+"Current_U"
+]
+]
+}

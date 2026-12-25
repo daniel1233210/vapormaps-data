@@ -1,0 +1,19 @@
+{
+"describe": [
+"https://services5.arcgis.com/5RxyIIJ9boPdptdo/arcgis/rest/services/Vacancy_Inventory_WFL1/FeatureServer/0",
+"https://services5.arcgis.com/5RxyIIJ9boPdptdo/arcgis/rest/services/In_Rem_Demolition_Activities/FeatureServer/0",
+"https://services7.arcgis.com/snkPZPJHBqHjJ0On/arcgis/rest/services/Vacant_and_Blighted_Properties_v3/FeatureServer/0",
+"https://services7.arcgis.com/CPLm4MuWYjfnA2R9/arcgis/rest/services/Vacant_Map_WFL1/FeatureServer/1",
+"https://services2.arcgis.com/hKwZvjnqryeqGRIt/arcgis/rest/services/Demolition_Tax_Map_WFL1/FeatureServer/2",
+"https://services2.arcgis.com/hKwZvjnqryeqGRIt/arcgis/rest/services/Demolition_Tax_Map_WFL1/FeatureServer/0",
+"https://services1.arcgis.com/UKYQy2KtG5YhYPTp/arcgis/rest/services/Demolition_Data/FeatureServer/2",
+"https://services1.arcgis.com/UKYQy2KtG5YhYPTp/arcgis/rest/services/Demolition_Data/FeatureServer/4",
+"https://services9.arcgis.com/IMamNnsZ837vvWmt/arcgis/rest/services/Vacant_Unsound_Properties_WFL1/FeatureServer/0",
+"https://services2.arcgis.com/xSEULKvB31odt3XQ/arcgis/rest/services/Code_Enforcement_NU_Amalgamation_Locations_WFL1/FeatureServer/0",
+"https://services2.arcgis.com/xSEULKvB31odt3XQ/arcgis/rest/services/Code_Enforcement_NU_Amalgamation_Locations_WFL1/FeatureServer/2",
+"https://services8.arcgis.com/2Oj4p0oK7rnTYNHA/arcgis/rest/services/Vacant_Properties_view/FeatureServer/0",
+"https://services1.arcgis.com/UKYQy2KtG5YhYPTp/arcgis/rest/services/Demolition_Data/FeatureServer/0",
+"https://services1.arcgis.com/UKYQy2KtG5YhYPTp/arcgis/rest/services/Demolition_Data/FeatureServer/1",
+"https://services1.arcgis.com/UKYQy2KtG5YhYPTp/arcgis/rest/services/Demolition_Data/FeatureServer/3"
+]
+}

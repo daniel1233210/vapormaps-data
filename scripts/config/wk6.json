@@ -1,0 +1,28 @@
+{
+"describe": [
+"https://services1.arcgis.com/xkOPDyh2DVxtFEGe/arcgis/rest/services/McCracken_County_Listings/FeatureServer",
+"https://services1.arcgis.com/xkOPDyh2DVxtFEGe/arcgis/rest/services/McCracken_County_Listings/FeatureServer/0"
+],
+"search": [
+"owner:asaul_paducah",
+"Paducah parcels",
+"Paducah vacant structures",
+"Paducah demolition",
+"owner:gis_lfucg vacant",
+"owner:gis_lfucg demolition",
+"owner:gis_lfucg code",
+"Fayette county building permits demolition",
+"Newport Kentucky condemned",
+"Kenton County vacant buildings",
+"LINK GIS parcels",
+"Henderson Kentucky condemned",
+"Daviess County Kentucky dilapidated",
+"Christian County Kentucky demolition"
+],
+"layers": [
+{
+"name": "pad0",
+"url": "https://services1.arcgis.com/xkOPDyh2DVxtFEGe/arcgis/rest/services/McCracken_County_Listings/FeatureServer/0"
+}
+]
+}

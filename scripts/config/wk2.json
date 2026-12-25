@@ -1,0 +1,58 @@
+{
+"describe": [
+"https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/StrongNeighborhood/StrongNeighborhood/MapServer",
+"https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/StrongNeighborhood/StrongNeighborhood/MapServer/0",
+"https://milwaukeemaps.milwaukee.gov/arcgis/rest/services",
+"https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/property/parcels_mprop/MapServer",
+"https://services1.arcgis.com/5ly0cVV70qsN8Soc/arcgis/rest/services/Potential_Missing_Middle_Locations/FeatureServer/11",
+"https://services1.arcgis.com/5ly0cVV70qsN8Soc/arcgis/rest/services/Potential_Missing_Middle_Locations/FeatureServer/8",
+"https://services1.arcgis.com/5ly0cVV70qsN8Soc/arcgis/rest/services/Potential_Missing_Middle_Locations/FeatureServer/16",
+"https://services1.arcgis.com/z1oAk3W6cWVD8swZ/arcgis/rest/services/Vacant_02242026/FeatureServer/140",
+"https://services.arcgis.com/YTojcvpJ9GpgYxjF/arcgis/rest/services/Acquisition_Demolition_Grant_Recipients/FeatureServer/0",
+"https://services3.arcgis.com/wqGPzPcWMDTiUk5z/arcgis/rest/services/Beloit_Brownfields_Inventory_WFL1/FeatureServer/11",
+"https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/PM_SiteVisit_Violations/FeatureServer/0",
+"https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/pm_occupancy/FeatureServer/0",
+"https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/lien_notification_final_orders/FeatureServer/0",
+"https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Louisville_Metro_KY_Boarding_and_Cleaning_Cases_Resolved/FeatureServer/0",
+"https://services1.arcgis.com/cRvLdSPAsRupRo7I/arcgis/rest/services/Land_Bank___Foreclosures_WFL1/FeatureServer/0",
+"https://services1.arcgis.com/dpmGqj7FxlwlvK0y/arcgis/rest/services/CommercialInventory2022/FeatureServer/1",
+"https://services1.arcgis.com/WesN8GPhUuiGkkhd/arcgis/rest/services/Land_Bank_Properties/FeatureServer/1",
+"https://services3.arcgis.com/8mRVhBBtAu5eqZUu/arcgis/rest/services/Vacant_Structures/FeatureServer/0",
+"https://services1.arcgis.com/Mg7DLdfYcSWIaDnu/arcgis/rest/services/CitizenRequests_CodeEnforcement/FeatureServer/0"
+],
+"distinct": [
+[
+"https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/pm_occupancy/FeatureServer/0",
+"OCCUPANCY"
+],
+[
+"https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/pm_occupancy/FeatureServer/0",
+"OCCUPANCY_TYPE"
+]
+],
+"search": [
+"owner:LouisvilleMetro demolition",
+"owner:nathaniel.despain_Metro demolitions",
+"owner:LouisvilleMetro",
+"owner:LouisvilleMetro parcels",
+"LOJIC buildings",
+"LOJIC address points",
+"Milwaukee building footprints",
+"Milwaukee permits demolition",
+"PVA Jefferson County Kentucky property",
+"Lexington code enforcement cases",
+"Racine Wisconsin parcels",
+"Superior Wisconsin vacant",
+"Paducah fountain avenue",
+"Covington Kentucky code enforcement",
+"Kentucky building footprints"
+],
+"csv": [
+[
+"mke_vac",
+"https://data.milwaukee.gov/dataset/a9d52246-c06e-4ec2-a58e-a53ea0a72ded/resource/46dca88b-fec0-48f1-bda6-7296249ea61f/download/accelavacantbuilding.csv",
+null,
+null
+]
+]
+}

@@ -2,6 +2,7 @@
 import gzip, json, os, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True); C = json.load(open("scripts/config/" + sys.argv[2]))
+BAD = ("owner", "own_", "ownf", "owna", "ownc", "owns", "ownz", "taxbill", "mail", "deed", "note", "remark", "fileurl", "filename", "billing", "seller", "buyer", "shape", "globalid", "phone", "email", "editor", "creat", "applicant", "contact", "contractor")
 def get(u, data=None, t=120, n=4):
     for i in range(n):
         try:
@@ -61,6 +62,16 @@ for h, i, n, p in C.get("soda", []):
         if len(d) < 50000: break
     with gzip.open(f"{OUT}/lay_{n}.json.gz", "wt") as f: json.dump(o, f)
     print(n, "ids", len(o), "rows", len(o), flush=True)
+for n, u, F, keep in C.get("csv", []):  # public CSV files; owner fields always dropped; keep = {field: regex}
+    try:
+        import csv, io, re
+        t = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "vapormaps-import/1.0"}), timeout=300).read().decode("utf-8-sig", "replace")
+        rd = csv.DictReader(io.StringIO(t)); H = rd.fieldnames; print("D", n, H, flush=True)
+        F = [f for f in (F or H) if not any(k in f.lower() for k in BAD)]
+        o = [{f: r[f] for f in F if r.get(f)} for r in rd if all(re.search(x, r.get(f) or "") for f, x in (keep or {}).items())]
+        with gzip.open(f"{OUT}/lay_{n}.json.gz", "wt") as f: json.dump(o, f)
+        print(n, "ids", len(o), json.dumps(o[:2])[:600], flush=True)
+    except Exception as e: print(n, "ERROR", repr(e)[:200], flush=True)
 for q in C.get("search", []):
     d = get("https://www.arcgis.com/sharing/rest/search?" + urllib.parse.urlencode({"q": q, "num": 60, "f": "json", "sortField": "modified", "sortOrder": "desc"}))
     for r in d.get("results", []):

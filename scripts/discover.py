@@ -18,6 +18,12 @@ BOX["ky"] = "-89.58,36.49,-81.96,39.15"
 CITY["pa"] = "Philadelphia;Pittsburgh;Allegheny County;Scranton;Wilkes-Barre;Reading Pennsylvania;Erie Pennsylvania;Johnstown Pennsylvania;Allentown;Bethlehem Pennsylvania;Harrisburg;Chester Pennsylvania;McKeesport;Lancaster Pennsylvania;York Pennsylvania;Altoona;Hazleton;New Castle Pennsylvania;Norristown;Luzerne County;Lackawanna County;Schuylkill County;Westmoreland County Pennsylvania;Cambria County;Pennsylvania abandoned mine;Pennsylvania brownfields;Pennsylvania historic"
 BOX["pa"] = "-80.53,39.71,-74.68,42.28"
 BOX["oh"] = "-84.82,38.40,-80.52,41.98"
+CITY["wv"] = "Charleston West Virginia;Huntington West Virginia;Wheeling;Parkersburg;Morgantown;Fairmont West Virginia;Clarksburg West Virginia;Weirton;Beckley;Bluefield;Welch West Virginia;McDowell County;Logan County West Virginia;Mingo County;Fayette County West Virginia;Kanawha County;Cabell County;Raleigh County;Martinsburg;Moundsville;West Virginia abandoned;West Virginia coal;West Virginia historic;West Virginia brownfields;New River Gorge"
+BOX["wv"] = "-82.65,37.2,-77.71,40.64"
+CITY["ny"] = "Buffalo;Rochester New York;Syracuse;Albany;Schenectady;Troy New York;Utica New York;Binghamton;Niagara Falls;Yonkers;Newburgh;Poughkeepsie;Kingston New York;Jamestown New York;Elmira;Amsterdam New York;Gloversville;Rome New York;Auburn New York;Lackawanna New York;Watertown New York;Mount Vernon New York;New York City;Brooklyn;Bronx;Staten Island;Queens;Long Island;Erie County New York;Monroe County New York;Onondaga County;Sullivan County New York;Catskills;New York State tax parcels;New York historic;New York brownfields"
+BOX["ny"] = "-79.77,40.49,-71.85,45.02"
+CITY["va"] = "Richmond Virginia;Petersburg Virginia;Norfolk;Portsmouth Virginia;Newport News;Hampton Virginia;Roanoke;Danville Virginia;Lynchburg;Martinsville Virginia;Hopewell Virginia;Suffolk Virginia;Chesapeake Virginia;Virginia Beach;Staunton;Winchester Virginia;Bristol Virginia;Wise County;Buchanan County;Henrico;Chesterfield County;Fairfax County;Virginia abandoned mine;Virginia historic;Virginia brownfields;Charlottesville;Emporia Virginia"
+BOX["va"] = "-83.68,36.54,-75.24,39.47"
 if ST: BOX = {ST: BOX[ST]}
 S = {}
 for st, box in BOX.items():
@@ -49,10 +55,10 @@ def desc(r):
         r["layers"].append([u, l.get("name"), c, [x["name"] for x in f][:45]])
 with ThreadPoolExecutor(12) as ex: list(ex.map(desc, S.values()))
 json.dump(S, open(OUT + f"/discover{"_" + ST if ST else ""}.json", "w"), indent=0)
-HOSTS = dict(oh=("data.cincinnati-oh.gov", "data.columbus.gov", "opendata.dayton.gov"), wi=("data.cityofmadison.com",), ky=("data.louisvilleky.gov", "data.lexingtonky.gov"))
+HOSTS = dict(oh=("data.cincinnati-oh.gov", "data.columbus.gov", "opendata.dayton.gov"), wi=("data.cityofmadison.com",), ky=("data.louisvilleky.gov", "data.lexingtonky.gov"), ny=("data.cityofnewyork.us", "data.buffalony.gov", "data.ny.gov", "data.syrgov.net"), va=("data.norfolk.gov", "data.richmondgov.com", "data.virginia.gov"))
 if ST in HOSTS:
     for host in HOSTS[ST]:
-        for w in ("vacant", "condemned", "code enforcement", "demolition"):
+        for w in ("vacant", "condemned", "code enforcement", "demolition", "abandoned", "unsafe building", "vacate order", "derelict"):
             d = get("https://api.us.socrata.com/api/catalog/v1?" + urllib.parse.urlencode({"domains": host, "q": w, "limit": 20}))
             for x in d.get("results", []): print("SOC", host, x["resource"]["name"], x["resource"]["id"], x["resource"].get("updatedAt", "")[:10], x["resource"].get("columns_field_name", [])[:40], flush=True)
 if ST == "wi":

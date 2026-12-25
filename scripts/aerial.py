@@ -8,7 +8,7 @@ for x in sorted(json.load(open(sys.argv[1])),key=lambda x:-x['m2']):
     t=x['tags']; k=' '.join(f'{a}={v}' for a,v in t.items())
     if any(w in k for w in ('fast_food','restaurant','building=house','building=apartments')): continue
     if any(math.hypot((p[1]-x['la'])*111320,(p[2]-x['lo'])*83000)<(60 if t.get('name') else 180) for p in P): continue
-    P.append([x['r'].replace('way/','w').replace('relation/','r'),x['la'],x['lo'],120 if x['m2']>4000 else 65])
+    P.append([x['r'].replace('way/','w').replace('relation/','r'),x['la'],x['lo'],120 if x['m2']>9000 else 65])
 K=int(sys.argv[2]) if len(sys.argv)>2 else 0; Z=int(sys.argv[3]) if len(sys.argv)>3 else 1; P=P[K*12*math.ceil(len(P)/12/Z):(K+1)*12*math.ceil(len(P)/12/Z)]; os.makedirs('out',exist_ok=True)
 B='https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer/'
 def get(u):

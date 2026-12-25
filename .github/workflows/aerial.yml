@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          git fetch -q --depth 1 origin osm-data && git show "FETCH_HEAD:country/big/$F.json" > "/tmp/$F.json"
+          git fetch -q --depth 1 origin osm-data && (git show "FETCH_HEAD:country/big/$F.json" > "/tmp/$F.json" || cp "scripts/config/$F.json" "/tmp/$F.json")
           pip -q install pillow && timeout 2400 python3 -u scripts/aerial.py "/tmp/$F.json" ${{ matrix.k }} 5 || true
         env: { F: '${{ inputs.file }}' }
       - run: |

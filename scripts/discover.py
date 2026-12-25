@@ -1,6 +1,6 @@
 """Search ArcGIS Online and Socrata for public layers about vacant/abandoned buildings, and describe each layer. Usage: discover.py <outdir>"""
 import json, sys, os, urllib.parse, urllib.request, time
-OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True)
+OUT = sys.argv[1]; ST = sys.argv[2] if len(sys.argv) > 2 else ""; os.makedirs(OUT, exist_ok=True)
 def get(u, t=40):
     for i in range(2):
         try: return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "vapormaps-import/1.0"}), timeout=t).read())
@@ -8,6 +8,9 @@ def get(u, t=40):
     return {"err": err}
 BOX = {"in": "-88.1,37.77,-84.78,41.77", "il": "-91.52,36.97,-87.0,42.51"}
 WORDS = ["vacant abandoned", "vacant buildings", "vacant structures", "vacant houses", "vacant properties", "abandoned", "abandoned houses", "blight", "demolition", "unsafe buildings", "unsafe structures", "dilapidated", "condemned", "land bank", "code violations", "code enforcement", "housing condition", "parcel survey", "windshield survey", "brownfields", "boarded", "derelict", "foreclosure vacant", "tax sale", "surplus property", "vacant commercial", "vacant industrial"]
+CITY = {"oh": "Cleveland;Cincinnati;Columbus Ohio;Toledo;Akron;Dayton;Youngstown;Canton Ohio;Lima Ohio;Mansfield Ohio;Springfield Ohio;Zanesville;Portsmouth Ohio;Warren Ohio;Lorain;Elyria;Middletown Ohio;Hamilton Ohio;Sandusky;Marion Ohio;Steubenville;East Cleveland;Euclid;Cuyahoga;Mahoning;Trumbull;Lucas County;Montgomery County Ohio;Ohio"}
+BOX["oh"] = "-84.82,38.40,-80.52,41.98"
+if ST: BOX = {ST: BOX[ST]}
 S = {}
 for st, box in BOX.items():
     for w in WORDS:
@@ -16,20 +19,34 @@ for st, box in BOX.items():
             e = r.get("extent") or [[-180, -90], [180, 90]]
             if e and (e[1][0] - e[0][0] > 9 or e[1][1] - e[0][1] > 7): continue
             S.setdefault(r["id"], dict(st=st, title=r["title"], type=r["type"], url=r.get("url"), owner=r["owner"], mod=time.strftime("%Y-%m", time.gmtime(r["modified"] / 1000)), ext=[[round(c, 2) for c in p] for p in e], snip=(r.get("snippet") or "")[:140]))
+for st in BOX:
+    for c in CITY.get(st, "").split(";"):
+        if not c: continue
+        for w in ("vacant OR abandoned OR condemned OR blight", "demolition OR nuisance OR unsafe", '"code enforcement" OR violations OR "property survey" OR "building footprints"'):
+            d = get("https://www.arcgis.com/sharing/rest/search?" + urllib.parse.urlencode({"q": f'"{c}" AND ({w}) AND type:"Feature Service"', "num": 60, "f": "json"}))
+            x0, y0, x1, y1 = map(float, BOX[st].split(","))
+            for r in d.get("results", []):
+                e = r.get("extent") or []
+                if e and not (x0 - .5 <= e[0][0] and e[1][0] <= x1 + .5 and y0 - .5 <= e[0][1] and e[1][1] <= y1 + .5): continue
+                S.setdefault(r["id"], dict(st=st, title=r["title"], type=r["type"], url=r.get("url"), owner=r["owner"], mod=time.strftime("%Y-%m", time.gmtime(r["modified"] / 1000)), ext=[[round(q, 2) for q in p] for p in e], snip=(r.get("snippet") or "")[:140]))
 print("items", len(S), flush=True)
-for k, r in S.items():
-    if r["url"] and "Service" in r["type"]:
-        m = get(r["url"].rstrip("/") + "?f=json", 25); r["layers"] = []
-        base = r["url"].rstrip("/")
-        ls = m.get("layers") or ([m] if m.get("fields") else [])
-        for l in ls[:12]:
-            u = base if m.get("fields") else f"{base}/{l['id']}"
-            c = get(u + "/query?where=1%3D1&returnCountOnly=true&f=json", 25).get("count"); f = m.get("fields") or get(u + "?f=json", 25).get("fields") or []
-            r["layers"].append([u, l.get("name"), c, [x["name"] for x in f][:45]])
-json.dump(S, open(OUT + "/discover.json", "w"), indent=0)
-for host in ("www.indy.gov", "data.illinois.gov", "datacatalog.cookcountyil.gov", "data.cityofevanston.org"):
-    d = get("https://api.us.socrata.com/api/catalog/v1?" + urllib.parse.urlencode({"domains": host, "q": "vacant", "limit": 20}))
-    print(host, [(x["resource"]["name"], x["resource"]["id"]) for x in d.get("results", [])] or d.get("err"), flush=True)
+from concurrent.futures import ThreadPoolExecutor
+def desc(r):
+    r["layers"] = []
+    if not (r["url"] and "Service" in r["type"]): return
+    base = r["url"].rstrip("/"); m = get(base + "?f=json", 25); ls = m.get("layers") or ([m] if m.get("fields") else [])
+    for l in ls[:12]:
+        u = base if m.get("fields") else f"{base}/{l['id']}"
+        c = get(u + "/query?where=1%3D1&returnCountOnly=true&f=json", 25).get("count"); f = m.get("fields") or get(u + "?f=json", 25).get("fields") or []
+        r["layers"].append([u, l.get("name"), c, [x["name"] for x in f][:45]])
+with ThreadPoolExecutor(12) as ex: list(ex.map(desc, S.values()))
+json.dump(S, open(OUT + f"/discover{"_" + ST if ST else ""}.json", "w"), indent=0)
+if ST == "oh":
+    for host in ("data.cincinnati-oh.gov", "data.columbus.gov", "opendata.dayton.gov"):
+        for w in ("vacant", "condemned", "code enforcement", "demolition"):
+            d = get("https://api.us.socrata.com/api/catalog/v1?" + urllib.parse.urlencode({"domains": host, "q": w, "limit": 20}))
+            for x in d.get("results", []): print("SOC", host, x["resource"]["name"], x["resource"]["id"], x["resource"].get("updatedAt", "")[:10], x["resource"].get("columns_field_name", [])[:40], flush=True)
+if ST: sys.exit()
 import re
 G = OUT + "/gary.zip"
 for u in ("http://garycounts.org/img/Gary%20Parcel%20Survey%20data%20for%20download.zip", "https://web.archive.org/web/2023/http://garycounts.org/img/Gary%20Parcel%20Survey%20data%20for%20download.zip"):

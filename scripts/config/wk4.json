@@ -1,0 +1,86 @@
+{
+"describe": [
+"https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataAddresses/MapServer/0",
+"https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataDevelopment/MapServer/6",
+"https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataDevelopment/MapServer/17",
+"https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataBase/MapServer/1"
+],
+"distinct": [
+[
+"https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/property/parcels_mprop/MapServer/2",
+"RAZE_STATUS"
+],
+[
+"https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/property/parcels_mprop/MapServer/2",
+"BI_VIOL"
+],
+[
+"https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/property/parcels_mprop/MapServer/2",
+"LAND_USE_GP"
+],
+[
+"https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/property/parcels_mprop/MapServer/2",
+"BLDG_TYPE"
+],
+[
+"https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/StrongNeighborhood/StrongNeighborhood/MapServer/1",
+"OCCUPANCYSTATUS"
+],
+[
+"https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataBase/MapServer/1",
+"BG_TYPE"
+],
+[
+"https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataAddresses/MapServer/0",
+"ADDRESSTYPE"
+],
+[
+"https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataDevelopment/MapServer/6",
+"LU_CODE"
+],
+[
+"https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataDevelopment/MapServer/6",
+"LANDUSE_NAME"
+]
+],
+"layers": [
+{
+"name": "mke_par",
+"url": "https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/property/parcels_mprop/MapServer/2",
+"fields": [
+"TAXKEY",
+"HOUSE_NR_LO",
+"SDIR",
+"STREET",
+"STTYPE",
+"C_A_CLASS",
+"BLDG_TYPE",
+"NR_UNITS",
+"YR_BUILT",
+"LAND_USE",
+"LAND_USE_GP",
+"OWN_OCPD",
+"TAX_DELQ",
+"BI_VIOL",
+"RAZE_STATUS",
+"C_A_IMPRV",
+"C_A_EXM_IMPRV",
+"BLDG_AREA",
+"NR_STORIES",
+"CONVEY_DATE",
+"C_A_EXM_TYPE"
+],
+"page": 1000
+},
+{
+"name": "mke_own",
+"url": "https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/StrongNeighborhood/StrongNeighborhood/MapServer/1",
+"where": "PROPERTYTYPE<>'Vacant Lot' AND OCCUPANCYSTATUS LIKE '%acant%'"
+},
+{
+"name": "lou_bld",
+"url": "https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataBase/MapServer/1",
+"page": 1000
+}
+]
+}

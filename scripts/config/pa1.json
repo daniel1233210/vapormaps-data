@@ -1,0 +1,42 @@
+{
+"describe": [
+"https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Vacant_Indicators_Bldg/FeatureServer/0",
+"https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/IMMINENTLY_DANGEROUS/FeatureServer/0",
+"https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/UNSAFE/FeatureServer/0",
+"https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/DEMOLITIONS/FeatureServer/0",
+"https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_DEMOLITION/FeatureServer/0",
+"https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/VIOLATIONS/FeatureServer/0"
+],
+"search": [
+"Philadelphia vacant property indicators",
+"Philadelphia imminently dangerous",
+"Philadelphia unsafe buildings",
+"Philadelphia demolitions",
+"Philadelphia L&I violations",
+"Pittsburgh condemned",
+"Pittsburgh vacant",
+"Allegheny County vacant",
+"Wilkes-Barre condemned",
+"Scranton condemned",
+"Scranton blight",
+"Reading blighted property",
+"Erie blight",
+"Johnstown blight demolition",
+"McKeesport vacant",
+"Harrisburg vacant blighted",
+"Chester vacant",
+"Allentown blighted",
+"Hazleton blight",
+"Altoona blight",
+"Pennsylvania ghost town",
+"Abandoned mine land Pennsylvania",
+"Pennsylvania coal breaker",
+"Schuylkill County blight",
+"New Castle Pennsylvania demolition",
+"Aliquippa vacant",
+"Braddock vacant",
+"Pennsylvania abandoned railroad tunnel",
+"York Pennsylvania vacant",
+"Lancaster vacant property"
+]
+}

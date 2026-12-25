@@ -15,6 +15,8 @@ CITY["wi"] = "Milwaukee;Racine;Kenosha;Beloit;Janesville;Madison Wisconsin;Green
 BOX["wi"] = "-92.9,42.49,-86.8,47.1"
 CITY["ky"] = "Louisville;Jefferson County Kentucky;Lexington Kentucky;Covington Kentucky;Newport Kentucky;Owensboro;Bowling Green Kentucky;Paducah;Ashland Kentucky;Hopkinsville;Henderson Kentucky;Frankfort Kentucky;Richmond Kentucky;Middlesboro;Harlan Kentucky;Hazard Kentucky;Pikeville;Kentucky coal;Kentucky brownfields;Kentucky historic;Kenton County"
 BOX["ky"] = "-89.58,36.49,-81.96,39.15"
+CITY["pa"] = "Philadelphia;Pittsburgh;Allegheny County;Scranton;Wilkes-Barre;Reading Pennsylvania;Erie Pennsylvania;Johnstown Pennsylvania;Allentown;Bethlehem Pennsylvania;Harrisburg;Chester Pennsylvania;McKeesport;Lancaster Pennsylvania;York Pennsylvania;Altoona;Hazleton;New Castle Pennsylvania;Norristown;Luzerne County;Lackawanna County;Schuylkill County;Westmoreland County Pennsylvania;Cambria County;Pennsylvania abandoned mine;Pennsylvania brownfields;Pennsylvania historic"
+BOX["pa"] = "-80.53,39.71,-74.68,42.28"
 BOX["oh"] = "-84.82,38.40,-80.52,41.98"
 if ST: BOX = {ST: BOX[ST]}
 S = {}
@@ -59,6 +61,12 @@ if ST == "wi":
         d = get("https://data.milwaukee.gov/api/3/action/package_search?" + urllib.parse.urlencode({"q": q, "rows": 20}))
         for p in (d.get("result") or {}).get("results", []):
             for x in p.get("resources", []): print("CKAN", q, "|", p["title"][:60], "|", x.get("format"), "|", x.get("id"), "|", (x.get("last_modified") or "")[:10], "|", x.get("url"), flush=True)
+if ST == "pa":
+    for host in ("data.wprdc.org", "www.opendataphilly.org"):
+        for q in ("condemned", "vacant", "violations", "demolition", "unsafe", "abandoned", "tax delinquent", "city owned property", "blight"):
+            d = get("https://" + host + "/api/3/action/package_search?" + urllib.parse.urlencode({"q": q, "rows": 25}))
+            for p in ((d or {}).get("result") or {}).get("results", []):
+                for x in p.get("resources", []): print("CKAN", host, q, "|", p["title"][:60], "|", x.get("format"), "|", x.get("id"), "|", (x.get("last_modified") or "")[:10], "|", x.get("url"), flush=True)
 if ST: sys.exit()
 import re
 G = OUT + "/gary.zip"

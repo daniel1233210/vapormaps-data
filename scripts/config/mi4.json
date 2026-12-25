@@ -1,0 +1,170 @@
+{
+"layers": [
+{
+"name": "det_parcels",
+"url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/parcel_file_current/FeatureServer/0",
+"where": "is_improved=1",
+"fields": [
+"ObjectId",
+"parcel_id",
+"address",
+"property_class_description",
+"num_buildings",
+"tax_status_description",
+"pct_pre_claimed",
+"use_code_description",
+"building_style",
+"year_built",
+"total_floor_area",
+"amt_assessed_value"
+]
+},
+{
+"name": "det_tickets",
+"url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/blight_tickets/FeatureServer/0",
+"where": "ticket_issued_date>=DATE '2020-01-01' AND (ordinance_description LIKE '%acant%' OR ordinance_description LIKE '%imminent danger%' OR ordinance_description LIKE '%unfit%' OR ordinance_description LIKE '%unsafe%')",
+"fields": [
+"OBJECTID",
+"address",
+"ordinance_law",
+"ordinance_description",
+"disposition",
+"ticket_issued_date",
+"parcel_id"
+]
+},
+{
+"name": "det_fires",
+"url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/Fire_Incidents/FeatureServer/0",
+"where": "structure_status LIKE '%acant%' OR structure_status LIKE '%dle%'",
+"fields": [
+"ObjectId",
+"address",
+"incident_type_description",
+"property_use",
+"structure_status",
+"called_at",
+"parcel_id"
+]
+},
+{
+"name": "det_demo",
+"url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/city_completed_demolitions/FeatureServer/0",
+"where": "demolition_date>=DATE '2019-01-01'",
+"fields": [
+"ObjectId",
+"address",
+"demolition_date",
+"parcel_id"
+]
+},
+{
+"name": "det_cdemo",
+"url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/city_commercial_demolitions/FeatureServer/0",
+"fields": [
+"ObjectId",
+"address",
+"demolition_status",
+"demolition_date",
+"projected_demolition_date",
+"parcel_id"
+]
+},
+{
+"name": "det_pipe",
+"url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/city_demolition_pipeline/FeatureServer/0",
+"fields": [
+"ObjectId",
+"address",
+"is_commercial_demolition",
+"parcel_id"
+]
+},
+{
+"name": "det_dpermit",
+"url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_demolition_permits/FeatureServer/0",
+"where": "issued_date>=DATE '2019-01-01'",
+"fields": [
+"ObjectId",
+"address",
+"issued_date",
+"work_description",
+"parcel_id"
+]
+},
+{
+"name": "det_vacreg",
+"url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_vacant_property_registrations/FeatureServer/0",
+"fields": [
+"ObjectId",
+"address",
+"issued_date",
+"parcel_id"
+]
+},
+{
+"name": "det_dlba",
+"url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/development_opportunities_dlba_buildings/FeatureServer/0",
+"fields": [
+"ObjectId",
+"address",
+"parcel_id"
+]
+},
+{
+"name": "det_coc",
+"url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_active_residential_compliance_certificates/FeatureServer/0",
+"fields": [
+"ObjectId",
+"parcel_id"
+]
+},
+{
+"name": "det_ccoc",
+"url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_active_commercial_compliance_certificates/FeatureServer/0",
+"fields": [
+"ObjectId",
+"parcel_id"
+]
+},
+{
+"name": "det_trades",
+"url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_trades_permits/FeatureServer/0",
+"where": "issued_date>=DATE '2023-01-01'",
+"fields": [
+"ObjectId",
+"parcel_id",
+"issued_date"
+]
+},
+{
+"name": "det_rental",
+"url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_rental_registrations/FeatureServer/0",
+"fields": [
+"ObjectId",
+"parcel_id",
+"issued_date"
+]
+},
+{
+"name": "det_foot",
+"url": "https://services2.arcgis.com/HsXtOCMp1Nis1Ogr/arcgis/rest/services/Building_Footprints_detroit_2024_20250724/FeatureServer/0",
+"fields": [
+"OBJECTID",
+"parcel_id",
+"demolished",
+"stories",
+"build_type"
+]
+}
+],
+"distinct": [
+[
+"https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/Fire_Incidents/FeatureServer/0",
+"structure_status"
+]
+],
+"search": [
+"owner:topsoil.integration_detroitmi building permits"
+]
+}

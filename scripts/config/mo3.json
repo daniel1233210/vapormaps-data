@@ -1,0 +1,1 @@
+{"layers": [{"name": "mo_slps", "url": "https://services2.arcgis.com/yL7v93RXrxlqkeDx/arcgis/rest/services/Data_2020SPR/FeatureServer/0", "fields": ["Name_of_School", "Zip_Code", "Neighborhood", "Latitude", "Longitude", "Year_Opened", "Year_Closed", "Status"]}]}

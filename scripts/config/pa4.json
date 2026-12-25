@@ -1,0 +1,50 @@
+{
+"batch": [
+[
+"wp_geo",
+"pa_addr.csv"
+]
+],
+"distinct": [
+[
+"https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PERMITS/FeatureServer/0",
+"typeofwork"
+]
+],
+"describe": [
+"https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/OPA_PROPERTIES_PUBLIC/FeatureServer/0"
+],
+"layers": [
+{
+"name": "phl_perm",
+"url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PERMITS/FeatureServer/0",
+"where": "permitissuedate >= DATE '2025-01-01' AND permittype LIKE '%BUILDING%'",
+"fields": [
+"opa_account_num",
+"address",
+"permittype",
+"typeofwork",
+"permitissuedate",
+"status"
+]
+},
+{
+"name": "phl_opa7",
+"url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/OPA_PROPERTIES_PUBLIC/FeatureServer/0",
+"where": "exterior_condition IN ('6','7')",
+"fields": [
+"parcel_number",
+"location",
+"exterior_condition",
+"interior_condition",
+"category_code_description",
+"building_code_description",
+"total_area",
+"total_livable_area",
+"year_built",
+"sale_date",
+"homestead_exemption"
+]
+}
+]
+}

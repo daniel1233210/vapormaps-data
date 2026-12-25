@@ -72,6 +72,19 @@ for n, u, F, keep in C.get("csv", []):  # public CSV files; owner fields always 
         with gzip.open(f"{OUT}/lay_{n}.json.gz", "wt") as f: json.dump(o, f)
         print(n, "ids", len(o), json.dumps(o[:2])[:600], flush=True)
     except Exception as e: print(n, "ERROR", repr(e)[:200], flush=True)
+for n, p in C.get("batch", []):  # Census batch geocoder; file lines: id,street,city,state,zip
+    import csv, io
+    T = open("scripts/config/" + p).read().strip().split("\n"); o = []
+    for i in range(0, len(T), 1500):
+        B = "vapormapsbatch"; b = "".join(f'--{B}\r\nContent-Disposition: form-data; name="{k}"{x}\r\n\r\n{v}\r\n' for k, x, v in (("benchmark", "", "Public_AR_Current"), ("addressFile", '; filename="a.csv"\r\nContent-Type: text/csv', "\n".join(T[i:i + 1500])))) + f"--{B}--\r\n"
+        for a in range(4):
+            try:
+                t = urllib.request.urlopen(urllib.request.Request("https://geocoding.geo.census.gov/geocoder/locations/addressbatch", b.encode(), {"Content-Type": "multipart/form-data; boundary=" + B, "User-Agent": "vapormaps-import/1.0"}), timeout=600).read().decode("utf-8", "replace"); break
+            except Exception as e: print("  fail batch", repr(e)[:150], flush=True); t = ""; time.sleep(20)
+        for r in csv.reader(io.StringIO(t)):
+            if len(r) > 5 and r[2] == "Match": x, y = r[5].split(","); o.append({"id": r[0], "q": r[1], "m": r[4], "x": r[3], "_la": float(y), "_lo": float(x)})
+    with gzip.open(f"{OUT}/lay_{n}.json.gz", "wt") as f: json.dump(o, f)
+    print(n, "ids", len(o), "of", len(T), json.dumps(o[:2]), flush=True)
 for q in C.get("search", []):
     d = get("https://www.arcgis.com/sharing/rest/search?" + urllib.parse.urlencode({"q": q, "num": 60, "f": "json", "sortField": "modified", "sortOrder": "desc"}))
     for r in d.get("results", []):

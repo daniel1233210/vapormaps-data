@@ -1,0 +1,1 @@
+{"distinct": [["https://services1.arcgis.com/ejcbAsQEUUGWEyzb/arcgis/rest/services/Public_NAT_List/FeatureServer/0", "CofO_Live"]], "layers": [{"name": "nm_lc", "url": "https://services1.arcgis.com/ejcbAsQEUUGWEyzb/arcgis/rest/services/Public_NAT_List/FeatureServer/0", "where": "1=1", "fields": ["Address", "CofO_Live", "ObjectID"]}], "batch": [["nm_abq", "nm_abq.csv"]]}

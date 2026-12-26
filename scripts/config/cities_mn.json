@@ -1,0 +1,34 @@
+{
+"cities": [
+"Minneapolis",
+"Hennepin County",
+"Saint Paul",
+"St. Paul Minnesota",
+"Ramsey County",
+"Duluth",
+"St. Louis County Minnesota",
+"Rochester Minnesota",
+"St. Cloud",
+"Mankato",
+"Winona",
+"Brainerd",
+"Hibbing",
+"Virginia Minnesota",
+"Iron Range",
+"Moorhead",
+"Austin Minnesota",
+"Albert Lea",
+"Faribault",
+"Red Wing",
+"Bloomington Minnesota",
+"Brooklyn Center",
+"Fergus Falls",
+"Minnesota vacant building",
+"Minnesota historic",
+"Minnesota brownfields"
+],
+"hosts": [
+"information.stpaul.gov",
+"opendata.minneapolismn.gov"
+]
+}

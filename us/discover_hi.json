@@ -1,0 +1,7452 @@
+{
+"4d55afb6bac0453bb6241c77f53b1ccf": {
+"st": "hi",
+"title": "w_maui_wha_Buildings",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/w_maui_wha_Buildings/FeatureServer",
+"owner": "mrnap_mc",
+"mod": "2019-10",
+"ext": [
+[
+-156.7,
+20.77
+],
+[
+-156.48,
+21.03
+]
+],
+"snip": "The HWMO Hawaii Communities At Risk Wildfire Hazard Assessment data set is intended to: (1) aid communities in developing federally complian",
+"layers": [
+[
+"https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/w_maui_wha_Buildings/FeatureServer/0",
+"w_maui_wha_Buildings",
+46,
+[
+"FID",
+"SUBD_TOT",
+"VEG_TOT",
+"BLDG_TOT",
+"FIREHAZTOT",
+"FIREPROTOT",
+"Acres",
+"AreaName",
+"Island",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"2cf1b61674f7416aaa82ca89e991a332": {
+"st": "hi",
+"title": "Address Points",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/C2LPusZs5OXNGFDn/arcgis/rest/services/Address_Points/FeatureServer",
+"owner": "gis.pl.admin@hawaiicounty.gov_hawaiicountygis",
+"mod": "2026-09",
+"ext": [
+[
+-156.1,
+18.85
+],
+[
+-154.75,
+20.3
+]
+],
+"snip": "Provides County address points linked to TMK parcels to support street addressing, planning, mapping, geocoding, property reference, and pub",
+"layers": [
+[
+"https://services1.arcgis.com/C2LPusZs5OXNGFDn/arcgis/rest/services/Address_Points/FeatureServer/2",
+"Address Points",
+96357,
+[
+"OBJECTID",
+"TMK",
+"ADDRESSNUM",
+"ADDRESSSUF",
+"SDIRPRE",
+"SFEANME",
+"SFEATYP",
+"SDIRSUF",
+"ZIPCODE",
+"GlobalID"
+]
+]
+]
+},
+"47f3c0a6759246f4a08ebfa4ae5f7dc0": {
+"st": "hi",
+"title": "w_maui_wha_HazardEnvironment",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/w_maui_wha_HazardEnvironment/FeatureServer",
+"owner": "mrnap_mc",
+"mod": "2019-10",
+"ext": [
+[
+-156.7,
+20.77
+],
+[
+-156.48,
+21.03
+]
+],
+"snip": "The HWMO Hawaii Communities At Risk Wildfire Hazard Assessment data set is intended to: (1) aid communities in developing federally complian",
+"layers": [
+[
+"https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/w_maui_wha_HazardEnvironment/FeatureServer/0",
+"w_maui_wha_HazardEnvironment",
+46,
+[
+"FID",
+"SUBD_TOT",
+"VEG_TOT",
+"BLDG_TOT",
+"FIREHAZTOT",
+"FIREPROTOT",
+"Acres",
+"AreaName",
+"Island",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"5f12c49b32a04096b0880421f36c8f56": {
+"st": "hi",
+"title": "w_maui_wha_Subdivision",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/w_maui_wha_Subdivision/FeatureServer",
+"owner": "mrnap_mc",
+"mod": "2019-10",
+"ext": [
+[
+-156.7,
+20.77
+],
+[
+-156.48,
+21.03
+]
+],
+"snip": "The HWMO Hawaii Communities At Risk Wildfire Hazard Assessment data set is intended to: (1) aid communities in developing federally complian",
+"layers": [
+[
+"https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/w_maui_wha_Subdivision/FeatureServer/0",
+"w_maui_wha_Subdivision",
+46,
+[
+"FID",
+"SUBD_TOT",
+"VEG_TOT",
+"BLDG_TOT",
+"FIREHAZTOT",
+"FIREPROTOT",
+"Acres",
+"AreaName",
+"Island",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"ac338efaefd248baa16d1ea0c7d28fb1": {
+"st": "hi",
+"title": "w_maui_wha_Vegetation",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/w_maui_wha_Vegetation/FeatureServer",
+"owner": "mrnap_mc",
+"mod": "2019-10",
+"ext": [
+[
+-156.7,
+20.77
+],
+[
+-156.48,
+21.03
+]
+],
+"snip": "The HWMO Hawaii Communities At Risk Wildfire Hazard Assessment data set is intended to: (1) aid communities in developing federally complian",
+"layers": [
+[
+"https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/w_maui_wha_Vegetation/FeatureServer/0",
+"w_maui_wha_Vegetation",
+46,
+[
+"FID",
+"SUBD_TOT",
+"VEG_TOT",
+"BLDG_TOT",
+"FIREHAZTOT",
+"FIREPROTOT",
+"Acres",
+"AreaName",
+"Island",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"af05274049ae42a989b2aeff29c7e8b9": {
+"st": "hi",
+"title": "w_maui_wha_Protection",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/w_maui_wha_Protection/FeatureServer",
+"owner": "mrnap_mc",
+"mod": "2019-10",
+"ext": [
+[
+-156.7,
+20.77
+],
+[
+-156.48,
+21.03
+]
+],
+"snip": "The HWMO Hawaii Communities At Risk Wildfire Hazard Assessment data set is intended to: (1) aid communities in developing federally complian",
+"layers": [
+[
+"https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/w_maui_wha_Protection/FeatureServer/0",
+"w_maui_wha_Protection",
+46,
+[
+"FID",
+"SUBD_TOT",
+"VEG_TOT",
+"BLDG_TOT",
+"FIREHAZTOT",
+"FIREPROTOT",
+"Acres",
+"AreaName",
+"Island",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"3c395c1bc2b64b2eb25c0c78fdcc82b5": {
+"st": "hi",
+"title": "HI_CWPP",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/CQaFpVeTI4SiADzi/arcgis/rest/services/HI_CWPP/FeatureServer",
+"owner": "nrobbins_trc",
+"mod": "2026-04",
+"ext": [
+[
+-160.25,
+18.89
+],
+[
+-154.73,
+22.23
+]
+],
+"snip": "The HWMO Hawaii Communities At Risk Wildfire Hazard Assessment data set is intended to: (1) aid communities in developing federally complian",
+"layers": [
+[
+"https://services.arcgis.com/CQaFpVeTI4SiADzi/arcgis/rest/services/HI_CWPP/FeatureServer/0",
+"HI_CWPP",
+392,
+[
+"FID",
+"AREA",
+"PERIMETER",
+"Ing_Eg",
+"Rd_Maint",
+"Rd_Width",
+"Rd_Cond",
+"Fire_Acc",
+"St_Sign",
+"Strc_Den",
+"Hm_Set",
+"Un_Lands",
+"Priv_Act",
+"Prox_Wild",
+"SUBD_TOT",
+"Prox_Flam",
+"Veg_Type",
+"Fuel_Load",
+"Fuel_Strc",
+"Def_Space",
+"VEG_TOT",
+"Roof_Asmb",
+"Sid_Sof",
+"Undr_Skrt",
+"Utlty_Plmt",
+"Strc_Ign",
+"BLDG_TOT",
+"Slope",
+"Avg_Rain",
+"Prev_Wind",
+"Seas_Haz",
+"Ign_Risk",
+"Top_Adv",
+"FIREHAZTOT",
+"Wat_Avail",
+"Ofst_Wat",
+"Rspn_Time",
+"Prox_Stn",
+"FD_Trng",
+"Wild_Cap",
+"Loc_Ops",
+"Com_Plan",
+"Com_FirPrg",
+"FIREPROTOT",
+"OVRLHAZTOT"
+]
+]
+]
+},
+"d98b1ab9ff18452b90b3fd7c83fc9078": {
+"st": "hi",
+"title": "Hawaii Census 2020 Redistricting Blocks",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/Hawaii_Census_2020_Redistricting_Blocks/FeatureServer",
+"owner": "esri_demographics",
+"mod": "2026-08",
+"ext": [
+[
+-161.12,
+18.87
+],
+[
+-154.76,
+23.95
+]
+],
+"snip": "This layer contains 2020 Decennial Census data at the block level for the state of Hawaii. The attributes come from the 2020 Public Law 94-1",
+"layers": [
+[
+"https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/Hawaii_Census_2020_Redistricting_Blocks/FeatureServer/0",
+"Blocks",
+14732,
+[
+"OBJECTID",
+"GEOID",
+"NAME",
+"County_Name",
+"State_Name",
+"P0010001",
+"P0010002",
+"P0010003",
+"P0010004",
+"P0010005",
+"P0010006",
+"P0010007",
+"P0010008",
+"P0010009",
+"P0010010",
+"P0010011",
+"P0010012",
+"P0010013",
+"P0010014",
+"P0010015",
+"P0010016",
+"P0010017",
+"P0010018",
+"P0010019",
+"P0010020",
+"P0010021",
+"P0010022",
+"P0010023",
+"P0010024",
+"P0010025",
+"P0010026",
+"P0010027",
+"P0010028",
+"P0010029",
+"P0010030",
+"P0010031",
+"P0010032",
+"P0010033",
+"P0010034",
+"P0010035",
+"P0010036",
+"P0010037",
+"P0010038",
+"P0010039",
+"P0010040"
+]
+]
+]
+},
+"2c76ff7ff71746dcbdc6dbd5f810cded": {
+"st": "hi",
+"title": "VAC_to_IMPROVED_19_24",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/0DaVqrPt2eyXUS9g/arcgis/rest/services/VAC_to_IMPROVED_19_24/FeatureServer",
+"owner": "aimkamp@kauai.gov",
+"mod": "2024-03",
+"ext": [
+[
+-159.72,
+21.87
+],
+[
+-159.3,
+22.23
+]
+],
+"snip": "Properties that changed from a Vacant to Improved NBHD from 2019 to 2024",
+"layers": [
+[
+"https://services1.arcgis.com/0DaVqrPt2eyXUS9g/arcgis/rest/services/VAC_to_IMPROVED_19_24/FeatureServer/0",
+"VAC_to_IMPROVED_19_24",
+583,
+[
+"FID",
+"ZONE",
+"SECTION",
+"PARID",
+"PARTXT",
+"TAXACRES",
+"GISACRES",
+"OWN1",
+"CDOMSTR",
+"RESTRICT3",
+"LINKQ",
+"TYPE",
+"APRTOTMKT",
+"APRTOTMKT_",
+"MKTCHANGE",
+"PCTCHANGE",
+"VALCHANGE",
+"VAC19",
+"NBHD19",
+"VAC24",
+"NBHD24",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"bb690c69edf5482f81fc5e8d73086a72": {
+"st": "hi",
+"title": "Abandoned_Vehicles_Direction",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Abandoned_Vehicles_Direction/FeatureServer",
+"owner": "meihama_uhm",
+"mod": "2025-01",
+"ext": [
+[
+-156.68,
+20.85
+],
+[
+-156.66,
+20.89
+]
+],
+"snip": "Abandoned vehicles (including both burned and not-burned ones) with direction and possible cause data",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Abandoned_Vehicles_Direction/FeatureServer/0",
+"Abandoned_Vehicles_Direction",
+101,
+[
+"FID",
+"Location",
+"Direction_",
+"Direction1",
+"Ortho_Num",
+"Burnt",
+"Latitude",
+"Longitude",
+"Street_On",
+"Street_Fro",
+"Street_To",
+"Cause",
+"Direction_2",
+"Kelawea"
+]
+]
+]
+},
+"2ed8da094461471a851d8501df5a7180": {
+"st": "hi",
+"title": "ALICE_WFL1",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/ALICE_WFL1/FeatureServer",
+"owner": "dot_ppant",
+"mod": "2024-08",
+"ext": [
+[
+-160.25,
+18.89
+],
+[
+-154.73,
+22.23
+]
+],
+"snip": "EJ Transit Map Hawaii",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/ALICE_WFL1/FeatureServer/1",
+"FTA 5310 Program Recipient",
+29,
+[
+"OBJECTID",
+"No",
+"Sub_recipient",
+"Street",
+"City",
+"County",
+"Zip",
+"No_of_FTA_Vehicles",
+"SymbolID"
+]
+],
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/ALICE_WFL1/FeatureServer/2",
+"Kauai Bus Stop",
+125,
+[
+"OBJECTID",
+"stop_id",
+"stop_code",
+"stop_name",
+"stop_desc",
+"stop_lat",
+"stop_lon",
+"zone_id",
+"stop_url",
+"location_type",
+"parent_station",
+"stop_timezone",
+"wheelchair_boarding",
+"level_id",
+"platform_code"
+]
+],
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/ALICE_WFL1/FeatureServer/3",
+"Kauai Bus Route",
+15,
+[
+"OBJECTID",
+"shape_id",
+"route_id",
+"agency_id",
+"route_short_name",
+"route_long_name",
+"route_desc",
+"route_type",
+"route_url",
+"route_color",
+"route_text_color",
+"route_type_text",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/ALICE_WFL1/FeatureServer/4",
+"Maui Bus Stop",
+205,
+[
+"OBJECTID",
+"stop_id",
+"stop_code",
+"stop_name",
+"stop_desc",
+"stop_lat",
+"stop_lon",
+"zone_id",
+"stop_url",
+"location_type",
+"parent_station",
+"stop_timezone",
+"wheelchair_boarding",
+"level_id",
+"platform_code"
+]
+],
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/ALICE_WFL1/FeatureServer/5",
+"Maui Bus Route",
+18,
+[
+"OBJECTID",
+"shape_id",
+"route_id",
+"agency_id",
+"route_short_name",
+"route_long_name",
+"route_desc",
+"route_type",
+"route_url",
+"route_color",
+"route_text_color",
+"route_type_text",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/ALICE_WFL1/FeatureServer/6",
+"Hawaii Bus Stop",
+389,
+[
+"OBJECTID",
+"stop_id",
+"stop_code",
+"stop_name",
+"stop_desc",
+"stop_lat",
+"stop_lon",
+"zone_id",
+"stop_url",
+"location_type",
+"parent_station",
+"stop_timezone",
+"wheelchair_boarding",
+"platform_code"
+]
+],
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/ALICE_WFL1/FeatureServer/7",
+"Hawaii Bus Route",
+58,
+[
+"OBJECTID",
+"shape_id",
+"route_id",
+"agency_id",
+"route_short_name",
+"route_long_name",
+"route_desc",
+"route_type",
+"route_url",
+"route_branding_url",
+"route_color",
+"route_text_color",
+"route_sort_order",
+"continuous_pickup",
+"continuous_drop_off",
+"route_type_text",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/ALICE_WFL1/FeatureServer/8",
+"CEJST Communities",
+51,
+[
+"OBJECTID",
+"GEOID10",
+"SF",
+"CF",
+"DF_PFS",
+"AF_PFS",
+"HDF_PFS",
+"DSF_PFS",
+"EBF_PFS",
+"EALR_PFS",
+"EBLR_PFS",
+"EPLR_PFS",
+"HBF_PFS",
+"LLEF_PFS",
+"LIF_PFS",
+"LMI_PFS",
+"PM25F_PFS",
+"HSEF",
+"P100_PFS",
+"P200_I_PFS",
+"AJDLI_ET",
+"LPF_PFS",
+"KP_PFS",
+"NPL_PFS",
+"RMP_PFS",
+"TSDF_PFS",
+"TPF",
+"TF_PFS",
+"UF_PFS",
+"WF_PFS",
+"UST_PFS",
+"N_WTR",
+"N_WKFC",
+"N_CLT",
+"N_ENY",
+"N_TRN",
+"N_HSG",
+"N_PLN",
+"N_HLTH",
+"SN_C",
+"SN_T",
+"DLI",
+"ALI",
+"PLHSE",
+"LMILHSE"
+]
+],
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/ALICE_WFL1/FeatureServer/9",
+"Low Income Community 2016-2020 ACS",
+139,
+[
+"OBJECTID",
+"GEOID",
+"ALAND",
+"AWATER",
+"NAME",
+"State",
+"County",
+"B17020_001E",
+"B17020_001M",
+"B17020_002E",
+"B17020_002M",
+"B17020_calc_pctPovE",
+"B17020_calc_pctPovM",
+"B17020_calc_numTotChildE",
+"B17020_calc_numTotChildM",
+"B17020_calc_numChildPovE",
+"B17020_calc_numChildPovM",
+"B17020_calc_pctChildPovE",
+"B17020_calc_pctChildPovM",
+"MetroArea",
+"CBSA_FIPS",
+"NAME_1",
+"Metro_Family_Income",
+"Metro_Family_Income_MOE",
+"State_Family_Income",
+"State_Family_Income_MOE",
+"Tract_Family_Income",
+"Tract_Family_Income_MOE",
+"Low_Income_Community",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/ALICE_WFL1/FeatureServer/10",
+"ALICE Data 01",
+97,
+[
+"OBJECTID",
+"AREALAND",
+"ALANDHIST",
+"AREAWATER",
+"AWATERHIST",
+"ZCTA5CC",
+"EFFDATE",
+"ESTABDATE",
+"FUNCSTAT",
+"GEOID",
+"LSADC",
+"MTFCC",
+"BASENAME",
+"NAME",
+"ObjID",
+"VINTAGE",
+"ZCTA5",
+"HU100",
+"POP100",
+"CENTLON",
+"CENTLAT",
+"INTPTLON",
+"INTPTLAT",
+"STGEOMETRY_AREA",
+"STGEOMETRY_LEN",
+"OBJECTID_1",
+"State",
+"Year",
+"Type",
+"id2",
+"Zip",
+"Zip_Code",
+"Households",
+"Poverty_Households",
+"ALICE_Households",
+"Above_ALICE_Households",
+"PHH_POV",
+"PHH_ALICE",
+"Source__American_Community_Surv",
+"ZipC",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/ALICE_WFL1/FeatureServer/11",
+"ALICE Data 02",
+97,
+[
+"OBJECTID",
+"AREALAND",
+"ALANDHIST",
+"AREAWATER",
+"AWATERHIST",
+"ZCTA5CC",
+"EFFDATE",
+"ESTABDATE",
+"FUNCSTAT",
+"GEOID",
+"LSADC",
+"MTFCC",
+"BASENAME",
+"NAME",
+"ObjID",
+"VINTAGE",
+"ZCTA5",
+"HU100",
+"POP100",
+"CENTLON",
+"CENTLAT",
+"INTPTLON",
+"INTPTLAT",
+"STGEOMETRY_AREA",
+"STGEOMETRY_LEN",
+"OBJECTID_1",
+"State",
+"Year",
+"Type",
+"id2",
+"Zip",
+"Zip_Code",
+"Households",
+"Poverty_Households",
+"ALICE_Households",
+"Above_ALICE_Households",
+"PHH_POV",
+"PHH_ALICE",
+"Source__American_Community_Surv",
+"ZipC",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/ALICE_WFL1/FeatureServer/12",
+"Coastline",
+13,
+[
+"OBJECTID",
+"objectid_1",
+"water",
+"sqmi",
+"isle",
+"totsqmi",
+"st_areasha",
+"st_perimet",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"c11ad1d452184d25b83dff46017ee7c9": {
+"st": "hi",
+"title": "Requests_reporter",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/Requests_reporter_8d364338128742bb92f97dc71eebd576/FeatureServer",
+"owner": "zzz_dbedt_mchao",
+"mod": "2023-08",
+"ext": [
+[
+-161.76,
+18.63
+],
+[
+-153.09,
+22.76
+]
+],
+"snip": "A feature layer view used by the Citizen Problem Reporter app to submit non-emergency problems and requests in the community.",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/Requests_reporter_8d364338128742bb92f97dc71eebd576/FeatureServer/0",
+"Requests",
+4,
+[
+"OBJECTID",
+"reqid",
+"reqcategory",
+"reqtype",
+"details",
+"pocfirstname",
+"poclastname",
+"pocphone",
+"pocemail",
+"locdesc",
+"publicview",
+"source",
+"assetglobalid",
+"assignmentglobalid",
+"status",
+"notes",
+"assignedto",
+"resolutiondt",
+"resolution",
+"globalid",
+"created_date",
+"created_user",
+"last_edited_date",
+"last_edited_user"
+]
+]
+]
+},
+"7c33fd8248fc4c87a1b3a179810ec3b6": {
+"st": "hi",
+"title": "Parcels and CPRs HUB",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/0DaVqrPt2eyXUS9g/arcgis/rest/services/ALL_PARCELS_CPRS/FeatureServer",
+"owner": "aimkamp@kauai.gov",
+"mod": "2026-09",
+"ext": [
+[
+-160.55,
+21.65
+],
+[
+-159.29,
+22.24
+]
+],
+"snip": "County of Kauai cadastral boundaries",
+"layers": [
+[
+"https://services1.arcgis.com/0DaVqrPt2eyXUS9g/arcgis/rest/services/ALL_PARCELS_CPRS/FeatureServer/0",
+"ALL_Parcels_CPRs",
+30673,
+[
+"FID",
+"ZONE",
+"SECTION",
+"PLAT",
+"PARCEL",
+"CPR_UNIT",
+"TMK",
+"COTMK",
+"PARID",
+"PARTXT",
+"TAXACRES",
+"GISACRES",
+"OWN1",
+"ALTID",
+"CDOMSTR",
+"RESTRICT3",
+"LINKQ",
+"GlobalID",
+"TYPE",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"579b8dcb7a8e44c1af201e1b3cdf655f": {
+"st": "hi",
+"title": "Parcels - Hawaii Statewide",
+"type": "Feature Service",
+"url": "https://geodata.hawaii.gov/arcgis/rest/services/ParcelsZoning/MapServer/25",
+"owner": "HawaiiStateGIS",
+"mod": "2026-09",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "TMK Parcels for the State of Hawaii - 2026; specific dates vary by county.",
+"layers": [
+[
+"https://geodata.hawaii.gov/arcgis/rest/services/ParcelsZoning/MapServer/25",
+"Statewide TMKs",
+384035,
+[
+"objectid",
+"shape",
+"tmk",
+"tmk_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"gisacres",
+"cty_tmk",
+"qpub_link",
+"st_area(shape)",
+"st_perimeter(shape)"
+]
+]
+]
+},
+"3b5d8444fd2742829bcaac8298e92527": {
+"st": "hi",
+"title": "Maui_County_Parcels_w_RAM_WW",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Maui_County_Parcels_w_RAM_WW/FeatureServer",
+"owner": "infowrrc",
+"mod": "2026-02",
+"ext": [
+[
+-157.32,
+20.49
+],
+[
+-155.97,
+21.23
+]
+],
+"snip": "Maui County parcels with dwelling data from 2021 and RAM MLS sewer data as of Feb 5th 2026 joined. Parcel description from state: TMK Parcel",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Maui_County_Parcels_w_RAM_WW/FeatureServer/0",
+"Maui_County_Parcels_w_RAM_WW",
+51765,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"platunique",
+"SUM_Bedrooms",
+"SUM_Bathrooms",
+"COUNT_Units",
+"BR_per_AC",
+"CalcAcres",
+"CalcSqM",
+"CalcSquareFt",
+"OBJECTID_1",
+"Input_Date",
+"TMK_1",
+"SEWER",
+"TMK_txt_1",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"1134f45827404510ab6e61a7461c85ed": {
+"st": "hi",
+"title": "Parcels - County of Kauai",
+"type": "Feature Service",
+"url": "https://geodata.hawaii.gov/arcgis/rest/services/ParcelsZoning/MapServer/9",
+"owner": "HawaiiStateGIS",
+"mod": "2026-06",
+"ext": [
+[
+-160.55,
+21.65
+],
+[
+-159.29,
+22.24
+]
+],
+"snip": "TMK Parcel boundaries for the County of Kauai as of May, 2026.",
+"layers": [
+[
+"https://geodata.hawaii.gov/arcgis/rest/services/ParcelsZoning/MapServer/9",
+"Kauai County Parcels",
+25119,
+[
+"objectid",
+"shape",
+"tmk",
+"tmk_txt",
+"cotmk",
+"cty_tmk",
+"parid",
+"paridtxt",
+"zone",
+"section",
+"plat",
+"parcel",
+"owner",
+"alt_name",
+"taxclass",
+"restrict3",
+"taxacres",
+"gisacres",
+"qpub_link",
+"cdomstr",
+"type",
+"taxyr",
+"st_area(shape)",
+"st_perimeter(shape)"
+]
+]
+]
+},
+"78fc949bfda248f2a8d9e08be46cdaf0": {
+"st": "hi",
+"title": "Parcels - Honolulu County (Island of Oahu)",
+"type": "Feature Service",
+"url": "https://geodata.hawaii.gov/arcgis/rest/services/ParcelsZoning/MapServer/11",
+"owner": "HawaiiStateGIS",
+"mod": "2026-08",
+"ext": [
+[
+-158.28,
+21.25
+],
+[
+-157.65,
+21.71
+]
+],
+"snip": "Tax parcel boundaries for the City & County of Honolulu (Island of Oahu) as of April 23, 2026.",
+"layers": [
+[
+"https://geodata.hawaii.gov/arcgis/rest/services/ParcelsZoning/MapServer/11",
+"Oahu Parcels",
+171953,
+[
+"objectid",
+"shape",
+"tmk",
+"tmk9txt",
+"tmk8num",
+"tmk9num",
+"zsp",
+"taxpin",
+"parcel_uid",
+"type",
+"in_date",
+"gisacres",
+"qpub_link",
+"zone",
+"section",
+"plat",
+"rec_area_ac",
+"rec_area_sf",
+"rpa_stated_area",
+"street_parcel",
+"creationdate",
+"st_area(shape)",
+"st_perimeter(shape)"
+]
+]
+]
+},
+"1eb5fa03038d49cba930096ea67194e0": {
+"st": "hi",
+"title": "Parcels - Hawaii County",
+"type": "Feature Service",
+"url": "https://geodata.hawaii.gov/arcgis/rest/services/ParcelsZoning/MapServer/5",
+"owner": "HawaiiStateGIS",
+"mod": "2026-06",
+"ext": [
+[
+-156.08,
+18.89
+],
+[
+-154.79,
+20.27
+]
+],
+"snip": "TMK Parcels for Hawaii County as of April, 2026",
+"layers": [
+[
+"https://geodata.hawaii.gov/arcgis/rest/services/ParcelsZoning/MapServer/5",
+"Hawaii County Parcels",
+135718,
+[
+"objectid",
+"shape",
+"tmk",
+"tmk_txt",
+"cty_tmk",
+"majorowner",
+"landvalue",
+"landexempt",
+"bldgvalue",
+"bldgexempt",
+"pittcode",
+"homeowner",
+"nhoodcode",
+"taxacres",
+"gisacres",
+"qpub_link",
+"zone",
+"section",
+"plat",
+"parcel",
+"st_area(shape)",
+"st_perimeter(shape)"
+]
+]
+]
+},
+"c61357edec2e4994ae3c179ba8d3088c": {
+"st": "hi",
+"title": "Parcels - Maui County",
+"type": "Feature Service",
+"url": "https://geodata.hawaii.gov/arcgis/rest/services/ParcelsZoning/MapServer/30",
+"owner": "HawaiiStateGIS",
+"mod": "2026-06",
+"ext": [
+[
+-157.32,
+20.49
+],
+[
+-155.97,
+21.22
+]
+],
+"snip": "TMK parcels for the County of Maui as of April, 2026",
+"layers": [
+[
+"https://geodata.hawaii.gov/arcgis/rest/services/ParcelsZoning/MapServer/30",
+"Maui County Parcels",
+51245,
+[
+"objectid",
+"shape",
+"tmk",
+"tmk_txt",
+"cty_tmk",
+"landvalue",
+"landexempt",
+"bldgvalue",
+"bldgexempt",
+"pittcode",
+"nhoodcode",
+"homeowner",
+"taxacres",
+"gisacres",
+"qpub_link",
+"zone",
+"section",
+"plat",
+"parcel",
+"st_area(shape)",
+"st_perimeter(shape)"
+]
+]
+]
+},
+"e04b694b330f4b1a8477834eb0ab7d59": {
+"st": "hi",
+"title": "Parcels and CPRs",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/0DaVqrPt2eyXUS9g/arcgis/rest/services/Parcels_and_CPRs/FeatureServer",
+"owner": "KauaiGIS",
+"mod": "2026-09",
+"ext": [
+[
+-160.55,
+21.65
+],
+[
+-159.29,
+22.24
+]
+],
+"snip": "All mapped Parcel and CPR boundaries for the County of Kauai. Some CPRs are unmapped, such as multi-unit complexes and State leases. Please ",
+"layers": [
+[
+"https://services1.arcgis.com/0DaVqrPt2eyXUS9g/arcgis/rest/services/Parcels_and_CPRs/FeatureServer/0",
+"Parcels and CPRs",
+30676,
+[
+"ZONE",
+"SECTION",
+"PLAT",
+"PARCEL",
+"CPR_UNIT",
+"TMK",
+"COTMK",
+"PARID",
+"PARTXT",
+"TAXACRES",
+"GISACRES",
+"OWN1",
+"ALTID",
+"CDOMSTR",
+"RESTRICT3",
+"LINKQ",
+"GlobalID",
+"OBJECTID",
+"TYPE",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"9463661a88b34f8cb4306940ee65c524": {
+"st": "hi",
+"title": "HI_Parcels_Bedrooms_Bathrooms_Units",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/HI_Parcels_Bedrooms_Bathrooms_Units/FeatureServer",
+"owner": "jpl8484",
+"mod": "2025-02",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024 with bedroom counts, bathroom counts, and unit counts. For example a condo complex with 2",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/HI_Parcels_Bedrooms_Bathrooms_Units/FeatureServer/0",
+"HI_Parcels_Bedrooms_Bathrooms_Units",
+264169,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"county",
+"island",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"SUM_Bedrooms",
+"SUM_Bathrooms",
+"COUNT_Units",
+"BR_per_AC",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"c7b49080bf1340bbabcd0bbdd48d875c": {
+"st": "hi",
+"title": "Parcels_w_Owners_Maui_County_2026",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Parcels_w_Owners_Maui_County_2026/FeatureServer",
+"owner": "jpl8484",
+"mod": "2026-08",
+"ext": [
+[
+-157.32,
+20.49
+],
+[
+-155.97,
+21.23
+]
+],
+"snip": "Parcels from State Geoportal combined with publicly available ownership data from Maui County Finance Department.\nhttps://www.mauicounty.gov",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Parcels_w_Owners_Maui_County_2026/FeatureServer/0",
+"tmk_mauicounty_2026",
+51245,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"Owner",
+"OwnerType",
+"COUNT_Owner",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"f0599ded75e24f8a8c5e7949f56a962b": {
+"st": "hi",
+"title": "PreservationArea",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/Y6jyX1765vdZuyQH/arcgis/rest/services/PreservationArea/FeatureServer",
+"owner": "PBR_CreatorA",
+"mod": "2023-01",
+"ext": [
+[
+-159.77,
+22.08
+],
+[
+-159.75,
+22.09
+]
+],
+"snip": "TMK Parcel boundaries for the Island of Kauai as of April 2021. The parcel boundaries are intended to provide a visual reference only and do",
+"layers": [
+[
+"https://services6.arcgis.com/Y6jyX1765vdZuyQH/arcgis/rest/services/PreservationArea/FeatureServer/0",
+"PreservationArea",
+1,
+[
+"FID",
+"TMK",
+"TMK_txt",
+"COTMK",
+"cty_tmk",
+"PARID",
+"PARTXT",
+"ZONE",
+"SECTION",
+"PLAT",
+"PARCEL",
+"PittCode",
+"TAXACRES",
+"GISAcres",
+"PUBDATE",
+"qpub_link",
+"Shape_Leng",
+"Shape_Area",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"51114e424a2b4d4f83a226a05c0306dd": {
+"st": "hi",
+"title": "Sensitive Coastal Ecosystem Area2",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/Y6jyX1765vdZuyQH/arcgis/rest/services/Sensitive_Coastal_Ecosystem_Area2/FeatureServer",
+"owner": "PBR_CreatorA",
+"mod": "2023-01",
+"ext": [
+[
+-159.77,
+22.08
+],
+[
+-159.76,
+22.09
+]
+],
+"snip": "TMK Parcel boundaries for the Island of Kauai as of April 2021. The parcel boundaries are intended to provide a visual reference only and do",
+"layers": [
+[
+"https://services6.arcgis.com/Y6jyX1765vdZuyQH/arcgis/rest/services/Sensitive_Coastal_Ecosystem_Area2/FeatureServer/0",
+"Sensitive_Coastal_Ecosystem_Area2",
+2,
+[
+"FID",
+"TMK",
+"TMK_txt",
+"COTMK",
+"cty_tmk",
+"PARID",
+"PARTXT",
+"ZONE",
+"SECTION",
+"PLAT",
+"PARCEL",
+"PittCode",
+"TAXACRES",
+"GISAcres",
+"PUBDATE",
+"qpub_link",
+"Shape_Leng",
+"Shape_Area",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"0b9ce8914bba4134bd36c4e83b1e8a7e": {
+"st": "hi",
+"title": "ROW Parcels",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/0DaVqrPt2eyXUS9g/arcgis/rest/services/ROW_Parcels/FeatureServer",
+"owner": "ggee@kauai.gov",
+"mod": "2024-04",
+"ext": [
+[
+-160.55,
+21.65
+],
+[
+-159.29,
+22.24
+]
+],
+"snip": "County of Kauai Parcel and CPR boundaries limited to ROW Parcels",
+"layers": [
+[
+"https://services1.arcgis.com/0DaVqrPt2eyXUS9g/arcgis/rest/services/ROW_Parcels/FeatureServer/4",
+"ROW Parcels",
+989,
+[
+"ZONE",
+"SECTION",
+"PLAT",
+"PARCEL",
+"CPR_UNIT",
+"TMK",
+"COTMK",
+"PARID",
+"PARTXT",
+"TAXACRES",
+"GISACRES",
+"OWN1",
+"ALTID",
+"CDOMSTR",
+"RESTRICT3",
+"LINKQ",
+"GlobalID",
+"OBJECTID",
+"TYPE",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"596c6db1a0674adbb36241634b4180ad": {
+"st": "hi",
+"title": "COM_parcels_only",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/Atw0YAOz5HEe4tfZ/arcgis/rest/services/COM_parcels_only/FeatureServer",
+"owner": "AndreaUhiwai",
+"mod": "2026-08",
+"ext": [
+[
+-157.26,
+20.63
+],
+[
+-155.97,
+21.18
+]
+],
+"snip": "Maui County parcels only. Extracted from State Geoportal and Maui County Department of Finance public data",
+"layers": [
+[
+"https://services9.arcgis.com/Atw0YAOz5HEe4tfZ/arcgis/rest/services/COM_parcels_only/FeatureServer/0",
+"COM_parcels_only",
+867,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"Owner",
+"OwnerType",
+"COUNT_Owner",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"c9924870fa664bf88b5fc02d71476d73": {
+"st": "hi",
+"title": "Maui County Parcels without Roads",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/main_mauicotmk_not999_wgs84/FeatureServer",
+"owner": "jpl8484",
+"mod": "2025-07",
+"ext": [
+[
+-157.32,
+20.48
+],
+[
+-155.96,
+21.24
+]
+],
+"snip": "TMK Parcel Boundaries for the County of Maui as of April, 2024.  Source: County of Maui.\n\nThe parcel boundaries are intended to provide a vi",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/main_mauicotmk_not999_wgs84/FeatureServer/0",
+"main.mauicotmk_not999_wgs84",
+51238,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"cty_tmk",
+"LandValue",
+"LandExempt",
+"BldgValue",
+"BldgExempt",
+"PittCode",
+"Homeowner",
+"NHoodCode",
+"TaxAcres",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"8faf1bde3c5a427a9c2bbb63e3536d05": {
+"st": "hi",
+"title": "maui TMK parcels",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/JMvG6HRBGuysup5N/arcgis/rest/services/maui_TMK_parcels/FeatureServer",
+"owner": "LManoogian",
+"mod": "2024-01",
+"ext": [
+[
+-157.32,
+20.49
+],
+[
+-155.97,
+21.23
+]
+],
+"snip": "TMK Parcel Boundaries for the County of Maui as of April, 2023.  Source: County of Maui.\n\nThe parcel boundaries are intended to provide a vi",
+"layers": []
+},
+"aedfb510850541f2b8ac69ac75abb3a9": {
+"st": "hi",
+"title": "OA_Parcels_JPL_Merge",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/OA_Parcels_JPL_Merge/FeatureServer",
+"owner": "jpl8484",
+"mod": "2026-07",
+"ext": [
+[
+-157.27,
+20.62
+],
+[
+-156.37,
+21.22
+]
+],
+"snip": "TMK Parcel Boundaries for the County of Maui as of April, 2024.  Source: County of Maui.\n\nThe parcel boundaries are intended to provide a vi",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/OA_Parcels_JPL_Merge/FeatureServer/0",
+"OA_Parcels_JPL_Merge",
+102,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"cty_tmk",
+"LandValue",
+"LandExempt",
+"BldgValue",
+"BldgExempt",
+"PittCode",
+"Homeowner",
+"NHoodCode",
+"TaxAcres",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"Shape_Le_1",
+"Map__",
+"Record__",
+"Property_Owner",
+"Contact_Person",
+"TMK__",
+"Email",
+"Phone",
+"District",
+"Initial_Inspection_Date",
+"Status",
+"Compliance_Date",
+"Inspected_By",
+"Notes_",
+"OBJECTID_1",
+"Map_Num",
+"MapNum",
+"MERGE_SRC",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"9b504c595db548f6aed6540c1165b8a6": {
+"st": "hi",
+"title": "Government Land Ownership - Detailed",
+"type": "Feature Service",
+"url": "https://geodata.hawaii.gov/arcgis/rest/services/ParcelsZoning/MapServer/19",
+"owner": "HawaiiStateGIS",
+"mod": "2026-06",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "Detailed Government Land Ownership in the State of Hawaii (by TMK parcel) as of 2022",
+"layers": [
+[
+"https://geodata.hawaii.gov/arcgis/rest/services/ParcelsZoning/MapServer/19",
+"Government Lands - Detailed",
+25129,
+[
+"objectid",
+"shape",
+"tmk",
+"tmk_txt",
+"island",
+"owner",
+"ownedby",
+"majorowner",
+"type",
+"qpub_link",
+"gisacres",
+"st_area(shape)",
+"st_perimeter(shape)"
+]
+]
+]
+},
+"dcaf1acd8fb34c52a38b834cded14a30": {
+"st": "hi",
+"title": "Maui_Parcels_setbacks_septic",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Maui_Parcels_setbacks_septic/FeatureServer",
+"owner": "jpl8484",
+"mod": "2025-06",
+"ext": [
+[
+-157.32,
+20.49
+],
+[
+-155.97,
+21.22
+]
+],
+"snip": "Parcels with approximate septic setbacks cut out including 20ft along road, 10ft other edges, 5ft from building. Draft version, accuracy not",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Maui_Parcels_setbacks_septic/FeatureServer/0",
+"maucotmk_not999_10_20_5",
+49225,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"cty_tmk",
+"LandValue",
+"LandExempt",
+"BldgValue",
+"BldgExempt",
+"PittCode",
+"Homeowner",
+"NHoodCode",
+"TaxAcres",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"BUFF_DIST",
+"ORIG_FID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"3679bf9c4b1548f39432b1e4bb116ccd": {
+"st": "hi",
+"title": "HI_Parcels_Bedr_Bath_Units_2021",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/HI_Parcels_Bedr_Bath_Units_2021/FeatureServer",
+"owner": "infowrrc",
+"mod": "2026-02",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "Created in Mid 2025 from Hawai'i parcel data from state geoportal and WRRC dwelling data containing bathroom and bedroom counts per unit. Pa",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/HI_Parcels_Bedr_Bath_Units_2021/FeatureServer/0",
+"HI_Parcels_Bedrooms_Bathrooms_Units",
+264169,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"county",
+"island",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"SUM_Bedrooms",
+"SUM_Bathrooms",
+"COUNT_Units",
+"BR_per_AC",
+"Cat_BR_per_AC",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"da47ea1e5f3a4454a389173c3c8d6871": {
+"st": "hi",
+"title": "Categories_HI_Bedrooms_Per_Ac",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Categories_HI_Bedrooms_Per_Ac/FeatureServer",
+"owner": "jpl8484",
+"mod": "2025-04",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "Bedrooms per acre calculated for all parcels in Hawai'i\n\nOriginal parcel data: TMK Parcels for the State of Hawaii as of May 2024.  Sources:",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Categories_HI_Bedrooms_Per_Ac/FeatureServer/0",
+"HI_Parcels_Bedrooms_Bathrooms_Units",
+384209,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"county",
+"island",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"SUM_Bedrooms",
+"SUM_Bathrooms",
+"COUNT_Units",
+"BR_per_AC",
+"Cat_BR_per_AC",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"53d8c787dc934d0b9a93ad91e34f00f8": {
+"st": "hi",
+"title": "tmk_MC_2026_Clean_0706_matched86b",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/tmk_MC_2026_Clean_0706_matched86b/FeatureServer",
+"owner": "jpl8484",
+"mod": "2026-07",
+"ext": [
+[
+-157.06,
+20.63
+],
+[
+-156.38,
+21.16
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2026.  Sources: County of Hawaii: 4/27/26; County of Maui: 4/15/26; County of Kauai: 5/11/26; ",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/tmk_MC_2026_Clean_0706_matched86b/FeatureServer/0",
+"tmk_MC_2026_Clean_0706_matched86",
+87,
+[
+"OBJECTID",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"ID",
+"Island_Area",
+"Owner",
+"District",
+"TreatmentAreas",
+"MapNums",
+"Notes",
+"TMK_txt",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"6e2fff1c19d94319ba0b7deb639d6934": {
+"st": "hi",
+"title": "AgriculturalRoadAboveKCCC_ROE_TMKs",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/iRXQh9fsThHqHhAy/arcgis/rest/services/AgriculturalRoadAboveKCCC_ROE_TMKs/FeatureServer",
+"owner": "BK_Planning",
+"mod": "2026-10",
+"ext": [
+[
+-159.35,
+22.0
+],
+[
+-159.34,
+22.05
+]
+],
+"snip": "All mapped Parcel and CPR boundaries for the County of Kauai as of May 2026 (some CPR units are unmapped).  Source:  County of Kauai, May 11",
+"layers": [
+[
+"https://services2.arcgis.com/iRXQh9fsThHqHhAy/arcgis/rest/services/AgriculturalRoadAboveKCCC_ROE_TMKs/FeatureServer/0",
+"AgriculturalRoadAboveKCCC_ROE_TMKs",
+5,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"COTMK",
+"cty_tmk",
+"PARID",
+"PARIDTXT",
+"ZONE",
+"SECTION",
+"PLAT",
+"PARCEL",
+"CDOMSTR",
+"TYPE",
+"OWNER",
+"ALT_NAME",
+"TAXCLASS",
+"RESTRICT3",
+"TAXACRES",
+"GISACRES",
+"TAXYR",
+"qpub_link",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"92ee387f00484bf09224996063dfca92": {
+"st": "hi",
+"title": "Hanamaulu Village Project",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/iRXQh9fsThHqHhAy/arcgis/rest/services/Hanamaulu_Village_Project/FeatureServer",
+"owner": "BK_Planning",
+"mod": "2026-09",
+"ext": [
+[
+-159.35,
+21.99
+],
+[
+-159.33,
+22.02
+]
+],
+"snip": "All mapped Parcel and CPR boundaries for the County of Kauai as of May 2026 (some CPR units are unmapped).  Source:  County of Kauai, May 11",
+"layers": [
+[
+"https://services2.arcgis.com/iRXQh9fsThHqHhAy/arcgis/rest/services/Hanamaulu_Village_Project/FeatureServer/18",
+"Hanamaulu Village Project",
+3,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"COTMK",
+"cty_tmk",
+"PARID",
+"PARIDTXT",
+"ZONE",
+"SECTION",
+"PLAT",
+"PARCEL",
+"CDOMSTR",
+"TYPE",
+"OWNER",
+"ALT_NAME",
+"TAXCLASS",
+"RESTRICT3",
+"TAXACRES",
+"GISACRES",
+"TAXYR",
+"qpub_link",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"bec2f737020b4117bb5c7ee9f040b142": {
+"st": "hi",
+"title": "Statewide_Sewe_PairwiseErase",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Statewide_Sewe_PairwiseErase/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-10",
+"ext": [
+[
+-159.69,
+19.06
+],
+[
+-154.99,
+22.1
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Statewide_Sewe_PairwiseErase/FeatureServer/0",
+"Statewide_Sewe_PairwiseErase",
+153104,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"OSDSclust",
+"CPclust",
+"One_miWWTP",
+"Two_miWWTP",
+"Qtr_mi_lat",
+"hlf_mi_lat",
+"Category",
+"OSDS_Point",
+"Shape_Le_1",
+"OSDS_pnt",
+"CP_pnt",
+"Hlfmi_lat",
+"Qtrmi_lat",
+"Twomi_WWTP",
+"Lateral",
+"ServiceAre",
+"Operator",
+"Type",
+"Acres",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"1dde554981c74e1db0054d6133d56518": {
+"st": "hi",
+"title": "KuhioHwyAlt_ROE_TMKs",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/iRXQh9fsThHqHhAy/arcgis/rest/services/KuhioHwyAlt_ROE_TMKs/FeatureServer",
+"owner": "BK_Planning",
+"mod": "2026-10",
+"ext": [
+[
+-159.35,
+22.01
+],
+[
+-159.34,
+22.03
+]
+],
+"snip": "All mapped Parcel and CPR boundaries for the County of Kauai as of May 2026 (some CPR units are unmapped).  Source:  County of Kauai, May 11",
+"layers": [
+[
+"https://services2.arcgis.com/iRXQh9fsThHqHhAy/arcgis/rest/services/KuhioHwyAlt_ROE_TMKs/FeatureServer/0",
+"KuhioHwyAlt_ROE_TMKs",
+5,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"COTMK",
+"cty_tmk",
+"PARID",
+"PARIDTXT",
+"ZONE",
+"SECTION",
+"PLAT",
+"PARCEL",
+"CDOMSTR",
+"TYPE",
+"OWNER",
+"ALT_NAME",
+"TAXCLASS",
+"RESTRICT3",
+"TAXACRES",
+"GISACRES",
+"TAXYR",
+"qpub_link",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"543e8897107e42fabdb656770cb2d1d5": {
+"st": "hi",
+"title": "AlongMaaloRd_ROE_TMKs",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/iRXQh9fsThHqHhAy/arcgis/rest/services/AlongMaaloRd_ROE_TMKs/FeatureServer",
+"owner": "BK_Planning",
+"mod": "2026-10",
+"ext": [
+[
+-159.43,
+22.01
+],
+[
+-159.35,
+22.07
+]
+],
+"snip": "All mapped Parcel and CPR boundaries for the County of Kauai as of May 2026 (some CPR units are unmapped).  Source:  County of Kauai, May 11",
+"layers": [
+[
+"https://services2.arcgis.com/iRXQh9fsThHqHhAy/arcgis/rest/services/AlongMaaloRd_ROE_TMKs/FeatureServer/0",
+"AlongMaaloRd_ROE_TMKs",
+1,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"COTMK",
+"cty_tmk",
+"PARID",
+"PARIDTXT",
+"ZONE",
+"SECTION",
+"PLAT",
+"PARCEL",
+"CDOMSTR",
+"TYPE",
+"OWNER",
+"ALT_NAME",
+"TAXCLASS",
+"RESTRICT3",
+"TAXACRES",
+"GISACRES",
+"TAXYR",
+"qpub_link",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"e5f9cd67a02143c2acb6c1a54f524b0a": {
+"st": "hi",
+"title": "ROE_TMKs",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/iRXQh9fsThHqHhAy/arcgis/rest/services/ROE_TMKs/FeatureServer",
+"owner": "BK_Planning",
+"mod": "2026-11",
+"ext": [
+[
+-159.43,
+21.99
+],
+[
+-159.33,
+22.07
+]
+],
+"snip": "All mapped Parcel and CPR boundaries for the County of Kauai as of May 2026 (some CPR units are unmapped).  Source:  County of Kauai, May 11",
+"layers": [
+[
+"https://services2.arcgis.com/iRXQh9fsThHqHhAy/arcgis/rest/services/ROE_TMKs/FeatureServer/0",
+"ROE_TMKs",
+37,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"COTMK",
+"cty_tmk",
+"PARID",
+"PARIDTXT",
+"ZONE",
+"SECTION",
+"PLAT",
+"PARCEL",
+"CDOMSTR",
+"TYPE",
+"OWNER",
+"ALT_NAME",
+"TAXCLASS",
+"RESTRICT3",
+"TAXACRES",
+"GISACRES",
+"TAXYR",
+"qpub_link",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"d3845f3ec5de4abea87f6690f4db4634": {
+"st": "hi",
+"title": "Project Areas",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/iRXQh9fsThHqHhAy/arcgis/rest/services/Project_Areas/FeatureServer",
+"owner": "mfernandez_BowersandKubota",
+"mod": "2025-07",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services2.arcgis.com/iRXQh9fsThHqHhAy/arcgis/rest/services/Project_Areas/FeatureServer/0",
+"Project_Areas",
+4,
+[
+"FID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"Shape_Area",
+"Id",
+"TMKText",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"a3f424c367ce4adbbfb2bcadb7542885": {
+"st": "hi",
+"title": "tmk_MC_2026_intersect_0710_w_NewNames",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/tmk_MC_2026_intersect_0710_w_NewNames/FeatureServer",
+"owner": "jpl8484",
+"mod": "2026-07",
+"ext": [
+[
+-157.28,
+20.63
+],
+[
+-156.38,
+21.2
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2026.  Sources: County of Hawaii: 4/27/26; County of Maui: 4/15/26; County of Kauai: 5/11/26; ",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/tmk_MC_2026_intersect_0710_w_NewNames/FeatureServer/0",
+"tmk_MC_2026_inte_SpatialJoin",
+537,
+[
+"OBJECTID",
+"Join_Count",
+"TARGET_FID",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"ID",
+"Island_Area",
+"Owner",
+"District",
+"TreatmentAreas",
+"MapNums",
+"Notes",
+"TMK_txt",
+"Newname",
+"Shape__Length_1",
+"Shape__Area_1",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"0cbd296e27f240fb9d5b6ae22d4cfb70": {
+"st": "hi",
+"title": "Cluster_method_Oahu",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Cluster_method_Oahu/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-06",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Cluster_method_Oahu/FeatureServer/0",
+"tmk_state",
+384209,
+[
+"FID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"OSDSclust",
+"CPclust",
+"One_miWWTP",
+"Two_miWWTP",
+"Qtr_mi_lat",
+"hlf_mi_lat",
+"Category",
+"OSDS_Point",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"ae1ccd8755b44fe18608ff6c1fe6d001": {
+"st": "hi",
+"title": "KauaiPlat_No_Conservation",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/KauaiPlat_No_Conservation/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-02",
+"ext": [
+[
+-159.79,
+21.87
+],
+[
+-159.29,
+22.24
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/KauaiPlat_No_Conservation/FeatureServer/0",
+"KauaiPlat_No_Conservation",
+567,
+[
+"FID",
+"TaxPlat",
+"COUNT_TMK",
+"FIRST_Sewe",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"001acafaf87a4eb581732e6de59e0afd": {
+"st": "hi",
+"title": "Kauai County Sewered Areas",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Kauai_County_Sewered_Areas/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-02",
+"ext": [
+[
+-159.69,
+21.89
+],
+[
+-159.31,
+22.1
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Kauai_County_Sewered_Areas/FeatureServer/0",
+"KauaiTMK_ExportFeatures",
+2317,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"TaxPlat",
+"Orig_Area",
+"SewerInts",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"5367fb294863411284b8a47732a609de": {
+"st": "hi",
+"title": "County of Kauai Sewer Served Areas",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/County_of_Kauai_Sewer_Served_Areas/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-02",
+"ext": [
+[
+-160.55,
+21.65
+],
+[
+-159.29,
+22.24
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/County_of_Kauai_Sewer_Served_Areas/FeatureServer/0",
+"KauaiTMK",
+25069,
+[
+"FID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"TaxPlat",
+"Orig_Area",
+"SewerInts",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"87213907cee243fa8b9d78fd4bc459a6": {
+"st": "hi",
+"title": "OahuTMK_TaxPlat_LateralPCT",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/OahuTMK_TaxPlat_LateralPCT/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-02",
+"ext": [
+[
+-158.28,
+21.25
+],
+[
+-157.64,
+21.71
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/OahuTMK_TaxPlat_LateralPCT/FeatureServer/0",
+"OahuTMK_No_P1_Dissolve",
+2891,
+[
+"OBJECTID",
+"TaxPlat",
+"COUNT_TMK",
+"TMK_Lat",
+"TmkLatSum",
+"LatPcnt",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"0b665d2cd6f24e969ef4320d2a0aad8a": {
+"st": "hi",
+"title": "SewerBillingTMKs_Kauai_v2",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/SewerBillingTMKs_Kauai_v2/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-07",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/SewerBillingTMKs_Kauai_v2/FeatureServer/0",
+"SewerBillingTMKs",
+384209,
+[
+"FID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"OSDSclust",
+"CPclust",
+"One_miWWTP",
+"Two_miWWTP",
+"Qtr_mi_lat",
+"hlf_mi_lat",
+"Category",
+"OSDS_Point",
+"TMK_txtCln",
+"OSDS_Sewer",
+"Lateral",
+"OSDS_sw_ka",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"90f4b8ec8e3742f7a44800b7efc55807": {
+"st": "hi",
+"title": "BigIslandTMK_D_PairwiseErase",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/BigIslandTMK_D_PairwiseErase/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-02",
+"ext": [
+[
+-156.08,
+18.89
+],
+[
+-154.79,
+20.27
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/BigIslandTMK_D_PairwiseErase/FeatureServer/0",
+"BigIslandTMK_D_PairwiseErase",
+2208,
+[
+"OBJECTID",
+"TaxPlat",
+"COUNT_COUNT_TMK",
+"LateralTMK",
+"PctLateral",
+"LateralSummary",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"26529b9013934e88aeda4d00d22ce059": {
+"st": "hi",
+"title": "tmk_mauicounty_2026",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/tmk_mauicounty_2026/FeatureServer",
+"owner": "jpl8484",
+"mod": "2026-08",
+"ext": [
+[
+-157.32,
+20.49
+],
+[
+-155.97,
+21.23
+]
+],
+"snip": "Filtered from parcels described below with Maui owner data joined. Johann Lall 2026\n\nTMK Parcels for the State of Hawaii as of May 2026.  So",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/tmk_mauicounty_2026/FeatureServer/0",
+"tmk_mauicounty_2026",
+51245,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"Owner",
+"OwnerType",
+"COUNT_Owner",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"c842253ab7ab4181b1cd97337d4bc5bd": {
+"st": "hi",
+"title": "PukalaniServiceArea",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/PukalaniServiceArea/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-04",
+"ext": [
+[
+-156.36,
+20.82
+],
+[
+-156.33,
+20.85
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/PukalaniServiceArea/FeatureServer/0",
+"PukalaniServiceArea",
+865,
+[
+"FID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"Pukalani",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"8803399cef004f3d81d951a169eeb40d": {
+"st": "hi",
+"title": "tmk_state_cluster_intersect",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/tmk_state_cluster_intersect/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-06",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/tmk_state_cluster_intersect/FeatureServer/0",
+"tmk_state",
+384209,
+[
+"FID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"OSDSclust",
+"CPclust",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"6448f7780c76475cb4321e0bb00037c9": {
+"st": "hi",
+"title": "SewerBillingTMKs",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/SewerBillingTMKs/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-06",
+"ext": [
+[
+-160.57,
+18.89
+],
+[
+-154.73,
+22.25
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/SewerBillingTMKs/FeatureServer/0",
+"SewerBillingTMKs",
+384209,
+[
+"FID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"OSDSclust",
+"CPclust",
+"One_miWWTP",
+"Two_miWWTP",
+"Qtr_mi_lat",
+"hlf_mi_lat",
+"Category",
+"OSDS_Point",
+"TMK_txtCln",
+"OSDS_Sewer",
+"Lateral",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"9f55b269e86a433f8123dd8fbcb26e4e": {
+"st": "hi",
+"title": "MauiLatPCT_PairwiseErase",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/MauiLatPCT_PairwiseErase/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-02",
+"ext": [
+[
+-157.32,
+20.49
+],
+[
+-155.97,
+21.23
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/MauiLatPCT_PairwiseErase/FeatureServer/0",
+"MauiLatPCT_PairwiseErase",
+976,
+[
+"OBJECTID",
+"TaxPlat",
+"COUNT_TMK",
+"FIRST_Sewe",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"0e1e548927f84225b40bf65d6ff88372": {
+"st": "hi",
+"title": "Plats_Summarize",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Plats_Summarize/FeatureServer",
+"owner": "infowrrc",
+"mod": "2025-12",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "Plat polygons created by dissolving parcels from State of Hawai'i geoportal on first 6 digits, excluding last 3 digits of TMKs.",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Plats_Summarize/FeatureServer/0",
+"Plats_Summarize",
+13591,
+[
+"OBJECTID",
+"plat_uni",
+"ac",
+"osds_per_ac",
+"Parcel_Count",
+"CP_Count",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"7027aa220749446c9a544ae12f188238": {
+"st": "hi",
+"title": "tmk_state_2025_dwelling_data",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/tmk_state_2025_dwelling_data/FeatureServer",
+"owner": "infowrrc",
+"mod": "2026-02",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "2025 parcels from Hawai'i State Geoportal with dwelling data from 2021 aggregated to create unit count, bedroom count, bathroom count, and r",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/tmk_state_2025_dwelling_data/FeatureServer/0",
+"tmk_state_2025_dwelling_data",
+384262,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"platunique",
+"SUM_Bedrooms",
+"SUM_Bathrooms",
+"COUNT_Units",
+"BR_per_AC",
+"CalcAcres",
+"CalcSqM",
+"CalcSquareFt",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"5109d4f923f54f3e8f495f29c462eb84": {
+"st": "hi",
+"title": "PrivateWW_Areas_Merge",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/PrivateWW_Areas_Merge/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-05",
+"ext": [
+[
+-159.61,
+19.54
+],
+[
+-155.72,
+22.24
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/PrivateWW_Areas_Merge/FeatureServer/0",
+"PrivateWW_Areas_Merge",
+889,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"Pukalani",
+"Name",
+"descriptio",
+"timestamp",
+"begin_",
+"end_",
+"altitudeMo",
+"tessellate",
+"extrude",
+"visibility",
+"drawOrder",
+"icon",
+"Service_Ar",
+"Service_Pr",
+"Service__1",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"8f25c4e5b42942208680da9496edfdae": {
+"st": "hi",
+"title": "Statewide_County_ServiceArea",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Statewide_County_ServiceArea/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-10",
+"ext": [
+[
+-159.69,
+19.05
+],
+[
+-154.93,
+22.1
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Statewide_County_ServiceArea/FeatureServer/0",
+"Statewide_County_ServiceArea",
+153105,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"OSDSclust",
+"CPclust",
+"One_miWWTP",
+"Two_miWWTP",
+"Qtr_mi_lat",
+"hlf_mi_lat",
+"Category",
+"OSDS_Point",
+"Shape_Le_1",
+"OSDS_pnt",
+"CP_pnt",
+"Hlfmi_lat",
+"Qtrmi_lat",
+"Twomi_WWTP",
+"Lateral",
+"ServiceAre",
+"Operator",
+"Type",
+"Acres",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"f73ae613ff384762a66b95bf36f25cae": {
+"st": "hi",
+"title": "OahuTMK_No_P1_Dissolve",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/OahuTMK_No_P1_Dissolve/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-01",
+"ext": [
+[
+-158.28,
+21.25
+],
+[
+-157.64,
+21.71
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/OahuTMK_No_P1_Dissolve/FeatureServer/0",
+"OahuTMK_No_P1_Dissolve",
+2891,
+[
+"OBJECTID",
+"TaxPlat",
+"COUNT_TMK",
+"TMK_Lat",
+"TmkLatSum",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"cf8bfad885604f0abe06f6ef21fa9be8": {
+"st": "hi",
+"title": "tmk_MC_2026_intersect_FRA_0710",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/tmk_MC_2026_intersect_FRA_0710/FeatureServer",
+"owner": "jpl8484",
+"mod": "2026-07",
+"ext": [
+[
+-157.28,
+20.63
+],
+[
+-156.38,
+21.2
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2026.  Sources: County of Hawaii: 4/27/26; County of Maui: 4/15/26; County of Kauai: 5/11/26; ",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/tmk_MC_2026_intersect_FRA_0710/FeatureServer/0",
+"tmk_MC_2026_intersect_FRA_0710",
+537,
+[
+"OBJECTID",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"ID",
+"Island_Area",
+"Owner",
+"District",
+"TreatmentAreas",
+"MapNums",
+"Notes",
+"TMK_txt",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"d99dba8af621465abb3eb699a2954cd3": {
+"st": "hi",
+"title": "BigIslandTMK_ExampleMap",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/BigIslandTMK_ExampleMap/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-01",
+"ext": [
+[
+-156.08,
+18.89
+],
+[
+-154.79,
+20.27
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/BigIslandTMK_ExampleMap/FeatureServer/0",
+"BigIslandTMK_ExampleMap",
+2210,
+[
+"FID",
+"TaxPlat",
+"COUNT_COUN",
+"Shape_Leng",
+"LateralTMK",
+"PctLateral",
+"LateralSum",
+"SewerCat",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"e89c4af4d554476faec1e7d5241afd27": {
+"st": "hi",
+"title": "StateTMKtoTaxPlat",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/StateTMKtoTaxPlat/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2024-11",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/StateTMKtoTaxPlat/FeatureServer/0",
+"StateTMKtoTaxPlat",
+4177,
+[
+"OBJECTID",
+"TaxPlat",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"0920ec0d1f114512b53757b6908aeff0": {
+"st": "hi",
+"title": "OahuTMK_Red_Green_Laterals",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/OahuTMK_Red_Green_Laterals/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-01",
+"ext": [
+[
+-158.28,
+21.25
+],
+[
+-157.64,
+21.71
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/OahuTMK_Red_Green_Laterals/FeatureServer/0",
+"OahuTMK_NoP1",
+171151,
+[
+"FID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"TaxPlat",
+"Mains",
+"Cesspools",
+"Laterals",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"18c1a263ecb74b608cbf70fffd0060b5": {
+"st": "hi",
+"title": "Statewide_SewerMerge",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Statewide_SewerMerge/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-10",
+"ext": [
+[
+-159.69,
+19.06
+],
+[
+-154.99,
+22.1
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Statewide_SewerMerge/FeatureServer/0",
+"Statewide_SewerMerge",
+154974,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"OSDSclust",
+"CPclust",
+"One_miWWTP",
+"Two_miWWTP",
+"Qtr_mi_lat",
+"hlf_mi_lat",
+"Category",
+"OSDS_Point",
+"Shape_Le_1",
+"OSDS_pnt",
+"CP_pnt",
+"Hlfmi_lat",
+"Qtrmi_lat",
+"Twomi_WWTP",
+"Lateral",
+"ServiceAre",
+"Operator",
+"Type",
+"Acres",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"93afa53bcd72448d8fb5f6d9a2c95051": {
+"st": "hi",
+"title": "SewerBillingTMKs_Kauai",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/SewerBillingTMKs_Kauai/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-07",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/SewerBillingTMKs_Kauai/FeatureServer/0",
+"SewerBillingTMKs",
+384209,
+[
+"FID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"OSDSclust",
+"CPclust",
+"One_miWWTP",
+"Two_miWWTP",
+"Qtr_mi_lat",
+"hlf_mi_lat",
+"Category",
+"OSDS_Point",
+"TMK_txtCln",
+"OSDS_Sewer",
+"Lateral",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"97f8f7061e5e4cb3a89113f11a2072be": {
+"st": "hi",
+"title": "BigIslandTMK_Lateral_Intersect",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/BigIslandTMK_Lateral_Intersect/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-01",
+"ext": [
+[
+-156.08,
+18.89
+],
+[
+-154.79,
+20.27
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/BigIslandTMK_Lateral_Intersect/FeatureServer/0",
+"BigIslandTMK",
+135428,
+[
+"FID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"TaxPlat",
+"Laterals",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"5d762f1c5f2643e0b7ac841dbb2936e9": {
+"st": "hi",
+"title": "tmk_state_clus_MinimumBoundi",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/tmk_state_clus_MinimumBoundi/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-07",
+"ext": [
+[
+-159.73,
+19.04
+],
+[
+-154.8,
+22.23
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/tmk_state_clus_MinimumBoundi/FeatureServer/0",
+"tmk_state_clus_MinimumBoundi",
+150,
+[
+"OBJECTID",
+"New_ID",
+"MBG_Width",
+"MBG_Length",
+"MBG_APodX1",
+"MBG_APodY1",
+"MBG_APodX2",
+"MBG_APodY2",
+"MBG_Orientation",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"6f412774b3de4ee5acafcfb0ca863f6f": {
+"st": "hi",
+"title": "Manual_cluster_tmk_v1",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Manual_cluster_tmk_v1/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-07",
+"ext": [
+[
+-159.73,
+19.04
+],
+[
+-154.8,
+22.23
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Manual_cluster_tmk_v1/FeatureServer/0",
+"Manual_cluster_tmk_v1",
+43434,
+[
+"FID",
+"Join_Count",
+"TARGET_FID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"OSDSclust",
+"CPclust",
+"One_miWWTP",
+"Two_miWWTP",
+"Qtr_mi_lat",
+"hlf_mi_lat",
+"Category",
+"OSDS_Point",
+"Man_clust",
+"SOURCE_ID",
+"CLUSTER_ID",
+"COLOR_ID",
+"New_ID",
+"Shape_Le_1",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"f45e01cef08a4138a27d78988dbe8187": {
+"st": "hi",
+"title": "County of Maui Land Owners and TMK",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/iRXQh9fsThHqHhAy/arcgis/rest/services/County_of_Maui_Land_Owners_and_TMK/FeatureServer",
+"owner": "ckadota_BowersandKubota",
+"mod": "2023-10",
+"ext": [
+[
+-157.32,
+20.49
+],
+[
+-155.97,
+21.23
+]
+],
+"snip": "TMK Parcel Boundaries for the County of Maui as of April, 2023.  Source: County of Maui.\n\nThe parcel boundaries are intended to provide a vi",
+"layers": [
+[
+"https://services2.arcgis.com/iRXQh9fsThHqHhAy/arcgis/rest/services/County_of_Maui_Land_Owners_and_TMK/FeatureServer/0",
+"maucotmk",
+52326,
+[
+"FID",
+"TMK",
+"TMK_txt",
+"cty_tmk",
+"LandValue",
+"LandExempt",
+"BldgValue",
+"BldgExempt",
+"PittCode",
+"Homeowner",
+"NHoodCode",
+"TaxAcres",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"Landowner",
+"Address",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"737359e2f49d4563a0ba52c217f782b3": {
+"st": "hi",
+"title": "Kauai Parcels and CPRs",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/iRXQh9fsThHqHhAy/arcgis/rest/services/Kauai_Parcels_and_CPRs/FeatureServer",
+"owner": "BK_Planning",
+"mod": "2026-09",
+"ext": [
+[
+-159.72,
+21.87
+],
+[
+-159.3,
+22.23
+]
+],
+"snip": "County of Kauai Parcel and CPR boundaries",
+"layers": [
+[
+"https://services2.arcgis.com/iRXQh9fsThHqHhAy/arcgis/rest/services/Kauai_Parcels_and_CPRs/FeatureServer/0",
+"Kauai_Parcels_and_CPRs",
+30673,
+[
+"FID",
+"ZONE",
+"SECTION",
+"PLAT",
+"PARCEL",
+"CPR_UNIT",
+"TMK",
+"COTMK",
+"PARID",
+"PARTXT",
+"TAXACRES",
+"GISACRES",
+"OWN1",
+"ALTID",
+"CDOMSTR",
+"RESTRICT3",
+"LINKQ",
+"GlobalID",
+"TYPE",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"7c094da64209411b9318e0ede5ab9a65": {
+"st": "hi",
+"title": "Government Land Ownership",
+"type": "Feature Service",
+"url": "https://geodata.hawaii.gov/arcgis/rest/services/ParcelsZoning/MapServer/23",
+"owner": "HawaiiStateGIS",
+"mod": "2022-12",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "Government Land Ownership in the State of Hawaii as of 2022",
+"layers": [
+[
+"https://geodata.hawaii.gov/arcgis/rest/services/ParcelsZoning/MapServer/23",
+"Government Lands",
+28,
+[
+"objectid",
+"majorowner",
+"island",
+"gis_acres",
+"type",
+"shape",
+"st_area(shape)",
+"st_perimeter(shape)"
+]
+]
+]
+},
+"e6ddf45bfbe84b38861d3f9272d33489": {
+"st": "hi",
+"title": "Oahu_TMK_Lateral_Intersect3",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Oahu_TMK_Lateral_Intersect3/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-01",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Oahu_TMK_Lateral_Intersect3/FeatureServer/0",
+"Oahu_TMK_Lateral_Intersect3",
+171151,
+[
+"FID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"TaxPlat",
+"Mains",
+"Cesspools",
+"Laterals",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"5a33d895303344d68d5e0669d3fef558": {
+"st": "hi",
+"title": "maucotmk_2026_Reso26129",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/maucotmk_2026_Reso26129/FeatureServer",
+"owner": "jpl8484",
+"mod": "2026-08",
+"ext": [
+[
+-156.69,
+20.76
+],
+[
+-156.45,
+20.96
+]
+],
+"snip": "Subset of Minatoya parcels that are included in Maui County resolution 26-129 for rezoning to H-3 or H-4",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/maucotmk_2026_Reso26129/FeatureServer/0",
+"maucotmk_2026_Reso26129",
+8,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"cty_tmk",
+"ZONE",
+"SECTION",
+"PLAT",
+"PARCEL",
+"LandValue",
+"LandExempt",
+"BldgValue",
+"BldgExempt",
+"PittCode",
+"Homeowner",
+"TaxAcres",
+"GISAcres",
+"NHoodCode",
+"Qpub_link",
+"Shape_Leng",
+"landvalue_1",
+"landexempt_1",
+"bldgvalue_1",
+"bldgexempt_1",
+"pittcode_1",
+"homeowner_1",
+"nhoodcode_1",
+"taxacres_1",
+"gisacres_1",
+"qpub_link_1",
+"PROJECT_PR",
+"MASTER_TMK",
+"ADDRESS",
+"YrBlt",
+"NumUnits",
+"Comments",
+"category",
+"Reason",
+"Unit_numbe",
+"Non_Minato",
+"SLRXA_Status",
+"Reso26129",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"8faaacddab7843eab10d93fe8b44dcf1": {
+"st": "hi",
+"title": "BigIslandTMKLateralSum",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/BigIslandTMKLateralSum/FeatureServer",
+"owner": "aimeesch_uhm3",
+"mod": "2025-01",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of May 2024.  Sources: County of Maui: 5/2/24; County of Hawaii: 5/2/24; County of Kauai: 5/15/24; Ci",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/BigIslandTMKLateralSum/FeatureServer/0",
+"BigIslandTMKLateralSum",
+223,
+[
+"FID",
+"TaxPlat",
+"COUNT_COUN",
+"Shape_Leng",
+"Shape_Area",
+"LateralTMK",
+"PctLateral",
+"LateralSum",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"9dc7922250be40d48539a67aa148da9c": {
+"st": "hi",
+"title": "Plats_6digit_CountOSDS",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Plats_6digit_CountOSDS/FeatureServer",
+"owner": "jpl8484",
+"mod": "2025-12",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "Original data was Hawai'i State Geoportal TMK Parcels. Parcels were dissolved on first 6 characters of text TMK, excluding the last 3. Polyg",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Plats_6digit_CountOSDS/FeatureServer/0",
+"Plats_6digit_Count",
+6678,
+[
+"OBJECTID",
+"plat_unique",
+"SUM_GISAcres",
+"MAX_island",
+"MAX_plat1",
+"Point_Count",
+"ac",
+"osds_per_ac",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"fb28a8c4cc3e41798dcb29804e0b5903": {
+"st": "hi",
+"title": "Collection System Maintenance (CSM) Pearl City Warehouse",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/Collection_System_Maintenance_(CSM)_Pearl_City_Warehouse/FeatureServer",
+"owner": "dbedt_intern_rking",
+"mod": "2025-09",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of April 2023.  Sources: County of Maui: 4/19/23; County of Hawaii: 4/19/23; County of Kauai: 4/26/23",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/Collection_System_Maintenance_(CSM)_Pearl_City_Warehouse/FeatureServer/0",
+"Collection_System_Maintenance_(CSM)_Pearl_City_Warehouse",
+1,
+[
+"FID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"Shape_Area",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"86ad3e8d4b024f3b900efd1b9933cbdc": {
+"st": "hi",
+"title": "Tradewinds Garden ",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/Tradewinds_Garden_/FeatureServer",
+"owner": "dbedt_intern_rking",
+"mod": "2025-09",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "TMK Parcels for the State of Hawaii as of April 2023.  Sources: County of Maui: 4/19/23; County of Hawaii: 4/19/23; County of Kauai: 4/26/23",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/Tradewinds_Garden_/FeatureServer/0",
+"Tradewinds_Garden_",
+3,
+[
+"FID",
+"TMK",
+"TMK_txt",
+"county",
+"division",
+"island",
+"zone",
+"section",
+"plat",
+"plat1",
+"parcel",
+"parcel1",
+"cty_tmk",
+"GISAcres",
+"qpub_link",
+"Shape_Leng",
+"Shape_Area",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"010da0a2a6544b86809fbf80166b0e9f": {
+"st": "hi",
+"title": "Plats_6digit_Prcls_and_OSDS",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Plats_6digit_Prcls_and_OSDS/FeatureServer",
+"owner": "jpl8484",
+"mod": "2025-12",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.73,
+22.24
+]
+],
+"snip": "Plats created by dissolving TMKs by first 6 digits of TMK and excluding last 3 digits. Parcels and OSDS are counted within each plat\n\nOrigin",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Plats_6digit_Prcls_and_OSDS/FeatureServer/0",
+"Plats_6digit_Prcls_and_OSDS",
+6656,
+[
+"OBJECTID",
+"plat_unique",
+"SUM_GISAcres",
+"MAX_island",
+"MAX_plat1",
+"Point_Count",
+"ac",
+"osds_per_ac",
+"Num_TMK_in_Plat",
+"Num_CP_in_Plat",
+"ratio_osds_tmk",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"82e86a46c77b43d2beaadaa9dfde9a53": {
+"st": "hi",
+"title": "Hawaii Brightfields Initiative Data",
+"type": "Feature Service",
+"url": "https://geodata.hawaii.gov/arcgis/rest/services/LandUseLandCover/MapServer/13",
+"owner": "HawaiiStateGIS",
+"mod": "2021-11",
+"ext": [
+[
+-160.55,
+18.89
+],
+[
+-154.8,
+22.23
+]
+],
+"snip": "Previously Contaminated Lands by Tax Map Key (TMK) Parcel.  This map contains tax map key parcels that have had previous contamination. Curr",
+"layers": [
+[
+"https://geodata.hawaii.gov/arcgis/rest/services/LandUseLandCover/MapServer/13",
+"Hawaii Brightfields Initiative Data",
+3289,
+[
+"objectid",
+"shape",
+"island",
+"tmk_txt",
+"qpub_link",
+"gisacres",
+"site___fac",
+"sdar_envir",
+"site_owner",
+"site_addre",
+"mailing_ad",
+"city",
+"county_1",
+"zip_code",
+"pcsf_land",
+"latitude",
+"longitude",
+"urban_area",
+"urban_ar_1",
+"distance_t",
+"epa_site_i",
+"epa_ref",
+"doh_brownf",
+"hid_number",
+"heer_facil",
+"heer_progr",
+"ehmp__y_n_",
+"potential",
+"heer_prior",
+"heer_asses",
+"heer_respo",
+"nature_of",
+"nature_o_1",
+"shwb_site",
+"heer_use_r",
+"epa_progra",
+"clean_up_i",
+"max_dni_so",
+"estimated",
+"estimate_1",
+"solar_pv_",
+"solar_pv1",
+"solar_pv_1",
+"substation",
+"substati_1"
+]
+]
+]
+},
+"136781b34fd74fdb8bdfcb91ec535b5e": {
+"st": "hi",
+"title": "EIsTMKsEHMPs",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/EIsTMKsEHMPs/FeatureServer",
+"owner": "bbutoaj",
+"mod": "2018-07",
+"ext": [
+[
+-159.79,
+18.91
+],
+[
+-154.88,
+22.21
+]
+],
+"snip": "SDAR SOI List Main tab joined to TMK tab and EHMP Distince List",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/EIsTMKsEHMPs/FeatureServer/0",
+"SDARTMKwithEI",
+4238,
+[
+"OBJECTID_12",
+"f1",
+"f3",
+"f4",
+"OBJECTID",
+"tmk_txt",
+"Island",
+"FacilitySi",
+"LocationAd",
+"Location_1",
+"LocalityNa",
+"LocationSt",
+"LocationZi",
+"Location_2",
+"Supplement",
+"SDAREnviro",
+"HIDNumber",
+"LeadAgency",
+"ProgramFul",
+"PotentialH",
+"Priority",
+"Response",
+"NatureofCo",
+"NatureofRe",
+"WithinDesi",
+"DocumentSu",
+"ProjectMan",
+"OverallCon",
+"Contaminan",
+"Unrestrict",
+"ReleaseCon",
+"Program",
+"Status1",
+"Descript_1",
+"Shape_Leng",
+"Northing",
+"Easting",
+"Site_Categ",
+"OBJECTID_1",
+"Unit",
+"GlobalID",
+"Shape__Area",
+"Shape__Length",
+"Reviewed",
+"CreationDate"
+]
+]
+]
+},
+"09154455556d4fee9d290f297859bb35": {
+"st": "hi",
+"title": "BFinvTEST",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/bfinvpointshpTEST2017/FeatureServer",
+"owner": "bbutoaj",
+"mod": "2025-07",
+"ext": [
+[
+-159.73,
+19.05
+],
+[
+-154.75,
+22.21
+]
+],
+"snip": "This layer shows potential brownfields sites in Hawaii.",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/bfinvpointshpTEST2017/FeatureServer/0",
+"bfinvpointshpTEST2017",
+362,
+[
+"FID",
+"UNIQUE__ID",
+"HEER_DATAB",
+"HEER_MATCH",
+"FAC_REGIST",
+"HID_NUMBER",
+"FACID_NUMB",
+"CASE_NUMBE",
+"REL_NUMBER",
+"UST_NUMBER",
+"LUST_NUMBE",
+"FACILITYSI",
+"HIST_NAME_",
+"SITE_ADDRE",
+"CITY",
+"ZIP",
+"ISLAND",
+"OWNER",
+"PCSF_LAND",
+"LAND_USE_R",
+"TYPE_OF_CO",
+"DATE_ISSUE",
+"ENGINEERIN",
+"INSTITUTIO",
+"SITE_CLOSU",
+"DOCUMENT_D",
+"DOCUMENT_N",
+"DOCUMENT_S",
+"TMK_DIVISI",
+"TMK_8_DIGI",
+"TMK_9_DIGI",
+"TMK_ADD_MA",
+"TMK_GIS_MA",
+"TMK_ADD",
+"TMK_OWNER",
+"TMK_GIS_AC",
+"TMK_L_VALU",
+"TMK_B_VALU",
+"TMK_PITTCO",
+"TMK_ZONING",
+"DD_SCAL",
+"TMK_DD_PG",
+"TMK_ZIP",
+"DD_HEER_FS",
+"CreationDate"
+]
+]
+]
+},
+"7d87c5b7d247466a9892cdd5b7c49b00": {
+"st": "hi",
+"title": "Updates for Brownfields Inventory",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/updates_for_brownfields_inventory/FeatureServer",
+"owner": "bbutoaj",
+"mod": "2017-09",
+"ext": [
+[
+-161.76,
+18.63
+],
+[
+-153.09,
+22.76
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/updates_for_brownfields_inventory/FeatureServer/0",
+"updates_for_brownfields_inventory",
+2,
+[
+"OBJECTID",
+"facilitysite_name",
+"site_address",
+"city",
+"zip",
+"island",
+"owner",
+"pcsf_land",
+"type_of_cont",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+]
+]
+},
+"ac5f29633f7b4f2eaec753fa8a3878e8": {
+"st": "hi",
+"title": "EIsTMKsEHMPs_ViewLayerSimple",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/EIsTMKsEHMPs_ViewLayer/FeatureServer",
+"owner": "bbutoaj",
+"mod": "2025-07",
+"ext": [
+[
+-159.79,
+18.91
+],
+[
+-154.88,
+22.21
+]
+],
+"snip": "SDAR SOI List Main tab joined to TMK tab and EHMP Distince List",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/EIsTMKsEHMPs_ViewLayer/FeatureServer/0",
+"SDARTMKwithEI",
+4238,
+[
+"OBJECTID_12",
+"f1",
+"f3",
+"f4",
+"OBJECTID",
+"tmk_txt",
+"Island",
+"FacilitySi",
+"LocationAd",
+"Location_1",
+"LocalityNa",
+"LocationSt",
+"LocationZi",
+"Location_2",
+"Supplement",
+"SDAREnviro",
+"HIDNumber",
+"LeadAgency",
+"ProgramFul",
+"PotentialH",
+"Priority",
+"Response",
+"NatureofCo",
+"NatureofRe",
+"WithinDesi",
+"DocumentSu",
+"ProjectMan",
+"OverallCon",
+"Contaminan",
+"Unrestrict",
+"ReleaseCon",
+"Program",
+"Status1",
+"Descript_1",
+"Shape_Leng",
+"Northing",
+"Easting",
+"Site_Categ",
+"OBJECTID_1",
+"Unit",
+"GlobalID",
+"Shape__Area",
+"Shape__Length",
+"Reviewed",
+"CreationDate"
+]
+]
+]
+},
+"1fa8ebaad1ec4cfc94375a0e6d2fa92e": {
+"st": "hi",
+"title": "WebSDARTMK_ViewLayer",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/WebSDARTMK_ViewLayer/FeatureServer",
+"owner": "bbutoaj",
+"mod": "2025-07",
+"ext": [
+[
+-159.79,
+18.91
+],
+[
+-154.88,
+22.21
+]
+],
+"snip": "created for EHMP editing tool",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/WebSDARTMK_ViewLayer/FeatureServer/0",
+"WebSDARTMK by TMK",
+4613,
+[
+"f1",
+"f2",
+"f3",
+"f4",
+"objectId",
+"tmk_txt",
+"EXCEL_ID",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+]
+]
+},
+"5a27e30d2816494db2aaf04729a32a90": {
+"st": "hi",
+"title": "Neighborhood Board Subdistricts",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/tNJpAOha4mODLkXz/arcgis/rest/services/AdministrativePolitical/FeatureServer/6",
+"owner": "honolulugis",
+"mod": "2023-11",
+"ext": [
+[
+-158.28,
+21.25
+],
+[
+-157.65,
+21.71
+]
+],
+"snip": "To reference the geographical boundaries of a neighborhood board and to perform overlay analysis for the Neighborhood Commission",
+"layers": [
+[
+"https://services.arcgis.com/tNJpAOha4mODLkXz/arcgis/rest/services/AdministrativePolitical/FeatureServer/6",
+"Neighborhood_Board SubDistrict",
+128,
+[
+"objectid",
+"towns",
+"board_num",
+"dist_num",
+"sd_desc",
+"globalid",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"sd_desc2",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"f77ece67e30e46e7b38edac6d199aab5": {
+"st": "hi",
+"title": "Neighborhood Boards ",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/tNJpAOha4mODLkXz/arcgis/rest/services/AdministrativePolitical/FeatureServer/5",
+"owner": "honolulugis",
+"mod": "2024-11",
+"ext": [
+[
+-158.28,
+21.25
+],
+[
+-157.65,
+21.71
+]
+],
+"snip": "To reference the geographical boundaries of a neighborhood board and to perform overlay analysis for the Neighborhood Commission  ",
+"layers": [
+[
+"https://services.arcgis.com/tNJpAOha4mODLkXz/arcgis/rest/services/AdministrativePolitical/FeatureServer/5",
+"Neighborhood Boards",
+128,
+[
+"OBJECTID",
+"towns",
+"board_num",
+"dist_num",
+"sd_desc",
+"globalid",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"sd_desc2",
+"Board_Page",
+"Submit_Testimony",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"3c727ef050e4494982c12fbf86d5bc43": {
+"st": "hi",
+"title": "Neighborhood Boards with Dissolved Subdistricts",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/tNJpAOha4mODLkXz/arcgis/rest/services/Neighborhood_Boards_with_Dissolved_Subdistricts/FeatureServer",
+"owner": "holisgis",
+"mod": "2024-10",
+"ext": [
+[
+-158.28,
+21.25
+],
+[
+-157.65,
+21.71
+]
+],
+"snip": "Neighborhood board dataset with the dissolved tool used to create larger polygons based on neighborhood board.",
+"layers": [
+[
+"https://services.arcgis.com/tNJpAOha4mODLkXz/arcgis/rest/services/Neighborhood_Boards_with_Dissolved_Subdistricts/FeatureServer/0",
+"Neighborhood Boards Dissolved",
+35,
+[
+"OBJECTID",
+"towns",
+"board_num",
+"SUM_board_num",
+"UNIQUE_towns",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"2dae37637c8d4013ae6ee0d2cdedc858": {
+"st": "hi",
+"title": "DPP Easements",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/tNJpAOha4mODLkXz/arcgis/rest/services/DPP_Easements/FeatureServer",
+"owner": "holisgis",
+"mod": "2025-06",
+"ext": [
+[
+-158.22,
+21.26
+],
+[
+-157.67,
+21.71
+]
+],
+"snip": "Used in applications to reference easements.",
+"layers": [
+[
+"https://services.arcgis.com/tNJpAOha4mODLkXz/arcgis/rest/services/DPP_Easements/FeatureServer/0",
+"DPP Easements",
+9910,
+[
+"objectid",
+"globalid",
+"esmt_id",
+"name",
+"label",
+"labelvisible",
+"recareaac",
+"recareasf",
+"dpp_approved_area_acres",
+"dpp_approved_area_sqft",
+"labelarea",
+"labelwidth",
+"esmtrecognition",
+"zsp",
+"legalstartdate",
+"legalenddate",
+"recordationsystem",
+"deregistrationinfo",
+"lcapporconsnum",
+"lcmapnum",
+"bws",
+"cch",
+"env",
+"ddc",
+"dts",
+"dpr",
+"federal",
+"state",
+"heco",
+"oceanicspectrum",
+"hawaiiantelcom",
+"gasco",
+"association",
+"publicaccess",
+"conservation",
+"hart",
+"original_globalid",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"2a5737b46a0048339813603f046b613e": {
+"st": "hi",
+"title": "DFG_2008_vs_2015",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/DFG_2008_vs_2015/FeatureServer",
+"owner": "dlnr_cminato",
+"mod": "2017-03",
+"ext": [
+[
+-159.79,
+18.91
+],
+[
+-154.81,
+22.23
+]
+],
+"snip": "Derelict Fishing Gear (DFG) observations in 2008 vs 2015",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/DFG_2008_vs_2015/FeatureServer/0",
+"DFG 2015",
+1228,
+[
+"OBJECTID",
+"Pt_ID",
+"Segment",
+"Lat",
+"Long",
+"Type",
+"Size",
+"Comment",
+"Observer",
+"ID"
+]
+],
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/DFG_2008_vs_2015/FeatureServer/1",
+"DFG 2008",
+2316,
+[
+"OBJECTID",
+"LATITUDE",
+"LONGITUDE",
+"DEBRIS_TYP",
+"SIZE_CLASS"
+]
+]
+]
+},
+"1428898e314147c8a1136cfec980347e": {
+"st": "hi",
+"title": "PW Roads Derelict Vehicle Collection Areas",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/0DaVqrPt2eyXUS9g/arcgis/rest/services/PW_Roads_Derelict_Vehicle_Collection_Areas/FeatureServer",
+"owner": "ggee@kauai.gov",
+"mod": "2024-10",
+"ext": [
+[
+-159.34,
+21.96
+],
+[
+-159.33,
+21.96
+]
+],
+"snip": "\n\nAdd to Favorites\n Edit\nLocations of County of Kauai Public Works Roads Division derelict vehicle collection areas relevant to the Ahukini ",
+"layers": [
+[
+"https://services1.arcgis.com/0DaVqrPt2eyXUS9g/arcgis/rest/services/PW_Roads_Derelict_Vehicle_Collection_Areas/FeatureServer/33",
+"PW Roads Derelict Vehicle Collection Areas",
+2,
+[
+"OBJECTID",
+"Collection_Area_ID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"a58407460ad5471d82b82bb92408fbae": {
+"st": "hi",
+"title": "DFG_HCRI_2015_NoNiihau",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/DFG_HCRI_2015_NoNiihau/FeatureServer",
+"owner": "dlnr_cminato",
+"mod": "2017-04",
+"ext": [
+[
+-159.79,
+18.91
+],
+[
+-154.82,
+22.23
+]
+],
+"snip": "Derelict Fishing Gear (DFG) data from the 2015 aerial surveys",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/DFG_HCRI_2015_NoNiihau/FeatureServer/0",
+"DFG_HCRI_2015_NoNiihau",
+1228,
+[
+"OBJECTID",
+"Island",
+"ID",
+"Segment",
+"Lat",
+"Long",
+"Type",
+"Size",
+"Comment",
+"Observer",
+"Year"
+]
+]
+]
+},
+"7ee6d1ce3a7d4c2fab20d259f75e64e1": {
+"st": "hi",
+"title": "DFG_NOAA_2008",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/DFG_NOAA_2008/FeatureServer",
+"owner": "dlnr_cminato",
+"mod": "2017-04",
+"ext": [
+[
+-159.79,
+18.92
+],
+[
+-154.82,
+22.21
+]
+],
+"snip": "Derelict Fishing Gear (DFG) from the 2008 aerial surveys",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/DFG_NOAA_2008/FeatureServer/0",
+"DFG_NOAA_2008",
+1341,
+[
+"OBJECTID",
+"LOCATION",
+"DATE_HST",
+"YEAR",
+"LATITUDE",
+"LONGITUDE",
+"DEBRIS_TYP",
+"ALTITUDE",
+"FLOATS_ATT",
+"SIZE_CLASS",
+"COLOR_CODE",
+"HEAVY_NET_",
+"SURFACE_BE",
+"FIXED_FLOA",
+"ACCESSIBIL",
+"COMMENTS",
+"NOTES"
+]
+]
+]
+},
+"7c1c78ef45334466bb00e46691df72a6": {
+"st": "hi",
+"title": "DFG_NOAA_2006",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/DFG_NOAA_2006/FeatureServer",
+"owner": "dlnr_cminato",
+"mod": "2017-04",
+"ext": [
+[
+-159.78,
+18.91
+],
+[
+-154.81,
+22.21
+]
+],
+"snip": "Derelict Fishing Gear (DFG) from the 2006 aerial surveys",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/DFG_NOAA_2006/FeatureServer/0",
+"DFG_NOAA_2006",
+712,
+[
+"OBJECTID",
+"LOCATION",
+"DATE_HST",
+"YEAR",
+"LATITUDE",
+"LONGITUDE",
+"DEBRIS_TYP",
+"ALTITUDE",
+"FLOATS_ATT",
+"SIZE_CLASS",
+"COLOR_CODE",
+"HEAVY_NET_",
+"SURFACE_BE",
+"FIXED_FLOA",
+"ACCESSIBIL",
+"COMMENTS",
+"NOTES"
+]
+]
+]
+},
+"8a7965fe94074397b5722f52695f8e72": {
+"st": "hi",
+"title": "Housing Locations HFY8",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/j4xgp0Ee3TjE9wnx/arcgis/rest/services/Housing_First_Locations_Y8/FeatureServer",
+"owner": "cartographer.ph",
+"mod": "2023-06",
+"ext": [
+[
+-158.21,
+21.27
+],
+[
+-157.7,
+21.51
+]
+],
+"snip": "Decentered 0.1-mile buffers of unique locations (addresses) of all Housing First clients, as of Year 8 (December 2022), with data on census ",
+"layers": []
+},
+"4bab989f353d4aedb19eff4cc469ebc8": {
+"st": "hi",
+"title": "Honolulu Vacant Parcels",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/cbDaIA5xFnHBUlC1/arcgis/rest/services/Honolulu_Vacant_Parcels/FeatureServer",
+"owner": "Urban_Silvia",
+"mod": "2020-05",
+"ext": [
+[
+-158.28,
+21.25
+],
+[
+-157.65,
+21.71
+]
+],
+"snip": "Honolulu Vacant Parcels",
+"layers": [
+[
+"https://services8.arcgis.com/cbDaIA5xFnHBUlC1/arcgis/rest/services/Honolulu_Vacant_Parcels/FeatureServer/0",
+"Honolulu_Vacant_Parcels",
+24208,
+[
+"OBJECTID_12",
+"Join_Count",
+"TARGET_FID",
+"PARCEL_UID",
+"TYPE",
+"TMK",
+"POI",
+"REC_AREA_AC",
+"REC_AREA_SF",
+"STREET_PARCEL",
+"EFF_DATE",
+"FLOATING_PARCEL",
+"ZSP",
+"IN_DATE",
+"IN_FILE_NUM",
+"IN_EDIT_EVENT",
+"NHOOD_NUM",
+"TMK_PRELIMINARY",
+"TAXPIN",
+"LOADDATE",
+"Vacancy",
+"SmallBuildingsOverlay",
+"NumFloors",
+"GFA",
+"TFA",
+"Tiers",
+"HeightMax",
+"FARMax",
+"CoverageMax",
+"Description",
+"CustomID_1",
+"OBJECTID_1",
+"OBJECTID",
+"ID",
+"SEPARATIONID",
+"POI_1",
+"TMK_1",
+"SEPNUM",
+"FACILITYNUM",
+"FACILITYCODE",
+"OLDFACILITYCODE",
+"NUMFLOORS_1",
+"DWELLCOUNT",
+"PARKINGCOUNT",
+"RENOVATED"
+]
+]
+]
+},
+"d4a7a4a328ea4f7bbc2b073f4ccf84ca": {
+"st": "hi",
+"title": "Honolulu County",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/Honolulu_County/FeatureServer",
+"owner": "bbutoaj",
+"mod": "2016-01",
+"ext": [
+[
+-158.27,
+21.25
+],
+[
+-157.67,
+21.7
+]
+],
+"snip": "Analysis Feature Service generated from Find Existing Locations",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/Honolulu_County/FeatureServer/0",
+"Honolulu_County",
+1,
+[
+"OBJECTID",
+"NAME",
+"STATE_NAME",
+"STATE_FIPS",
+"CNTY_FIPS",
+"FIPS",
+"POP2000",
+"POP2007",
+"POP00_SQMI",
+"POP07_SQMI",
+"WHITE",
+"BLACK",
+"AMERI_ES",
+"ASIAN",
+"HAWN_PI",
+"OTHER",
+"MULT_RACE",
+"HISPANIC",
+"MALES",
+"FEMALES",
+"AGE_UNDER5",
+"AGE_5_17",
+"AGE_18_21",
+"AGE_22_29",
+"AGE_30_39",
+"AGE_40_49",
+"AGE_50_64",
+"AGE_65_UP",
+"MED_AGE",
+"MED_AGE_M",
+"MED_AGE_F",
+"HOUSEHOLDS",
+"AVE_HH_SZ",
+"HSEHLD_1_M",
+"HSEHLD_1_F",
+"MARHH_CHD",
+"MARHH_NO_C",
+"MHH_CHILD",
+"FHH_CHILD",
+"FAMILIES",
+"AVE_FAM_SZ",
+"HSE_UNITS",
+"VACANT",
+"OWNER_OCC",
+"RENTER_OCC"
+]
+]
+]
+},
+"16e2fa51803847188650502bfdfaded4": {
+"st": "hi",
+"title": "ditches_shp",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/ditches_shp/FeatureServer",
+"owner": "bees@hawaii.edu",
+"mod": "2022-10",
+"ext": [
+[
+-159.78,
+19.08
+],
+[
+-154.91,
+22.22
+]
+],
+"snip": "Hawaii Irrigation Systems - Statewide (6/28/2019); Feature class of irrigation systems in the State of Hawaii as of 6/28/2019.\n\nFor addition",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/ditches_shp/FeatureServer/0",
+"ditches_shp",
+6715,
+[
+"FID",
+"Sys_Name",
+"SubSys_Nam",
+"Type",
+"Status",
+"Operator",
+"Notes",
+"Source",
+"Create_Dat",
+"Creator",
+"Edit_Date",
+"Editor",
+"NHDPermID",
+"AWUDP_ID",
+"Island",
+"Shape_Leng",
+"Shape__Length"
+]
+]
+]
+},
+"37b9772901a043f488a26d24a95d216f": {
+"st": "hi",
+"title": "SR2023_005_Axis_Deer_Ranch_WFL1_view",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/SR2023_005_Axis_Deer_Ranch_WFL1_view/FeatureServer",
+"owner": "bbutoaj",
+"mod": "2025-08",
+"ext": [
+[
+-160.24,
+18.9
+],
+[
+-154.74,
+22.23
+]
+],
+"snip": "CBED has a diversified agricultural project initiative which includes a rancher \npartnering with a non-profit, community-based organization ",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/SR2023_005_Axis_Deer_Ranch_WFL1_view/FeatureServer/0",
+"Well",
+5331,
+[
+"FID",
+"five_volum",
+"WID",
+"ISLAND",
+"WELL_NAME",
+"OLD_NAME",
+"AQUIFER_TY",
+"YR_DRILLED",
+"DRILLER",
+"QUAD_MAP",
+"LONG83DD",
+"LAT83DD",
+"GPS",
+"UTM",
+"OWNER_USER",
+"LAND_OWNER",
+"PUMP_INSTA",
+"OLD_NUMBER",
+"WELL_TYPE",
+"CASING_DIA",
+"GROUND_EL",
+"WELL_DEPTH",
+"SOLID_CASE",
+"PERF_CASE",
+"USE_",
+"INIT_HEAD",
+"INIT_HEAD2",
+"INIT_HEAD3",
+"INIT_CL",
+"TEST_DATE",
+"TEST_GPM",
+"TEST_DDOWN",
+"TEST_CHLOR",
+"TEST_TEMP",
+"TEST_UNIT",
+"PUMP_GPM1",
+"DRAFT_MGY",
+"HEAD_FEET",
+"MAX_CHLOR",
+"MIN_CHLOR",
+"GEOLOGY",
+"PUMP_YR",
+"DRAFT_YR",
+"BOT_HOLE",
+"BOT_SOLID"
+]
+],
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/SR2023_005_Axis_Deer_Ranch_WFL1_view/FeatureServer/1",
+"Streams",
+10785,
+[
+"OBJECTID",
+"length",
+"type",
+"type_id",
+"hsa_code",
+"nhsa_code",
+"ndar_code",
+"hgu_code",
+"stream_nam",
+"trib_nam",
+"quadrangle",
+"comment",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/SR2023_005_Axis_Deer_Ranch_WFL1_view/FeatureServer/2",
+"TMK 9-2-019:089",
+1,
+[
+"OBJECTID",
+"TMK",
+"TMK9TXT",
+"TMK8NUM",
+"TMK9NUM",
+"ZSP",
+"TAXPIN",
+"PARCEL_UID",
+"REC_AREA_A",
+"REC_AREA_S",
+"TYPE",
+"STREET_PAR",
+"IN_DATE",
+"LOADDATE",
+"GISAcres",
+"qpub_link",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/SR2023_005_Axis_Deer_Ranch_WFL1_view/FeatureServer/3",
+"Waterbodies",
+3200,
+[
+"OBJECTID",
+"Permanent_Identifier",
+"FDate",
+"Resolution",
+"GNIS_ID",
+"GNIS_Name",
+"AreaSqKm",
+"Elevation",
+"ReachCode",
+"FType",
+"FCode",
+"VisibilityFilter",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"71a7b99e3ec547219124ac5d21b803d8": {
+"st": "hi",
+"title": "Cove Park_WFL1",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/Cove_Park_WFL1/FeatureServer",
+"owner": "megan.mcbee697_CSUCIGIS",
+"mod": "2023-05",
+"ext": [
+[
+-159.78,
+19.08
+],
+[
+-154.91,
+22.22
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/Cove_Park_WFL1/FeatureServer/40",
+"HighestNitrateLevel_CopyFeatures",
+1,
+[
+"OBJECTID",
+"SiteName",
+"FREQUENCY",
+"MEAN_TotalN",
+"MAX_Lat",
+"MAX_Long"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/Cove_Park_WFL1/FeatureServer/38",
+"HighestPhosphateLevel_CopyFeatures",
+1,
+[
+"OBJECTID",
+"SiteName",
+"FREQUENCY",
+"MEAN_Phosphate",
+"MAX_Lat",
+"MAX_Long"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/Cove_Park_WFL1/FeatureServer/39",
+"HighestNH4Level_CopyFeatures",
+1,
+[
+"OBJECTID",
+"SiteName",
+"FREQUENCY",
+"MEAN_NH4",
+"MAX_Lat",
+"MAX_Long"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/Cove_Park_WFL1/FeatureServer/35",
+"On-site_Sewage_Disposal_Systems_-_Maui",
+12780,
+[
+"FID",
+"objectid",
+"island",
+"tmk",
+"bldgval",
+"bldexem",
+"pittcode",
+"homeownr",
+"gisacres",
+"osds_qty",
+"class_i",
+"class_ii",
+"class_iii",
+"class_iv",
+"effluent",
+"n_flux",
+"p_flux",
+"commercial",
+"source",
+"no_struct",
+"ttl_bdrms",
+"no_bath",
+"prmt_no",
+"prmt_id",
+"uic_no",
+"inject",
+"wwtp",
+"class",
+"type",
+"ownr_typ",
+"wwtp_ownr",
+"contact",
+"eng",
+"op_drc",
+"comments"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/Cove_Park_WFL1/FeatureServer/29",
+"Nitrate_AgLand_Intersect1",
+4,
+[
+"OBJECTID",
+"FID_Nitrate_Project",
+"SiteName",
+"FREQUENCY",
+"MEAN_TotalN",
+"MAX_Lat",
+"MAX_Long",
+"FID_Land_Use_Land_Cover_LULCsel",
+"objectid_1",
+"perimeter",
+"landcover",
+"featureuid",
+"deliveryda",
+"publishdat",
+"hawaiistgr",
+"st_areasha",
+"st_perimet"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/Cove_Park_WFL1/FeatureServer/30",
+"Phophate_AgLand_Intersect1",
+4,
+[
+"OBJECTID",
+"FID_Phosphate_Project",
+"SiteName",
+"FREQUENCY",
+"MEAN_Phosphate",
+"MAX_Lat",
+"MAX_Long",
+"FID_Land_Use_Land_Cover_LULCsel",
+"objectid_1",
+"perimeter",
+"landcover",
+"featureuid",
+"deliveryda",
+"publishdat",
+"hawaiistgr",
+"st_areasha",
+"st_perimet"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/Cove_Park_WFL1/FeatureServer/31",
+"NH4_AgLand_Intersect1",
+4,
+[
+"OBJECTID",
+"FID_NH4_Project",
+"SiteName",
+"FREQUENCY",
+"MEAN_NH4",
+"MAX_Lat",
+"MAX_Long",
+"FID_Land_Use_Land_Cover_LULCsel",
+"objectid_1",
+"perimeter",
+"landcover",
+"featureuid",
+"deliveryda",
+"publishdat",
+"hawaiistgr",
+"st_areasha",
+"st_perimet"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/Cove_Park_WFL1/FeatureServer/28",
+"Nitrate_ProtectAreas_Intersect1",
+5,
+[
+"OBJECTID",
+"FID_Nitrate_Project",
+"SiteName",
+"FREQUENCY",
+"MEAN_TotalN",
+"MAX_Lat",
+"MAX_Long",
+"FID_L0Protected_Areas",
+"Type",
+"Acreage"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/Cove_Park_WFL1/FeatureServer/27",
+"Phosphate_ProtectAreas_Intersect1",
+5,
+[
+"OBJECTID",
+"FID_Phosphate_Project",
+"SiteName",
+"FREQUENCY",
+"MEAN_Phosphate",
+"MAX_Lat",
+"MAX_Long",
+"FID_L0Protected_Areas",
+"Type",
+"Acreage"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/Cove_Park_WFL1/FeatureServer/24",
+"NH4_ProtectAreas_Intersect1",
+5,
+[
+"OBJECTID",
+"FID_NH4_Project",
+"SiteName",
+"FREQUENCY",
+"MEAN_NH4",
+"MAX_Lat",
+"MAX_Long",
+"FID_L0Protected_Areas",
+"Type",
+"Acreage"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/Cove_Park_WFL1/FeatureServer/20",
+"Nitrate_Intersect_Preservation",
+8,
+[
+"OBJECTID",
+"SiteName",
+"FREQUENCY",
+"MEAN_TotalN",
+"MAX_Lat",
+"MAX_Long",
+"NEAR_FID",
+"NEAR_DIST",
+"NEAR_X",
+"NEAR_Y"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/Cove_Park_WFL1/FeatureServer/21",
+"Phosphate_Intersect_Preservation",
+8,
+[
+"OBJECTID",
+"SiteName",
+"FREQUENCY",
+"MEAN_Phosphate",
+"MAX_Lat",
+"MAX_Long"
+]
+]
+]
+},
+"7f8b7215b32146d58432c6abfe5b0aba": {
+"st": "hi",
+"title": "AGlandbuffer_WFL1",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/AGlandbuffer_WFL1/FeatureServer",
+"owner": "megan.mcbee697_CSUCIGIS",
+"mod": "2023-05",
+"ext": [
+[
+-160.25,
+18.91
+],
+[
+-154.81,
+22.23
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/AGlandbuffer_WFL1/FeatureServer/40",
+"HighestNitrateLevel_CopyFeatures",
+1,
+[
+"OBJECTID",
+"SiteName",
+"FREQUENCY",
+"MEAN_TotalN",
+"MAX_Lat",
+"MAX_Long"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/AGlandbuffer_WFL1/FeatureServer/38",
+"HighestPhosphateLevel_CopyFeatures",
+1,
+[
+"OBJECTID",
+"SiteName",
+"FREQUENCY",
+"MEAN_Phosphate",
+"MAX_Lat",
+"MAX_Long"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/AGlandbuffer_WFL1/FeatureServer/39",
+"HighestNH4Level_CopyFeatures",
+1,
+[
+"OBJECTID",
+"SiteName",
+"FREQUENCY",
+"MEAN_NH4",
+"MAX_Lat",
+"MAX_Long"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/AGlandbuffer_WFL1/FeatureServer/35",
+"On-site_Sewage_Disposal_Systems_-_Maui",
+12780,
+[
+"FID",
+"objectid",
+"island",
+"tmk",
+"bldgval",
+"bldexem",
+"pittcode",
+"homeownr",
+"gisacres",
+"osds_qty",
+"class_i",
+"class_ii",
+"class_iii",
+"class_iv",
+"effluent",
+"n_flux",
+"p_flux",
+"commercial",
+"source",
+"no_struct",
+"ttl_bdrms",
+"no_bath",
+"prmt_no",
+"prmt_id",
+"uic_no",
+"inject",
+"wwtp",
+"class",
+"type",
+"ownr_typ",
+"wwtp_ownr",
+"contact",
+"eng",
+"op_drc",
+"comments"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/AGlandbuffer_WFL1/FeatureServer/29",
+"Nitrate_AgLand_Intersect1",
+4,
+[
+"OBJECTID",
+"FID_Nitrate_Project",
+"SiteName",
+"FREQUENCY",
+"MEAN_TotalN",
+"MAX_Lat",
+"MAX_Long",
+"FID_Land_Use_Land_Cover_LULCsel",
+"objectid_1",
+"perimeter",
+"landcover",
+"featureuid",
+"deliveryda",
+"publishdat",
+"hawaiistgr",
+"st_areasha",
+"st_perimet"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/AGlandbuffer_WFL1/FeatureServer/30",
+"Phophate_AgLand_Intersect1",
+4,
+[
+"OBJECTID",
+"FID_Phosphate_Project",
+"SiteName",
+"FREQUENCY",
+"MEAN_Phosphate",
+"MAX_Lat",
+"MAX_Long",
+"FID_Land_Use_Land_Cover_LULCsel",
+"objectid_1",
+"perimeter",
+"landcover",
+"featureuid",
+"deliveryda",
+"publishdat",
+"hawaiistgr",
+"st_areasha",
+"st_perimet"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/AGlandbuffer_WFL1/FeatureServer/31",
+"NH4_AgLand_Intersect1",
+4,
+[
+"OBJECTID",
+"FID_NH4_Project",
+"SiteName",
+"FREQUENCY",
+"MEAN_NH4",
+"MAX_Lat",
+"MAX_Long",
+"FID_Land_Use_Land_Cover_LULCsel",
+"objectid_1",
+"perimeter",
+"landcover",
+"featureuid",
+"deliveryda",
+"publishdat",
+"hawaiistgr",
+"st_areasha",
+"st_perimet"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/AGlandbuffer_WFL1/FeatureServer/28",
+"Nitrate_ProtectAreas_Intersect1",
+5,
+[
+"OBJECTID",
+"FID_Nitrate_Project",
+"SiteName",
+"FREQUENCY",
+"MEAN_TotalN",
+"MAX_Lat",
+"MAX_Long",
+"FID_L0Protected_Areas",
+"Type",
+"Acreage"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/AGlandbuffer_WFL1/FeatureServer/27",
+"Phosphate_ProtectAreas_Intersect1",
+5,
+[
+"OBJECTID",
+"FID_Phosphate_Project",
+"SiteName",
+"FREQUENCY",
+"MEAN_Phosphate",
+"MAX_Lat",
+"MAX_Long",
+"FID_L0Protected_Areas",
+"Type",
+"Acreage"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/AGlandbuffer_WFL1/FeatureServer/24",
+"NH4_ProtectAreas_Intersect1",
+5,
+[
+"OBJECTID",
+"FID_NH4_Project",
+"SiteName",
+"FREQUENCY",
+"MEAN_NH4",
+"MAX_Lat",
+"MAX_Long",
+"FID_L0Protected_Areas",
+"Type",
+"Acreage"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/AGlandbuffer_WFL1/FeatureServer/20",
+"Nitrate_Intersect_Preservation",
+8,
+[
+"OBJECTID",
+"SiteName",
+"FREQUENCY",
+"MEAN_TotalN",
+"MAX_Lat",
+"MAX_Long",
+"NEAR_FID",
+"NEAR_DIST",
+"NEAR_X",
+"NEAR_Y"
+]
+],
+[
+"https://services5.arcgis.com/FDIcdEEqy1cBDX8N/arcgis/rest/services/AGlandbuffer_WFL1/FeatureServer/21",
+"Phosphate_Intersect_Preservation",
+8,
+[
+"OBJECTID",
+"SiteName",
+"FREQUENCY",
+"MEAN_Phosphate",
+"MAX_Lat",
+"MAX_Long"
+]
+]
+]
+},
+"aa444ba7c76e475f8dc54e0fa0913b34": {
+"st": "hi",
+"title": "Building Footprints (CCH)",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/tNJpAOha4mODLkXz/arcgis/rest/services/Structures_Facilities/FeatureServer/0",
+"owner": "honolulugis",
+"mod": "2026-12",
+"ext": [
+[
+-158.13,
+21.26
+],
+[
+-157.66,
+21.52
+]
+],
+"snip": "Identify locations of buildings on Oahu. ",
+"layers": [
+[
+"https://services.arcgis.com/tNJpAOha4mODLkXz/arcgis/rest/services/Structures_Facilities/FeatureServer/0",
+"Building Footprints CCH",
+239589,
+[
+"objectid",
+"soi",
+"structurename",
+"latitude",
+"longitude",
+"usngpos",
+"y_coord",
+"x_coord",
+"z_coord",
+"elevationbase",
+"elevationmax",
+"gis_height",
+"maxht_m",
+"nga_height",
+"own1",
+"own2",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"globalid",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"fcab8c29b84a4e5f9f2cbf009d5ae012": {
+"st": "hi",
+"title": "Building Footprint Centerpoints",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/tNJpAOha4mODLkXz/arcgis/rest/services/Building_Footprint_Centerpoints/FeatureServer",
+"owner": "holisgis",
+"mod": "2022-09",
+"ext": [
+[
+-158.27,
+21.26
+],
+[
+-157.65,
+21.71
+]
+],
+"snip": "Identifies locations of buildings on Oahu.",
+"layers": [
+[
+"https://services.arcgis.com/tNJpAOha4mODLkXz/arcgis/rest/services/Building_Footprint_Centerpoints/FeatureServer/4",
+"Building Footprint Centerpoints",
+239589,
+[
+"objectid",
+"soi",
+"structurename",
+"maplabelname",
+"structureaddress",
+"latitude",
+"longitude",
+"usngpos",
+"gis_height",
+"elevationbase",
+"elevationmax",
+"x_coord",
+"y_coord",
+"z_coord",
+"tmk",
+"tmk_no",
+"poi",
+"boi",
+"possefacilityid",
+"alternate_regtmk",
+"alternate_regpoi",
+"tmk_card_id_checked",
+"userflag",
+"possiblebadboi",
+"nga_tmk",
+"own",
+"own2",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"current_",
+"globalid"
+]
+]
+]
+},
+"a7a4baf2617b48898eb52f399ecce0ce": {
+"st": "hi",
+"title": "Developed land cover classification by ZIP code in Honolulu",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/j4xgp0Ee3TjE9wnx/arcgis/rest/services/Primary_land_cover_classification_by_ZIP_code_in_Honolulu/FeatureServer",
+"owner": "cartographer.ph",
+"mod": "2023-07",
+"ext": [
+[
+-158.27,
+21.25
+],
+[
+-157.65,
+21.71
+]
+],
+"snip": "Developed land cover classification by ZIP code in Honolulu using 2020 LCMAP data, and building footprint data from Microsoft, OSM, and crit",
+"layers": []
+},
+"35cb99d7bdf94ee4b1c4cf2b121b1e25": {
+"st": "hi",
+"title": "Effective areas of ZIP codes in Honolulu for spatial COVID models",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/j4xgp0Ee3TjE9wnx/arcgis/rest/services/28_Honolulu_ZIP_Codes_for_COVID_Modeling/FeatureServer",
+"owner": "cartographer.ph",
+"mod": "2023-07",
+"ext": [
+[
+-158.27,
+21.25
+],
+[
+-157.65,
+21.71
+]
+],
+"snip": "Effective areas within 28 ZIP codes used for modeling the spatial variation in pre-vaccine COVID-19 case rates in Honolulu, HI. There are 28",
+"layers": []
+},
+"d966e047449949d0a7aaf97e9a5ad148": {
+"st": "hi",
+"title": "Effective areas in populated census blocks in Honolulu by zoning district",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/j4xgp0Ee3TjE9wnx/arcgis/rest/services/Effective_areas_in_populated_census_blocks_in_Honolulu_by_zoning_district/FeatureServer",
+"owner": "cartographer.ph",
+"mod": "2023-07",
+"ext": [
+[
+-158.27,
+21.25
+],
+[
+-157.65,
+21.71
+]
+],
+"snip": "Effective areas in populated census blocks in Honolulu by major land use type, using 2020 ACS data and zoning classification data. Effective",
+"layers": []
+},
+"7969e2a0b2004fc88e434c5c9a1c1eb0": {
+"st": "hi",
+"title": "Effective areas in populated census tracts in Honolulu",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/j4xgp0Ee3TjE9wnx/arcgis/rest/services/Effective_areas_in_populated_census_tracts_in_Honolulu/FeatureServer",
+"owner": "cartographer.ph",
+"mod": "2023-07",
+"ext": [
+[
+-158.27,
+21.25
+],
+[
+-157.65,
+21.71
+]
+],
+"snip": "Effective areas are defined as areas of sustained human habitation or activity. They are areally interpolated for each populated census trac",
+"layers": []
+},
+"6d01ff2c06d14aecbc4fb78e66d5d5fe": {
+"st": "hi",
+"title": "Bldg_Foot200m_UNION_ALISH_PUO_Lands__AggregatePoly",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/V32ZFMQ60XKg2yrv/arcgis/rest/services/Bldg_Foot200m_UNION_ALISH_PUO_Lands__AggregatePoly/FeatureServer",
+"owner": "michael_hi_local2030",
+"mod": "2023-10",
+"ext": [
+[
+-160.22,
+18.91
+],
+[
+-154.82,
+22.23
+]
+],
+"snip": "Union of Hawaii building footprints per county with ALISH lands. Ran Aggregate Polygon geoprocessing tool at 200m Aggregation Distance. ",
+"layers": [
+[
+"https://services8.arcgis.com/V32ZFMQ60XKg2yrv/arcgis/rest/services/Bldg_Foot200m_UNION_ALISH_PUO_Lands__AggregatePoly/FeatureServer/0",
+"Bldg_Foot200m_UNION_ALISH_PUO_Lands__AggregatePoly",
+115,
+[
+"FID",
+"Shape_Leng",
+"Shape_Area",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+]
+]
+},
+"5491f6020a8e4d0cb4e5b75ccaa7105c": {
+"st": "hi",
+"title": "HWMO Community Wildfire Hazard Inventory 2026",
+"type": "Feature Service",
+"url": "https://geodata.hawaii.gov/arcgis/rest/services/Hazards/MapServer/32",
+"owner": "HawaiiStateGIS",
+"mod": "2026-12",
+"ext": [
+[
+-160.21,
+18.95
+],
+[
+-154.76,
+22.23
+]
+],
+"snip": "HWMO Community Wildfire Hazard Inventory 2026",
+"layers": [
+[
+"https://geodata.hawaii.gov/arcgis/rest/services/Hazards/MapServer/32",
+"HWMO Community Wildfire Hazard Inventory 2026",
+342,
+[
+"objectid",
+"shape",
+"community",
+"county",
+"island",
+"area_sqmi",
+"area_acres",
+"t1_landcover_sum",
+"t1_landcover_grass",
+"t1_landcover_woody",
+"t1_slope",
+"t1_wind_mean",
+"t1_precip_mean",
+"t1_precip_range",
+"t1_ignition_prob",
+"t1_ignition_dens",
+"t1_exposure",
+"t1_building_dens",
+"t1_population_dens",
+"t1_road_dens",
+"t1_ingress_egress",
+"t1v_landcover_sum",
+"t1v_landcover_finefuel",
+"t1v_slope",
+"t1v_wind_mean",
+"t1v_wind_downslope",
+"t1v_precip_mean",
+"t1v_ignition_prob",
+"t1v_ignition_dens",
+"t1v_exposure",
+"t1v_building_dens",
+"t1v_population_dens",
+"t1v_ingress_egress",
+"t1v_overall",
+"t1r_landcover_sum",
+"t1r_landcover_finefuel",
+"t1r_slope",
+"t1r_wind_mean",
+"t1r_precip_mean",
+"t1r_ignition_prob",
+"t1r_ignition_dens",
+"t1r_exposure",
+"t1r_building_dens",
+"t1r_population_dens",
+"t1r_ingress_egress"
+]
+]
+]
+},
+"aee056de58dc4a6dbcecaf99848d4899": {
+"st": "hi",
+"title": "Available_Lands_Photovoltaic_Farms",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/V32ZFMQ60XKg2yrv/arcgis/rest/services/Available_Lands_Photovoltaic_Farms/FeatureServer",
+"owner": "michael_hi_local2030",
+"mod": "2023-10",
+"ext": [
+[
+-159.79,
+18.92
+],
+[
+-154.81,
+22.23
+]
+],
+"snip": "Solar Insolation Range polygons clipped from ALISH and Building Footpront polygons for Hawaii.",
+"layers": [
+[
+"https://services8.arcgis.com/V32ZFMQ60XKg2yrv/arcgis/rest/services/Available_Lands_Photovoltaic_Farms/FeatureServer/0",
+"Available_Lands_Photovoltaic_Farms",
+85,
+[
+"FID",
+"objectid",
+"solar_cal",
+"Group_",
+"createdby",
+"agency",
+"publishdat",
+"featureuid",
+"createdate",
+"modifiedda",
+"modifiedby",
+"deliveryda",
+"sourceid",
+"severity",
+"comments",
+"st_areasha",
+"st_perimet",
+"Shape_Leng",
+"Shape_Area",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+]
+]
+},
+"bc88e4d9eab64a3b9828db5c92bba0ea": {
+"st": "hi",
+"title": "Kamehameha Schools Campuses",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/mWZnFht59JsTeUQW/arcgis/rest/services/KS_Education/FeatureServer",
+"owner": "totulchi@ksbe.edu_ksbe",
+"mod": "2024-09",
+"ext": [
+[
+-159.62,
+19.42
+],
+[
+-154.94,
+22.09
+]
+],
+"snip": "Kamehameha Schools K-12 and Preschool Campus Locations",
+"layers": [
+[
+"https://services1.arcgis.com/mWZnFht59JsTeUQW/arcgis/rest/services/KS_Education/FeatureServer/0",
+"Kamehameha Schools K-12 Campus",
+3,
+[
+"OBJECTID",
+"School",
+"Address",
+"City",
+"Zipcode",
+"Website",
+"Grades",
+"Gender",
+"Island",
+"Hawaiian_Name",
+"GlobalID"
+]
+],
+[
+"https://services1.arcgis.com/mWZnFht59JsTeUQW/arcgis/rest/services/KS_Education/FeatureServer/1",
+"Kamehameha Schools Preschool",
+30,
+[
+"OBJECTID",
+"School",
+"Hawaiian_Name",
+"Address",
+"City",
+"State",
+"Zip_Code",
+"Island",
+"GlobalID"
+]
+]
+]
+},
+"aefd69de729c42b8b85f5cf86e3b63fa": {
+"st": "hi",
+"title": "Community Comprehensive Plan_WFL1",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Community_Comprehensive_Plan_WFL1/FeatureServer",
+"owner": "igoble_uhm",
+"mod": "2026-12",
+"ext": [
+[
+-157.89,
+21.29
+],
+[
+-157.81,
+21.34
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Community_Comprehensive_Plan_WFL1/FeatureServer/0",
+"Kaiulani Elementary School",
+1,
+[
+"OBJECTID",
+"Name",
+"Lat",
+"Long",
+"Source"
+]
+],
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Community_Comprehensive_Plan_WFL1/FeatureServer/1",
+"Community Responses",
+39,
+[
+"OBJECTID",
+"Place_ID",
+"Name",
+"Primary_Category",
+"Location_Type",
+"Place_Type",
+"Food",
+"Health_Family",
+"School_Youth",
+"Parks_Community",
+"Getting_Around",
+"Housing_Jobs_Money",
+"Other",
+"Services_Mentioned",
+"Address",
+"City",
+"State",
+"Lat",
+"Long",
+"Coord_Source",
+"Phone",
+"Service_Access",
+"Source_URL",
+"Verification_Date"
+]
+],
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Community_Comprehensive_Plan_WFL1/FeatureServer/2",
+"Doctors and Clinics",
+198,
+[
+"OBJECTID_1",
+"objectid",
+"id",
+"createdon",
+"name",
+"accredited",
+"wheelchair",
+"thejointco",
+"statelicen",
+"medicareti",
+"medicaidti",
+"facilityty",
+"facility_1",
+"facility_2",
+"facility_3",
+"facility_4",
+"facility_5",
+"facility_6",
+"facility_7",
+"address_ad",
+"address__1",
+"address__2",
+"address__3",
+"address__4",
+"contact_bu",
+"additional",
+"addition_1",
+"license_li",
+"license__1",
+"license__2",
+"license__3",
+"license_ca",
+"license_ha",
+"Label_ID",
+"Service_Access",
+"Source_URL",
+"Verification_Date"
+]
+],
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Community_Comprehensive_Plan_WFL1/FeatureServer/3",
+"Preschools and Childcare",
+19,
+[
+"OBJECTID_1",
+"objectid",
+"name",
+"address",
+"city",
+"zip",
+"island_dis",
+"type",
+"source",
+"Label_ID",
+"Phone",
+"Service_Access",
+"Source_URL",
+"Verification_Date"
+]
+],
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Community_Comprehensive_Plan_WFL1/FeatureServer/4",
+"Private Schools",
+4,
+[
+"OBJECTID_1",
+"objectid",
+"school",
+"address",
+"alt_addres",
+"city",
+"cty_dist",
+"island",
+"state",
+"zipcode",
+"website",
+"grades",
+"gender",
+"tuition21",
+"enrollment",
+"faculty21",
+"Label_ID",
+"Phone",
+"Service_Access",
+"Source_URL",
+"Verification_Date"
+]
+],
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Community_Comprehensive_Plan_WFL1/FeatureServer/5",
+"Public Schools",
+8,
+[
+"OBJECTID_1",
+"address",
+"city",
+"zip",
+"phone",
+"website",
+"island",
+"district",
+"principal",
+"objectid",
+"fax",
+"grade_from",
+"grade_to",
+"complex",
+"complex_ar",
+"charter",
+"sch_code",
+"sch_name",
+"sch_type",
+"esis_name",
+"Label_ID",
+"phone_1",
+"Service_Access",
+"Source_URL",
+"Verification_Date"
+]
+],
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Community_Comprehensive_Plan_WFL1/FeatureServer/6",
+"Libraries",
+2,
+[
+"OBJECTID_1",
+"objectid",
+"migr_cpt",
+"name",
+"image_",
+"addr1",
+"addr2",
+"city",
+"st",
+"zip",
+"island",
+"closures",
+"announce",
+"about",
+"google",
+"phone",
+"mo_open",
+"mo_close",
+"tu_open",
+"tu_close",
+"we_open",
+"we_close",
+"th_open",
+"th_close",
+"fr_open",
+"fr_close",
+"sa_open",
+"sa_close",
+"su_open",
+"su_close",
+"park",
+"park_fee",
+"park_h",
+"bkdrop",
+"bkdrop24",
+"bkdropwhen",
+"restrm",
+"events",
+"cmtprs",
+"mags",
+"newsp",
+"wifi",
+"bkstore",
+"cmptrclass",
+"mtgrms"
+]
+],
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Community_Comprehensive_Plan_WFL1/FeatureServer/7",
+"Hospitals",
+4,
+[
+"OBJECTID_1",
+"objectid",
+"name",
+"type",
+"tmkb",
+"poi",
+"type2",
+"id",
+"Label_ID",
+"Phone",
+"Service_Access",
+"Source_URL",
+"Verification_Date"
+]
+],
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Community_Comprehensive_Plan_WFL1/FeatureServer/8",
+"Bus Stops",
+190,
+[
+"OBJECTID",
+"stopid",
+"stopname",
+"lat",
+"lon",
+"Label_ID",
+"Phone",
+"Service_Access",
+"Source_URL",
+"Verification_Date"
+]
+],
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Community_Comprehensive_Plan_WFL1/FeatureServer/9",
+"Groceries",
+27,
+[
+"OBJECTID",
+"Point_ID",
+"Name",
+"Category",
+"Lat",
+"Long",
+"Dist_mi",
+"Distance_Ring",
+"Matches_Resource_ID",
+"Source",
+"Phone",
+"Service_Access",
+"Source_URL",
+"Verification_Date"
+]
+],
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Community_Comprehensive_Plan_WFL1/FeatureServer/10",
+"Food Banks",
+7,
+[
+"OBJECTID",
+"Point_ID",
+"Name",
+"Category",
+"Lat",
+"Long",
+"Dist_mi",
+"Distance_Ring",
+"Matches_Resource_ID",
+"Source",
+"Phone",
+"Service_Access",
+"Source_URL",
+"Verification_Date"
+]
+],
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/Community_Comprehensive_Plan_WFL1/FeatureServer/11",
+"Health_Wellbeing",
+11,
+[
+"OBJECTID",
+"Point_ID",
+"Name",
+"Category",
+"Lat",
+"Long",
+"Dist_mi",
+"Distance_Ring",
+"Matches_Resource_ID",
+"Source",
+"Phone",
+"Service_Access",
+"Source_URL",
+"Verification_Date"
+]
+]
+]
+},
+"873f28fcc1ae420bbf209fd6eed8e362": {
+"st": "hi",
+"title": "JPL Minatoya Viz 2026",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/JPL_Minatoya_Viz_2026/FeatureServer",
+"owner": "jpl8484",
+"mod": "2026-08",
+"ext": [
+[
+-159.79,
+18.89
+],
+[
+-154.73,
+22.23
+]
+],
+"snip": "Draft not survey grade, no accuracy guarantee. Not made by Maui County. Data compiled by Johann Peter Lall 2026",
+"layers": [
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/JPL_Minatoya_Viz_2026/FeatureServer/1",
+"SLR_Exposure_Area_3pt2_UTM",
+6,
+[
+"OBJECTID",
+"OBJECTID_1",
+"id",
+"st_areasha",
+"st_perimet",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/JPL_Minatoya_Viz_2026/FeatureServer/2",
+"BuildingFootprints2023_ALL_Minatoya_UTM",
+575,
+[
+"OBJECTID",
+"BUILDINGID",
+"BASEELEV",
+"BLDGHEIGHT",
+"FLOORCOUNT",
+"EAVEHEIGHT",
+"ROOFFORM",
+"ROOFDIR",
+"FEATURECODE",
+"LASTUPDATE",
+"LASTEDITOR",
+"SQFT",
+"TMK",
+"centroid_x",
+"centroid_y",
+"GlobalID",
+"qpub_link",
+"PROJECT_PR",
+"MASTER_TMK",
+"ADDRESS",
+"YrBlt",
+"NumUnits",
+"category",
+"SLRXA_Status",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/x4h61KaW16vFs7PM/arcgis/rest/services/JPL_Minatoya_Viz_2026/FeatureServer/3",
+"maucotmk_2026",
+101,
+[
+"OBJECTID",
+"TMK",
+"TMK_txt",
+"cty_tmk",
+"ZONE",
+"SECTION",
+"PLAT",
+"PARCEL",
+"LandValue",
+"LandExempt",
+"BldgValue",
+"BldgExempt",
+"PittCode",
+"Homeowner",
+"TaxAcres",
+"GISAcres",
+"NHoodCode",
+"Qpub_link",
+"Shape_Leng",
+"landvalue_1",
+"landexempt_1",
+"bldgvalue_1",
+"bldgexempt_1",
+"pittcode_1",
+"homeowner_1",
+"nhoodcode_1",
+"taxacres_1",
+"gisacres_1",
+"qpub_link_1",
+"PROJECT_PR",
+"MASTER_TMK",
+"ADDRESS",
+"YrBlt",
+"NumUnits",
+"Comments",
+"category",
+"Reason",
+"Unit_numbe",
+"Non_Minato",
+"SLRXA_Status",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"f8404a9fd6f548c6b5c6c5c43046874c": {
+"st": "hi",
+"title": "Hilo Abandoned Vehicle Facility",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/Hilo_Abandoned_Vehicle_Facility/FeatureServer",
+"owner": "dbedt_intern_rking",
+"mod": "2025-09",
+"ext": [
+[
+-155.05,
+19.7
+],
+[
+-155.04,
+19.7
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/Hilo_Abandoned_Vehicle_Facility/FeatureServer/0",
+"Hilo_Abandoned_Vehicle_Facility",
+1,
+[
+"FID",
+"Name",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"a92fbfe1a10f4530b996e940629157e8": {
+"st": "hi",
+"title": "Maui County",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/Maui_County/FeatureServer",
+"owner": "bbutoaj",
+"mod": "2016-01",
+"ext": [
+[
+-157.3,
+20.57
+],
+[
+-155.99,
+21.23
+]
+],
+"snip": "Analysis Feature Service generated from Find Existing Locations",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/Maui_County/FeatureServer/0",
+"Maui_County",
+1,
+[
+"OBJECTID",
+"NAME",
+"STATE_NAME",
+"STATE_FIPS",
+"CNTY_FIPS",
+"FIPS",
+"POP2000",
+"POP2007",
+"POP00_SQMI",
+"POP07_SQMI",
+"WHITE",
+"BLACK",
+"AMERI_ES",
+"ASIAN",
+"HAWN_PI",
+"OTHER",
+"MULT_RACE",
+"HISPANIC",
+"MALES",
+"FEMALES",
+"AGE_UNDER5",
+"AGE_5_17",
+"AGE_18_21",
+"AGE_22_29",
+"AGE_30_39",
+"AGE_40_49",
+"AGE_50_64",
+"AGE_65_UP",
+"MED_AGE",
+"MED_AGE_M",
+"MED_AGE_F",
+"HOUSEHOLDS",
+"AVE_HH_SZ",
+"HSEHLD_1_M",
+"HSEHLD_1_F",
+"MARHH_CHD",
+"MARHH_NO_C",
+"MHH_CHILD",
+"FHH_CHILD",
+"FAMILIES",
+"AVE_FAM_SZ",
+"HSE_UNITS",
+"VACANT",
+"OWNER_OCC",
+"RENTER_OCC"
+]
+]
+]
+},
+"c6eb5d297cb84d0582291c36cf462507": {
+"st": "hi",
+"title": "Recycling by Type Maui County",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/4oZC3kLP6Hu4wqUM/arcgis/rest/services/Recycling_by_Type_Maui_County/FeatureServer",
+"owner": "hgg_kbingham_hawaiihub",
+"mod": "2021-07",
+"ext": [],
+"snip": "",
+"layers": []
+},
+"b8d674bd04444453928cb84d287ee8a8": {
+"st": "hi",
+"title": "Maui County Buildings circa 2020",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/MauiCountyBuildingFootprints2020/FeatureServer",
+"owner": "PGehring_MC",
+"mod": "2022-01",
+"ext": [
+[
+-157.3,
+20.51
+],
+[
+-155.98,
+21.21
+]
+],
+"snip": "The shape and orientation of the roofline of all structures in Maui County's jurisdiction (Maui, Lanai, Molokai, and Kahoolawe Islands). Thi",
+"layers": [
+[
+"https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/MauiCountyBuildingFootprints2020/FeatureServer/0",
+"BuildingFootprint_2020",
+70367,
+[
+"OBJECTID",
+"BUILDINGID",
+"BASEELEV",
+"BLDGHEIGHT",
+"FLOORCOUNT",
+"EAVEHEIGHT",
+"ROOFFORM",
+"ROOFDIR",
+"FEATURECODE",
+"LASTUPDATE",
+"LASTEDITOR",
+"SQFT",
+"TMK",
+"centroid_x",
+"centroid_y",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"f99fbf679e374af4af5a061d8f950b6d": {
+"st": "hi",
+"title": "Maui County Building Footprints circa 2018",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/Maui_County_Building_Footprints_2018_2019/FeatureServer",
+"owner": "PGehring_MC",
+"mod": "2022-01",
+"ext": [
+[
+-157.32,
+20.48
+],
+[
+-155.97,
+21.24
+]
+],
+"snip": "Building Footprints",
+"layers": [
+[
+"https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/Maui_County_Building_Footprints_2018_2019/FeatureServer/0",
+"MCfooprints_WM",
+67555,
+[
+"OBJECTID",
+"BUILDINGID",
+"BASEELEV",
+"BLDGHEIGHT",
+"FLOORCOUNT",
+"EAVEHEIGHT",
+"ROOFFORM",
+"ROOFDIR",
+"FEATURECODE",
+"LASTUPDATE",
+"LASTEDITOR",
+"SQFT",
+"TMK",
+"centroid_x",
+"centroid_y",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"4246525e32a444ccae1a8da9b3988f51": {
+"st": "hi",
+"title": "Maui County Building Footprints circa 2023",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/BuildingFootprints2023_gdb/FeatureServer",
+"owner": "MauiCountyGIS",
+"mod": "2026-08",
+"ext": [
+[
+-157.3,
+20.51
+],
+[
+-155.98,
+21.21
+]
+],
+"snip": "Structure footprints within the County of Maui, Hawaii. This layer was produced to assist in planning, base mapping, wildfire recovery, and ",
+"layers": [
+[
+"https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/BuildingFootprints2023_gdb/FeatureServer/0",
+"buildingfootprints",
+65499,
+[
+"OBJECTID",
+"BUILDINGID",
+"BASEELEV",
+"BLDGHEIGHT",
+"FLOORCOUNT",
+"EAVEHEIGHT",
+"ROOFFORM",
+"ROOFDIR",
+"FEATURECODE",
+"LASTUPDATE",
+"LASTEDITOR",
+"SQFT",
+"TMK",
+"centroid_x",
+"centroid_y",
+"GlobalID",
+"BizAnCount",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"7a9958818ff14b4b8c0a8e8d1f2dbd67": {
+"st": "hi",
+"title": "County_Data_gdb",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/County_Data_gdb/FeatureServer",
+"owner": "KAErikson_MC",
+"mod": "2022-09",
+"ext": [
+[
+-157.31,
+20.5
+],
+[
+-155.97,
+21.23
+]
+],
+"snip": "This layer contains information regarding Maui County parcels and roads.",
+"layers": [
+[
+"https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/County_Data_gdb/FeatureServer/0",
+"MauiCounty_RoadCenterline",
+6950,
+[
+"OBJECTID",
+"CENTERLINEID",
+"FROMLEFT",
+"TOLEFT",
+"FROMRIGHT",
+"TORIGHT",
+"FULLNAME",
+"FEDROUTE",
+"FEDRTETYPE",
+"AFEDRTE",
+"AFEDRTETYPE",
+"STROUTE",
+"STRTETYPE",
+"ASTRTE",
+"ASTRTETYPE",
+"CTYROUTE",
+"ONEWAYDIR",
+"ROADLEVEL",
+"INWATER",
+"ROADCLASS",
+"MTFCC",
+"MAINTBY",
+"MUNILEFT",
+"MUNIRIGHT",
+"STATELEFT",
+"STATERIGHT",
+"ZIPLEFT",
+"ZIPRIGHT",
+"MSAGLEFT",
+"MSAGRIGHT",
+"ESNLEFT",
+"ESNRIGHT",
+"LASTUPDATE",
+"LASTEDITOR",
+"OWNERTYPE",
+"OwnerInfo",
+"MaintenanceInfo",
+"Ownership",
+"PublicVer",
+"RoadStatus",
+"RoadComment",
+"STREETID",
+"PREDIR",
+"SUFFIXDIR",
+"STREETNAME"
+]
+],
+[
+"https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/County_Data_gdb/FeatureServer/1",
+"MauiCounty_Parcels",
+79106,
+[
+"OBJECTID",
+"LOWPARCELID",
+"PARCELID",
+"BUILDING",
+"UNIT",
+"STATEDAREA",
+"LGLSTARTDT",
+"CVTTXCD",
+"CVTTXDSCRP",
+"SCHLTXCD",
+"SCHLDSCRP",
+"USECD",
+"USEDSCRP",
+"NGHBRHDCD",
+"CLASSCD",
+"CLASSDSCRP",
+"SITEADDRESS",
+"PRPRTYDSCRP",
+"CNVYNAME",
+"OWNERNME1",
+"OWNERNME2",
+"PSTLADDRESS",
+"PSTLCITY",
+"PSTLSTATE",
+"PSTLZIP5",
+"PSTLZIP4",
+"FLOORCOUNT",
+"BLDGAREA",
+"RESFLRAREA",
+"RESYRBLT",
+"RESSTRTYP",
+"STRCLASS",
+"CLASSMOD",
+"LNDVALUE",
+"PRVASSDVAL",
+"CNTASSDVAL",
+"ASSDVALYRCG",
+"ASSDPCNTCG",
+"PRVTXBLVAL",
+"CNTTXBLVAL",
+"TXBLVALYRCHG",
+"TXBLPCNTCHG",
+"PRVWNTTXOD",
+"PRVSMRTXOD",
+"TOTPRVTXTOD"
+]
+],
+[
+"https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/County_Data_gdb/FeatureServer/2",
+"MauiCounty_BuildingFootprint",
+67555,
+[
+"OBJECTID",
+"BUILDINGID",
+"BASEELEV",
+"BLDGHEIGHT",
+"FLOORCOUNT",
+"EAVEHEIGHT",
+"ROOFFORM",
+"ROOFDIR",
+"FEATURECODE",
+"LASTUPDATE",
+"LASTEDITOR",
+"SQFT",
+"TMK",
+"centroid_x",
+"centroid_y",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"363f11b898f3492e815ca290b2390dd9": {
+"st": "hi",
+"title": "Maui_Buildings2020",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/ZIL9uO234SBBPGL7/arcgis/rest/services/Maui_Buildings2020/FeatureServer",
+"owner": "birdwell_USCSSI",
+"mod": "2024-11",
+"ext": [
+[
+-156.7,
+20.58
+],
+[
+-155.98,
+21.02
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services1.arcgis.com/ZIL9uO234SBBPGL7/arcgis/rest/services/Maui_Buildings2020/FeatureServer/0",
+"Buildings_Footprints2020",
+62738,
+[
+"OBJECTID",
+"BUILDINGID",
+"BASEELEV",
+"BLDGHEIGHT",
+"FLOORCOUNT",
+"EAVEHEIGHT",
+"ROOFFORM",
+"ROOFDIR",
+"FEATURECODE",
+"LASTUPDATE",
+"LASTEDITOR",
+"SQFT",
+"TMK",
+"centroid_x",
+"centroid_y",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"866beac44ea04b3bb1f6ba2afd6a7667": {
+"st": "hi",
+"title": "Reference Data",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/Reference_Data/FeatureServer",
+"owner": "PGehring_MC",
+"mod": "2023-09",
+"ext": [
+[
+-157.31,
+20.5
+],
+[
+-155.97,
+21.23
+]
+],
+"snip": "Associated data to assist in disaster management response",
+"layers": [
+[
+"https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/Reference_Data/FeatureServer/0",
+"CoM_Address",
+75572,
+[
+"OBJECTID",
+"SITEADDID",
+"PREADDRNUM",
+"ADDRNUMSUF",
+"ADDRRANGE",
+"UNITTYPE",
+"UNITID",
+"ALTUNITTYPE",
+"ALTUNITID",
+"FULLNAME",
+"FULLADDR",
+"PLACENAME",
+"MUNICIPALITY",
+"ESN",
+"PSAP",
+"MSAG",
+"USNGCOORD",
+"ADDRCLASS",
+"POINTTYPE",
+"CAPTUREMETH",
+"STATUS",
+"PREDIRECTION",
+"ADDRESSLINE3",
+"STREETTYPE",
+"CITY",
+"POSTALCODE",
+"UID",
+"SUITE",
+"STREETNAMEID",
+"HOUSENUMBER",
+"ADDRESSCATEGORY",
+"TMK",
+"STREETNAME",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"FULLTMK",
+"ADDPTKEY",
+"COMMENTS",
+"PARCELID",
+"GlobalID",
+"EDITFLAG",
+"EDITSTATUS",
+"INFFLAG"
+]
+],
+[
+"https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/Reference_Data/FeatureServer/1",
+"RoadCenterline",
+6922,
+[
+"FID",
+"CENTERLINE",
+"FROMLEFT",
+"TOLEFT",
+"FROMRIGHT",
+"TORIGHT",
+"FULLNAME",
+"FEDROUTE",
+"FEDRTETYPE",
+"AFEDRTE",
+"AFEDRTETYP",
+"STROUTE",
+"STRTETYPE",
+"ASTRTE",
+"ASTRTETYPE",
+"CTYROUTE",
+"ONEWAYDIR",
+"ROADLEVEL",
+"INWATER",
+"ROADCLASS",
+"MTFCC",
+"MAINTBY",
+"MUNILEFT",
+"MUNIRIGHT",
+"STATELEFT",
+"STATERIGHT",
+"ZIPLEFT",
+"ZIPRIGHT",
+"MSAGLEFT",
+"MSAGRIGHT",
+"ESNLEFT",
+"ESNRIGHT",
+"LASTUPDATE",
+"LASTEDITOR",
+"OWNERTYPE",
+"OwnerInfo",
+"Maintenanc",
+"Ownership",
+"PublicVer",
+"RoadStatus",
+"RoadCommen",
+"STREETID",
+"PREDIR",
+"SUFFIXDIR",
+"STREETNAME"
+]
+],
+[
+"https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/Reference_Data/FeatureServer/2",
+"DamagedBuildings_Upcountry",
+9701,
+[
+"OBJECTID",
+"BUILDINGID",
+"BASEELEV",
+"BLDGHEIGHT",
+"FLOORCOUNT",
+"EAVEHEIGHT",
+"ROOFFORM",
+"ROOFDIR",
+"FEATURECODE",
+"LASTUPDATE",
+"LASTEDITOR",
+"SQFT",
+"TMK",
+"centroid_x",
+"centroid_y",
+"Damage",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/Reference_Data/FeatureServer/3",
+"DamagedBuildings_Lahaina",
+7602,
+[
+"OBJECTID",
+"BUILDINGID",
+"BASEELEV",
+"BLDGHEIGHT",
+"FLOORCOUNT",
+"EAVEHEIGHT",
+"ROOFFORM",
+"ROOFDIR",
+"FEATURECODE",
+"LASTUPDATE",
+"LASTEDITOR",
+"SQFT",
+"TMK",
+"centroid_x",
+"centroid_y",
+"Damage",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/Reference_Data/FeatureServer/4",
+"MauiFireExtents_Aug2023",
+4,
+[
+"OBJECTID",
+"FireName",
+"AcresBurned",
+"DigitizedFrom",
+"DigitizedBy",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/Reference_Data/FeatureServer/5",
+"TaxParcels_05092023",
+80772,
+[
+"OBJECTID",
+"LOWPARCELID",
+"PARCELID",
+"BUILDING",
+"UNIT",
+"STATEDAREA",
+"LGLSTARTDT",
+"CVTTXCD",
+"CVTTXDSCRP",
+"SCHLTXCD",
+"SCHLDSCRP",
+"USECD",
+"USEDSCRP",
+"NGHBRHDCD",
+"CLASSCD",
+"CLASSDSCRP",
+"SITEADDRESS",
+"PRPRTYDSCRP",
+"CNVYNAME",
+"OWNERNME1",
+"OWNERNME2",
+"PSTLADDRESS",
+"PSTLCITY",
+"PSTLSTATE",
+"PSTLZIP5",
+"PSTLZIP4",
+"FLOORCOUNT",
+"BLDGAREA",
+"RESFLRAREA",
+"RESYRBLT",
+"RESSTRTYP",
+"STRCLASS",
+"CLASSMOD",
+"LNDVALUE",
+"PRVASSDVAL",
+"CNTASSDVAL",
+"ASSDVALYRCG",
+"ASSDPCNTCG",
+"PRVTXBLVAL",
+"CNTTXBLVAL",
+"TXBLVALYRCHG",
+"TXBLPCNTCHG",
+"PRVWNTTXOD",
+"PRVSMRTXOD",
+"TOTPRVTXTOD"
+]
+]
+]
+},
+"b53d1644aaae408dbad44470f5a4d1fc": {
+"st": "hi",
+"title": "Kauai County",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/KauaiCounty/FeatureServer",
+"owner": "bbutoaj",
+"mod": "2016-01",
+"ext": [
+[
+-160.24,
+21.8
+],
+[
+-159.3,
+22.23
+]
+],
+"snip": "Analysis Feature Service generated from Find Existing Locations",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/KauaiCounty/FeatureServer/0",
+"KauaiCounty",
+1,
+[
+"OBJECTID",
+"NAME",
+"STATE_NAME",
+"STATE_FIPS",
+"CNTY_FIPS",
+"FIPS",
+"POP2000",
+"POP2007",
+"POP00_SQMI",
+"POP07_SQMI",
+"WHITE",
+"BLACK",
+"AMERI_ES",
+"ASIAN",
+"HAWN_PI",
+"OTHER",
+"MULT_RACE",
+"HISPANIC",
+"MALES",
+"FEMALES",
+"AGE_UNDER5",
+"AGE_5_17",
+"AGE_18_21",
+"AGE_22_29",
+"AGE_30_39",
+"AGE_40_49",
+"AGE_50_64",
+"AGE_65_UP",
+"MED_AGE",
+"MED_AGE_M",
+"MED_AGE_F",
+"HOUSEHOLDS",
+"AVE_HH_SZ",
+"HSEHLD_1_M",
+"HSEHLD_1_F",
+"MARHH_CHD",
+"MARHH_NO_C",
+"MHH_CHILD",
+"FHH_CHILD",
+"FAMILIES",
+"AVE_FAM_SZ",
+"HSE_UNITS",
+"VACANT",
+"OWNER_OCC",
+"RENTER_OCC"
+]
+]
+]
+},
+"d58392a5ca4c41c98ccaabdc1d4cbfcd": {
+"st": "hi",
+"title": "Buildings_View",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/0DaVqrPt2eyXUS9g/arcgis/rest/services/Buildings_View/FeatureServer",
+"owner": "ststeik@kauai.gov",
+"mod": "2020-07",
+"ext": [
+[
+-159.78,
+21.87
+],
+[
+-159.3,
+22.23
+]
+],
+"snip": "Used to identify the footprint of buildings in Kauai County, HI",
+"layers": [
+[
+"https://services1.arcgis.com/0DaVqrPt2eyXUS9g/arcgis/rest/services/Buildings_View/FeatureServer/0",
+"BuildingFootprints",
+35830,
+[
+"FID",
+"SHAPE_Leng",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+]
+]
+},
+"6e00cec49f29497b99c559197a2895e6": {
+"st": "hi",
+"title": "Hawaii County",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/Hawaii_County2/FeatureServer",
+"owner": "bbutoaj",
+"mod": "2016-01",
+"ext": [
+[
+-156.04,
+18.92
+],
+[
+-154.79,
+20.27
+]
+],
+"snip": "Analysis Feature Service generated from Find Existing Locations",
+"layers": [
+[
+"https://services.arcgis.com/HQ0xoN0EzDPBOEci/arcgis/rest/services/Hawaii_County2/FeatureServer/0",
+"Hawaii_County2",
+1,
+[
+"OBJECTID",
+"NAME",
+"STATE_NAME",
+"STATE_FIPS",
+"CNTY_FIPS",
+"FIPS",
+"POP2000",
+"POP2007",
+"POP00_SQMI",
+"POP07_SQMI",
+"WHITE",
+"BLACK",
+"AMERI_ES",
+"ASIAN",
+"HAWN_PI",
+"OTHER",
+"MULT_RACE",
+"HISPANIC",
+"MALES",
+"FEMALES",
+"AGE_UNDER5",
+"AGE_5_17",
+"AGE_18_21",
+"AGE_22_29",
+"AGE_30_39",
+"AGE_40_49",
+"AGE_50_64",
+"AGE_65_UP",
+"MED_AGE",
+"MED_AGE_M",
+"MED_AGE_F",
+"HOUSEHOLDS",
+"AVE_HH_SZ",
+"HSEHLD_1_M",
+"HSEHLD_1_F",
+"MARHH_CHD",
+"MARHH_NO_C",
+"MHH_CHILD",
+"FHH_CHILD",
+"FAMILIES",
+"AVE_FAM_SZ",
+"HSE_UNITS",
+"VACANT",
+"OWNER_OCC",
+"RENTER_OCC"
+]
+]
+]
+},
+"ba4d63d9fd5849b888b8246b5220dedc": {
+"st": "hi",
+"title": "Recycling by Type Hawaii County",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/4oZC3kLP6Hu4wqUM/arcgis/rest/services/Recycling_by_Type_Hawaii_County/FeatureServer",
+"owner": "hgg_kbingham_hawaiihub",
+"mod": "2021-10",
+"ext": [],
+"snip": "",
+"layers": []
+}
+}

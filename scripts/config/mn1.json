@@ -1,0 +1,15 @@
+{
+"describe": [
+"https://services.arcgis.com/afSMGVsC7QlRK1kZ/arcgis/rest/services/Regulatory_Services_Vacant_Condemned_Property/FeatureServer/0",
+"https://services.arcgis.com/afSMGVsC7QlRK1kZ/arcgis/rest/services/Vacant_and_Condemned_Property/FeatureServer/0",
+"https://services.arcgis.com/afSMGVsC7QlRK1kZ/arcgis/rest/services/VacantCondemnedProperty/FeatureServer/0",
+"https://services.arcgis.com/afSMGVsC7QlRK1kZ/arcgis/rest/services/Vacant_Building_Registration/FeatureServer/0"
+],
+"soda_show": [
+[
+"information.stpaul.gov",
+"fq57-ks5k",
+{}
+]
+]
+}

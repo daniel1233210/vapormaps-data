@@ -1,0 +1,1 @@
+{"layers": [{"name": "ks_eld", "url": "https://services8.arcgis.com/peHl6Jhp6LT6yLW9/arcgis/rest/services/Vacant_Properties_Layer/FeatureServer/0", "where": "Vacant='Yes'", "fields": ["ID", "Address", "Vacant", "Severity", "FID"]}]}

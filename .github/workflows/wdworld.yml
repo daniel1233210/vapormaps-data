@@ -1,0 +1,21 @@
+name: Wikidata world
+run-name: "${{ inputs.config }}"
+on:
+  workflow_dispatch:
+    inputs:
+      config: { description: 'file in scripts/config', required: true }
+permissions:
+  contents: write
+jobs:
+  wdworld:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u scripts/wdworld.py /tmp/out
+        env: { CFG: '${{ inputs.config }}' }
+      - run: |
+          git config user.name "vapormaps-bot"; git config user.email "bot@users.noreply.github.com"
+          git fetch origin osm-data && git checkout -B osm-data origin/osm-data
+          mkdir -p us && cp -r /tmp/out/* us/ && git add us && git commit -m "Wikidata world"
+          for i in $(seq 1 15); do git push origin osm-data && exit 0; sleep $((RANDOM % 20 + 5)); git pull --rebase origin osm-data; done; exit 1

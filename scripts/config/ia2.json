@@ -1,0 +1,28 @@
+{
+"layers": [
+{
+"name": "ia_lc",
+"url": "https://services.arcgis.com/i14SLLmXo7Hn9vNc/arcgis/rest/services/LCCS_Housing_Data/FeatureServer/2",
+"where": "1=1",
+"fields": [
+"OBJECTID",
+"StAddr",
+"City",
+"USER_Year_Built",
+"USER_Date_Reported"
+]
+},
+{
+"name": "ia_mc",
+"url": "https://services1.arcgis.com/84FpxbPitJq31AWu/arcgis/rest/services/Addresses_2022/FeatureServer/3",
+"where": "1=1",
+"fields": [
+"ObjectID",
+"USER_SITUS",
+"USER_STATUS",
+"USER_STATUS_DATE",
+"Status"
+]
+}
+]
+}

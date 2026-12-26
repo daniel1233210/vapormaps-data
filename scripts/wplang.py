@@ -8,14 +8,15 @@ def get(lang, q):
         except Exception as e: print("retry", lang, q[:60], e, flush=True); time.sleep(8 * (i + 1))
     return {}
 roots = {}
-for i in range(0, len(C["cats"]), 40):
+for i in range(0, len(C.get("cats", [])), 40):
     cont = ""
     while True:
-        d = get("en", "action=query&prop=langlinks&lllimit=max&titles=" + urllib.parse.quote("|".join("Category:" + c for c in C["cats"][i:i + 40])) + cont)
+        d = get("en", "action=query&prop=langlinks&lllimit=max&titles=" + urllib.parse.quote("|".join("Category:" + c for c in C.get("cats", [])[i:i + 40])) + cont)
         for p in d.get("query", {}).get("pages", []):
             for l in p.get("langlinks", []): roots.setdefault(l["lang"], set()).add(l["title"])
         if "continue" not in d: break
         cont = "&llcontinue=" + urllib.parse.quote(d["continue"]["llcontinue"])
+for k, v in C.get("roots", {}).items(): roots.setdefault(k, set()).update(v)
 print({k: len(v) for k, v in roots.items()}, flush=True)
 def one(lang):
     pages, seen, todo = {}, set(), [(r, 0) for r in sorted(roots.get(lang, []))]
@@ -38,6 +39,6 @@ def one(lang):
             for p in d.get("query", {}).get("pages", []):
                 co = (p.get("coordinates") or [{}])[0]
                 if "lat" in co: o.append({"n": p["title"], "c": pages[p["pageid"]][1].split(":", 1)[-1], "la": round(co["lat"], 5), "lo": round(co["lon"], 5), "q": p.get("pageprops", {}).get("wikibase_item"), "en": (p.get("langlinks") or [{}])[0].get("title"), "i": (p.get("extract") or "")[:500]})
-    with gzip.open(f"{OUT}/wl_{lang}.json.gz", "wt") as f: json.dump(o, f, ensure_ascii=False)
+    with gzip.open(f"{OUT}/{C.get('pre', 'wl')}_{lang}.json.gz", "wt") as f: json.dump(o, f, ensure_ascii=False)
     print(lang, "cats", len(seen), "pages", len(ids), "with place", len(o), round(time.time() - T0), "s", flush=True)
 with ThreadPoolExecutor(6) as ex: list(ex.map(one, [l for l in roots if not C.get("langs") or l in C["langs"]]))

@@ -1,5 +1,5 @@
 name: Wikipedia texts
-on: { workflow_dispatch: {} }
+on: { workflow_dispatch: { inputs: { pre: { description: "list name, wl or wm", default: "wl" } } } }
 permissions:
   contents: write
 jobs:
@@ -9,8 +9,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          git fetch -q --depth 1 origin osm-data && mkdir /tmp/in && git archive FETCH_HEAD us | tar -x -C /tmp/in --wildcards 'us/wl_*'
-          python3 -u scripts/wltext.py /tmp/in/us /tmp/out
+          git fetch -q --depth 1 origin osm-data && mkdir /tmp/in && git archive FETCH_HEAD us | tar -x -C /tmp/in --wildcards "us/${PRE}_*"
+          python3 -u scripts/wltext.py /tmp/in/us /tmp/out "$PRE"
+        env: { PRE: "${{ inputs.pre }}" }
       - run: |
           git config user.name "vapormaps-bot"; git config user.email "bot@users.noreply.github.com"
           git fetch origin osm-data && git checkout -B osm-data origin/osm-data

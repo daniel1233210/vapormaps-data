@@ -1,0 +1,26 @@
+{
+"describe": [
+"https://services.arcgis.com/g1fRTDLeMgspWrYp/arcgis/rest/services/OHP_Vacant_Buildings_Table_Public/FeatureServer/0",
+"https://services2.arcgis.com/rwnOSbfKSwyTBcwN/arcgis/rest/services/Vacant_Properties/FeatureServer/0",
+"https://services2.arcgis.com/YXGc5lG6eRCB6XBL/arcgis/rest/services/Planned_Demolitions/FeatureServer/0",
+"https://services.arcgis.com/jXi5GuMZwfCYtZP9/arcgis/rest/services/DSSMap_PublicView/FeatureServer/0"
+],
+"distinct": [
+[
+"https://services.arcgis.com/jXi5GuMZwfCYtZP9/arcgis/rest/services/DSSMap_PublicView/FeatureServer/0",
+"CaseStatus"
+],
+[
+"https://services.arcgis.com/jXi5GuMZwfCYtZP9/arcgis/rest/services/DSSMap_PublicView/FeatureServer/0",
+"CaseType"
+],
+[
+"https://services.arcgis.com/jXi5GuMZwfCYtZP9/arcgis/rest/services/DSSMap_PublicView/FeatureServer/0",
+"PropertyType"
+],
+[
+"https://services2.arcgis.com/rwnOSbfKSwyTBcwN/arcgis/rest/services/Vacant_Properties/FeatureServer/0",
+"SPTBCODE"
+]
+]
+}

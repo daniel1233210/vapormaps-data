@@ -1,0 +1,36 @@
+{
+"cities": [
+"Des Moines",
+"Polk County Iowa",
+"Cedar Rapids",
+"Linn County Iowa",
+"Davenport",
+"Scott County Iowa",
+"Sioux City",
+"Waterloo Iowa",
+"Black Hawk County",
+"Dubuque",
+"Council Bluffs",
+"Iowa City",
+"Ames",
+"Burlington Iowa",
+"Clinton Iowa",
+"Fort Dodge",
+"Mason City",
+"Ottumwa",
+"Muscatine",
+"Marshalltown",
+"Keokuk",
+"Fort Madison",
+"Newton Iowa",
+"Oskaloosa",
+"Centerville Iowa",
+"Iowa land bank",
+"Iowa historic",
+"Iowa brownfields"
+],
+"hosts": [
+"data.iowa.gov",
+"data.dsm.city"
+]
+}

@@ -1,0 +1,7994 @@
+{
+"0ffd358471c74f8498f666db6ae177d0": {
+"st": "mt",
+"title": "Helena_1969",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/L0HQGuDhxR0Nte4f/arcgis/rest/services/Helena_1969/FeatureServer",
+"owner": "Gerald_Daumiller",
+"mod": "2017-03",
+"ext": [
+[
+-112.09,
+46.56
+],
+[
+-111.94,
+46.63
+]
+],
+"snip": "Downtown Helena buildings and parcels, 1969.",
+"layers": [
+[
+"https://services7.arcgis.com/L0HQGuDhxR0Nte4f/arcgis/rest/services/Helena_1969/FeatureServer/0",
+"Mask",
+1,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services7.arcgis.com/L0HQGuDhxR0Nte4f/arcgis/rest/services/Helena_1969/FeatureServer/1",
+"Buildings, 1969",
+437,
+[
+"OBJECTID",
+"Map2_Demolish",
+"GIS_ID_Num",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services7.arcgis.com/L0HQGuDhxR0Nte4f/arcgis/rest/services/Helena_1969/FeatureServer/2",
+"RenewalParking",
+21,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services7.arcgis.com/L0HQGuDhxR0Nte4f/arcgis/rest/services/Helena_1969/FeatureServer/3",
+"RenewalROW",
+3,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services7.arcgis.com/L0HQGuDhxR0Nte4f/arcgis/rest/services/Helena_1969/FeatureServer/4",
+"Parcels, Owner Location",
+400,
+[
+"OBJECTID",
+"Parcel_ID",
+"Vacant",
+"Biz",
+"Fam",
+"Ind_",
+"Block",
+"GIS_ID",
+"Area_sq__ft",
+"Tax_roll_accuracy",
+"Owner_Name",
+"address",
+"Sell",
+"Acquired",
+"amount",
+"F1st_appraisal",
+"F2nd_appraisal",
+"home_address",
+"GIS_Address",
+"tax_in_arrears",
+"owner_occupied",
+"Use_",
+"Notes",
+"Speculation",
+"Condition",
+"c2",
+"c3",
+"c4",
+"c5",
+"c6",
+"Owner_Location",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"563549cdb2fb40209ebe57bd6a0a14d6": {
+"st": "mt",
+"title": "Existing Land Use_ Vacant_WFL1",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/1b6yGJdGpf0VHSAZ/arcgis/rest/services/Existing_Land_Use__Vacant_WFL1/FeatureServer",
+"owner": "Keiki.Howe_interstateeng",
+"mod": "2026-05",
+"ext": [
+[
+-104.05,
+45.94
+],
+[
+-96.57,
+49.0
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services8.arcgis.com/1b6yGJdGpf0VHSAZ/arcgis/rest/services/Existing_Land_Use__Vacant_WFL1/FeatureServer/7",
+"Vacant_Parcels",
+133,
+[
+"OBJECTID",
+"Lot",
+"PIN",
+"Join_",
+"Tax_Year",
+"Parcel",
+"Parcel_Class",
+"Legal_Owner",
+"TAXPAYER",
+"Address1",
+"Address2",
+"City",
+"State",
+"Zip",
+"Zip4",
+"District_ID",
+"District_Name",
+"Sec",
+"Twp",
+"Rng",
+"Qtr",
+"legal_description",
+"School_ID",
+"School_Name",
+"Fire_ID",
+"Fire_Name",
+"Water_ID",
+"Water_Name",
+"Other_ID",
+"Other_Name",
+"Situs_AddressNbr",
+"Situs_StreetName",
+"Situs_Direction",
+"Situs_AptOrBox",
+"Situs_City",
+"Situs_State",
+"Situs_Zip",
+"Lot_1",
+"Block",
+"Subdivision",
+"Ag_Acres",
+"Res_Acres",
+"Comm_Acres",
+"Ag_Valuation",
+"Res_Land_Val"
+]
+],
+[
+"https://services8.arcgis.com/1b6yGJdGpf0VHSAZ/arcgis/rest/services/Existing_Land_Use__Vacant_WFL1/FeatureServer/1",
+"City Limits",
+6,
+[
+"OBJECTID",
+"Entity",
+"Handle",
+"Level_",
+"Layer",
+"LyrFrzn",
+"LyrOn",
+"Color",
+"Linetype",
+"Elevation",
+"CadModel",
+"CadModelID",
+"LineWt",
+"RefName",
+"DocName",
+"DocUpdate",
+"DocId",
+"Shape__Length"
+]
+],
+[
+"https://services8.arcgis.com/1b6yGJdGpf0VHSAZ/arcgis/rest/services/Existing_Land_Use__Vacant_WFL1/FeatureServer/3",
+"Ellendale_Parcels",
+956,
+[
+"OBJECTID",
+"Lot",
+"PIN",
+"Join_",
+"Tax_Year",
+"Parcel",
+"Parcel_Class",
+"Legal_Owner",
+"TAXPAYER",
+"Address1",
+"Address2",
+"City",
+"State",
+"Zip",
+"Zip4",
+"District_ID",
+"District_Name",
+"Sec",
+"Twp",
+"Rng",
+"Qtr",
+"legal_description",
+"School_ID",
+"School_Name",
+"Fire_ID",
+"Fire_Name",
+"Water_ID",
+"Water_Name",
+"Other_ID",
+"Other_Name",
+"Situs_AddressNbr",
+"Situs_StreetName",
+"Situs_Direction",
+"Situs_AptOrBox",
+"Situs_City",
+"Situs_State",
+"Situs_Zip",
+"Lot_1",
+"Block",
+"Subdivision",
+"Ag_Acres",
+"Res_Acres",
+"Comm_Acres",
+"Ag_Valuation",
+"Res_Land_Val"
+]
+],
+[
+"https://services8.arcgis.com/1b6yGJdGpf0VHSAZ/arcgis/rest/services/Existing_Land_Use__Vacant_WFL1/FeatureServer/4",
+"State_and_Federal_Roads (ND)",
+828,
+[
+"OBJECTID",
+"RTE_SIN",
+"HWY",
+"RTE_SUFFIX",
+"DIRECTION",
+"INT_ID",
+"HWY_CHAR",
+"HWY_DIR",
+"HWY_SUFFIX",
+"HWY_SUFFIX_DIR",
+"CREATED_USER",
+"CREATED_DATE",
+"LAST_EDITED_USER",
+"LAST_EDITED_DATE",
+"ROUTE_ID_RIMS",
+"FROMDATE",
+"TODATE",
+"EVENTID",
+"ROUTEID",
+"FROMMEASURE",
+"TOMEASURE",
+"FClass",
+"Shape__Length"
+]
+]
+]
+},
+"b79cc0e3dbbb43e195e00b601afdf350": {
+"st": "mt",
+"title": "WCDA_mk1_WFL1",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/YLj5W0go2sgHMDgt/arcgis/rest/services/WCDA_mk1_WFL1/FeatureServer",
+"owner": "dustinbracecpa",
+"mod": "2023-04",
+"ext": [
+[
+-111.06,
+40.99
+],
+[
+-104.05,
+45.01
+]
+],
+"snip": "",
+"layers": []
+},
+"e1f194d5f3184402a8a39b60b44693f4": {
+"st": "mt",
+"title": "Boise_housing",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/V6ZHFr6zdgNZuVG0/arcgis/rest/services/Boise_housing/FeatureServer",
+"owner": "jsapi_team",
+"mod": "2019-04",
+"ext": [
+[
+-118.23,
+42.0
+],
+[
+-114.97,
+44.5
+]
+],
+"snip": "Feature layer generated from Enrich layer",
+"layers": [
+[
+"https://services.arcgis.com/V6ZHFr6zdgNZuVG0/arcgis/rest/services/Boise_housing/FeatureServer/0",
+"Boise_housing",
+287,
+[
+"OBJECTID",
+"FIPS",
+"COUNTY",
+"STATE",
+"POPULATION",
+"SQMI",
+"ID",
+"sourceCountry",
+"ENRICH_FID",
+"aggregationMethod",
+"HasData",
+"ACSBLT2010",
+"ACSBLT2014",
+"ACSBLT2000",
+"ACSBLT1990",
+"ACSBLT1980",
+"ACSBLT1970",
+"ACSBLT1960",
+"ACSBLT1950",
+"ACSBLT1940",
+"ACSBLT1939",
+"ACSMEDYBLT",
+"VAL0_CY",
+"VAL50K_CY",
+"VAL100K_CY",
+"VAL150K_CY",
+"VAL200K_CY",
+"VAL250K_CY",
+"VAL300K_CY",
+"VAL400K_CY",
+"VAL500K_CY",
+"VAL750K_CY",
+"VALBASE_CY",
+"VAL0_FY",
+"VAL50K_FY",
+"VAL100K_FY",
+"VAL150K_FY",
+"VAL200K_FY",
+"VAL250K_FY",
+"VAL300K_FY",
+"VAL400K_FY",
+"VAL500K_FY",
+"VAL750K_FY",
+"VALBASE_FY",
+"VAL1M_CY"
+]
+]
+]
+},
+"ed17fc365bf249458d25ddfbac809b9a": {
+"st": "mt",
+"title": "boise_housing_low_income",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/V6ZHFr6zdgNZuVG0/arcgis/rest/services/boise_housing_low_income/FeatureServer",
+"owner": "kekenesri",
+"mod": "2018-07",
+"ext": [
+[
+-118.23,
+42.0
+],
+[
+-114.97,
+44.5
+]
+],
+"snip": "Feature layer generated from Enrich layer",
+"layers": [
+[
+"https://services.arcgis.com/V6ZHFr6zdgNZuVG0/arcgis/rest/services/boise_housing_low_income/FeatureServer/0",
+"boise_housing_low_income",
+287,
+[
+"OBJECTID",
+"FIPS",
+"COUNTY",
+"STATE",
+"POPULATION",
+"SQMI",
+"ID",
+"sourceCountry",
+"ENRICH_FID",
+"aggregationMethod",
+"HasData",
+"ACSBLT2010",
+"ACSBLT2014",
+"ACSBLT2000",
+"ACSBLT1990",
+"ACSBLT1980",
+"ACSBLT1970",
+"ACSBLT1960",
+"ACSBLT1950",
+"ACSBLT1940",
+"ACSBLT1939",
+"ACSMEDYBLT",
+"VAL0_CY",
+"VAL50K_CY",
+"VAL100K_CY",
+"VAL150K_CY",
+"VAL200K_CY",
+"VAL250K_CY",
+"VAL300K_CY",
+"VAL400K_CY",
+"VAL500K_CY",
+"VAL750K_CY",
+"VALBASE_CY",
+"VAL0_FY",
+"VAL50K_FY",
+"VAL100K_FY",
+"VAL150K_FY",
+"VAL200K_FY",
+"VAL250K_FY",
+"VAL300K_FY",
+"VAL400K_FY",
+"VAL500K_FY",
+"VAL750K_FY",
+"VALBASE_FY",
+"VAL1M_CY"
+]
+]
+]
+},
+"bdfb8a6c63354cfabba3d1dda2798b24": {
+"st": "mt",
+"title": "Parcels_Ennis_Vacant_Public_Removed",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/xXX4ENZCCWYAP7wG/arcgis/rest/services/Parcels_Ennis_Vacant_Public_Removed/FeatureServer",
+"owner": "Shaze_SPP",
+"mod": "2026-09",
+"ext": [
+[
+-112.04,
+44.7
+],
+[
+-111.36,
+45.54
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services7.arcgis.com/xXX4ENZCCWYAP7wG/arcgis/rest/services/Parcels_Ennis_Vacant_Public_Removed/FeatureServer/0",
+"Parcels_Ennis_Vacant_Public_Removed",
+3346,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"DbaName",
+"CareOfTaxpayer",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"4c8f1241553e48bda08b2b01ae46f624": {
+"st": "mt",
+"title": "NDGISHUB Abandoned Mines",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Abandoned_Mines/FeatureServer",
+"owner": "NDGISHDP-PSC",
+"mod": "2026-12",
+"ext": [
+[
+-104.04,
+45.96
+],
+[
+-97.85,
+49.0
+]
+],
+"snip": "Data set showing known and reported abandoned underground and surface coal mine locations in North Dakota.  \n\nWARNING!  Abandoned Mines are ",
+"layers": [
+[
+"https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Abandoned_Mines/FeatureServer/0",
+"Abandoned Mines",
+1750,
+[
+"OBJECTID",
+"NAME_SHORT",
+"NAME_LONG",
+"MINE_TYPE",
+"COUNTY",
+"SOURCE",
+"MAP_YR",
+"DATE_OF_OP",
+"REVIEW",
+"STRUCTURE",
+"COMMENTS",
+"DOC_NAME",
+"DOC_PATHHTTP"
+]
+]
+]
+},
+"a2d491a1f53f449281e48e171c28ffaf": {
+"st": "mt",
+"title": "Mines and Prospects of Idaho",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/Mines_and_Prospects_of_Idaho/FeatureServer",
+"owner": "idgeosurvey_ui_uidaho",
+"mod": "2026-10",
+"ext": [
+[
+-117.21,
+42.01
+],
+[
+-111.05,
+48.99
+]
+],
+"snip": "This feature class and ArcGIS Online web service are extensions of the Idaho Geological Survey (IGS) publication DD-1: \"Database of the Mine",
+"layers": [
+[
+"https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/Mines_and_Prospects_of_Idaho/FeatureServer/0",
+"Mines",
+9426,
+[
+"OBJECTID",
+"ID",
+"IGSID",
+"NameList",
+"CommodityList",
+"CompanyList",
+"ProductionList",
+"NAD27lon",
+"NAD27lat",
+"DMSlon",
+"DMSlat",
+"WGS84lon",
+"WGS84lat",
+"q24k",
+"q100k",
+"q250k",
+"plss",
+"plssTOWNSHIP",
+"plssRANGE",
+"plssSECTION",
+"plssQQSECTION",
+"plssQSECTION",
+"CountyName",
+"SurfaceManagementAgency",
+"FSAgencyName",
+"OrangeNumber",
+"ZIP",
+"MiningDistrict",
+"Placer",
+"Underground",
+"Surface",
+"Drilled",
+"Producer",
+"Processing",
+"LocationType",
+"CritMin",
+"NameWeb",
+"CommodityWeb",
+"CompanyWeb",
+"ProductionWeb",
+"WebMercLon",
+"WebMercLat"
+]
+]
+]
+},
+"44def5ce178645829b0a8f92dc5f946b": {
+"st": "mt",
+"title": "Images Database",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/ImagesGeologicColors/FeatureServer",
+"owner": "idgeosurvey_ui_uidaho",
+"mod": "2026-10",
+"ext": [
+[
+-117.22,
+42.66
+],
+[
+-111.38,
+48.55
+]
+],
+"snip": "Images to date are photographs from geologic reconnaissance and field mapping projects across Idaho and into neighboring states.",
+"layers": [
+[
+"https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/ImagesGeologicColors/FeatureServer/0",
+"Images",
+1961,
+[
+"OBJECTID",
+"PICID",
+"CAPTION",
+"SubjectTags",
+"SubjectPlacename",
+"LocationAccuracy",
+"GeologicTime",
+"MaxAge",
+"MinAge",
+"MapUnitCode",
+"MapUnitName",
+"Lithology",
+"Category",
+"LonWGS84",
+"LatWGS84",
+"Elevation",
+"DirectionCardinal16",
+"Q24Name",
+"Q24Code",
+"YearOrigin",
+"ImageURL",
+"AltText",
+"DirectionDegrees",
+"FOV",
+"OriginPlacename",
+"SampleNumber",
+"Batch"
+]
+]
+]
+},
+"659dcdb385b44a05bfdd20380f39210d": {
+"st": "mt",
+"title": "Idaho Historic Oil and Gas Wells",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/OilAndGas2023/FeatureServer",
+"owner": "idgeosurvey_ui_uidaho",
+"mod": "2026-08",
+"ext": [
+[
+-117.02,
+42.01
+],
+[
+-111.07,
+47.81
+]
+],
+"snip": "Idaho oil and gas well locations based on DD-3 v.1.2026.",
+"layers": [
+[
+"https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/OilAndGas2023/FeatureServer/0",
+"Oil and Gas Wells",
+221,
+[
+"OBJECTID",
+"API",
+"IGS_num",
+"Operator",
+"WellName",
+"WellStatus",
+"WellType",
+"LatitudeNAD27",
+"LongitudeNAD27",
+"LatitudeWGS84",
+"LongitudeWGS84",
+"CompletionStatus",
+"Drilled",
+"DrillingFluid",
+"EndDrillDate",
+"SpudDate",
+"HydrocarbonType",
+"GeophysicalLogs",
+"LASFiles",
+"PaperLogs",
+"DirSurvey",
+"MudLog",
+"DipLog",
+"TempLog",
+"LithLogType",
+"DST",
+"HCA",
+"BHP",
+"Cuttings",
+"Core",
+"CountyAPI",
+"County",
+"plssTownship",
+"plssRange",
+"plssSection",
+"plssQQSection",
+"FNL",
+"FEL",
+"FSL",
+"FWL",
+"GroundElevation",
+"KellyBushing",
+"TotalDepth",
+"FieldName",
+"IBMG_num"
+]
+]
+]
+},
+"fdc060c8d16a44c2838a2cf5bf79ce9d": {
+"st": "mt",
+"title": "Mines_SilverValley",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/X8oyxuQndFl6Ahrz/arcgis/rest/services/Mines_SilverValley/FeatureServer",
+"owner": "paul_striby",
+"mod": "2026-05",
+"ext": [
+[
+-116.46,
+47.38
+],
+[
+-115.68,
+47.67
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services7.arcgis.com/X8oyxuQndFl6Ahrz/arcgis/rest/services/Mines_SilverValley/FeatureServer/4",
+"Mines_SilverValley",
+768,
+[
+"OBJECTID",
+"IGSID",
+"NameList",
+"CommodityList",
+"CompanyList",
+"NAD27lon",
+"NAD27lat",
+"DMSLON",
+"DMSLAT",
+"WGS84lon",
+"WGS84lat",
+"q24k",
+"q100k",
+"q250k",
+"plss",
+"plssTOWNSHIP",
+"plssRANGE",
+"plssSECTION",
+"plssQQSECTION",
+"plssQSECTION",
+"CountyName",
+"SurfaceManagementAgency",
+"OrangeNumber",
+"ZIP",
+"MiningDistrict",
+"Placer",
+"Underground",
+"Surface",
+"Drilled",
+"Producer",
+"Processing",
+"LocationType",
+"NameWeb",
+"CommodityWeb",
+"CompanyWeb",
+"PotentialDump"
+]
+]
+]
+},
+"ef55e4523264404ca7b567547dfb6bf7": {
+"st": "mt",
+"title": "Mines20220429",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/Mines20220429/FeatureServer",
+"owner": "idgeosurvey_ui_uidaho",
+"mod": "2025-04",
+"ext": [
+[
+-117.21,
+42.01
+],
+[
+-111.05,
+48.99
+]
+],
+"snip": "Idaho Geological Survey's layer file for our interactive Mines web map.",
+"layers": [
+[
+"https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/Mines20220429/FeatureServer/0",
+"Mines_WebMerc",
+9421,
+[
+"OBJECTID",
+"ID",
+"IGSID",
+"NAD27lon",
+"NAD27lat",
+"DMSlon",
+"DMSlat",
+"WGS84lon",
+"WGS84lat",
+"q24k",
+"q100k",
+"q250k",
+"plss",
+"plssTOWNSHIP",
+"plssRANGE",
+"plssSECTION",
+"plssQQSECTION",
+"plssQSECTION",
+"CountyName",
+"SurfaceManagementAgency",
+"FSAgencyName",
+"OrangeNumber",
+"ZIP",
+"MiningDistrict",
+"Placer",
+"Underground",
+"Surface",
+"Drilled",
+"Producer",
+"Processing",
+"LocationType",
+"CritMin",
+"WebMercLon",
+"WebMercLat"
+]
+],
+[
+"https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/Mines20220429/FeatureServer/1",
+"Mines_WebMerc",
+9421,
+[
+"OBJECTID",
+"ID",
+"IGSID",
+"NAD27lon",
+"NAD27lat",
+"DMSlon",
+"DMSlat",
+"WGS84lon",
+"WGS84lat",
+"q24k",
+"q100k",
+"q250k",
+"plss",
+"plssTOWNSHIP",
+"plssRANGE",
+"plssSECTION",
+"plssQQSECTION",
+"plssQSECTION",
+"CountyName",
+"SurfaceManagementAgency",
+"FSAgencyName",
+"OrangeNumber",
+"ZIP",
+"MiningDistrict",
+"Placer",
+"Underground",
+"Surface",
+"Drilled",
+"Producer",
+"Processing",
+"LocationType",
+"CritMin",
+"WebMercLon",
+"WebMercLat"
+]
+]
+]
+},
+"4941e2b9cb864f978d50a215b0a9a093": {
+"st": "mt",
+"title": "MineCommodity_2022_CCAASH_SR",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/MineCommodity_2022_CCAASH_SR/FeatureServer",
+"owner": "bmcgee@usgs.gov_USGS",
+"mod": "2024-11",
+"ext": [
+[
+-116.07,
+44.24
+],
+[
+-113.67,
+45.71
+]
+],
+"snip": "Locations of Idaho mines and prospects.",
+"layers": [
+[
+"https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/MineCommodity_2022_CCAASH_SR/FeatureServer/54",
+"MineCommodity_2021_CCAASH_SR",
+1539,
+[
+"OBJECTID",
+"SequenceNu",
+"DEPOSIT",
+"Latitude",
+"Longitude",
+"Location_t",
+"DMSLAT",
+"DMSLONG",
+"q24k",
+"q100k",
+"CountyName",
+"Landowner",
+"FSAgencyNa",
+"OrangeNum",
+"q250k",
+"lon_WGS84",
+"lat_WGS84",
+"TOWNSHIP",
+"RANGE",
+"SECTION_",
+"QSECTION",
+"ZIP_CODE",
+"Mining_Dis",
+"Hard_File",
+"CommodityL",
+"Placer",
+"Undrgnd",
+"Surface",
+"ExpOnly",
+"Prod",
+"Proc_"
+]
+]
+]
+},
+"7822c171c8344e9988e08cc45aca7365": {
+"st": "mt",
+"title": "Abandoned Oil Pipeline",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/aILNkpfYf3yHpMOY/arcgis/rest/services/Abandoned_Oil_Pipeline/FeatureServer",
+"owner": "dennis.lichtenberg_cskt4",
+"mod": "2026-07",
+"ext": [
+[
+-114.9,
+47.0
+],
+[
+-114.03,
+47.52
+]
+],
+"snip": "Oil_pipeline was created as a part of the on-going development\nof GIS datasets for the Natural Resources Department of the\nFlathead Indian R",
+"layers": [
+[
+"https://services8.arcgis.com/aILNkpfYf3yHpMOY/arcgis/rest/services/Abandoned_Oil_Pipeline/FeatureServer/1",
+"Abandoned Oil Pipline",
+2,
+[
+"OBJECTID",
+"ATTRIBUTE",
+"Shape__Length"
+]
+]
+]
+},
+"007f65ff722645258d29e4cb06f4fb63": {
+"st": "mt",
+"title": "AML_Projects_2018_2019",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/W9iqPyJhy06cNrrs/arcgis/rest/services/AML_Projects_2018_2019/FeatureServer",
+"owner": "mtdeqWasteMngmnt",
+"mod": "2020-01",
+"ext": [
+[
+-112.54,
+45.2
+],
+[
+-104.05,
+48.93
+]
+],
+"snip": "This feature class shows the location for AML projects completed in 2017 and planned projects for 2018.",
+"layers": [
+[
+"https://services3.arcgis.com/W9iqPyJhy06cNrrs/arcgis/rest/services/AML_Projects_2018_2019/FeatureServer/0",
+"AML_Projects_2018_2019",
+29,
+[
+"OBJECTID",
+"Site",
+"County",
+"Lat",
+"Long_",
+"Year_",
+"PhotoNumber",
+"PhotoCaption1",
+"PhotoCaption2",
+"PhotoCaption3",
+"PhotoURL1",
+"PhotoURL2",
+"PhotoURL3",
+"Narrative"
+]
+]
+]
+},
+"ad438e42bf1b4ea5b0488c6fd62d527f": {
+"st": "mt",
+"title": "NDGISHUB Railroads",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Railroads/FeatureServer",
+"owner": "NDGISHDP-DOT",
+"mod": "2022-10",
+"ext": [
+[
+-104.05,
+45.93
+],
+[
+-96.56,
+49.0
+]
+],
+"snip": "Shows railroads, active and abandoned, in North Dakota.",
+"layers": [
+[
+"https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Railroads/FeatureServer/0",
+"Railroads",
+1822,
+[
+"OBJECTID",
+"SOURCE_ID",
+"RAIL_TYPE",
+"RAIL_ID",
+"ABAND_YR",
+"Shape__Length"
+]
+]
+]
+},
+"7d0f31a8c39c422e84f5446fa5db26a7": {
+"st": "mt",
+"title": "Mines and Prospects of Idaho",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/Mines_and_Prospects_of_Idaho/FeatureServer",
+"owner": "melodybwroper",
+"mod": "2026-05",
+"ext": [
+[
+-117.21,
+42.01
+],
+[
+-111.05,
+48.99
+]
+],
+"snip": "This feature class and ArcGIS Online web service are extensions of the Idaho Geological Survey (IGS) publication DD-1: \"Database of the Mine",
+"layers": [
+[
+"https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/Mines_and_Prospects_of_Idaho/FeatureServer/0",
+"Mines",
+9426,
+[
+"OBJECTID",
+"ID",
+"IGSID",
+"NameList",
+"CommodityList",
+"CompanyList",
+"ProductionList",
+"NAD27lon",
+"NAD27lat",
+"DMSlon",
+"DMSlat",
+"WGS84lon",
+"WGS84lat",
+"q24k",
+"q100k",
+"q250k",
+"plss",
+"plssTOWNSHIP",
+"plssRANGE",
+"plssSECTION",
+"plssQQSECTION",
+"plssQSECTION",
+"CountyName",
+"SurfaceManagementAgency",
+"FSAgencyName",
+"OrangeNumber",
+"ZIP",
+"MiningDistrict",
+"Placer",
+"Underground",
+"Surface",
+"Drilled",
+"Producer",
+"Processing",
+"LocationType",
+"CritMin",
+"NameWeb",
+"CommodityWeb",
+"CompanyWeb",
+"ProductionWeb",
+"WebMercLon",
+"WebMercLat"
+]
+]
+]
+},
+"dbc78e48ac764b73b02c39672b2ef616": {
+"st": "mt",
+"title": "Abandoned Utilities",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/wFMTmfA0r0EYbLS3/arcgis/rest/services/Abandoned_Utilities/FeatureServer",
+"owner": "f66z112_msubozeman",
+"mod": "2026-12",
+"ext": [
+[
+-111.08,
+45.66
+],
+[
+-111.04,
+45.67
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services3.arcgis.com/wFMTmfA0r0EYbLS3/arcgis/rest/services/Abandoned_Utilities/FeatureServer/0",
+"Abandoned_Utilities_point",
+35,
+[
+"OBJECTID",
+"UtilityType"
+]
+],
+[
+"https://services3.arcgis.com/wFMTmfA0r0EYbLS3/arcgis/rest/services/Abandoned_Utilities/FeatureServer/1",
+"Abandoned_Utilities_line",
+1863,
+[
+"OBJECTID",
+"UtilityName",
+"AssetType",
+"Shape__Length"
+]
+]
+]
+},
+"28aa847509c448f88b6e38a532f6bfeb": {
+"st": "mt",
+"title": "Abandoned Hydrants",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/ayru43COC93RA9a8/arcgis/rest/services/Abandoned_Hydrants/FeatureServer",
+"owner": "sobczakc@cityofcolumbiafalls.com",
+"mod": "2023-03",
+"ext": [
+[
+-114.19,
+48.37
+],
+[
+-114.18,
+48.37
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services6.arcgis.com/ayru43COC93RA9a8/arcgis/rest/services/Abandoned_Hydrants/FeatureServer/4",
+"Abandoned_Hydrants",
+2,
+[
+"OBJECTID",
+"CONSTRUCTI",
+"Lateral_Li",
+"Hydrants_O",
+"TYPE",
+"MAKE",
+"YEAR_",
+"AUX_VALVE",
+"AUXV_LOCAT",
+"ADDRESS",
+"STREET_1",
+"TYPE_1",
+"SUF_1",
+"STREET_2",
+"TYPE_2",
+"SUF_2",
+"LOCATION",
+"OWNERSHIP",
+"SERVICE",
+"OUTLETS",
+"MAIN_SIZE",
+"GRID_CNNCT",
+"REMARKS",
+"GlobalID",
+"Hydrant_No_",
+"Main_Size_"
+]
+]
+]
+},
+"2640a9acafe64594a12c419b073f25c0": {
+"st": "mt",
+"title": "RLM_GC_Irrigation",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/A3UUT0Th7jB5ksSj/arcgis/rest/services/RLM_GC_Irrigation/FeatureServer",
+"owner": "RanchMaps",
+"mod": "2016-04",
+"ext": [
+[
+-109.27,
+45.16
+],
+[
+-109.23,
+45.22
+]
+],
+"snip": "Red Lodge Mountain Golf Course Irrigation System",
+"layers": [
+[
+"https://services.arcgis.com/A3UUT0Th7jB5ksSj/arcgis/rest/services/RLM_GC_Irrigation/FeatureServer/0",
+"Sprinkler",
+679,
+[
+"OBJECTID",
+"POINTTYPE",
+"INSTALLDATE",
+"FACILITYID",
+"LASTUPDATE",
+"LASTEDITOR",
+"NOTES",
+"PHOTO",
+"Approx",
+"TYPE",
+"Label"
+]
+],
+[
+"https://services.arcgis.com/A3UUT0Th7jB5ksSj/arcgis/rest/services/RLM_GC_Irrigation/FeatureServer/1",
+"Approx Sprinkler Location",
+36,
+[
+"OBJECTID",
+"POINTTYPE",
+"INSTALLDATE",
+"FACILITYID",
+"LASTUPDATE",
+"LASTEDITOR",
+"NOTES",
+"PHOTO",
+"Approx",
+"TYPE",
+"Label"
+]
+],
+[
+"https://services.arcgis.com/A3UUT0Th7jB5ksSj/arcgis/rest/services/RLM_GC_Irrigation/FeatureServer/2",
+"Control Valve",
+148,
+[
+"OBJECTID",
+"FACILITYID",
+"INSTALLDATE",
+"LOCDESC",
+"ROTATION",
+"DIAMETER",
+"VALVETYPE",
+"NORMALLYOPEN",
+"TURNSTOCLOSE",
+"OPERABLE",
+"CURROPEN",
+"ENABLED",
+"ACTIVEFLAG",
+"OWNEDBY",
+"MAINTBY",
+"LASTUPDATE",
+"LASTEDITOR",
+"NOTES",
+"PHOTO",
+"LABEL"
+]
+],
+[
+"https://services.arcgis.com/A3UUT0Th7jB5ksSj/arcgis/rest/services/RLM_GC_Irrigation/FeatureServer/3",
+"Water Pump",
+5,
+[
+"OBJECTID",
+"FACILITYID",
+"INSTALLDATE",
+"PUMPTYPE",
+"LOCDESC",
+"ROTATION",
+"ELEVATION",
+"INLETDIAM",
+"DISCHDIAM",
+"RATEDFLOW",
+"RATEDPRESS",
+"DYNHEAD",
+"SHUTHEAD",
+"DESHEAD",
+"MAXOPHEAD",
+"NAME",
+"DESIGNGPM",
+"MAXOPDISC",
+"ENABLED",
+"ACTIVEFLAG",
+"OWNEDBY",
+"MAINTBY",
+"LASTUPDATE",
+"LASTEDITOR",
+"AncillaryRole",
+"NOTES",
+"PHOTO"
+]
+],
+[
+"https://services.arcgis.com/A3UUT0Th7jB5ksSj/arcgis/rest/services/RLM_GC_Irrigation/FeatureServer/4",
+"Lateral",
+405,
+[
+"OBJECTID",
+"FACILITYID",
+"INSTALLDATE",
+"MATERIAL",
+"LINETYPE",
+"LOCDESC",
+"DIAMETER",
+"WATERTYPE",
+"ENABLED",
+"ACTIVEFLAG",
+"OWNEDBY",
+"MAINTBY",
+"LASTUPDATE",
+"LASTEDITOR",
+"NOTES",
+"PHOTO",
+"Label"
+]
+],
+[
+"https://services.arcgis.com/A3UUT0Th7jB5ksSj/arcgis/rest/services/RLM_GC_Irrigation/FeatureServer/5",
+"Main",
+74,
+[
+"OBJECTID",
+"FACILITYID",
+"INSTALLDATE",
+"MATERIAL",
+"DIAMETER",
+"WATERTYPE",
+"TRANSMISS",
+"ENABLED",
+"ACTIVEFLAG",
+"OWNEDBY",
+"MAINTBY",
+"LASTUPDATE",
+"LASTEDITOR",
+"NOTES",
+"PHOTO",
+"Label"
+]
+],
+[
+"https://services.arcgis.com/A3UUT0Th7jB5ksSj/arcgis/rest/services/RLM_GC_Irrigation/FeatureServer/6",
+"Pump House",
+3,
+[
+"OBJECTID",
+"FACILITYID",
+"INSTALLDATE",
+"LOCDESC",
+"NAME",
+"OPDATE",
+"STRUCTTYPE",
+"ACTIVEFLAG",
+"OWNEDBY",
+"MAINTBY",
+"LASTUPDATE",
+"LASTEDITOR",
+"NOTES",
+"PHOTO"
+]
+],
+[
+"https://services.arcgis.com/A3UUT0Th7jB5ksSj/arcgis/rest/services/RLM_GC_Irrigation/FeatureServer/7",
+"Abandoned Feature",
+679,
+[
+"OBJECTID",
+"POINTTYPE",
+"INSTALLDATE",
+"ABANDATE",
+"MATERIAL",
+"DIAMETER",
+"FACILITYID",
+"LASTUPDATE",
+"LASTEDITOR",
+"NOTES",
+"PHOTO"
+]
+],
+[
+"https://services.arcgis.com/A3UUT0Th7jB5ksSj/arcgis/rest/services/RLM_GC_Irrigation/FeatureServer/8",
+"Abandoned Line",
+1,
+[
+"OBJECTID",
+"LINETYPE",
+"INSTALLDATE",
+"ABANDATE",
+"MATERIAL",
+"DIAMETER",
+"FACILITYID",
+"LASTUPDATE",
+"LASTEDITOR",
+"NOTES",
+"PHOTO"
+]
+],
+[
+"https://services.arcgis.com/A3UUT0Th7jB5ksSj/arcgis/rest/services/RLM_GC_Irrigation/FeatureServer/9",
+"Golf Course",
+56,
+[
+"OBJECTID",
+"FACILITYID",
+"SURFTYPE",
+"INSTALLDATE",
+"CONDITION",
+"OWNEDBY",
+"MAINTBY",
+"LASTUPDATE",
+"LASTEDITOR",
+"LABEL"
+]
+],
+[
+"https://services.arcgis.com/A3UUT0Th7jB5ksSj/arcgis/rest/services/RLM_GC_Irrigation/FeatureServer/10",
+"Waterlines",
+805,
+[
+"OBJECTID",
+"HYDROID",
+"REACHCODE",
+"GNISID",
+"NAME",
+"TYPE",
+"FLOWDIR",
+"NEXTDOWNID",
+"LASTUPDATE",
+"LASTEDITOR"
+]
+],
+[
+"https://services.arcgis.com/A3UUT0Th7jB5ksSj/arcgis/rest/services/RLM_GC_Irrigation/FeatureServer/11",
+"Water",
+96,
+[
+"OBJECTID",
+"HYDROID",
+"REACHCODE",
+"GNISID",
+"NAME",
+"TYPE",
+"WATERAREA",
+"ELEVATION",
+"LASTUPDATE",
+"LASTEDITOR"
+]
+]
+]
+},
+"c4177fc98c0b469d9051434b23b3d698": {
+"st": "mt",
+"title": "Old Sawmill District 2002_WFL1",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Old_Sawmill_District_2002_WFL1/FeatureServer",
+"owner": "nc230589_umontana",
+"mod": "2025-10",
+"ext": [
+[
+-114.02,
+46.87
+],
+[
+-114.0,
+46.88
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Old_Sawmill_District_2002_WFL1/FeatureServer/0",
+"Railroad Track",
+2,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Old_Sawmill_District_2002_WFL1/FeatureServer/1",
+"Roads",
+5,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Old_Sawmill_District_2002_WFL1/FeatureServer/3",
+"Commercial Buildings",
+4,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Old_Sawmill_District_2002_WFL1/FeatureServer/4",
+"Houses",
+10,
+[
+"OBJECTID"
+]
+],
+[
+"https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Old_Sawmill_District_2002_WFL1/FeatureServer/6",
+"Parking Lots",
+2,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Old_Sawmill_District_2002_WFL1/FeatureServer/7",
+"Community Space",
+1,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Old_Sawmill_District_2002_WFL1/FeatureServer/8",
+"Residential",
+2,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Old_Sawmill_District_2002_WFL1/FeatureServer/10",
+"Dirt Roads",
+12,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Old_Sawmill_District_2002_WFL1/FeatureServer/11",
+"Building Ruins",
+8,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Old_Sawmill_District_2002_WFL1/FeatureServer/12",
+"Abandoned Buildings",
+4,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Old_Sawmill_District_2002_WFL1/FeatureServer/13",
+"Gravel Pit",
+1,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Old_Sawmill_District_2002_WFL1/FeatureServer/15",
+"Clark Fork",
+1,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"d47f970d35c14bb686663ff21d205bbc": {
+"st": "mt",
+"title": "RMAP_Abated_6",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/fx7Bgf8S8sf5BcNs/arcgis/rest/services/RMAP_Abated_6/FeatureServer",
+"owner": "BSB_GIS",
+"mod": "2023-01",
+"ext": [
+[
+-112.55,
+46.0
+],
+[
+-112.52,
+46.03
+]
+],
+"snip": "Residential Metals Abatement Program, abated properties, demolition",
+"layers": [
+[
+"https://services.arcgis.com/fx7Bgf8S8sf5BcNs/arcgis/rest/services/RMAP_Abated_6/FeatureServer/0",
+"Abatements_demolition",
+19,
+[
+"OBJECTID_1",
+"OBJECTID",
+"AREA",
+"PERIMETER",
+"GEO_COUNTY",
+"TNUM",
+"SNUM",
+"QSEC",
+"QSECBL",
+"QSECLOT",
+"UNITNUM",
+"ACRES",
+"OWNCODE",
+"PART_CODE",
+"GEOCODE",
+"PBCODE",
+"GEOCODE2",
+"Shape_Leng",
+"OID_",
+"PARCELID",
+"COUNTYCD",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"Assessment",
+"Township",
+"Range",
+"Section_",
+"LegalDescr",
+"Subdivisio",
+"Certificat",
+"AddressLin",
+"AddressL_1",
+"CityStateZ",
+"PropAccess",
+"LevyDistri",
+"PropType",
+"Continuous",
+"FallowAcre",
+"FarmsiteAc",
+"ForestAcre",
+"GrazingAcr",
+"WildHayAcr",
+"IrrigatedA",
+"NonQualAcr"
+]
+]
+]
+},
+"714993caa182462b8ee1fc7155172fea": {
+"st": "mt",
+"title": "Bozeman New Residential Units Since 2010 (MT DOR assessor, 1 dot  1 unit) - dots",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/KIYpHD2E5ZkT2ON3/arcgis/rest/services/Bozeman_New_Residential_Units_Since_2010_MT_DOR_assessor_1_dot_1_unit_dots/FeatureServer",
+"owner": "mark_egge",
+"mod": "2026-09",
+"ext": [
+[
+-111.12,
+45.64
+],
+[
+-111.0,
+45.73
+]
+],
+"snip": "Every residential unit built in Bozeman since 2010, one dot per unit, coloured by assessor year built. Source: Montana DOR ORION CAMA assess",
+"layers": [
+[
+"https://services9.arcgis.com/KIYpHD2E5ZkT2ON3/arcgis/rest/services/Bozeman_New_Residential_Units_Since_2010_MT_DOR_assessor_1_dot_1_unit_dots/FeatureServer/0",
+"Bozeman_New_Residential_Units_Since_2010_MT_DOR_assessor_1_dot_1_unit_dots",
+12426,
+[
+"year_built",
+"year_bin",
+"unit_type",
+"src_table",
+"prop_type",
+"geocode",
+"address",
+"units_in_building",
+"placement",
+"match_method",
+"block_geoid",
+"bg_geoid",
+"tract_geoid",
+"bzn_side",
+"ObjectId"
+]
+]
+]
+},
+"bde11808f02d4854aa36c8e6d05283e4": {
+"st": "mt",
+"title": "Fish_Passage_Focus_Watersheds",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/Fish_Passage_Focus_Watersheds/FeatureServer",
+"owner": "WyomingGameAndFish@wgfd",
+"mod": "2021-11",
+"ext": [
+[
+-111.28,
+40.95
+],
+[
+-104.69,
+45.0
+]
+],
+"snip": "A dataset of fish passage focus watersheds created for the \"Collaborative Fish Passage Restoration\" initiative in Governor Mead's 2015 Water",
+"layers": [
+[
+"https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/Fish_Passage_Focus_Watersheds/FeatureServer/0",
+"FishPassageFocusWatersheds",
+21,
+[
+"OBJECTID",
+"Key_",
+"Region",
+"HUC",
+"PriorityHUCname",
+"ProjectComments",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"f9135ef03f0e4b6eb4a2e65f69214f36": {
+"st": "mt",
+"title": "GLAC 2019 Boundary",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/GLAC_Boundary_2019/FeatureServer",
+"owner": "JBelt@nps.gov_nps",
+"mod": "2025-04",
+"ext": [
+[
+-114.59,
+48.21
+],
+[
+-113.23,
+49.03
+]
+],
+"snip": "In support of park management. Glacier National Park boundary. ",
+"layers": [
+[
+"https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/GLAC_Boundary_2019/FeatureServer/6",
+"GLAC_Boundary_2019",
+1,
+[
+"OBJECTID",
+"Unit_Code",
+"UNIT_TYPE",
+"STATE",
+"REGION",
+"DATE_EDIT",
+"PARKNAME",
+"GIS_NOTES",
+"CREATED_BY",
+"METADATA",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"5fd6c989b91e4011b4691885c6f8df79": {
+"st": "mt",
+"title": "GLAC Boundary StoryMap",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/GLAC_Boundary_2019/FeatureServer",
+"owner": "JBelt@nps.gov_nps",
+"mod": "2025-01",
+"ext": [
+[
+-114.47,
+48.21
+],
+[
+-113.23,
+49.03
+]
+],
+"snip": "In support of park management.",
+"layers": [
+[
+"https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/GLAC_Boundary_2019/FeatureServer/6",
+"GLAC_Boundary_2019",
+1,
+[
+"OBJECTID",
+"Unit_Code",
+"UNIT_TYPE",
+"STATE",
+"REGION",
+"DATE_EDIT",
+"PARKNAME",
+"GIS_NOTES",
+"CREATED_BY",
+"METADATA",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"7b65b277d120433b9cf7cc2f7a0c5dc0": {
+"st": "mt",
+"title": "BLM ID NLCS Wilderness",
+"type": "Feature Service",
+"url": "https://gis.blm.gov/idarcgis/rest/services/nlcs/BLM_ID_NLCS_Wilderness/FeatureServer",
+"owner": "ggoodwin@blm.gov_BLM_EGIS",
+"mod": "2024-05",
+"ext": [
+[
+-117.2,
+41.99
+],
+[
+-114.04,
+45.46
+]
+],
+"snip": "Formerly published as BDY_NOC_NLCSWilderness_PUB_24K_POLY\n\nPolygon features depicting the NLCS Wilderness Areas. A Wilderness is a special p",
+"layers": []
+},
+"64bc0edfce4344559cf76cbf455d3847": {
+"st": "mt",
+"title": "BLM ID NLCS Wilderness Area",
+"type": "Feature Service",
+"url": "https://gis.blm.gov/idarcgis/rest/services/special_designations/BLM_ID_NLCS_Wilderness_Area/FeatureServer",
+"owner": "blm_arcgis_hub_id",
+"mod": "2026-04",
+"ext": [
+[
+-117.2,
+41.99
+],
+[
+-114.04,
+45.46
+]
+],
+"snip": "Polygon features depicting the NLCS Wilderness Areas. A Wilderness is a special place where the earth and its community of life are essentia",
+"layers": [
+[
+"https://gis.blm.gov/idarcgis/rest/services/special_designations/BLM_ID_NLCS_Wilderness_Area/FeatureServer/0",
+"BLM ID NLCS Wilderness Area",
+11,
+[
+"OBJECTID",
+"NLCS_ID",
+"NLCS_NAME",
+"CASEFILE_NO",
+"ADMIN_ST",
+"DESIG_DATE",
+"GlobalID",
+"MGMT_Agency",
+"MGMT_DO",
+"MGMT_FO",
+"MC",
+"OTH_MC",
+"GIS_Acres",
+"PUBLIC_LAW",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"360c80e580294e9fae2e41de598aa55f": {
+"st": "mt",
+"title": "Code Enforcement Area view",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/V4b98G4pSkzvUam9/arcgis/rest/services/Code_Enforcement_Area_view/FeatureServer",
+"owner": "rimmell",
+"mod": "2026-03",
+"ext": [
+[
+-107.31,
+44.56
+],
+[
+-106.87,
+44.95
+]
+],
+"snip": "Geographic boundaries defining the code enforcement areas and jurisdictions within unincorporated Sheridan County, Wyoming.",
+"layers": [
+[
+"https://services5.arcgis.com/V4b98G4pSkzvUam9/arcgis/rest/services/Code_Enforcement_Area_view/FeatureServer/0",
+"Code Enforcement Area",
+76,
+[
+"OBJECTID_1",
+"Creator",
+"CreateDate",
+"Editor",
+"EditDate",
+"OBJECTID",
+"SubNameReq",
+"SepticRequirements",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"9f8b0b7406204653b7a072bd685bc398": {
+"st": "mt",
+"title": "Granite Goose Transportation Existing Condition and Proposed Action NFS Roads and Routes",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Granite_Goose_Transportation_Existing_Condition_and_Proposed_Action_NFS_Roads_and_Routes/FeatureServer",
+"owner": "USFS_R4_PayetteNF_Planning",
+"mod": "2024-01",
+"ext": [
+[
+-116.96,
+43.97
+],
+[
+-115.9,
+45.26
+]
+],
+"snip": "Granite Goose Transportation Existing Condition and Proposed Action NFS Roads and Routes. Includes Mineral Material Sites, and changes to ex",
+"layers": [
+[
+"https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Granite_Goose_Transportation_Existing_Condition_and_Proposed_Action_NFS_Roads_and_Routes/FeatureServer/3",
+"Granite Goose Mineral Material Sites ",
+2,
+[
+"OBJECTID",
+"COUNTY",
+"DD1_LAT",
+"DD1_LONG",
+"SITE_NAME",
+"PIT_ID",
+"STATUS",
+"NEPA",
+"NEPA_YEAR",
+"LEGAL",
+"OWNERSHIP",
+"DISTRICT",
+"ACCESS",
+"MATERIAL",
+"PLND_ACRES",
+"ROCK_TYPE",
+"COMMENT",
+"EX_AC"
+]
+],
+[
+"https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Granite_Goose_Transportation_Existing_Condition_and_Proposed_Action_NFS_Roads_and_Routes/FeatureServer/1",
+"Granite Goose Existing Condition NFS Roads and Other Routes",
+1017,
+[
+"OBJECTID",
+"RTE_CN",
+"BMP",
+"EMP",
+"ID",
+"NAME",
+"SYMBOL",
+"SYMBOL_NAME",
+"MVUM_SYMBOL_NAME",
+"JURISDICTION",
+"SYSTEM",
+"ROUTE_STATUS",
+"OPER_MAINT_LEVEL",
+"SURFACE_TYPE",
+"ADMIN_ORG",
+"MANAGING_ORG",
+"SECURITY_ID",
+"SEASONAL",
+"PASSENGER_VEHICLE",
+"PASSENGER_VEHICLE_DUR",
+"HIGH_CLEARANCE_VEHICLE",
+"HIGH_CLEARANCE_VEHICLE_DUR",
+"TRUCK",
+"TRUCK_DUR",
+"BUS",
+"BUS_DUR",
+"MOTOR_HOME",
+"MOTOR_HOME_DUR",
+"FOURWD_GT50",
+"FOURWD_GT50_DUR",
+"TWOWD_GT50",
+"TWOWD_GT50_DUR",
+"TRACKED_OHV_GT50",
+"TRACKED_OHV_GT50_DUR",
+"OTHER_OHV_GT50",
+"OTHER_OHV_GT50_DUR",
+"ATV",
+"ATV_DUR",
+"MOTORCYCLE",
+"MOTORCYCLE_DUR",
+"OTHER_WHEELED_OHV",
+"OTHER_WHEELED_OHV_DUR",
+"TRACKED_OHV_LESS50",
+"TRACKED_OHV_LESS50_DUR",
+"OTHER_OHV_LESS50"
+]
+],
+[
+"https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Granite_Goose_Transportation_Existing_Condition_and_Proposed_Action_NFS_Roads_and_Routes/FeatureServer/4",
+"Granite Goose Transportation Proposed Action NFS Roads and Other Routes",
+1017,
+[
+"OBJECTID",
+"RTE_CN",
+"BMP",
+"EMP",
+"ID",
+"NAME",
+"SYMBOL",
+"SYMBOL_NAME",
+"MVUM_SYMBOL_NAME",
+"JURISDICTION",
+"SYSTEM",
+"ROUTE_STATUS",
+"OPER_MAINT_LEVEL",
+"SURFACE_TYPE",
+"ADMIN_ORG",
+"MANAGING_ORG",
+"SECURITY_ID",
+"SEASONAL",
+"PASSENGER_VEHICLE",
+"PASSENGER_VEHICLE_DUR",
+"HIGH_CLEARANCE_VEHICLE",
+"HIGH_CLEARANCE_VEHICLE_DUR",
+"TRUCK",
+"TRUCK_DUR",
+"BUS",
+"BUS_DUR",
+"MOTOR_HOME",
+"MOTOR_HOME_DUR",
+"FOURWD_GT50",
+"FOURWD_GT50_DUR",
+"TWOWD_GT50",
+"TWOWD_GT50_DUR",
+"TRACKED_OHV_GT50",
+"TRACKED_OHV_GT50_DUR",
+"OTHER_OHV_GT50",
+"OTHER_OHV_GT50_DUR",
+"ATV",
+"ATV_DUR",
+"MOTORCYCLE",
+"MOTORCYCLE_DUR",
+"OTHER_WHEELED_OHV",
+"OTHER_WHEELED_OHV_DUR",
+"TRACKED_OHV_LESS50",
+"TRACKED_OHV_LESS50_DUR",
+"OTHER_OHV_LESS50"
+]
+],
+[
+"https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Granite_Goose_Transportation_Existing_Condition_and_Proposed_Action_NFS_Roads_and_Routes/FeatureServer/2",
+"Granite Goose Transportation Proposed Action Decommission NFS Routes ",
+295,
+[
+"OBJECTID",
+"RTE_CN",
+"BMP",
+"EMP",
+"ID",
+"NAME",
+"SYMBOL",
+"SYMBOL_NAME",
+"MVUM_SYMBOL_NAME",
+"JURISDICTION",
+"SYSTEM",
+"ROUTE_STATUS",
+"OPER_MAINT_LEVEL",
+"SURFACE_TYPE",
+"ADMIN_ORG",
+"MANAGING_ORG",
+"SECURITY_ID",
+"SEASONAL",
+"PASSENGER_VEHICLE",
+"PASSENGER_VEHICLE_DUR",
+"HIGH_CLEARANCE_VEHICLE",
+"HIGH_CLEARANCE_VEHICLE_DUR",
+"TRUCK",
+"TRUCK_DUR",
+"BUS",
+"BUS_DUR",
+"MOTOR_HOME",
+"MOTOR_HOME_DUR",
+"FOURWD_GT50",
+"FOURWD_GT50_DUR",
+"TWOWD_GT50",
+"TWOWD_GT50_DUR",
+"TRACKED_OHV_GT50",
+"TRACKED_OHV_GT50_DUR",
+"OTHER_OHV_GT50",
+"OTHER_OHV_GT50_DUR",
+"ATV",
+"ATV_DUR",
+"MOTORCYCLE",
+"MOTORCYCLE_DUR",
+"OTHER_WHEELED_OHV",
+"OTHER_WHEELED_OHV_DUR",
+"TRACKED_OHV_LESS50",
+"TRACKED_OHV_LESS50_DUR",
+"OTHER_OHV_LESS50"
+]
+],
+[
+"https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Granite_Goose_Transportation_Existing_Condition_and_Proposed_Action_NFS_Roads_and_Routes/FeatureServer/0",
+"Granite Goose Transportation Proposed Action Special Use NFS Routes",
+1017,
+[
+"OBJECTID",
+"RTE_CN",
+"BMP",
+"EMP",
+"ID",
+"NAME",
+"SYMBOL",
+"SYMBOL_NAME",
+"MVUM_SYMBOL_NAME",
+"JURISDICTION",
+"SYSTEM",
+"ROUTE_STATUS",
+"OPER_MAINT_LEVEL",
+"SURFACE_TYPE",
+"ADMIN_ORG",
+"MANAGING_ORG",
+"SECURITY_ID",
+"SEASONAL",
+"PASSENGER_VEHICLE",
+"PASSENGER_VEHICLE_DUR",
+"HIGH_CLEARANCE_VEHICLE",
+"HIGH_CLEARANCE_VEHICLE_DUR",
+"TRUCK",
+"TRUCK_DUR",
+"BUS",
+"BUS_DUR",
+"MOTOR_HOME",
+"MOTOR_HOME_DUR",
+"FOURWD_GT50",
+"FOURWD_GT50_DUR",
+"TWOWD_GT50",
+"TWOWD_GT50_DUR",
+"TRACKED_OHV_GT50",
+"TRACKED_OHV_GT50_DUR",
+"OTHER_OHV_GT50",
+"OTHER_OHV_GT50_DUR",
+"ATV",
+"ATV_DUR",
+"MOTORCYCLE",
+"MOTORCYCLE_DUR",
+"OTHER_WHEELED_OHV",
+"OTHER_WHEELED_OHV_DUR",
+"TRACKED_OHV_LESS50",
+"TRACKED_OHV_LESS50_DUR",
+"OTHER_OHV_LESS50"
+]
+]
+]
+},
+"06c3c87d88a245bc939d64f5948f5081": {
+"st": "mt",
+"title": "Residential Parcels",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/fkY271PlXi5CZVei/arcgis/rest/services/Residential_Parcels/FeatureServer",
+"owner": "frontierinstitute",
+"mod": "2022-03",
+"ext": [
+[
+-114.39,
+45.55
+],
+[
+-108.33,
+48.56
+]
+],
+"snip": "Residential parcels in select Montana cities with zoning entitlement information.",
+"layers": [
+[
+"https://services.arcgis.com/fkY271PlXi5CZVei/arcgis/rest/services/Residential_Parcels/FeatureServer/0",
+"Parcels",
+82966,
+[
+"OBJECTID",
+"city",
+"zoning",
+"lot_size",
+"lot_width",
+"zoning_allows",
+"lot_size_allows",
+"lot_width_allows",
+"units_allowed",
+"category",
+"units_allowed_text",
+"lot_acres",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"39683e960346442ea8e324fbb8fa3374": {
+"st": "mt",
+"title": "Lake County Parcels: Updated Monthly",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/qQ6tqy9VSUry3ySt/arcgis/rest/services/9_1_2020_Lake_Parcels/FeatureServer",
+"owner": "dwallace_Lake_County_MT",
+"mod": "2026-08",
+"ext": [
+[
+-114.63,
+47.11
+],
+[
+-113.56,
+48.07
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services2.arcgis.com/qQ6tqy9VSUry3ySt/arcgis/rest/services/9_1_2020_Lake_Parcels/FeatureServer/0",
+"Lake County Parcels: Updated Monthly (id=0)",
+23696,
+[
+"FID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"TaxYear",
+"PropertyID",
+"Assessment",
+"Township",
+"Range",
+"Section",
+"LegalDescr",
+"Subdivisio",
+"Certificat",
+"AddressLin",
+"AddressL_1",
+"CityStateZ",
+"PropAccess",
+"LevyDistri",
+"PropType",
+"TotalAcres",
+"GISAcres",
+"TotalBuild",
+"TotalLandV",
+"TotalValue",
+"OwnerName",
+"OwnerAddre",
+"OwnerAdd_1",
+"OwnerAdd_2",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCo",
+"DbaName",
+"CareOfTaxp",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"e02c7505f36b415fb12d5193855039cb": {
+"st": "mt",
+"title": "Ravalli County Parcels",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/M9lBa5KYtuKzdhNy/arcgis/rest/services/Ravalli_County_Parcels/FeatureServer",
+"owner": "hamiltonplanner",
+"mod": "2025-11",
+"ext": [
+[
+-114.67,
+45.45
+],
+[
+-113.48,
+46.69
+]
+],
+"snip": "Ravalli County Parcels - July 2025",
+"layers": [
+[
+"https://services8.arcgis.com/M9lBa5KYtuKzdhNy/arcgis/rest/services/Ravalli_County_Parcels/FeatureServer/42",
+"Ravalli_Parcels_Nov2025",
+33123,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"Assessment",
+"Township",
+"Range",
+"Section",
+"LegalDescr",
+"Subdivisio",
+"Certificat",
+"AddressLin",
+"AddressL_1",
+"CityStateZ",
+"PropAccess",
+"LevyDistri",
+"PropType",
+"Continuous",
+"FallowAcre",
+"FarmsiteAc",
+"ForestAcre",
+"GrazingAcr",
+"WildHayAcr",
+"IrrigatedA",
+"NonQualAcr",
+"TotalAcres",
+"TotalBuild",
+"TotalLandV",
+"TotalValue",
+"OwnerName",
+"OwnerAddre",
+"OwnerAdd_1",
+"OwnerAdd_2",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCo",
+"DbaName",
+"CareOfTaxp",
+"Shape_Leng",
+"TaxID",
+"SqFt"
+]
+]
+]
+},
+"f3a98ee3a0e0411ea420bcfd96b01b6c": {
+"st": "mt",
+"title": "BSFD PARCELS 2024",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/kjf48TpuE2cSfuA0/arcgis/rest/services/BSFD_PARCELS_2024/FeatureServer",
+"owner": "BSFD_Wildland",
+"mod": "2026-05",
+"ext": [
+[
+-111.53,
+45.17
+],
+[
+-111.17,
+45.37
+]
+],
+"snip": "Montana Tax Parcels",
+"layers": [
+[
+"https://services9.arcgis.com/kjf48TpuE2cSfuA0/arcgis/rest/services/BSFD_PARCELS_2024/FeatureServer/0",
+"Montana_Parcels",
+3489,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"CareOfTaxpayer",
+"SHAPE__Area",
+"SHAPE__Length"
+]
+]
+]
+},
+"152aaf0e37854d9a8b928b55e7811006": {
+"st": "mt",
+"title": "Lake_Parcels_Point_wCom",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/qQ6tqy9VSUry3ySt/arcgis/rest/services/Lake_Parcels_Point_wCom/FeatureServer",
+"owner": "dwallace_Lake_County_MT",
+"mod": "2023-11",
+"ext": [
+[
+-114.61,
+47.12
+],
+[
+-113.74,
+48.06
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services2.arcgis.com/qQ6tqy9VSUry3ySt/arcgis/rest/services/Lake_Parcels_Point_wCom/FeatureServer/0",
+"Lake_Parcels_Point_wCom",
+1403,
+[
+"OBJECTID_1",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"Assessment",
+"Township",
+"Range",
+"Section",
+"LegalDescr",
+"Subdivisio",
+"Certificat",
+"AddressLin",
+"AddressL_1",
+"CityStateZ",
+"PropAccess",
+"LevyDistri",
+"PropType",
+"Continuous",
+"FallowAcre",
+"FarmsiteAc",
+"ForestAcre",
+"GrazingAcr",
+"WildHayAcr",
+"IrrigatedA",
+"NonQualAcr",
+"TotalAcres",
+"TotalBuild",
+"TotalLandV",
+"TotalValue",
+"OwnerName",
+"OwnerAddre",
+"OwnerAdd_1",
+"OwnerAdd_2",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCo",
+"DbaName",
+"CareOfTaxp",
+"Shape_Leng",
+"ORIG_FID",
+"OBJECTID"
+]
+]
+]
+},
+"b55401a5c80340b59ba8fb641345dd19": {
+"st": "mt",
+"title": "Parcel_Monuments",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/5nOJDDRnnsbCKWWP/arcgis/rest/services/Parcel_Monuments/FeatureServer",
+"owner": "Craptauer",
+"mod": "2026-08",
+"ext": [
+[
+-114.4,
+45.6
+],
+[
+-113.71,
+46.67
+]
+],
+"snip": "Land parcel monument locations",
+"layers": [
+[
+"https://services2.arcgis.com/5nOJDDRnnsbCKWWP/arcgis/rest/services/Parcel_Monuments/FeatureServer/0",
+"Parcel_Monuments",
+1524,
+[
+"FID",
+"ID1",
+"TYPE",
+"REFERENCE",
+"FOUND",
+"SOURCE",
+"MONUMENT",
+"SET_BY",
+"COMMENT",
+"LATITUDE",
+"LONGITUDE",
+"URL"
+]
+]
+]
+},
+"93f4e3b114ba4df1b347f07775db49c9": {
+"st": "mt",
+"title": "Parcels",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/M9lBa5KYtuKzdhNy/arcgis/rest/services/Parcels/FeatureServer",
+"owner": "hamiltonplanner",
+"mod": "2026-08",
+"ext": [
+[
+-114.67,
+45.45
+],
+[
+-113.48,
+46.69
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services8.arcgis.com/M9lBa5KYtuKzdhNy/arcgis/rest/services/Parcels/FeatureServer/45",
+"Ravalli_Parcels_Aug2026",
+33255,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"Assessment",
+"TaxID",
+"Township",
+"Range",
+"Section",
+"LegalDescr",
+"Subdivisio",
+"Certificat",
+"AddressLin",
+"AddressL_1",
+"CityStateZ",
+"PropAccess",
+"LevyDistri",
+"PropType",
+"Continuous",
+"FallowAcre",
+"FarmsiteAc",
+"ForestAcre",
+"GrazingAcr",
+"WildHayAcr",
+"IrrigatedA",
+"NonQualAcr",
+"TotalAcres",
+"TotalBuild",
+"TotalLandV",
+"TotalValue",
+"OwnerName",
+"OwnerAddre",
+"OwnerAdd_1",
+"OwnerAdd_2",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCo",
+"DbaName",
+"CareOfTaxp",
+"Shape_Leng",
+"SqFt"
+]
+]
+]
+},
+"5b50a62955cc4a92829cf134da4a11d2": {
+"st": "mt",
+"title": "Powell_Parcels",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/mBg9n9aKqrhON2E8/arcgis/rest/services/Powell_Parcels/FeatureServer",
+"owner": "chamming_PCGISPlanning",
+"mod": "2025-09",
+"ext": [
+[
+-113.5,
+46.24
+],
+[
+-112.28,
+47.63
+]
+],
+"snip": "Feature layer of Powell County owner parcels as collected from Montana Cadastral. ",
+"layers": [
+[
+"https://services2.arcgis.com/mBg9n9aKqrhON2E8/arcgis/rest/services/Powell_Parcels/FeatureServer/0",
+"OwnerParcel",
+33248,
+[
+"OBJECTID",
+"AssessmentCode",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"LevyDistrict",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerZipCode",
+"CareOfTaxpayer",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"Township",
+"Range",
+"Section",
+"PropAccess",
+"PropType",
+"TotalAcres",
+"TotalValue",
+"OwnerName",
+"OwnerCity",
+"OwnerState",
+"DbaName",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+]
+]
+},
+"e90ff1fc1b5543019f1af52d646a7af0": {
+"st": "mt",
+"title": "SNDRS_PARCELS_PLAT",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/lyaiBovac00Ony4j/arcgis/rest/services/SNDRS_PARCELS_PLAT/FeatureServer",
+"owner": "tvanicek1125",
+"mod": "2026-07",
+"ext": [
+[
+-116.08,
+47.04
+],
+[
+-114.18,
+48.33
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services.arcgis.com/lyaiBovac00Ony4j/arcgis/rest/services/SNDRS_PARCELS_PLAT/FeatureServer/539",
+"SNDRS_Parcels_Plat_250303",
+15870,
+[
+"FID",
+"PARCELID",
+"Assessment",
+"Township",
+"Range",
+"Section",
+"LegalDescr",
+"Subdivisio",
+"Certificat",
+"OwnerName",
+"CareOfTaxp",
+"AddressLin",
+"CityStateZ",
+"Shape__Are",
+"Shape__Len",
+"GlobalID",
+"CurrentD",
+"SPLIT_PAR_",
+"Shape__A_1",
+"Shape__L_1",
+"PriorDeed",
+"Notes",
+"Shape__Area",
+"Shape__Length",
+"PriorSplit",
+"PrivateNotes"
+]
+]
+]
+},
+"3b0ad93870fa4e5b91759bb063678422": {
+"st": "mt",
+"title": "Parcels",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/a0HR33xuh1KoWKl7/arcgis/rest/services/Parcels/FeatureServer",
+"owner": "jrhodes_mineralcoehp",
+"mod": "2026-01",
+"ext": [
+[
+-115.76,
+46.67
+],
+[
+-114.41,
+47.52
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services8.arcgis.com/a0HR33xuh1KoWKl7/arcgis/rest/services/Parcels/FeatureServer/0",
+"OwnerParcels",
+5773,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"DbaName",
+"CareOfTaxpayer",
+"COUNTY_NOTES",
+"MAPS_INC_NOTES",
+"RED_FLAG"
+]
+]
+]
+},
+"afc0a25c86f34148a7a972ba4e46adb7": {
+"st": "mt",
+"title": "PARCELS_PLAT_SANDERS_TOBEDEPRECATED",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/lyaiBovac00Ony4j/arcgis/rest/services/PARCELS_PLAT_SANDERS/FeatureServer",
+"owner": "tvanicek1125",
+"mod": "2024-12",
+"ext": [
+[
+-116.08,
+47.04
+],
+[
+-114.18,
+48.33
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services.arcgis.com/lyaiBovac00Ony4j/arcgis/rest/services/PARCELS_PLAT_SANDERS/FeatureServer/521",
+"SNDRS_PARCELS_PLAT",
+15685,
+[
+"OBJECTID",
+"PARCELID",
+"Assessment",
+"Township",
+"Range",
+"Section",
+"LegalDescr",
+"Subdivisio",
+"Certificat",
+"CityStateZ",
+"OwnerName",
+"CareOfTaxp",
+"SPLIT_PAR_NOTES",
+"AddressLin",
+"Shape__Area",
+"Shape__Length",
+"GlobalID",
+"CurrentD",
+"PriorD"
+]
+]
+]
+},
+"95ae86bdb2c8416287bac93ba9f22284": {
+"st": "mt",
+"title": "Madison Parcels FTP",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/xh3dsZbIkSAmWWRV/arcgis/rest/services/Madison_Parcels_FTP/FeatureServer",
+"owner": "JBoyk_MadisonCounty",
+"mod": "2025-04",
+"ext": [
+[
+-112.72,
+44.68
+],
+[
+-111.32,
+45.87
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services7.arcgis.com/xh3dsZbIkSAmWWRV/arcgis/rest/services/Madison_Parcels_FTP/FeatureServer/99",
+"OwnerParcel FTP",
+19203,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"DbaName",
+"CareOfTaxpayer",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+]
+]
+},
+"fda83a21dabe429fa20f5c7d9595543f": {
+"st": "mt",
+"title": "Marijuana Premises Parcels",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/xh3dsZbIkSAmWWRV/arcgis/rest/services/Marijuana_Premises_Parcels/FeatureServer",
+"owner": "JBoyk_MadisonCounty",
+"mod": "2021-10",
+"ext": [
+[
+-112.2,
+45.2
+],
+[
+-111.72,
+45.47
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services7.arcgis.com/xh3dsZbIkSAmWWRV/arcgis/rest/services/Marijuana_Premises_Parcels/FeatureServer/0",
+"Marijuana Premises Parcels",
+4,
+[
+"OBJECTID",
+"PARCELID",
+"Assessment",
+"Township",
+"Range",
+"Section",
+"LegalDescr",
+"Subdivisio",
+"MJ_Premises_Name",
+"MJP_St_Address",
+"Town",
+"ID_Field",
+"Ord_Distance_Def",
+"Ord_Dist_Feature_Edge",
+"MJ_Premice_Type",
+"Exclude",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"1e939148d9374857bd4e879e855452fe": {
+"st": "mt",
+"title": "ParkCountyGauge_Restricted_Parcels",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/fhV7YmN3ZH8F4stQ/arcgis/rest/services/ParkCountyGauge_Restricted_Parcels/FeatureServer",
+"owner": "hnishek_gwe",
+"mod": "2024-11",
+"ext": [
+[
+-111.05,
+45.01
+],
+[
+-109.93,
+46.08
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services8.arcgis.com/fhV7YmN3ZH8F4stQ/arcgis/rest/services/ParkCountyGauge_Restricted_Parcels/FeatureServer/0",
+"ParkCountyGauge_Restricted_Parcels",
+74,
+[
+"OBJECTID_1",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"DbaName",
+"CareOfTaxpayer",
+"OID_",
+"PARCELID_1",
+"COUNTYCD_1"
+]
+]
+]
+},
+"ddfc603d06804c558718959b9e03435c": {
+"st": "mt",
+"title": "Bozeman Residential Parcels with Dwelling Unit Counts",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/KIYpHD2E5ZkT2ON3/arcgis/rest/services/Bozeman_Residential_Parcels_with_Dwelling_Unit_Counts/FeatureServer",
+"owner": "mark_egge",
+"mod": "2025-11",
+"ext": [
+[
+-111.12,
+45.63
+],
+[
+-111.0,
+45.73
+]
+],
+"snip": "Montana Cadastral Parcel Data - Dwelling Unit Counts Joined. (Includes only parcels where dwelling unit count available for primary ID - mis",
+"layers": [
+[
+"https://services9.arcgis.com/KIYpHD2E5ZkT2ON3/arcgis/rest/services/Bozeman_Residential_Parcels_with_Dwelling_Unit_Counts/FeatureServer/0",
+"Residential Parcels",
+10636,
+[
+"OBJECTID_12_13",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"LegalDescriptionShort",
+"Subdivision",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"LevyDistrict",
+"PropType",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"No_alley",
+"ZONING",
+"units",
+"unit_category",
+"lot_size_sq_ft",
+"nonconforming",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"be30021298774b7aa57ae356ab53890f": {
+"st": "mt",
+"title": "StillwaterCounty_Restricted_Parcels",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/fhV7YmN3ZH8F4stQ/arcgis/rest/services/StillwaterCounty_Restricted_Parcels/FeatureServer",
+"owner": "hnishek_gwe",
+"mod": "2024-11",
+"ext": [
+[
+-109.89,
+45.24
+],
+[
+-108.94,
+45.97
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services8.arcgis.com/fhV7YmN3ZH8F4stQ/arcgis/rest/services/StillwaterCounty_Restricted_Parcels/FeatureServer/0",
+"StillwaterCountyGauge_Parcels",
+50,
+[
+"OBJECTID_1",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"DbaName",
+"CareOfTaxpayer",
+"OID_",
+"PARCELID_1",
+"COUNTYCD_1"
+]
+]
+]
+},
+"72cdfbf77ab041eaaeda049b13e069d3": {
+"st": "mt",
+"title": "Existing Land Use Parcels",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/ayru43COC93RA9a8/arcgis/rest/services/Existing_Land_Use_Parcels/FeatureServer",
+"owner": "sobczakc@cityofcolumbiafalls.com",
+"mod": "2026-03",
+"ext": [
+[
+-114.26,
+48.35
+],
+[
+-114.1,
+48.43
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services6.arcgis.com/ayru43COC93RA9a8/arcgis/rest/services/Existing_Land_Use_Parcels/FeatureServer/254",
+"Parcels with Use",
+4864,
+[
+"FID",
+"mexcel_g_1",
+"Addresses",
+"Join_Count",
+"TARGET_FID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"Assessment",
+"Township",
+"Range",
+"Section",
+"LegalDescr",
+"Subdivisio",
+"Certificat",
+"AddressLin",
+"AddressL_1",
+"CityStateZ",
+"PropAccess",
+"LevyDistri",
+"PropType",
+"Continuous",
+"FallowAcre",
+"FarmsiteAc",
+"ForestAcre",
+"GrazingAcr",
+"WildHayAcr",
+"IrrigatedA",
+"NonQualAcr",
+"TotalAcres",
+"TotalBuild",
+"TotalLandV",
+"TotalValue",
+"OwnerName",
+"OwnerAddre",
+"OwnerAdd_1",
+"OwnerAdd_2",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCo",
+"DbaName"
+]
+]
+]
+},
+"192bfcf51ad64952baf91a7706706b9b": {
+"st": "mt",
+"title": "Granite Parcels",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/GsIKSroHaZl9sPL9/arcgis/rest/services/Granite_Parcels/FeatureServer",
+"owner": "GCSO_MT",
+"mod": "2026-01",
+"ext": [
+[
+-113.93,
+45.91
+],
+[
+-112.98,
+46.86
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services8.arcgis.com/GsIKSroHaZl9sPL9/arcgis/rest/services/Granite_Parcels/FeatureServer/0",
+"OwnerParcel",
+7699,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"DbaName",
+"CareOfTaxpayer",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"c8c598557a2542b588b3c988344ad584": {
+"st": "mt",
+"title": "Judith and Cascade Parcels",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/ExuKi1RvWsME7kiA/arcgis/rest/services/Judith_and_Cascade_Parcels/FeatureServer",
+"owner": "manda.wood1",
+"mod": "2024-06",
+"ext": [
+[
+-110.86,
+47.04
+],
+[
+-110.58,
+47.13
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": []
+},
+"20e4c1c3eb1249e1a12db45019a27c0b": {
+"st": "mt",
+"title": "Parcel_Clip",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/ayru43COC93RA9a8/arcgis/rest/services/Parcel_Clip/FeatureServer",
+"owner": "sobczakc@cityofcolumbiafalls.com",
+"mod": "2026-10",
+"ext": [
+[
+-114.27,
+48.33
+],
+[
+-114.1,
+48.43
+]
+],
+"snip": "Land ownership information that is available for a variety of mapping and query purposes.",
+"layers": [
+[
+"https://services6.arcgis.com/ayru43COC93RA9a8/arcgis/rest/services/Parcel_Clip/FeatureServer/465",
+"Parcels_Clip_PlanningBoundary2026",
+7545,
+[
+"FID",
+"TRACT_ID",
+"ASSRNO",
+"POLYGONTYP",
+"Tract_ID_M",
+"LastCOS",
+"GEOCODE",
+"TYPE",
+"Bbook",
+"PARCEL_NOT",
+"DOR_ID",
+"DocumentID",
+"LegalStart",
+"LegalAcrea",
+"LegalUnitF",
+"Shape_STAr",
+"Shape_STLe",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"3657de0b022945e3af200f7ce12a69e1": {
+"st": "mt",
+"title": "Stillwater_County_Parcels",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/Rf1RTtpioLAV4006/arcgis/rest/services/Stillwater_County_Parcels/FeatureServer",
+"owner": "Stillwater_DES",
+"mod": "2026-07",
+"ext": [
+[
+-109.81,
+45.42
+],
+[
+-108.88,
+46.09
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services3.arcgis.com/Rf1RTtpioLAV4006/arcgis/rest/services/Stillwater_County_Parcels/FeatureServer/0",
+"Stillwater_County_Parcels",
+53,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"DbaName",
+"CareOfTaxpayer",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"fceef1882b7e41dea65104a3b73950fa": {
+"st": "mt",
+"title": "Deer Lodge Parcels",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/GsIKSroHaZl9sPL9/arcgis/rest/services/Deer_Lodge_Parcels/FeatureServer",
+"owner": "GCSO_MT",
+"mod": "2026-01",
+"ext": [
+[
+-113.55,
+45.73
+],
+[
+-112.53,
+46.29
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services8.arcgis.com/GsIKSroHaZl9sPL9/arcgis/rest/services/Deer_Lodge_Parcels/FeatureServer/0",
+"OwnerParcel",
+7716,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"DbaName",
+"CareOfTaxpayer",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"cba00b7201c54d45ade4cdfb43b4c423": {
+"st": "mt",
+"title": "Parcels",
+"type": "Feature Service",
+"url": "https://gis.greatfallsmt.gov/arcgis/rest/services/Base/Parcels/FeatureServer",
+"owner": "COGF_AGOL_admin",
+"mod": "2026-08",
+"ext": [
+[
+-111.39,
+47.47
+],
+[
+-111.23,
+47.55
+]
+],
+"snip": "Parcel layer for City of Great Falls. Property info from Dept of Revenue along with the County of Cascade. Property lines not survey grade o",
+"layers": [
+[
+"https://gis.greatfallsmt.gov/arcgis/rest/services/Base/Parcels/FeatureServer/0",
+"Parcels",
+27882,
+[
+"OBJECTID",
+"LEGAL_DESCRIPTION",
+"ACTIVE",
+"LANDUSE",
+"ZONING",
+"SQ_Footage",
+"Acreage",
+"PROP_ADDRESS_STR_NUM",
+"PROP_ADDRESS_STR_NAME",
+"PROP_ADDRESS_UNIT",
+"SECTION",
+"GISX",
+"GIS_SQ_Footage",
+"GIS_Acreage",
+"Parcel_Number_UniProp",
+"UNIT",
+"RANGE",
+"BLOCK",
+"PARCEL_NUMBER",
+"GEOCODE",
+"TOWNSHIP",
+"CITY_LIMIT",
+"LEGAL_OWNER_NAME",
+"IN_CARE_OF_NAME",
+"LEGAL_OWNER_ADDRESS",
+"LEGAL_OWNER_CITY",
+"LEGAL_OWNER_STATE",
+"LEGAL_OWNER_ZIP_CODE",
+"LOT",
+"COS_PLAT",
+"Shape__Length"
+]
+]
+]
+},
+"5f7208081dbb42e695bf57f68b02ce21": {
+"st": "mt",
+"title": "Powell Parcels",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/GsIKSroHaZl9sPL9/arcgis/rest/services/Powell_Parcels/FeatureServer",
+"owner": "GCSO_MT",
+"mod": "2026-01",
+"ext": [
+[
+-113.54,
+46.23
+],
+[
+-112.23,
+47.63
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services8.arcgis.com/GsIKSroHaZl9sPL9/arcgis/rest/services/Powell_Parcels/FeatureServer/0",
+"OwnerParcel",
+8348,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"DbaName",
+"CareOfTaxpayer",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"8a4788500d9040e6a541537c334e11f4": {
+"st": "mt",
+"title": "PJ_Parcels_Graphics",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/Xq1Bse7OSjeB6yhw/arcgis/rest/services/PJ_Parcels_Graphics/FeatureServer",
+"owner": "Hyalite_Eng",
+"mod": "2023-12",
+"ext": [
+[
+-111.43,
+45.8
+],
+[
+-111.24,
+45.92
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services5.arcgis.com/Xq1Bse7OSjeB6yhw/arcgis/rest/services/PJ_Parcels_Graphics/FeatureServer/14",
+"PJ_Parcels_Graphics",
+625,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"DbaName",
+"CareOfTaxpayer",
+"ProposedZone",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"63c58d3f42ec4552bd6fbd9ac63cc3bd": {
+"st": "mt",
+"title": "Granger_Ranch_Parcels",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Granger_Ranch_Parcels/FeatureServer",
+"owner": "w99j175_sscmsu",
+"mod": "2025-04",
+"ext": [
+[
+-111.76,
+45.2
+],
+[
+-111.62,
+45.28
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Granger_Ranch_Parcels/FeatureServer/23",
+"Granger_Ranch_Parcels",
+29,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"Assessment",
+"Township",
+"Range",
+"Section",
+"LegalDescr",
+"Subdivisio",
+"Certificat",
+"AddressLin",
+"AddressL_1",
+"CityStateZ",
+"PropAccess",
+"LevyDistri",
+"PropType",
+"Continuous",
+"FallowAcre",
+"FarmsiteAc",
+"ForestAcre",
+"GrazingAcr",
+"WildHayAcr",
+"IrrigatedA",
+"NonQualAcr",
+"TotalAcres",
+"TotalBuild",
+"TotalLandV",
+"TotalValue",
+"OwnerName",
+"OwnerAddre",
+"OwnerAdd_1",
+"OwnerAdd_2",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCo",
+"DbaName",
+"CareOfTaxp",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"95b6ed5920e14d108ab19cf7a5ef288c": {
+"st": "mt",
+"title": "COM_Parcels",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/Xq1Bse7OSjeB6yhw/arcgis/rest/services/COM_Parcels/FeatureServer",
+"owner": "Hyalite_Eng",
+"mod": "2023-12",
+"ext": [
+[
+-111.36,
+45.85
+],
+[
+-111.32,
+45.88
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services5.arcgis.com/Xq1Bse7OSjeB6yhw/arcgis/rest/services/COM_Parcels/FeatureServer/13",
+"COM_Parcels",
+951,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"DbaName",
+"CareOfTaxpayer",
+"Zoning",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"bb9aade04c8b49a7acdc4c03f468eb69": {
+"st": "mt",
+"title": "Parcels",
+"type": "Map Service",
+"url": "https://gis.greatfallsmt.gov/arcgis/rest/services/Base/Parcels/MapServer",
+"owner": "COGF_AGOL_admin",
+"mod": "2026-08",
+"ext": [
+[
+-111.46,
+47.43
+],
+[
+-111.13,
+47.61
+]
+],
+"snip": "Parcel layer for City of Great Falls. Property info from Dept of Revenue along with the County of Cascade. Property lines not survey grade o",
+"layers": [
+[
+"https://gis.greatfallsmt.gov/arcgis/rest/services/Base/Parcels/MapServer/0",
+"Parcels",
+27882,
+[
+"OBJECTID",
+"LEGAL_DESCRIPTION",
+"ACTIVE",
+"LANDUSE",
+"ZONING",
+"SQ_Footage",
+"Acreage",
+"PROP_ADDRESS_STR_NUM",
+"PROP_ADDRESS_STR_NAME",
+"PROP_ADDRESS_UNIT",
+"SECTION",
+"GISX",
+"GIS_SQ_Footage",
+"GIS_Acreage",
+"Parcel_Number_UniProp",
+"UNIT",
+"RANGE",
+"BLOCK",
+"PARCEL_NUMBER",
+"GEOCODE",
+"TOWNSHIP",
+"CITY_LIMIT",
+"LEGAL_OWNER_NAME",
+"IN_CARE_OF_NAME",
+"LEGAL_OWNER_ADDRESS",
+"LEGAL_OWNER_CITY",
+"LEGAL_OWNER_STATE",
+"LEGAL_OWNER_ZIP_CODE",
+"LOT",
+"COS_PLAT",
+"SHAPE.STLength()"
+]
+]
+]
+},
+"a1a75763f59c46c3b7894f28f7384375": {
+"st": "mt",
+"title": "Parcels_Existing",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/AlM0UX1HannmhUMV/arcgis/rest/services/Parcels_Existing/FeatureServer",
+"owner": "slowman_m_m",
+"mod": "2025-02",
+"ext": [
+[
+-114.12,
+48.02
+],
+[
+-114.03,
+48.12
+]
+],
+"snip": "Data Downloaded from MSL on 2/3/2020.  Merged Flathead & Lake Counties then clipped to the general area of Flathead Water & Sewer.\nLand owne",
+"layers": [
+[
+"https://services3.arcgis.com/AlM0UX1HannmhUMV/arcgis/rest/services/Parcels_Existing/FeatureServer/2",
+"Parcels_Existing",
+2589,
+[
+"FID",
+"OBJECTID_1",
+"PARCELID",
+"MM_ID",
+"COUNTYCD",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"Assessment",
+"Township",
+"Range",
+"Section",
+"LegalDescr",
+"Subdivisio",
+"Certificat",
+"AddressLin",
+"AddressL_1",
+"CityStateZ",
+"PropAccess",
+"LevyDistri",
+"PropType",
+"Continuous",
+"FallowAcre",
+"FarmsiteAc",
+"ForestAcre",
+"GrazingAcr",
+"WildHayAcr",
+"IrrigatedA",
+"NonQualAcr",
+"TotalAcres",
+"TotalBuild",
+"TotalLandV",
+"TotalValue",
+"OwnerName",
+"OwnerAddre",
+"OwnerAdd_1",
+"OwnerAdd_2",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCo",
+"CareOfTaxp",
+"Shape_Leng",
+"Existing",
+"Potential",
+"FullBuild"
+]
+]
+]
+},
+"da7b7c1125b34010ba37484d7c54b41f": {
+"st": "mt",
+"title": "Parcels _Porential",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/AlM0UX1HannmhUMV/arcgis/rest/services/Parcels__Porential/FeatureServer",
+"owner": "slowman_m_m",
+"mod": "2025-02",
+"ext": [
+[
+-114.12,
+48.02
+],
+[
+-114.03,
+48.12
+]
+],
+"snip": "Data Downloaded from MSL on 2/3/2020.  Merged Flathead & Lake Counties then clipped to the general area of Flathead Water & Sewer.\nLand owne",
+"layers": [
+[
+"https://services3.arcgis.com/AlM0UX1HannmhUMV/arcgis/rest/services/Parcels__Porential/FeatureServer/1",
+"Parcels _Porential",
+2589,
+[
+"FID",
+"OBJECTID_1",
+"PARCELID",
+"MM_ID",
+"COUNTYCD",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"Assessment",
+"Township",
+"Range",
+"Section",
+"LegalDescr",
+"Subdivisio",
+"Certificat",
+"AddressLin",
+"AddressL_1",
+"CityStateZ",
+"PropAccess",
+"LevyDistri",
+"PropType",
+"Continuous",
+"FallowAcre",
+"FarmsiteAc",
+"ForestAcre",
+"GrazingAcr",
+"WildHayAcr",
+"IrrigatedA",
+"NonQualAcr",
+"TotalAcres",
+"TotalBuild",
+"TotalLandV",
+"TotalValue",
+"OwnerName",
+"OwnerAddre",
+"OwnerAdd_1",
+"OwnerAdd_2",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCo",
+"CareOfTaxp",
+"Shape_Leng",
+"Existing",
+"Potential",
+"FullBuild"
+]
+]
+]
+},
+"03f5d135bfc8446687c41ce7cbc7edd1": {
+"st": "mt",
+"title": "PJ_Parcels",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/Xq1Bse7OSjeB6yhw/arcgis/rest/services/PJ_Parcels/FeatureServer",
+"owner": "Hyalite_Eng",
+"mod": "2022-09",
+"ext": [
+[
+-111.43,
+45.8
+],
+[
+-111.24,
+45.92
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services5.arcgis.com/Xq1Bse7OSjeB6yhw/arcgis/rest/services/PJ_Parcels/FeatureServer/14",
+"PJ_Parcels",
+626,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"DbaName",
+"CareOfTaxpayer",
+"ProposedZone",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"7db8bcb3919f48278aa05ee3ac9fc16f": {
+"st": "mt",
+"title": "Hecla_Parcels",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/mtA9zsG1MSKLQNza/arcgis/rest/services/Hecla_Parcels/FeatureServer",
+"owner": "mattgisonline",
+"mod": "2026-04",
+"ext": [
+[
+-115.92,
+47.84
+],
+[
+-115.33,
+48.36
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services3.arcgis.com/mtA9zsG1MSKLQNza/arcgis/rest/services/Hecla_Parcels/FeatureServer/0",
+"Hecla_Parcels",
+62,
+[
+"OBJECTID",
+"OwnerName",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"TotalAcres",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"DbaName",
+"CareOfTaxpayer",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"777a53f698da4c798f8e57d2f8e74490": {
+"st": "mt",
+"title": "Floodplain_Parcels_202605",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/Rf1RTtpioLAV4006/arcgis/rest/services/Floodplain_Parcels_202605/FeatureServer",
+"owner": "Stillwater_DES",
+"mod": "2026-07",
+"ext": [
+[
+-109.93,
+45.27
+],
+[
+-108.84,
+45.76
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services3.arcgis.com/Rf1RTtpioLAV4006/arcgis/rest/services/Floodplain_Parcels_202605/FeatureServer/58",
+"Floodplain_Parcels_202605",
+1580,
+[
+"Riv_Str",
+"PARCELID",
+"FullAdd",
+"Unit",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"DbaName",
+"CareOfTaxpayer",
+"OBJECTID"
+]
+]
+]
+},
+"9adc2566cc5b400596b035f00fe5f099": {
+"st": "mt",
+"title": "Teton_Parcel",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/CSJxiUjasbdZXxL3/arcgis/rest/services/Teton_Parcel/FeatureServer",
+"owner": "Colesworthy",
+"mod": "2022-02",
+"ext": [
+[
+-112.97,
+47.47
+],
+[
+-111.42,
+48.17
+]
+],
+"snip": "Land ownership information that is tied to the MT Department of Revenue's ORION database and available for a variety of mapping and query pu",
+"layers": [
+[
+"https://services2.arcgis.com/CSJxiUjasbdZXxL3/arcgis/rest/services/Teton_Parcel/FeatureServer/0",
+"Parcel",
+10415,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"Assessment",
+"Township",
+"Range",
+"Section_",
+"LegalDescr",
+"Subdivisio",
+"Certificat",
+"AddressLin",
+"AddressL_1",
+"CityStateZ",
+"PropAccess",
+"LevyDistri",
+"PropType",
+"Continuous",
+"FallowAcre",
+"FarmsiteAc",
+"ForestAcre",
+"GrazingAcr",
+"WildHayAcr",
+"IrrigatedA",
+"NonQualAcr",
+"TotalAcres",
+"TotalBuild",
+"TotalLandV",
+"TotalValue",
+"OwnerName",
+"OwnerAddre",
+"OwnerAdd_1",
+"OwnerAdd_2",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCo",
+"CareOfTaxp",
+"SHAPE_Leng",
+"Physical_City",
+"Physical_Addr_City",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+]
+]
+},
+"39fda4b591764f16aa769a1a9a1e7eed": {
+"st": "mt",
+"title": "Bozeman_Parcels",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Bozeman_Parcels/FeatureServer",
+"owner": "Gphy484_Rose",
+"mod": "2026-04",
+"ext": [
+[
+-111.16,
+45.57
+],
+[
+-110.95,
+45.75
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Bozeman_Parcels/FeatureServer/2",
+"Bozeman_Parcels",
+21017,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"Assessment",
+"Township",
+"Range",
+"Section",
+"LegalDescr",
+"Subdivisio",
+"Certificat",
+"AddressLin",
+"AddressL_1",
+"CityStateZ",
+"PropAccess",
+"LevyDistri",
+"PropType",
+"Continuous",
+"FallowAcre",
+"FarmsiteAc",
+"ForestAcre",
+"GrazingAcr",
+"WildHayAcr",
+"IrrigatedA",
+"NonQualAcr",
+"TotalAcres",
+"TotalBuild",
+"TotalLandV",
+"TotalValue",
+"OwnerName",
+"OwnerAddre",
+"OwnerAdd_1",
+"OwnerAdd_2",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCo",
+"DbaName",
+"CareOfTaxp",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"434a6e880aa246318527dd0a0ae8bde7": {
+"st": "mt",
+"title": "JOIN_Parcel_Structure_20240223",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/qQ6tqy9VSUry3ySt/arcgis/rest/services/JOIN_Parcel_Structure_20240223/FeatureServer",
+"owner": "dwallace_Lake_County_MT",
+"mod": "2024-02",
+"ext": [
+[
+-114.63,
+47.11
+],
+[
+-113.69,
+48.06
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services2.arcgis.com/qQ6tqy9VSUry3ySt/arcgis/rest/services/JOIN_Parcel_Structure_20240223/FeatureServer/891",
+"JOIN_Parcel_Structure_20240223",
+21060,
+[
+"OBJECTID_1",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"Assessment",
+"Township",
+"Range",
+"Section",
+"LegalDescr",
+"Subdivisio",
+"Certificat",
+"AddressLin",
+"AddressL_1",
+"CityStateZ",
+"PropAccess",
+"LevyDistri",
+"PropType",
+"Continuous",
+"FallowAcre",
+"FarmsiteAc",
+"ForestAcre",
+"GrazingAcr",
+"WildHayAcr",
+"IrrigatedA",
+"NonQualAcr",
+"TotalAcres",
+"TotalBuild",
+"TotalLandV",
+"TotalValue",
+"OwnerName",
+"OwnerAddre",
+"OwnerAdd_1",
+"OwnerAdd_2",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCo",
+"DbaName",
+"CareOfTaxp",
+"Shape_Leng",
+"OBJECTID",
+"ADDNUM"
+]
+]
+]
+},
+"346e8c8f011f44149dca89feba583cac": {
+"st": "mt",
+"title": "Exemptions",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/xh3dsZbIkSAmWWRV/arcgis/rest/services/Exemptions/FeatureServer",
+"owner": "JBoyk_MadisonCounty",
+"mod": "2024-08",
+"ext": [
+[
+-112.71,
+44.68
+],
+[
+-111.32,
+45.87
+]
+],
+"snip": "Exemptions as defined by querying DOR parcel information ",
+"layers": [
+[
+"https://services7.arcgis.com/xh3dsZbIkSAmWWRV/arcgis/rest/services/Exemptions/FeatureServer/196",
+"Exemptions",
+4909,
+[
+"OBJECTID",
+"PARCELID",
+"GISAcres",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"CertificateOfSurvey",
+"ExemptionType",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"CareOfTaxpayer",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"60291052065644ebb13eb4a063e46641": {
+"st": "mt",
+"title": "TOM_Parcels",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/Xq1Bse7OSjeB6yhw/arcgis/rest/services/TOM_Parcels/FeatureServer",
+"owner": "Hyalite_Eng",
+"mod": "2022-09",
+"ext": [
+[
+-111.36,
+45.85
+],
+[
+-111.32,
+45.88
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services5.arcgis.com/Xq1Bse7OSjeB6yhw/arcgis/rest/services/TOM_Parcels/FeatureServer/13",
+"COM_Parcels",
+936,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"DbaName",
+"CareOfTaxpayer",
+"Zoning",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"54637de3e60940309565624d6c510703": {
+"st": "mt",
+"title": "Ravalli_Parcels_Oct2025",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/M9lBa5KYtuKzdhNy/arcgis/rest/services/Ravalli_Parcels_Oct2025/FeatureServer",
+"owner": "hamiltonplanner",
+"mod": "2025-11",
+"ext": [
+[
+-114.67,
+45.45
+],
+[
+-113.48,
+46.69
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services8.arcgis.com/M9lBa5KYtuKzdhNy/arcgis/rest/services/Ravalli_Parcels_Oct2025/FeatureServer/0",
+"Ravalli_Parcels_Oct2025",
+33019,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"Assessment",
+"Township",
+"Range",
+"Section",
+"LegalDescr",
+"Subdivisio",
+"Certificat",
+"AddressLin",
+"AddressL_1",
+"CityStateZ",
+"PropAccess",
+"LevyDistri",
+"PropType",
+"Continuous",
+"FallowAcre",
+"FarmsiteAc",
+"ForestAcre",
+"GrazingAcr",
+"WildHayAcr",
+"IrrigatedA",
+"NonQualAcr",
+"TotalAcres",
+"TotalBuild",
+"TotalLandV",
+"TotalValue",
+"OwnerName",
+"OwnerAddre",
+"OwnerAdd_1",
+"OwnerAdd_2",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCo",
+"DbaName",
+"CareOfTaxp",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"d707084e55f9403ab02a4fa5a9575f70": {
+"st": "mt",
+"title": "BLM ID CADNSDI PLSS Conflicted Areas",
+"type": "Feature Service",
+"url": "https://gis.blm.gov/idarcgis/rest/services/cadastral/BLM_ID_CADNSDI_PLSS_Conflicted_Areas/FeatureServer",
+"owner": "blm_arcgis_hub_id",
+"mod": "2026-03",
+"ext": [
+[
+-117.23,
+42.54
+],
+[
+-111.02,
+48.59
+]
+],
+"snip": "The purpose of this feature class is to inform PLSS CadNSDI users on existing conflicted areas, and give the data stewards a cartographic ba",
+"layers": [
+[
+"https://gis.blm.gov/idarcgis/rest/services/cadastral/BLM_ID_CADNSDI_PLSS_Conflicted_Areas/FeatureServer/0",
+"BLM ID CADNSDI PLSS Conflicted Areas",
+6783,
+[
+"OBJECTID",
+"COMMENT",
+"STEWARD1",
+"STEWARD2",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"859b663ebef5447aa94f4c66c5716120": {
+"st": "mt",
+"title": "Certificate of Survey",
+"type": "Feature Service",
+"url": "https://helenamontanamaps.org/arcgisadp/rest/services/OpenData/ODParcels/FeatureServer/3",
+"owner": "LewisClarkGIS",
+"mod": "2023-10",
+"ext": [
+[
+-112.84,
+46.4
+],
+[
+-111.55,
+47.66
+]
+],
+"snip": "Filed certificate of surveys in Lewis and Clark County",
+"layers": [
+[
+"https://helenamontanamaps.org/arcgisadp/rest/services/OpenData/ODParcels/FeatureServer/3",
+"Certificate of Survey",
+5310,
+[
+"OBJECTID",
+"DOC_NUM",
+"COS_NUM",
+"CREATED",
+"LASTEDIT",
+"FILE_DATE",
+"TRS",
+"GRANTOR"
+]
+]
+]
+},
+"c67ea4a1a74f44eda2f893e68736c4ea": {
+"st": "mt",
+"title": "BLM WY 2026Q3 Oil and Gas Lease Sale",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/doW1zMBdj2GVxvrs/arcgis/rest/services/BLM_WY_2026Q3_Oil_and_Gas_Lease_Sale/FeatureServer",
+"owner": "BrandenWWP",
+"mod": "2026-02",
+"ext": [
+[
+-110.38,
+40.58
+],
+[
+-104.0,
+45.01
+]
+],
+"snip": "From BLM: This dataset contains polygons showing the locations of the oil and gas preliminary scoping sale parcels for the September 2026 sa",
+"layers": [
+[
+"https://services6.arcgis.com/doW1zMBdj2GVxvrs/arcgis/rest/services/BLM_WY_2026Q3_Oil_and_Gas_Lease_Sale/FeatureServer/0",
+"WY_OGScopingSaleParcels2026_09",
+271,
+[
+"FID",
+"ParcelID",
+"Acreage",
+"State",
+"FieldDistO",
+"County",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"ce5963d287174100ad12495228b0f9eb": {
+"st": "mt",
+"title": "IndividualAssistance_report",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/6ukHJ1QHS9lvQoRO/arcgis/rest/services/IndividualAssistance_report_7786b7ba9139452293eb8876758cf216/FeatureServer",
+"owner": "Rich_Ochs",
+"mod": "2023-10",
+"ext": [
+[
+-111.2,
+43.14
+],
+[
+-109.99,
+44.63
+]
+],
+"snip": "A layer view used to collect damage report from a windshield assessment or the general public.",
+"layers": [
+[
+"https://services9.arcgis.com/6ukHJ1QHS9lvQoRO/arcgis/rest/services/IndividualAssistance_report_7786b7ba9139452293eb8876758cf216/FeatureServer/0",
+"Damage Reports",
+3,
+[
+"objectid",
+"globalid",
+"incident_id",
+"incident_datetime",
+"horaccuracy",
+"lat",
+"lon",
+"unit_suite",
+"city",
+"state_territory",
+"county",
+"county_label",
+"tribeconfirm",
+"tribe",
+"zip",
+"incident_type",
+"other_incident",
+"immediate_needs",
+"immediateneeds_desc",
+"owner_renter",
+"insurance_yesno",
+"assessment_level",
+"inaccessible_des",
+"inaccesible_homes_count",
+"dwelling_type",
+"impacted_units",
+"primary_residence",
+"functional_utilities",
+"email",
+"user_type",
+"assessment",
+"review_reason",
+"review_flag",
+"status_survey",
+"water_depth",
+"water_location",
+"narrative",
+"survey_version",
+"survey_type",
+"assessment_datetime",
+"uri_deviceid_calculate",
+"created_user_prior",
+"created_date_prior",
+"last_edited_user_prior",
+"last_edited_date_prior"
+]
+]
+]
+},
+"23296cc6174c487babceeecff22802d0": {
+"st": "mt",
+"title": "Brownfield Area Wide Planning - Public",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/De8iY1SoM3l4PKku/arcgis/rest/services/BrownfieldAreaWidePlanning_PublicView/FeatureServer",
+"owner": "gisparkcounty",
+"mod": "2023-05",
+"ext": [
+[
+-110.56,
+45.66
+],
+[
+-110.54,
+45.67
+]
+],
+"snip": "Livingston Brownfield Area",
+"layers": [
+[
+"https://services3.arcgis.com/De8iY1SoM3l4PKku/arcgis/rest/services/BrownfieldAreaWidePlanning_PublicView/FeatureServer/0",
+"Brownfield Area Wide Planning",
+1,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"833987629c714754ad6d1355f0598213": {
+"st": "mt",
+"title": "Safe to Grow - Missoula Community Gardens",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Missoula_community_gardens/FeatureServer",
+"owner": "tlanzano_EPA",
+"mod": "2022-07",
+"ext": [
+[
+-114.03,
+46.85
+],
+[
+-114.01,
+46.89
+]
+],
+"snip": "This map shows four areas in Missoula Montana that have developed community gardens on former brownfields sites, after environmental assessm",
+"layers": [
+[
+"https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Missoula_community_gardens/FeatureServer/0",
+"Missoula_community_gardens",
+4,
+[
+"Property_Name",
+"Address",
+"Latitude",
+"Longitude",
+"EPA_Grant_Amount",
+"Assessment_Completed",
+"Garden_Construction_Completed",
+"Cleanup_Needed",
+"ObjectId"
+]
+]
+]
+},
+"3b2b307b5da74e64abd5e0b76cf9cf1e": {
+"st": "mt",
+"title": "Site Design",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Site_Design/FeatureServer",
+"owner": "tlanzano_EPA",
+"mod": "2022-06",
+"ext": [
+[
+-112.54,
+39.55
+],
+[
+-105.04,
+46.01
+]
+],
+"snip": "This layer shows locations of EPA Land Revitalization Technical Assistance that feature site design as the primary service offered.",
+"layers": [
+[
+"https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Site_Design/FeatureServer/0",
+"Site_Design",
+6,
+[
+"Description",
+"Year",
+"City",
+"State",
+"LR_Technical_Assistance_Type",
+"Latitude",
+"Longitude",
+"ObjectId"
+]
+]
+]
+},
+"b598c579bac1404b835deeff9183a7ec": {
+"st": "mt",
+"title": "Strategic Action Plan",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Strategic_Action_Plan/FeatureServer",
+"owner": "tlanzano_EPA",
+"mod": "2025-05",
+"ext": [
+[
+-114.31,
+48.2
+],
+[
+-114.31,
+48.2
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Strategic_Action_Plan/FeatureServer/0",
+"Strategic_Action_Plan",
+1,
+[
+"Description",
+"Year",
+"City",
+"State",
+"LR_Technical_Assistance_Type",
+"Latitude",
+"Longitude",
+"ObjectId"
+]
+]
+]
+},
+"6b4eea2c821c4ba09332a43fc1fc8fb6": {
+"st": "mt",
+"title": "FSCI Federal Contaminated Sites Inventory Elk Kootenay_WFL1",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/FOAjZu7OcdPEtbC0/arcgis/rest/services/FSCI_Federal_Contaminated_Sites_Inventory_Elk_Kootenay_WFL1/FeatureServer",
+"owner": "IJC_Authoritative",
+"mod": "2026-03",
+"ext": [
+[
+-117.63,
+49.0
+],
+[
+-114.81,
+51.23
+]
+],
+"snip": "The Federal Contaminated Sites Inventory (FCSI) includes information on all known and suspected contaminated sites under the custodianship o",
+"layers": [
+[
+"https://services2.arcgis.com/FOAjZu7OcdPEtbC0/arcgis/rest/services/FSCI_Federal_Contaminated_Sites_Inventory_Elk_Kootenay_WFL1/FeatureServer/0",
+"FCSI_FGP_20260316153235_154_p_ExportFeatures",
+88,
+[
+"OBJECTID",
+"FederalSit",
+"Property_N",
+"Site_Name_",
+"Site_Nam_1",
+"CurrentSit",
+"ClassType",
+"ClassEN",
+"ClassFR",
+"Location_E",
+"Location_F",
+"DOB_Identi",
+"DOB_Name_E",
+"DOB_Name_F",
+"Involvemen",
+"Involvem_1",
+"Involvem_2",
+"PropertyTy",
+"Property_1",
+"Property_2",
+"Contaminan",
+"Contamin_1",
+"Contamin_2",
+"Contamin_3",
+"Contaminat",
+"Contamin_4",
+"Management",
+"Manageme_1",
+"Additional",
+"Addition_1",
+"Action_EN",
+"Action_FR",
+"NonFedOwne",
+"NonFedOw_1",
+"NonFedOw_2",
+"EstCubicMe",
+"EstHectare",
+"EstTonsCon",
+"Population",
+"Populati_1",
+"Populati_2",
+"Populati_3",
+"Populati_4",
+"Province_C",
+"Province_N"
+]
+]
+]
+},
+"fb9e0b7e923c4e5f8a52c716dfe06d76": {
+"st": "mt",
+"title": "NDGISHUB Landmarks GNIS",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Landmarks_GNIS/FeatureServer",
+"owner": "NDGISHub",
+"mod": "2026-05",
+"ext": [
+[
+-104.05,
+45.94
+],
+[
+-96.59,
+49.0
+]
+],
+"snip": "The Geographic Names Information System contains information about physical and cultural geographic features of all types in the United Stat",
+"layers": [
+[
+"https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Landmarks_GNIS/FeatureServer/0",
+"Landmarks GNIS",
+5346,
+[
+"OBJECTID",
+"FEATURE_ID",
+"FEATURE_NAME",
+"FEATURE_CLASS",
+"STATE_NAME",
+"STATE_NUMERIC",
+"COUNTY_NAME",
+"COUNTY_NUMERIC",
+"MAP_NAME",
+"DATE_CREATED",
+"DATE_EDITED",
+"BGN_TYPE",
+"BGN_AUTHORITY",
+"BGN_DATE",
+"PRIM_LAT_DMS",
+"PRIM_LONG_DMS",
+"PRIM_LAT_DEC",
+"PRIM_LONG_DEC",
+"SOURCE_LAT_DMS",
+"SOURCE_LONG_DMS",
+"SOURCE_LAT_DEC",
+"SOURCE_LONG_DEC"
+]
+]
+]
+},
+"28d7ff1b24744ea79630a70a017b4aaa": {
+"st": "mt",
+"title": "Minimum Stream Flow",
+"type": "Map Service",
+"url": "https://gis.idwr.idaho.gov/hosting/rest/services/Regulatory/MinimumStreamFlow/MapServer",
+"owner": "IdahoDeptWaterResources",
+"mod": "2026-06",
+"ext": [
+[
+-117.18,
+41.96
+],
+[
+-110.92,
+48.84
+]
+],
+"snip": "Portion of reaches that are protected by the State of Idaho & are longer than 1 mile in length.  Shorter segments are represented as points.",
+"layers": [
+[
+"https://gis.idwr.idaho.gov/hosting/rest/services/Regulatory/MinimumStreamFlow/MapServer/0",
+"MinimumStreamFlow",
+62,
+[
+"FID",
+"Shape",
+"PRIORITY_D",
+"FILE_NO_",
+"FLOW_CFS",
+"MILES",
+"Label",
+"OWNER",
+"Status_1",
+"SOURCE_1",
+"REQUESTED",
+"MILES_1",
+"REMARKS"
+]
+]
+]
+},
+"73b6d4ea7bc14543ac29eb1da622db65": {
+"st": "mt",
+"title": "Minimum Stream Flow Points",
+"type": "Map Service",
+"url": "https://gis.idwr.idaho.gov/hosting/rest/services/Regulatory/MinimumStreamFlowPoints/MapServer",
+"owner": "IdahoDeptWaterResources",
+"mod": "2026-06",
+"ext": [
+[
+-117.24,
+42.04
+],
+[
+-111.08,
+48.78
+]
+],
+"snip": "Portion of reaches that are protected by the State of Idaho & are shorter than 1 mile in length.  Longer segments are represented as lines. ",
+"layers": [
+[
+"https://gis.idwr.idaho.gov/hosting/rest/services/Regulatory/MinimumStreamFlowPoints/MapServer/0",
+"MinimumStreamFlowPoints",
+238,
+[
+"FID",
+"Shape",
+"SOURCE",
+"FILE_NO_",
+"PRIORITY_D",
+"DIST_MILES",
+"FLOW_CFS",
+"OWNER",
+"LABEL",
+"Status"
+]
+]
+]
+},
+"067d8bd6a94b4386a453e4df280f5d32": {
+"st": "mt",
+"title": "Minimum Lake Level",
+"type": "Map Service",
+"url": "https://gis.idwr.idaho.gov/hosting/rest/services/Regulatory/MinimumLakeLevel/MapServer",
+"owner": "IdahoDeptWaterResources",
+"mod": "2026-06",
+"ext": [
+[
+-116.64,
+42.0
+],
+[
+-110.94,
+48.25
+]
+],
+"snip": "This dataset represents lakes in Idaho's Minimum Stream Flow Program.  The complete GIS representation of state-protected water levels inclu",
+"layers": [
+[
+"https://gis.idwr.idaho.gov/hosting/rest/services/Regulatory/MinimumLakeLevel/MapServer/0",
+"MinimumLakeLevel",
+3,
+[
+"FID",
+"Shape",
+"APP_NO_",
+"FILE_NO_",
+"SOURCE",
+"REQUESTOR",
+"PRIORITY_D",
+"FLOW_CFS",
+"HEAR_DATE",
+"DIR_APPRV",
+"REMARKS",
+"OWNER"
+]
+]
+]
+},
+"d253c1b992b44fdfa7c892855a09ab81": {
+"st": "mt",
+"title": "Elk Kootenay FSCI Classification",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/FOAjZu7OcdPEtbC0/arcgis/rest/services/Elk_Kootenay_FSCI_Classification_WFL1/FeatureServer",
+"owner": "IJC_Authoritative",
+"mod": "2026-03",
+"ext": [
+[
+-117.63,
+49.0
+],
+[
+-114.81,
+51.23
+]
+],
+"snip": "This web map displays sites from the Federal Contaminated Sites Inventory (FCSI) within the Elk\u2013Kootenay Study Area, symbolized by FCSI Clas",
+"layers": [
+[
+"https://services2.arcgis.com/FOAjZu7OcdPEtbC0/arcgis/rest/services/Elk_Kootenay_FSCI_Classification_WFL1/FeatureServer/0",
+"FSCI Clasifications",
+88,
+[
+"OBJECTID",
+"FederalSit",
+"Property_N",
+"Site_Name_",
+"Site_Nam_1",
+"CurrentSit",
+"ClassType",
+"ClassEN",
+"ClassFR",
+"Location_E",
+"Location_F",
+"DOB_Identi",
+"DOB_Name_E",
+"DOB_Name_F",
+"Involvemen",
+"Involvem_1",
+"Involvem_2",
+"PropertyTy",
+"Property_1",
+"Property_2",
+"Contaminan",
+"Contamin_1",
+"Contamin_2",
+"Contamin_3",
+"Contaminat",
+"Contamin_4",
+"Management",
+"Manageme_1",
+"Additional",
+"Addition_1",
+"Action_EN",
+"Action_FR",
+"NonFedOwne",
+"NonFedOw_1",
+"NonFedOw_2",
+"EstCubicMe",
+"EstHectare",
+"EstTonsCon",
+"Population",
+"Populati_1",
+"Populati_2",
+"Populati_3",
+"Populati_4",
+"Province_C",
+"Province_N"
+]
+]
+]
+},
+"0fc1857f52cc4857a33ee274a1ee0f78": {
+"st": "mt",
+"title": "Milk River System Native Lands API",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/FOAjZu7OcdPEtbC0/arcgis/rest/services/Milk_River_System_Native_Lands_API/FeatureServer",
+"owner": "IJC_Authoritative",
+"mod": "2025-03",
+"ext": [
+[
+-113.42,
+47.8
+],
+[
+-106.1,
+49.74
+]
+],
+"snip": "Milk River Basin: This feature layer represents transboundary river basins along the shared Canada-U.S. boundary, derived through the Intern",
+"layers": [
+[
+"https://services2.arcgis.com/FOAjZu7OcdPEtbC0/arcgis/rest/services/Milk_River_System_Native_Lands_API/FeatureServer/0",
+"Milk_River_NLAPI_Clip",
+10,
+[
+"OBJECTID",
+"Name",
+"ID",
+"Slug",
+"description",
+"color",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"d628f0b23ba54582818b70c45256da58": {
+"st": "mt",
+"title": "Souris River Native Lands API",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/FOAjZu7OcdPEtbC0/arcgis/rest/services/Souris_River_Native_Lands_API/FeatureServer",
+"owner": "IJC_Authoritative",
+"mod": "2025-03",
+"ext": [
+[
+-104.79,
+47.7
+],
+[
+-98.95,
+50.55
+]
+],
+"snip": "Souris River Basin: This feature layer represents transboundary river basins along the shared Canada-U.S. boundary, derived through the Inte",
+"layers": [
+[
+"https://services2.arcgis.com/FOAjZu7OcdPEtbC0/arcgis/rest/services/Souris_River_Native_Lands_API/FeatureServer/0",
+"Souris_NLAPI_Clip",
+8,
+[
+"OBJECTID",
+"Name",
+"ID",
+"Slug",
+"description",
+"color",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"b53e320b770c4bfa9f056a59d2682fdd": {
+"st": "mt",
+"title": "Kootenay Basin Native Lands API",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/FOAjZu7OcdPEtbC0/arcgis/rest/services/Kootenay_Basin_Native_Lands_API/FeatureServer",
+"owner": "IJC_Authoritative",
+"mod": "2025-03",
+"ext": [
+[
+-118.02,
+47.89
+],
+[
+-114.57,
+51.33
+]
+],
+"snip": "Kootenay River Basin: This feature layer represents transboundary river basins along the shared Canada-U.S. boundary, derived through the In",
+"layers": [
+[
+"https://services2.arcgis.com/FOAjZu7OcdPEtbC0/arcgis/rest/services/Kootenay_Basin_Native_Lands_API/FeatureServer/0",
+"Kootenay_NLAPI_Clip",
+11,
+[
+"OBJECTID",
+"Name",
+"ID",
+"Slug",
+"description",
+"color",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"696eb646a49947158e28fe593f6d692f": {
+"st": "mt",
+"title": "FCSI Contaminants: Elk - Kootenay Water Quality Study Area",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/FOAjZu7OcdPEtbC0/arcgis/rest/services/FCSI_Contaminants_WFL1/FeatureServer",
+"owner": "IJC_Authoritative",
+"mod": "2026-03",
+"ext": [
+[
+-117.63,
+49.0
+],
+[
+-114.81,
+51.23
+]
+],
+"snip": "This web map displays sites from the Federal Contaminated Sites Inventory (FCSI) within the Elk\u2013Kootenay Study Area, symbolized by FCSI Cont",
+"layers": [
+[
+"https://services2.arcgis.com/FOAjZu7OcdPEtbC0/arcgis/rest/services/FCSI_Contaminants_WFL1/FeatureServer/0",
+"FSCI Clasifications",
+88,
+[
+"OBJECTID",
+"FederalSit",
+"Property_N",
+"Site_Name_",
+"Site_Nam_1",
+"CurrentSit",
+"ClassType",
+"ClassEN",
+"ClassFR",
+"Location_E",
+"Location_F",
+"DOB_Identi",
+"DOB_Name_E",
+"DOB_Name_F",
+"Involvemen",
+"Involvem_1",
+"Involvem_2",
+"PropertyTy",
+"Property_1",
+"Property_2",
+"Contaminan",
+"Contamin_1",
+"Contamin_2",
+"Contamin_3",
+"Contaminat",
+"Contamin_4",
+"Management",
+"Manageme_1",
+"Additional",
+"Addition_1",
+"Action_EN",
+"Action_FR",
+"NonFedOwne",
+"NonFedOw_1",
+"NonFedOw_2",
+"EstCubicMe",
+"EstHectare",
+"EstTonsCon",
+"Population",
+"Populati_1",
+"Populati_2",
+"Populati_3",
+"Populati_4",
+"Province_C",
+"Province_N"
+]
+]
+]
+},
+"111325fa5d2e496a8b5bb717a40fb009": {
+"st": "mt",
+"title": "ZonesOfInterest_06032020",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/Atlhpf089cGUuFTD/arcgis/rest/services/ZonesOfInterest_06032020/FeatureServer",
+"owner": "shalenblock_selkirk",
+"mod": "2020-06",
+"ext": [
+[
+-116.86,
+48.99
+],
+[
+-114.41,
+50.95
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services2.arcgis.com/Atlhpf089cGUuFTD/arcgis/rest/services/ZonesOfInterest_06032020/FeatureServer/0",
+"ZonesOfInterest_06032020",
+7079,
+[
+"FID",
+"Bucket_Zon",
+"PID",
+"Orig_Zone_",
+"Ownership",
+"Bylaw_link",
+"Area",
+"Distance_H",
+"Water_Serv",
+"Fibre_Serv",
+"Power_Serv",
+"Sanitary_S",
+"Vacant",
+"Contact_em",
+"Commer_Cen",
+"AA_NAME",
+"Population",
+"Ec_Dev",
+"PortEntry",
+"Airport",
+"Shape__Are",
+"Shape__Len",
+"CreationDa",
+"Creator",
+"EditDate",
+"Editor",
+"PIDDAshV3",
+"Fibre_dist",
+"Sanit_Dist",
+"Power_Dist",
+"Water_Dist",
+"Contact",
+"MinElevati",
+"MeanElevat",
+"MaxElevati",
+"MinSlope",
+"MeanSlope",
+"MaxSlope",
+"MeanAspect",
+"Future_Zon",
+"Plan_Area",
+"Shape_Leng",
+"Water_Di_1",
+"sanitary_d",
+"Shape_Le_1"
+]
+]
+]
+},
+"2d5c15c18f514c46a2e8126742ebd5fd": {
+"st": "mt",
+"title": "ZonesOfInterest_05082020_New",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/Atlhpf089cGUuFTD/arcgis/rest/services/ZonesOfInterest_05082020_New/FeatureServer",
+"owner": "shalenblock_selkirk",
+"mod": "2020-05",
+"ext": [
+[
+-116.86,
+48.99
+],
+[
+-114.41,
+50.95
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services2.arcgis.com/Atlhpf089cGUuFTD/arcgis/rest/services/ZonesOfInterest_05082020_New/FeatureServer/0",
+"ZonesOfInterest_05082020_New",
+6693,
+[
+"FID",
+"Bucket_Zon",
+"PID",
+"Orig_Zone_",
+"Ownership",
+"Bylaw_link",
+"Area",
+"Distance_H",
+"Water_Serv",
+"Fibre_Serv",
+"Power_Serv",
+"Sanitary_S",
+"Vacant",
+"Contact_em",
+"Commer_Cen",
+"AA_NAME",
+"Population",
+"Ec_Dev",
+"PortEntry",
+"Airport",
+"Shape__Are",
+"Shape__Len",
+"CreationDa",
+"Creator",
+"EditDate",
+"Editor",
+"PIDDAshV3",
+"Fibre_dist",
+"Sanit_Dist",
+"Power_Dist",
+"Water_Dist",
+"Contact",
+"MinElevati",
+"MeanElevat",
+"MaxElevati",
+"MinSlope",
+"MeanSlope",
+"MaxSlope",
+"MeanAspect",
+"Future_Zon",
+"Plan_Area",
+"Shape_Leng",
+"Shape_Area",
+"Water_Di_1",
+"Shape__Area"
+]
+]
+]
+},
+"4c271a3371724fb99fe750130475e47f": {
+"st": "mt",
+"title": "ZonesOfInterest_05292020",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/Atlhpf089cGUuFTD/arcgis/rest/services/ZonesOfInterest_05292020/FeatureServer",
+"owner": "shalenblock_selkirk",
+"mod": "2020-06",
+"ext": [
+[
+-116.86,
+48.99
+],
+[
+-114.41,
+50.95
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services2.arcgis.com/Atlhpf089cGUuFTD/arcgis/rest/services/ZonesOfInterest_05292020/FeatureServer/0",
+"ZonesOfInterest_05292020",
+7079,
+[
+"FID",
+"Bucket_Zon",
+"PID",
+"Orig_Zone_",
+"Ownership",
+"Bylaw_link",
+"Area",
+"Distance_H",
+"Water_Serv",
+"Fibre_Serv",
+"Power_Serv",
+"Sanitary_S",
+"Vacant",
+"Contact_em",
+"Commer_Cen",
+"AA_NAME",
+"Population",
+"Ec_Dev",
+"PortEntry",
+"Airport",
+"Shape__Are",
+"Shape__Len",
+"CreationDa",
+"Creator",
+"EditDate",
+"Editor",
+"PIDDAshV3",
+"Fibre_dist",
+"Sanit_Dist",
+"Power_Dist",
+"Water_Dist",
+"Contact",
+"MinElevati",
+"MeanElevat",
+"MaxElevati",
+"MinSlope",
+"MeanSlope",
+"MaxSlope",
+"MeanAspect",
+"Future_Zon",
+"Plan_Area",
+"Shape_Leng",
+"Water_Di_1",
+"sanitary_d",
+"Shape_Le_1"
+]
+]
+]
+},
+"69aec90a186b4a8b830ec8b9ab4d0972": {
+"st": "mt",
+"title": "Zones of Interest (Update)",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/Atlhpf089cGUuFTD/arcgis/rest/services/Zones_of_Interest_(Update)/FeatureServer",
+"owner": "shalenblock_selkirk",
+"mod": "2020-05",
+"ext": [
+[
+-116.86,
+48.99
+],
+[
+-114.41,
+50.95
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services2.arcgis.com/Atlhpf089cGUuFTD/arcgis/rest/services/Zones_of_Interest_(Update)/FeatureServer/0",
+"Zones_of_Interest_(Update)",
+6694,
+[
+"FID",
+"Bucket_Zon",
+"PID",
+"Orig_Zone_",
+"Ownership",
+"Bylaw_link",
+"Area",
+"Distance_H",
+"Water_Serv",
+"Fibre_Serv",
+"Power_Serv",
+"Sanitary_S",
+"Vacant",
+"Contact_em",
+"Commer_Cen",
+"AA_NAME",
+"Population",
+"Ec_Dev",
+"PortEntry",
+"Airport",
+"Shape__Are",
+"Shape__Len",
+"CreationDa",
+"Creator",
+"EditDate",
+"Editor",
+"PIDDAshV3",
+"Fibre_dist",
+"Sanit_Dist",
+"Power_Dist",
+"Water_Dist",
+"Contact",
+"MinElevati",
+"MeanElevat",
+"MaxElevati",
+"MinSlope",
+"MeanSlope",
+"MaxSlope",
+"MeanAspect",
+"Future_Zon",
+"Plan_Area",
+"NEAR_FID",
+"NEAR_DIST",
+"Shape_Leng",
+"Shape_Area"
+]
+]
+]
+},
+"1b2d03addfaa41bb83c17f9237e1504c": {
+"st": "mt",
+"title": "Delinquent Real Estate Taxes",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/CyVvlIiUfRBmMQuu/arcgis/rest/services/Delinquent_Real_Estate_Taxes_view/FeatureServer",
+"owner": "VBCGIS_OrgAcct1",
+"mod": "2024-03",
+"ext": [],
+"snip": "This dataset provides information about delinquent real estate taxes within the City of Virginia Beach.  This dataset does not include bills",
+"layers": []
+},
+"8f25a99a0e2347cc871a203ca325ab5e": {
+"st": "mt",
+"title": "Louisville Metro KY - Lien Holder Final Orders",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/lien_notification_final_orders/FeatureServer",
+"owner": "LouisvilleMetro",
+"mod": "2026-12",
+"ext": [],
+"snip": "Property Maintainance Citations that have been issued a Final Order within the last 14 days since the last data update.",
+"layers": []
+},
+"b887df2b8d774c00bca7451c35e63c59": {
+"st": "mt",
+"title": "Parks Incidents_WFL1",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/rCC3yWJa2mjYtKDP/arcgis/rest/services/Parks_Incidents_WFL1/FeatureServer",
+"owner": "rennerc",
+"mod": "2025-04",
+"ext": [
+[
+-108.71,
+45.71
+],
+[
+-108.44,
+45.85
+]
+],
+"snip": "incidents & offenses in Billings parks, 2018-2022",
+"layers": [
+[
+"https://services6.arcgis.com/rCC3yWJa2mjYtKDP/arcgis/rest/services/Parks_Incidents_WFL1/FeatureServer/0",
+"parks_inc_count_offenses",
+155,
+[
+"OBJECTID",
+"Name",
+"Classification",
+"Acres",
+"System_Sub",
+"UseLevel",
+"ParkStatus",
+"MasterPlan",
+"AdoptedYr",
+"Address",
+"FacilityID",
+"PMD_Name",
+"PMD_Alt_Name",
+"LastEditor",
+"DateModified",
+"ABUSE__NEGLECT__OR_EXPLOIT_ELDE",
+"ABUSE_NEGLECT_OR_EXPLOIT_ELDERL",
+"ABUSE_NEGLECT__OR_EXPLOIT_ELDER",
+"ACCOUNTABILITY_CNT",
+"AGGRAVATED_ANIMAL_CRUELTY_CNT",
+"AGGRAVATED_DUI_CNT",
+"AGGRAVATED_SEXUAL_INTERCOURSE_W",
+"ALL_OTHER_CNT",
+"ANIMAL_CRUELTY_CNT",
+"ARSON_CNT",
+"ARSON___NEGLIGENT_CNT",
+"ASSAULT_NON_AGGRAVATED__REASONA",
+"ASSAULT_ON_A_MINOR_CNT",
+"ASSAULT_WITH_A_WEAPON_CNT",
+"ASSAULT_WITH_BODILY_FLUID_CNT",
+"ASSAULT_WITH_BODILY_FLUIDS_NON_",
+"ASSAULT__AGGRAVATED_CNT",
+"ASSAULT__BY_COERCION___INTIMIDA",
+"ASSAULT__ON_A_PEACE_OR_JUDICIAL",
+"ASSAULT__PHYSICAL_CNT",
+"ASSAULT__SIMPLE__MINOR_INJURIES",
+"ATTEMPT_CNT",
+"ATTEMPTED_HOMICIDE_CNT",
+"BAIL_JUMPING_CNT",
+"BOMB_THREAT_CNT",
+"BRIBERY_IN_COMPOUNDING_A_FELONY",
+"BURGLARY__AGGRAVATED_CNT",
+"BURGLARY__NON_RESIDENCE_CNT",
+"BURGLARY__RESIDENCE_CNT",
+"CARRYING_A_CONCEALED_WEAPON_WHE"
+]
+],
+[
+"https://services6.arcgis.com/rCC3yWJa2mjYtKDP/arcgis/rest/services/Parks_Incidents_WFL1/FeatureServer/1",
+"parks_inc_count_cfs",
+155,
+[
+"OBJECTID",
+"Name",
+"TOTAL_CNT",
+"Address",
+"Classification",
+"Acres",
+"System_Sub",
+"UseLevel",
+"ParkStatus",
+"MasterPlan",
+"AdoptedYr",
+"FacilityID",
+"PMD_Name",
+"PMD_Alt_Name",
+"LastEditor",
+"DateModified",
+"F911_Hang_Up_CNT",
+"Abandon_Animal_ACO_CNT",
+"Abandoned_Vehicle_CNT",
+"Accident_Alert_Policy_CNT",
+"Accident_DUI_CNT",
+"Accident_Fatality_CNT",
+"Accident_Hit_and_Run_CNT",
+"Accident_Private_Property_CNT",
+"Accident_Property_Damage_CNT",
+"Accident_w_Injuries_CNT",
+"Accident_Non_Investigated_CNT",
+"Airplane_Crash_CNT",
+"Alarm_CNT",
+"Alarm_Hold_Up_CNT",
+"Animal_Complaint_ACO_CNT",
+"Animal_Control_CNT",
+"Area_Check_CNT",
+"Assault_CNT",
+"Assist_Fire_CNT",
+"Assist_Police_CNT",
+"Attempt_to_Locate_CNT",
+"Bomb_Incident_CNT",
+"Burglary_CNT",
+"Burglary_Attempted_CNT",
+"COPS_CNT",
+"Child_Abuse_CNT",
+"Civil_CNT",
+"Criminal_Endangerment_CNT",
+"Custodial_Interference_CNT"
+]
+],
+[
+"https://services6.arcgis.com/rCC3yWJa2mjYtKDP/arcgis/rest/services/Parks_Incidents_WFL1/FeatureServer/2",
+"billings_parks",
+155,
+[
+"OBJECTID",
+"Name",
+"Classification",
+"Acres",
+"System_Sub",
+"UseLevel",
+"ParkStatus",
+"MasterPlan",
+"AdoptedYr",
+"Address",
+"FacilityID",
+"PMD_Name",
+"PMD_Alt_Name",
+"LastEditor",
+"DateModified",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services6.arcgis.com/rCC3yWJa2mjYtKDP/arcgis/rest/services/Parks_Incidents_WFL1/FeatureServer/3",
+"bpd_zones",
+9,
+[
+"OBJECTID",
+"LAW",
+"ID",
+"ESN",
+"LastUpdate",
+"Data_Maintained_By",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"5970ce20b6b545158d6c0b877f8ca54a": {
+"st": "mt",
+"title": "Solid Waste LGO Overview",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/JMAJrTsHNLrSsWf5/arcgis/rest/services/Solid_Waste_LGO_Overview/FeatureServer",
+"owner": "samanthamazzo_BCGIS",
+"mod": "2026-08",
+"ext": [],
+"snip": "",
+"layers": []
+},
+"58ffbea667c545d7be6c14f1d72e4f39": {
+"st": "mt",
+"title": "Food_Inspections",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/t5bBilyjIAdXv2Ae/arcgis/rest/services/Food_Inspections/FeatureServer",
+"owner": "BooneHD1",
+"mod": "2024-04",
+"ext": [],
+"snip": "",
+"layers": [
+[
+"https://services2.arcgis.com/t5bBilyjIAdXv2Ae/arcgis/rest/services/Food_Inspections/FeatureServer/0",
+"Establishments",
+0,
+[
+"OBJECTID",
+"est_type",
+"risk_category",
+"status",
+"start_date",
+"end_date",
+"notes",
+"assigned_staff",
+"est_name",
+"est_addr",
+"est_csz",
+"est_ph",
+"est_em",
+"own_name",
+"own_addr",
+"own_ph",
+"prop_name",
+"prop_addr",
+"prop_ph",
+"own_type",
+"est_water",
+"est_waste",
+"capacity",
+"operating_months",
+"checkout_lanes",
+"operating_hours",
+"most_recent_payment",
+"most_recent_application",
+"payment_method",
+"payment_notes",
+"last_edited_date",
+"created_user",
+"created_date",
+"last_edited_user",
+"recent_violations",
+"permit_number",
+"last_routine_inspection",
+"billing_other",
+"date_permit_sent",
+"communication_pref",
+"seasonal",
+"non_profit",
+"billing_email",
+"permit_year",
+"permit_expire_year"
+]
+]
+]
+},
+"b88641a76708487b943425ed2e4751eb": {
+"st": "mt",
+"title": "Campus and Facility Assets",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/wFMTmfA0r0EYbLS3/arcgis/rest/services/Comm_Maps_Conta_10282024/FeatureServer",
+"owner": "Community_Maps",
+"mod": "2026-10",
+"ext": [
+[
+-114.35,
+45.48
+],
+[
+-104.07,
+48.54
+]
+],
+"snip": "Campus and facility asset layers for buildings, pavement, landscape areas, pavement markings, and maintenance tracking.",
+"layers": [
+[
+"https://services3.arcgis.com/wFMTmfA0r0EYbLS3/arcgis/rest/services/Comm_Maps_Conta_10282024/FeatureServer/2",
+"PavementMarkingLines",
+14601,
+[
+"OBJECTID",
+"FACILITYID",
+"MARKTYPE",
+"COLOR",
+"INSTALLDATE",
+"CONDITION",
+"RECLENGTH",
+"OWNEDBY",
+"MAINTBY",
+"LASTUPDATE",
+"LASTEDITOR",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"GlobalID",
+"LINEWIDTH",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/wFMTmfA0r0EYbLS3/arcgis/rest/services/Comm_Maps_Conta_10282024/FeatureServer/5",
+"Structures",
+726,
+[
+"OBJECTID",
+"buildingid",
+"site",
+"shortname",
+"longname",
+"occupancydate",
+"globalid",
+"gid",
+"abrev",
+"lease",
+"bh",
+"agency",
+"uni",
+"org",
+"l_num",
+"status",
+"sqft",
+"shpo_cont",
+"style",
+"shpo_no",
+"arch",
+"smith_num",
+"prop_rec",
+"created_date",
+"created_user",
+"last_edited_date",
+"last_edited_user",
+"cob_hyperlink",
+"prop_rec_msu",
+"hist_reg_num",
+"heritage_status",
+"num_floor",
+"clery_gphy",
+"clery_housing",
+"fmscheduler",
+"operdate",
+"ADDRESS",
+"CITY",
+"STATE",
+"ZIP",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/wFMTmfA0r0EYbLS3/arcgis/rest/services/Comm_Maps_Conta_10282024/FeatureServer/4",
+"StreetPavement",
+3837,
+[
+"OBJECTID",
+"FACILITYID",
+"SURFTYPE",
+"SURFUSE",
+"INSTALLDATE",
+"CONDITION",
+"ACCESSTYPE",
+"OWNEDBY",
+"MAINTBY",
+"LASTUPDATE",
+"LASTEDITOR",
+"MARKCOLOR",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"CalculatedArea",
+"GlobalID",
+"BILLING",
+"ROTATION",
+"DESCRIPT",
+"MAINTENANCE",
+"MAINT_INITIALS",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/wFMTmfA0r0EYbLS3/arcgis/rest/services/Comm_Maps_Conta_10282024/FeatureServer/0",
+"LandscapeArea",
+3031,
+[
+"OBJECTID",
+"FACILITYID",
+"SURFTYPE",
+"INSTALLDATE",
+"CONDITION",
+"OWNEDBY",
+"MAINTBY",
+"LASTUPDATE",
+"LASTEDITOR",
+"Irrigated",
+"Calc_Area",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"GlobalID",
+"CLERY",
+"BILLING",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"f0b2457f4d634ace9f0a43adc6faab5a": {
+"st": "mt",
+"title": "ColstripPropertyLister",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/fhV7YmN3ZH8F4stQ/arcgis/rest/services/ColstripPropertyLister/FeatureServer",
+"owner": "hnishek_gwe",
+"mod": "2024-11",
+"ext": [
+[
+-106.7,
+45.84
+],
+[
+-106.54,
+45.95
+]
+],
+"snip": "Parcel Layers for Colstrip Web Property Lister App",
+"layers": [
+[
+"https://services8.arcgis.com/fhV7YmN3ZH8F4stQ/arcgis/rest/services/ColstripPropertyLister/FeatureServer/0",
+"ColstripVacantParcels",
+286,
+[
+"OBJECTID_1",
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"Assessment",
+"Township",
+"Range",
+"Section",
+"LegalDescr",
+"Subdivisio",
+"Certificat",
+"AddressLin",
+"AddressL_1",
+"CityStateZ",
+"PropAccess",
+"LevyDistri",
+"PropType",
+"Continuous",
+"FallowAcre",
+"FarmsiteAc",
+"ForestAcre",
+"GrazingAcr",
+"WildHayAcr",
+"IrrigatedA",
+"NonQualAcr",
+"TotalAcres",
+"TotalBuild",
+"TotalLandV",
+"TotalValue",
+"OwnerName",
+"OwnerAddre",
+"OwnerAdd_1",
+"OwnerAdd_2",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCo",
+"CareOfTaxp",
+"SHAPE_Leng",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services8.arcgis.com/fhV7YmN3ZH8F4stQ/arcgis/rest/services/ColstripPropertyLister/FeatureServer/1",
+"ColstripParcels",
+1125,
+[
+"OBJECTID_1",
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"Assessment",
+"Township",
+"Range",
+"Section",
+"LegalDescr",
+"Subdivisio",
+"Certificat",
+"AddressLin",
+"AddressL_1",
+"CityStateZ",
+"PropAccess",
+"LevyDistri",
+"PropType",
+"Continuous",
+"FallowAcre",
+"FarmsiteAc",
+"ForestAcre",
+"GrazingAcr",
+"WildHayAcr",
+"IrrigatedA",
+"NonQualAcr",
+"TotalAcres",
+"TotalBuild",
+"TotalLandV",
+"TotalValue",
+"OwnerName",
+"OwnerAddre",
+"OwnerAdd_1",
+"OwnerAdd_2",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCo",
+"CareOfTaxp",
+"SHAPE_Leng",
+"Vacant",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"b529f4ae637b4a85bf33e7d5af7f7ae0": {
+"st": "mt",
+"title": "TETON COUNTY EMERGENCY RESPONSE",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/CSJxiUjasbdZXxL3/arcgis/rest/services/TETON_COUNTY_EMERGENCY_RESPONSE/FeatureServer",
+"owner": "Colesworthy",
+"mod": "2022-05",
+"ext": [
+[
+-112.98,
+47.43
+],
+[
+-111.24,
+48.21
+]
+],
+"snip": "MOBILE MAP PACKAGE",
+"layers": [
+[
+"https://services2.arcgis.com/CSJxiUjasbdZXxL3/arcgis/rest/services/TETON_COUNTY_EMERGENCY_RESPONSE/FeatureServer/0",
+"AccessPoints",
+3674,
+[
+"OBJECTID",
+"Site_NGUID",
+"St_Name",
+"GlobalID",
+"Notes",
+"Geodata_Editing_Notes",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services2.arcgis.com/CSJxiUjasbdZXxL3/arcgis/rest/services/TETON_COUNTY_EMERGENCY_RESPONSE/FeatureServer/1",
+"Towns",
+629,
+[
+"OBJECTID",
+"TOWN_ID",
+"NAME",
+"COUNTY",
+"POP_2010",
+"POP_2000",
+"POP_1990",
+"TYPE",
+"LON",
+"LAT",
+"ELEVATION",
+"ALT_NAMES",
+"MAX_2010",
+"MAX_2000",
+"MAX_1990",
+"GEOID10",
+"SHIFTED",
+"SIZECLASS",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services2.arcgis.com/CSJxiUjasbdZXxL3/arcgis/rest/services/TETON_COUNTY_EMERGENCY_RESPONSE/FeatureServer/2",
+"MileMarkerLocation",
+13205,
+[
+"OBJECTID",
+"DiscrpAgID",
+"DateUpdate",
+"MileMNGUID",
+"MileM_Unit",
+"MileMValue",
+"MileM_Rte",
+"MileM_Type",
+"MileM_Ind"
+]
+],
+[
+"https://services2.arcgis.com/CSJxiUjasbdZXxL3/arcgis/rest/services/TETON_COUNTY_EMERGENCY_RESPONSE/FeatureServer/3",
+"RailroadCenterlines",
+181,
+[
+"OBJECTID",
+"DiscrpAgID",
+"DateUpdate",
+"RS_NGUID",
+"RLOwn",
+"RLOp",
+"RLName",
+"RMPL",
+"RMPH",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/CSJxiUjasbdZXxL3/arcgis/rest/services/TETON_COUNTY_EMERGENCY_RESPONSE/FeatureServer/4",
+"RoadCenterlines",
+2158,
+[
+"OBJECTID",
+"DateUpdate",
+"Effective",
+"Expire",
+"RCL_NGUID",
+"AdNumPre_L",
+"AdNumPre_R",
+"FromAddr_L",
+"ToAddr_L",
+"FromAddr_R",
+"ToAddr_R",
+"Parity_L",
+"Parity_R",
+"St_PreMod",
+"St_PreDir",
+"St_PreTyp",
+"St_PreSep",
+"St_Name",
+"St_PosTyp",
+"St_PosDir",
+"St_PosMod",
+"LSt_PreDir",
+"LSt_Name",
+"LSt_Type",
+"LSt_PosDir",
+"ESN_L",
+"ESN_R",
+"MSAGComm_L",
+"MSAGComm_R",
+"Country_L",
+"Country_R",
+"State_L",
+"State_R",
+"County_L",
+"County_R",
+"AddCode_L",
+"AddCode_R",
+"IncMuni_L",
+"IncMuni_R",
+"UnincCom_L",
+"UnincCom_R",
+"NbrhdCom_L",
+"NbrhdCom_R",
+"PostCode_L",
+"PostCode_R"
+]
+],
+[
+"https://services2.arcgis.com/CSJxiUjasbdZXxL3/arcgis/rest/services/TETON_COUNTY_EMERGENCY_RESPONSE/FeatureServer/5",
+"SiteStructureAddressPoints",
+3686,
+[
+"OBJECTID",
+"DateUpdate",
+"Effective",
+"Expire",
+"Site_NGUID",
+"Country",
+"State",
+"County",
+"AddCode",
+"AddDataURI",
+"Inc_Muni",
+"Uninc_Comm",
+"Nbrhd_Comm",
+"AddNum_Pre",
+"Add_Number",
+"AddNum_Suf",
+"St_PreMod",
+"St_PreDir",
+"St_PreSep",
+"St_Name",
+"St_PosTyp",
+"St_PosDir",
+"St_PosMod",
+"LSt_PreDir",
+"LSt_Name",
+"LSt_Type",
+"LSt_PosDir",
+"ESN",
+"MSAGComm",
+"Post_Comm",
+"Post_Code",
+"Post_Code4",
+"Building",
+"Floor",
+"Unit",
+"Room",
+"Seat",
+"Addtl_Loc",
+"LandmkName",
+"Mile_Post",
+"Place_Type",
+"Placement",
+"Long",
+"Lat",
+"Elev"
+]
+],
+[
+"https://services2.arcgis.com/CSJxiUjasbdZXxL3/arcgis/rest/services/TETON_COUNTY_EMERGENCY_RESPONSE/FeatureServer/6",
+"Driveways",
+3889,
+[
+"OBJECTID",
+"ROAD_TYPE",
+"NOTES",
+"LENGTH_MI_",
+"LENGTH_FT_",
+"GlobalID",
+"Status",
+"Site_NGUID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/CSJxiUjasbdZXxL3/arcgis/rest/services/TETON_COUNTY_EMERGENCY_RESPONSE/FeatureServer/7",
+"HydrologyPolygon",
+40988,
+[
+"OBJECTID",
+"DiscrpAgID",
+"DateUpdate",
+"HP_NGUID",
+"HP_Type",
+"HP_Name",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/CSJxiUjasbdZXxL3/arcgis/rest/services/TETON_COUNTY_EMERGENCY_RESPONSE/FeatureServer/8",
+"HydrologyLine",
+67704,
+[
+"OBJECTID",
+"DiscrpAgID",
+"DateUpdate",
+"HS_NGUID",
+"HS_Type",
+"HS_Name",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/CSJxiUjasbdZXxL3/arcgis/rest/services/TETON_COUNTY_EMERGENCY_RESPONSE/FeatureServer/9",
+"OwnerParcel",
+10542,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"DbaName",
+"CareOfTaxpayer",
+"CreationDate",
+"Creator",
+"EditDate"
+]
+],
+[
+"https://services2.arcgis.com/CSJxiUjasbdZXxL3/arcgis/rest/services/TETON_COUNTY_EMERGENCY_RESPONSE/FeatureServer/10",
+"CountyOrEquivalentBoundary",
+55,
+[
+"OBJECTID",
+"DiscrpAgID",
+"DateUpdate",
+"Effective",
+"Expire",
+"CntyNGUID",
+"Country",
+"State",
+"County",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/CSJxiUjasbdZXxL3/arcgis/rest/services/TETON_COUNTY_EMERGENCY_RESPONSE/FeatureServer/12",
+"buildingFootprints",
+9222,
+[
+"OBJECTID",
+"Montana_ID",
+"AREA",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"cb83eff0f5144b5aafa64d84b3ca4166": {
+"st": "mt",
+"title": "Missoula-Granite Building Footprints 2019",
+"type": "Feature Service",
+"url": "https://gis.dnrc.mt.gov/arcgis/rest/services/WRD/WOB_Floodplain/MapServer/9",
+"owner": "Archive_DNRC",
+"mod": "2024-04",
+"ext": [
+[
+-114.48,
+46.16
+],
+[
+-113.04,
+47.1
+]
+],
+"snip": "High resolution terrain elevation data from the Missoula-Granite dataset",
+"layers": [
+[
+"https://gis.dnrc.mt.gov/arcgis/rest/services/WRD/WOB_Floodplain/MapServer/9",
+"Missoula-Granite Building Footprints 2019",
+58747,
+[
+"OBJECTID",
+"AVG_HEIGHT",
+"MIN_LAG",
+"area_sq_ft",
+"Shape",
+"Shape.STArea()",
+"Shape.STLength()"
+]
+]
+]
+},
+"9c09d51e9d0c494fb352dfd67c463d0c": {
+"st": "mt",
+"title": "Pedestrian Crashes _2020 _ 2024_ Missoula Planning Area Scale_",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/HfwHS0BxZBQ1E5DY/arcgis/rest/services/Pedestrian_Crashes__2020___2024__Missoula_Planning_Area_Scale_/FeatureServer",
+"owner": "cmenefee_MSLA",
+"mod": "2026-12",
+"ext": [
+[
+-114.16,
+46.76
+],
+[
+-113.82,
+46.98
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services.arcgis.com/HfwHS0BxZBQ1E5DY/arcgis/rest/services/Pedestrian_Crashes__2020___2024__Missoula_Planning_Area_Scale_/FeatureServer/2",
+"Pedestrian Crashes (2020 - 2024, Missoula Planning Area Scale)",
+176,
+[
+"OBJECTID",
+"Motorcyclist",
+"Motorcyclist_Rider",
+"Wrong_Way_Driver_1_0",
+"attrib__Motorcycle_Rider",
+"attrib__Motorcyclist",
+"County__Geo_",
+"AADT",
+"ANIMAL_SPECIES",
+"Adverse_Light_Conditions",
+"CHSP",
+"Careless_Inattentive_Distracted",
+"Centerline_Rumble_Strips__Crash",
+"Crash_Date___Time",
+"Crash_ID",
+"Crosswind_Crashes",
+"District__From_Crash_Report_",
+"Financial_District",
+"FSI_Related",
+"FSI_RELATED_1",
+"Functional_Class",
+"Fatal_Serious_Injury_Crash_Y_N",
+"GN_Intersection_ID",
+"Goverment_Owner",
+"Geopoint__Lat_Long_",
+"Geopoint__X_Y_",
+"Icy_Road_Conditions",
+"Impaired_Driver_Involved__Alcoh",
+"Impaired_Driver_Involved__Poly_",
+"Intersection_Related",
+"Large_Vehicle_Involved",
+"MDT_Crash_Summary",
+"MILE_OFFSET",
+"Number_of_Lanes",
+"OD_50_65",
+"OD_66_PLUS",
+"Older_Driver__50_64__Involved",
+"Older_Driver__65___Involved",
+"Pedestrian___Bicycle",
+"Rural___Urban",
+"Reference_Post",
+"Reference_Post_and_Offset__Inte",
+"Roadway_Departure",
+"A_Type_Injury",
+"Collision_Type"
+]
+]
+]
+},
+"d0725c70e97446bbb71a5d4fa8d16590": {
+"st": "mt",
+"title": "Building Footprints 2025",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/9RL0UDVaNxg1PvwI/arcgis/rest/services/Building_Footprints_2025/FeatureServer",
+"owner": "COGF_AGOL_admin",
+"mod": "2026-06",
+"ext": [
+[
+-111.45,
+47.43
+],
+[
+-111.15,
+47.58
+]
+],
+"snip": "Building footprints within and around the City of Great Falls. Hand digitized and subject to change.",
+"layers": [
+[
+"https://services3.arcgis.com/9RL0UDVaNxg1PvwI/arcgis/rest/services/Building_Footprints_2025/FeatureServer/13",
+"BuildingFootprints2025",
+34916,
+[
+"OBJECTID",
+"OBJECTID_1",
+"Name",
+"Type",
+"Edited",
+"GlobalID",
+"Status",
+"Edited_Date",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"6c67b4b839f949a6a396e914c7afbbdc": {
+"st": "mt",
+"title": "Little Shell Chippewa Headquarters",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/juqcZ3KnfEqg8N1S/arcgis/rest/services/Map/FeatureServer",
+"owner": "CSK418@mt.gov_mtdphhs",
+"mod": "2024-10",
+"ext": [
+[
+-111.32,
+47.51
+],
+[
+-111.32,
+47.51
+]
+],
+"snip": "A point  and facility polygon containing the location of the Little Shell Chippewa Headquarters in Great Falls.",
+"layers": [
+[
+"https://services3.arcgis.com/juqcZ3KnfEqg8N1S/arcgis/rest/services/Map/FeatureServer/0",
+"LittleShellChippewaTribeHeadquarters",
+1,
+[
+"OBJECTID",
+"DiscrpAgID",
+"DateUpdate",
+"Effective",
+"Expire",
+"NGUID",
+"Country",
+"State",
+"County",
+"Inc_Muni",
+"Uninc_Comm",
+"Nbrhd_Comm",
+"AddNum_Pre",
+"Add_Number",
+"AddNum_Suf",
+"St_PreMod",
+"St_PreDir",
+"St_PreTyp",
+"St_PreSep",
+"St_Name",
+"St_PosTyp",
+"St_PosDir",
+"St_PosMod",
+"LSt_PreDir",
+"LSt_Name",
+"LSt_Typ",
+"LSt_PosDir",
+"Post_Comm",
+"Post_Code",
+"PostCodeEx",
+"Building",
+"Floor",
+"Unit",
+"Room",
+"Seat",
+"Addtl_Loc",
+"LandmkName",
+"Milepost",
+"Place_Type",
+"Placement",
+"Longitude",
+"Latitude",
+"Elevation",
+"MT_PlcType",
+"ParcelID"
+]
+],
+[
+"https://services3.arcgis.com/juqcZ3KnfEqg8N1S/arcgis/rest/services/Map/FeatureServer/1",
+"LittleShellHeadquartersFacility",
+1,
+[
+"OBJECTID",
+"BUILD_ID",
+"OCC_CLS",
+"PRIM_OCC",
+"SEC_OCC",
+"PROP_ADDR",
+"PROP_CITY",
+"PROP_ST",
+"PROP_ZIP",
+"OUTBLDG",
+"HEIGHT",
+"SQMETERS",
+"SQFEET",
+"H_ADJ_ELEV",
+"L_ADJ_ELEV",
+"FIPS",
+"CENSUSCODE",
+"PROD_DATE",
+"SOURCE",
+"USNG",
+"LONGITUDE",
+"LATITUDE",
+"IMAGE_NAME",
+"IMAGE_DATE",
+"VAL_METHOD",
+"REMARKS",
+"UUID",
+"STATE_FIPS",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"731c41f6ff0b4eaa92cf3ce4790ec4fb": {
+"st": "mt",
+"title": "DWR Citizen Scientist Grant Test Survey Rev 1a View Only",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/bClBLM5yztcruqqI/arcgis/rest/services/DWR_Citizen_Scientist_Grant_Test_Survey_Rev_1a_View_Only/FeatureServer",
+"owner": "bobhollis",
+"mod": "2021-10",
+"ext": [],
+"snip": "",
+"layers": [
+[
+"https://services9.arcgis.com/bClBLM5yztcruqqI/arcgis/rest/services/DWR_Citizen_Scientist_Grant_Test_Survey_Rev_1a_View_Only/FeatureServer/0",
+"DWR_Citizen_Scientist_Grant_Test_Survey_Rev_1a",
+76,
+[
+"objectid",
+"globalid",
+"username",
+"userpassword",
+"passwordLU",
+"name",
+"ppe",
+"primarylocation",
+"surveyresult",
+"location",
+"locationName",
+"creekconditions",
+"creeklocation",
+"appliances",
+"camping_gear",
+"furniture",
+"mattriess",
+"shopping_cart",
+"other_bulky_items",
+"electrornic_cords",
+"entertainment_items",
+"other_electronics",
+"portable_electronics",
+"televisions_monitors",
+"beer_bottle",
+"beverage_bottle",
+"broken_glass",
+"juice_glass",
+"other_glass",
+"single_serve_wine",
+"soda",
+"sports_drink",
+"tea_coffee_glass",
+"water",
+"wine",
+"chemicals",
+"paint",
+"pesticides",
+"medication",
+"needles",
+"other_medical",
+"beer_metal",
+"beverage_packaging_metal",
+"food_packaging",
+"juice_metal"
+]
+]
+]
+},
+"2f142c39fe6c4cf5b57f44a49b99e2ce": {
+"st": "mt",
+"title": "Butte County Poverty and Health Rankings",
+"type": "Feature Service",
+"url": "https://services4.arcgis.com/eeULstZhYSemxYF5/arcgis/rest/services/Butte County Poverty and Health Rankings/FeatureServer",
+"owner": "Student_CCAC_C1_23",
+"mod": "2026-06",
+"ext": [],
+"snip": "Output generated from Join Features",
+"layers": []
+},
+"39d63d00228b41ed8e905b0fb812f70d": {
+"st": "mt",
+"title": "Bozeman Population 2020_WFL1",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Bozeman_Population_2020_WFL1/FeatureServer",
+"owner": "h58x932_sscmsu",
+"mod": "2026-12",
+"ext": [
+[
+-111.35,
+45.46
+],
+[
+-110.78,
+46.19
+]
+],
+"snip": "This map displays 2020 U.S. Census tract population across Bozeman, Montana, along with municipal boundaries and major street networks to sh",
+"layers": [
+[
+"https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Bozeman_Population_2020_WFL1/FeatureServer/0",
+"City_Limits",
+6,
+[
+"FID",
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Bozeman_Population_2020_WFL1/FeatureServer/1",
+"Roads",
+6558,
+[
+"FID",
+"OBJECTID",
+"DIRPRE",
+"ROADNAME",
+"ROADTYPE",
+"DIRSUF",
+"FRADDL",
+"TOADDL",
+"FRADDR",
+"TOADDR",
+"SPEED",
+"LANES",
+"ZIPCODE",
+"FACILITYID",
+"LEGACYID",
+"DIR",
+"DIVIDED",
+"FC",
+"DATE",
+"RESPONSIBI",
+"Shape__Len",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Bozeman_Population_2020_WFL1/FeatureServer/2",
+"Bozeman_2020_Census",
+18,
+[
+"OBJECTID",
+"GEOID",
+"NAME",
+"COUNTYFP20",
+"POPTOT",
+"POPPCAP",
+"POPWH",
+"POPBL",
+"POPAI",
+"POPAS",
+"POPNH",
+"POPOT",
+"POP2MO",
+"POPWHPCT",
+"POPBLPCT",
+"POPAIPCT",
+"POPASPCT",
+"POPNHPCT",
+"POPOTPCT",
+"POP2MOPCT",
+"POPWHC",
+"POPBLC",
+"POPAIC",
+"POPASC",
+"POPNHC",
+"POPOTC",
+"POPWHCPCT",
+"POPBLCPCT",
+"POPAICPCT",
+"POPASCPCT",
+"POPNHCPCT",
+"POPOTCPCT",
+"POPHSP",
+"POPNHSP",
+"POPHSPPCT",
+"POPNHSPPCT",
+"POP18OV",
+"POP18OVPCT",
+"HUTOT",
+"HUOCC",
+"HUVAC",
+"HUOCCPCT",
+"HUVACPCT",
+"POPGQ",
+"POPGQIN"
+]
+],
+[
+"https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Bozeman_Population_2020_WFL1/FeatureServer/3",
+"Bozeman_2010_Census",
+15,
+[
+"OBJECTID",
+"COUNTYFP10",
+"NAMELSAD10",
+"PopTotal",
+"OneRace",
+"White",
+"Black",
+"AIAN",
+"Asian",
+"NHPI",
+"OtherRace",
+"MultiRace",
+"Hisp",
+"NotHisp",
+"HouseUnit",
+"Occupied",
+"Vacant",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"835333aa580e45568284d6d00151dfbe": {
+"st": "mt",
+"title": "Bozeman Population 2010_WFL1",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Bozeman_Population_2010_WFL1/FeatureServer",
+"owner": "h58x932_sscmsu",
+"mod": "2026-12",
+"ext": [
+[
+-111.35,
+45.46
+],
+[
+-110.78,
+46.19
+]
+],
+"snip": "This map displays 2010 U.S. Census Tract population counts across Bozeman, Montana, along with municipal boundaries and major street network",
+"layers": [
+[
+"https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Bozeman_Population_2010_WFL1/FeatureServer/0",
+"City_Limits",
+6,
+[
+"FID",
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Bozeman_Population_2010_WFL1/FeatureServer/1",
+"Roads",
+6558,
+[
+"FID",
+"OBJECTID",
+"DIRPRE",
+"ROADNAME",
+"ROADTYPE",
+"DIRSUF",
+"FRADDL",
+"TOADDL",
+"FRADDR",
+"TOADDR",
+"SPEED",
+"LANES",
+"ZIPCODE",
+"FACILITYID",
+"LEGACYID",
+"DIR",
+"DIVIDED",
+"FC",
+"DATE",
+"RESPONSIBI",
+"Shape__Len",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Bozeman_Population_2010_WFL1/FeatureServer/2",
+"Bozeman_2020_Census",
+18,
+[
+"OBJECTID",
+"GEOID",
+"NAME",
+"COUNTYFP20",
+"POPTOT",
+"POPPCAP",
+"POPWH",
+"POPBL",
+"POPAI",
+"POPAS",
+"POPNH",
+"POPOT",
+"POP2MO",
+"POPWHPCT",
+"POPBLPCT",
+"POPAIPCT",
+"POPASPCT",
+"POPNHPCT",
+"POPOTPCT",
+"POP2MOPCT",
+"POPWHC",
+"POPBLC",
+"POPAIC",
+"POPASC",
+"POPNHC",
+"POPOTC",
+"POPWHCPCT",
+"POPBLCPCT",
+"POPAICPCT",
+"POPASCPCT",
+"POPNHCPCT",
+"POPOTCPCT",
+"POPHSP",
+"POPNHSP",
+"POPHSPPCT",
+"POPNHSPPCT",
+"POP18OV",
+"POP18OVPCT",
+"HUTOT",
+"HUOCC",
+"HUVAC",
+"HUOCCPCT",
+"HUVACPCT",
+"POPGQ",
+"POPGQIN"
+]
+],
+[
+"https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Bozeman_Population_2010_WFL1/FeatureServer/3",
+"Bozeman_2010_Census",
+15,
+[
+"OBJECTID",
+"COUNTYFP10",
+"NAMELSAD10",
+"PopTotal",
+"OneRace",
+"White",
+"Black",
+"AIAN",
+"Asian",
+"NHPI",
+"OtherRace",
+"MultiRace",
+"Hisp",
+"NotHisp",
+"HouseUnit",
+"Occupied",
+"Vacant",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"1cf36257c5fb474fab6da983c62a4a5d": {
+"st": "mt",
+"title": "COB_Hardscape_Buildings",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/wFMTmfA0r0EYbLS3/arcgis/rest/services/COB_Hardscape_Buildings/FeatureServer",
+"owner": "z58d319_msubozeman",
+"mod": "2025-01",
+"ext": [
+[
+-114.27,
+45.48
+],
+[
+-104.07,
+48.54
+]
+],
+"snip": "Hardscape and Building Footprints",
+"layers": [
+[
+"https://services3.arcgis.com/wFMTmfA0r0EYbLS3/arcgis/rest/services/COB_Hardscape_Buildings/FeatureServer/0",
+"MSU_Hardscape",
+2375,
+[
+"OBJECTID",
+"FACILITYID",
+"SURFTYPE",
+"SURFUSE",
+"INSTALLDATE",
+"CONDITION",
+"ACCESSTYPE",
+"OWNEDBY",
+"MAINTBY",
+"LASTUPDATE",
+"LASTEDITOR",
+"MARKCOLOR",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"CalculatedArea",
+"GlobalID",
+"BILLING",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/wFMTmfA0r0EYbLS3/arcgis/rest/services/COB_Hardscape_Buildings/FeatureServer/1",
+"MSU Structures",
+391,
+[
+"OBJECTID",
+"buildingid",
+"site",
+"shortname",
+"longname",
+"occupancydate",
+"globalid",
+"gid",
+"abrev",
+"lease",
+"bh",
+"agency",
+"uni",
+"org",
+"l_num",
+"status",
+"sqft",
+"shpo_cont",
+"style",
+"shpo_no",
+"arch",
+"smith_num",
+"prop_rec",
+"created_date",
+"created_user",
+"last_edited_date",
+"last_edited_user",
+"cob_hyperlink",
+"prop_rec_msu",
+"hist_reg_num",
+"heritage_status",
+"num_floor",
+"clery_gphy",
+"clery_housing",
+"fmscheduler",
+"operdate",
+"ADDRESS",
+"CITY",
+"STATE",
+"ZIP",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"1ec3eb84daa645589bcb1f77f459da6c": {
+"st": "mt",
+"title": "CampusMapPublisher",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/wFMTmfA0r0EYbLS3/arcgis/rest/services/CampusMapPublisher/FeatureServer",
+"owner": "z58d319_msubozeman",
+"mod": "2025-01",
+"ext": [
+[
+-114.27,
+45.48
+],
+[
+-104.07,
+48.54
+]
+],
+"snip": "Building footprint feature layer for use int he campus map",
+"layers": [
+[
+"https://services3.arcgis.com/wFMTmfA0r0EYbLS3/arcgis/rest/services/CampusMapPublisher/FeatureServer/2",
+"Campus Map",
+744,
+[
+"OBJECTID",
+"buildingid",
+"site",
+"shortname",
+"longname",
+"occupancydate",
+"globalid",
+"gid",
+"abrev",
+"lease",
+"bh",
+"agency",
+"uni",
+"org",
+"l_num",
+"status",
+"sqft",
+"shpo_cont",
+"style",
+"shpo_no",
+"arch",
+"smith_num",
+"prop_rec",
+"created_date",
+"created_user",
+"last_edited_date",
+"last_edited_user",
+"cob_hyperlink",
+"prop_rec_msu",
+"hist_reg_num",
+"heritage_status",
+"num_floor",
+"clery_gphy",
+"clery_housing",
+"fmscheduler",
+"operdate",
+"ADDRESS",
+"CITY",
+"STATE",
+"ZIP",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"82f7bd32d2114f3f9294fddb8315a014": {
+"st": "mt",
+"title": "Kalispell_Alternate_Route",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/dKlvxNSUvl36IGMp/arcgis/rest/services/Kalispell_Alternate_Route/FeatureServer",
+"owner": "MDT_Admin",
+"mod": "2014-09",
+"ext": [
+[
+-114.35,
+48.16
+],
+[
+-114.29,
+48.24
+]
+],
+"snip": "This service shows the current development of the Kalispell Alternate Route. Its intent is for identification and mapping.",
+"layers": [
+[
+"https://services1.arcgis.com/dKlvxNSUvl36IGMp/arcgis/rest/services/Kalispell_Alternate_Route/FeatureServer/0",
+"Kalispell Alternate Route",
+25,
+[
+"OBJECTID",
+"CORRIDOR",
+"DEPT_ROUTE",
+"ROUTE_NAME",
+"SIGN_ROUTE",
+"ROUTE_TYPE",
+"SYSTEM",
+"FC",
+"SURF_TYPE",
+"SURF_WIDTH",
+"LANES",
+"DIVIDED",
+"ONEWAY",
+"STATE_RESP",
+"STATE_MAIN",
+"MAINT_SEC",
+"RECON_ID",
+"RECON_YEAR",
+"IMPRV_ID",
+"IMPRV_YEAR",
+"CITY",
+"COUNTY",
+"MILES_3D",
+"SEGMENT",
+"PHASE"
+]
+]
+]
+},
+"c9d95f292d5c4e8b9c83d85d35c3c901": {
+"st": "mt",
+"title": "Water Infrastructure",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/WaterInfrastructure/FeatureServer",
+"owner": "City_of_Kalispell",
+"mod": "2026-05",
+"ext": [
+[
+-114.4,
+48.13
+],
+[
+-114.27,
+48.29
+]
+],
+"snip": "Water Infrastructure for the City of Kalispell",
+"layers": [
+[
+"https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/WaterInfrastructure/FeatureServer/1165",
+"Backflow Preventer",
+67,
+[
+"OBJECTID",
+"AssetID",
+"Ownership",
+"Year",
+"PipeMaterial",
+"PipeDiameter",
+"Type",
+"Notes",
+"ProjectName",
+"UID",
+"GlobalID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date"
+]
+],
+[
+"https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/WaterInfrastructure/FeatureServer/911",
+"Flushing Device",
+44,
+[
+"OBJECTID",
+"AssetID",
+"Ownership",
+"DeviceType",
+"Year",
+"Size",
+"LocationType",
+"Manufacturer",
+"ProjectName",
+"Notes",
+"UID",
+"GlobalID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date"
+]
+],
+[
+"https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/WaterInfrastructure/FeatureServer/33",
+"Meter Pit",
+4080,
+[
+"OBJECTID",
+"AssetID",
+"Ownership",
+"Type",
+"Year",
+"MeterInstalled",
+"Notes",
+"ProjectName",
+"PipeDiameter",
+"Address",
+"AddressUnits",
+"UID",
+"GlobalID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date"
+]
+],
+[
+"https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/WaterInfrastructure/FeatureServer/34",
+"Curb Stop",
+11133,
+[
+"OBJECTID",
+"AssetID",
+"Ownership",
+"Year",
+"upPipeMaterial",
+"downpipematerial",
+"PipeDiameter",
+"Dimension1",
+"Dimension2",
+"Address",
+"AddressUnits",
+"Notes",
+"ProjectName",
+"UID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"GlobalID"
+]
+],
+[
+"https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/WaterInfrastructure/FeatureServer/1177",
+"Air Relief Valve",
+30,
+[
+"OBJECTID",
+"GlobalID",
+"AssetID",
+"Ownership",
+"Type",
+"Year",
+"PipeMaterial",
+"TapSize",
+"PipeDiameter",
+"AccessDiameter",
+"RimElevation",
+"Manufacturer",
+"Notes",
+"ProjectName",
+"UID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date"
+]
+],
+[
+"https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/WaterInfrastructure/FeatureServer/1168",
+"Fire Hydrant",
+2200,
+[
+"OBJECTID",
+"AssetID",
+"Ownership",
+"Year",
+"InstallContractor",
+"Manufacturer",
+"Model",
+"Elevation",
+"FlowPSI",
+"MeasuredFlow",
+"EstimatedFlow",
+"DynamicPressure",
+"StaticPressure",
+"MDDAvg",
+"MDD_MAX",
+"MDD_MIN",
+"ADD_AVG",
+"ADD_MAX",
+"ADD_MIN",
+"AFF_EXIST",
+"TestDate",
+"DateLastFlushed",
+"PressureZone",
+"Notes",
+"ProjectName",
+"AirRelief",
+"UID",
+"GlobalID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"DrainageBasinReceivingWaters"
+]
+],
+[
+"https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/WaterInfrastructure/FeatureServer/1",
+"Storage Tank Outlet",
+2,
+[
+"OBJECTID",
+"AssetID",
+"Year",
+"PipeMaterial",
+"PipeDiameter",
+"PressureZone",
+"Notes",
+"Name",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"UID",
+"GlobalID"
+]
+],
+[
+"https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/WaterInfrastructure/FeatureServer/0",
+"Storage Drain",
+21,
+[
+"OBJECTID",
+"AssetID",
+"Year",
+"PipeMaterial",
+"PipeDiameter",
+"PressureZone",
+"Notes",
+"Name",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"UID",
+"GlobalID",
+"Shape__Length"
+]
+],
+[
+"https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/WaterInfrastructure/FeatureServer/36",
+"Storage",
+5,
+[
+"OBJECTID",
+"AssetID",
+"Ownership",
+"Type",
+"Year",
+"Name",
+"Address",
+"TankMixer",
+"PumpOnElevation",
+"PumpOffElevation",
+"OverflowElevation",
+"ElevationAtTop",
+"ElevationAtBottom",
+"ElevationAtGround",
+"Material",
+"PressureZone",
+"Notes",
+"UID",
+"GlobalID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date"
+]
+],
+[
+"https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/WaterInfrastructure/FeatureServer/37",
+"Water Manhole",
+12,
+[
+"OBJECTID",
+"AssetID",
+"Ownership",
+"Type",
+"Year",
+"PipeMaterial",
+"PipeDiameter",
+"AccessDiameter",
+"BuryDepth",
+"RimElevation",
+"Notes",
+"ProjectName",
+"UID",
+"GlobalID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"ChimneySealed"
+]
+],
+[
+"https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/WaterInfrastructure/FeatureServer/38",
+"Sampling Station",
+27,
+[
+"OBJECTID",
+"StationID",
+"Address",
+"Notes",
+"GlobalID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date"
+]
+],
+[
+"https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/WaterInfrastructure/FeatureServer/39",
+"Pump Station",
+15,
+[
+"OBJECTID",
+"AssetID",
+"Ownership",
+"PumpType",
+"Name",
+"Year",
+"Capacity",
+"ElevationAtGround",
+"Notes",
+"ProjectName",
+"UID",
+"GlobalID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date"
+]
+]
+]
+},
+"4a569104af404f15abd47d0f97b26649": {
+"st": "mt",
+"title": "Custer_Buildings view",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/BdATyziEJtlnKTHi/arcgis/rest/services/Custer_Buildings_view/FeatureServer",
+"owner": "city@milescity",
+"mod": "2023-08",
+"ext": [
+[
+-106.18,
+45.79
+],
+[
+-104.75,
+46.86
+]
+],
+"snip": "A visual Reference Layer of building footprints in Custer county and miles city.",
+"layers": [
+[
+"https://services1.arcgis.com/BdATyziEJtlnKTHi/arcgis/rest/services/Custer_Buildings_view/FeatureServer/0",
+"Custer_Buildings",
+9958,
+[
+"FID",
+"Blockgroup",
+"StateAbbre",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+]
+]
+}
+}

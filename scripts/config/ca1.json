@@ -1,0 +1,1 @@
+{"layers": [{"name": "ca_bak", "url": "https://services3.arcgis.com/OKildAHLkXjQX8Ca/arcgis/rest/services/VacantBuildings/FeatureServer/0", "where": "1=1", "fields": ["FID", "USER_ADDRE", "USER_WARD"]}]}

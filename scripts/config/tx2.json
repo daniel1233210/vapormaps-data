@@ -1,0 +1,42 @@
+{
+"layers": [
+{
+"name": "tx_sa",
+"url": "https://services.arcgis.com/g1fRTDLeMgspWrYp/arcgis/rest/services/OHP_Vacant_Buildings_Table_Public/FeatureServer/0",
+"where": "1=1",
+"fields": [
+"OBJECTID",
+"Situs",
+"RegistrationStatus",
+"SingleFamily",
+"HistoricDistrict",
+"LatestInspectionDate"
+]
+},
+{
+"name": "tx_arl",
+"url": "https://services.arcgis.com/jXi5GuMZwfCYtZP9/arcgis/rest/services/DSSMap_PublicView/FeatureServer/0",
+"where": "CaseStatus='O'",
+"fields": [
+"ObjectID",
+"LocationAddress",
+"PropertyType",
+"CaseType",
+"CaseStatus"
+]
+},
+{
+"name": "tx_paris",
+"url": "https://services2.arcgis.com/YXGc5lG6eRCB6XBL/arcgis/rest/services/Planned_Demolitions/FeatureServer/0",
+"where": "1=1",
+"fields": [
+"OBJECTID",
+"House__",
+"Street_Name",
+"BSC_Meeting_Date",
+"Demolition___Incomplete",
+"Priority"
+]
+}
+]
+}

@@ -1,0 +1,5181 @@
+{
+"e3f9d86a19c34cdfa99732f0e58de6cd": {
+"st": "ak",
+"title": "VacantParcels2025",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/VacantParcels2025/FeatureServer",
+"owner": "KIB_USER",
+"mod": "2026-08",
+"ext": [
+[
+-156.82,
+55.76
+],
+[
+-151.79,
+58.98
+]
+],
+"snip": "Parcels, Labeled as Vacant as of 4/25/2025 within the Kodiak Island Borough",
+"layers": [
+[
+"https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/VacantParcels2025/FeatureServer/0",
+"VacantParcels2025",
+4192,
+[
+"OBJECTID",
+"Parcels_prop_id",
+"PACS_Data_TCA",
+"PACS_Data_S",
+"PACS_Data_geo_id",
+"PACS_Data_Exempt_Code_1",
+"PACS_Data_Zone_Type",
+"PACS_Data_Usage",
+"PACS_Data_first_name",
+"PACS_Data_last_name",
+"PACS_Data_Legal_Description",
+"PACS_Data_Street_Num",
+"PACS_Data_Street_Name",
+"PACS_Data_Street_Direction",
+"PACS_Data_Unit",
+"PACS_Data_Mail_Line_1",
+"PACS_Data_Mail_Line_2",
+"PACS_Data_Mail_City",
+"PACS_Data_Mail_State",
+"PACS_Data_Mail_Zip",
+"PACS_Data_Land_UOM",
+"PACS_Data_Land_Units",
+"PACS_Data_Acres",
+"PACS_Data_file_as_name",
+"PACS_Data_HTML",
+"CertifiedRoll2024_OBJECTID",
+"CertifiedRoll2024_Value_Year",
+"CertifiedRoll2024_Land_Value",
+"CertifiedRoll2024_Build_Value",
+"CertifiedRoll2024_Total_Value",
+"HTML",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"909b4b06c75b412bb728adc187cd33cf": {
+"st": "ak",
+"title": "KIB_Vacant_2311",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/KIB_Vacant_2311/FeatureServer",
+"owner": "KIB_USER",
+"mod": "2026-08",
+"ext": [
+[
+-154.8,
+56.4
+],
+[
+-151.79,
+58.64
+]
+],
+"snip": "Derived from KIB_Parcels\n\nAll Vacant Parcels with a Generalized ownership field added.\n\nUpdated by request last updated for November of 2023",
+"layers": [
+[
+"https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/KIB_Vacant_2311/FeatureServer/4",
+"KIB_Vacant_2311",
+3110,
+[
+"OBJECTID",
+"prop_id",
+"TCA",
+"S",
+"geo_id",
+"Exempt",
+"Zone_Type",
+"Usage",
+"first_name",
+"last_name",
+"Legal_Description",
+"Street_Number",
+"Street_Name",
+"Street_Direction",
+"PACS_Data_Unit",
+"Mail_Line_1",
+"Mail_Line_2",
+"Mail_City",
+"Mail_State",
+"Mail_Zip",
+"Land_UOM",
+"Land_Units",
+"Acres",
+"file_as_name",
+"PACS_Data_HTML",
+"CertifiedRoll2023_OBJECTID",
+"Value_Year",
+"Land_Value",
+"Build_Value",
+"Total_Value",
+"HTML",
+"Label",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"4ef7bbf50fe1401f8fdb38993e21effb": {
+"st": "ak",
+"title": "Map_WFL1",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/Map_WFL1/FeatureServer",
+"owner": "Quinn.Tracy_CBJ_GIS",
+"mod": "2022-11",
+"ext": [
+[
+-134.94,
+58.25
+],
+[
+-134.3,
+58.7
+]
+],
+"snip": "Web map showing vacant and underdeveloped properties within the urban service area.",
+"layers": [
+[
+"https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/Map_WFL1/FeatureServer/0",
+"street_centerlines",
+1984,
+[
+"FID",
+"CBJ_ID",
+"MAP_LABEL",
+"ROADNAME",
+"CBJ_NAME",
+"TRAVEL_DIR",
+"ONE_WAY",
+"ROUTING",
+"OBS_NAME",
+"FR_XSTREET",
+"TO_XSTREET",
+"L_LO_ADDR",
+"L_LO_SFX",
+"L_HI_ADDR",
+"L_HI_SFX",
+"R_LO_ADDR",
+"R_LO_SFX",
+"R_HI_ADDR",
+"R_HI_SFX",
+"L_ESN",
+"R_ESN",
+"R_COMM",
+"L_COMM",
+"SOURCETHM",
+"LENGTH_FEE",
+"TEMP",
+"RDCODE",
+"LENGTH",
+"Shape_Leng",
+"CBJ_ID_1",
+"RD_SUF_JP",
+"DIR_SUF_JP",
+"DIR_PRE_JP",
+"VENUE_JP",
+"CITY_JP",
+"ZIP_JP",
+"JOIN_ID",
+"RDNAME_JP",
+"Shape__Length"
+]
+],
+[
+"https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/Map_WFL1/FeatureServer/15",
+"hazard_area_adopted_severe",
+2,
+[
+"FID",
+"ID",
+"Type",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/Map_WFL1/FeatureServer/14",
+"Tetra_Tech_landslide_severe",
+128,
+[
+"FID",
+"OBJECTID",
+"SURFM_1",
+"SURF_E1A",
+"SURF_E1B",
+"COMREL1_2",
+"SURFM_2",
+"SURF_E2A",
+"SURF_E2B",
+"GEOP_1",
+"GEOP_INZ1",
+"GEOP_2",
+"GEOP_INZ2",
+"GEOP_3",
+"DRAIN_1",
+"DRAIN_SEP",
+"DRAIN_2",
+"SLPSTB_CLS",
+"GEOP_ST1_",
+"GEOP_ST2_",
+"GEOP_ST3_",
+"GEOP_INZ1A",
+"GEOP_ST2_2",
+"GEOP_INZ2_",
+"Shape_Leng",
+"LABEL1",
+"LABEL2",
+"LBL3a",
+"LBL3b",
+"LABEL3",
+"LABEL_INZ",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/Map_WFL1/FeatureServer/13",
+"Tetra_Tech_avalanche_severe",
+3,
+[
+"FID",
+"OBJECTID",
+"NAME",
+"LAYER",
+"KML_STYLE",
+"tessellate",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/Map_WFL1/FeatureServer/1",
+"zoning",
+134,
+[
+"FID",
+"OBJECTID_1",
+"OBJECTID",
+"LAYERNAME",
+"ARCHIVE",
+"GOV_PID",
+"ZONE",
+"ORDINANCE",
+"AS_OF_DATE",
+"ID",
+"SET_ID",
+"ARC_FIRST",
+"ARC_LAST",
+"ZONE_NAME",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/Map_WFL1/FeatureServer/2",
+"zone_changes_historic",
+115,
+[
+"FID",
+"OBJECTID",
+"ORDINANCE",
+"COMMENTS",
+"REZONE",
+"ADOPT_DATE",
+"CDD_CASE",
+"CURRENT_ZO",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/Map_WFL1/FeatureServer/3",
+"urban_service_area",
+1,
+[
+"FID",
+"ID",
+"AREA",
+"PERIMETER",
+"ACRES",
+"HECTARES",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/Map_WFL1/FeatureServer/4",
+"underdeveloped_lots_within_urban_service",
+1509,
+[
+"FID",
+"OBJECTID_1",
+"OBJECTID",
+"PIN",
+"FIRST_Acre",
+"FIRST_Zoni",
+"FIRST_CDD_",
+"FIRST_Hsg_",
+"FIRST_Hous",
+"Min_lot_si",
+"Shape_Leng",
+"Potential_",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/Map_WFL1/FeatureServer/5",
+"private_vacant_land_urban_service",
+661,
+[
+"FID",
+"OBJECTID",
+"PIN",
+"Shape_Leng",
+"Parcel_Num",
+"Zoning",
+"Acreage",
+"Comp_Plan",
+"CDD_Use_Co",
+"Geographic",
+"Hsg_Units",
+"Housing_Ty",
+"Housing_Ca",
+"Property_U",
+"Property_C",
+"Property_T",
+"FID_1",
+"Shape_ar_1",
+"feat_type",
+"layer_name",
+"tax_id",
+"site_addrs",
+"owners",
+"mail_addrs",
+"legal_desc",
+"prc_sqft",
+"prc_acres",
+"zone_code",
+"zone_desc",
+"road_sys",
+"fire_svc",
+"wtr_avail",
+"swr_avail",
+"AE_CDDWTR",
+"AE_CDDSWR",
+"AE_YRBUILT",
+"AE_LIVAREA",
+"AE_TAXYR",
+"AE_CAMAVAL",
+"AE_LANDVAL",
+"AE_BLDGVAL",
+"AE_EXMPVAL",
+"AE_PREVOWN",
+"AE_LASTXFR",
+"gis_date"
+]
+],
+[
+"https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/Map_WFL1/FeatureServer/6",
+"parcels",
+10539,
+[
+"FID",
+"OBJECTID",
+"feat_type",
+"layer_name",
+"tax_id",
+"site_addrs",
+"owners",
+"mail_addrs",
+"legal_desc",
+"prc_sqft",
+"prc_acres",
+"zone_code",
+"zone_desc",
+"road_sys",
+"fire_svc",
+"wtr_avail",
+"swr_avail",
+"AE_CDDWTR",
+"AE_CDDSWR",
+"AE_YRBUILT",
+"AE_LIVAREA",
+"AE_TAXYR",
+"AE_CAMAVAL",
+"AE_LANDVAL",
+"AE_BLDGVAL",
+"AE_EXMPVAL",
+"AE_PREVOWN",
+"AE_LASTXFR",
+"gis_date",
+"dbms_date",
+"location",
+"a_tax_id",
+"a_sitenums",
+"a_unitnums",
+"tax_id_pg",
+"tax_id_blk",
+"tax_id_lot",
+"assn_park",
+"unit_w_ind",
+"pk_w_ind_n",
+"streetname",
+"non_pflag",
+"non_ptype",
+"virt_pflag",
+"Shape_Leng"
+]
+],
+[
+"https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/Map_WFL1/FeatureServer/7",
+"NWI_CBJ_2022",
+434,
+[
+"FID",
+"OBJECTID_1",
+"OBJECTID",
+"ATTRIBUTE",
+"WETLAND_TY",
+"ACRES",
+"Shape_Leng",
+"Shape_Le_1",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/Map_WFL1/FeatureServer/8",
+"JWMP_wetlands",
+113,
+[
+"FID",
+"num2",
+"YYYYMMDD",
+"elev",
+"acres",
+"observers",
+"partseen",
+"AAname",
+"watershed",
+"latitude",
+"longitude",
+"parcelpin",
+"aatype",
+"aspect",
+"slope",
+"landf",
+"roughness",
+"d_rank",
+"owner",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"ec36d1ff22bc4c04968037823568e625": {
+"st": "ak",
+"title": "Map_WTL1",
+"type": "Map Service",
+"url": "https://tiles.arcgis.com/tiles/BWss3QchpgiQNW02/arcgis/rest/services/Map_WTL1/MapServer",
+"owner": "Quinn.Tracy_CBJ_GIS",
+"mod": "2022-11",
+"ext": [
+[
+-134.67,
+58.27
+],
+[
+-134.37,
+58.42
+]
+],
+"snip": "Web map showing vacant and underdeveloped properties within the urban service area.",
+"layers": [
+[
+"https://tiles.arcgis.com/tiles/BWss3QchpgiQNW02/arcgis/rest/services/Map_WTL1/MapServer/11",
+"slope_18percent12.tif",
+null,
+[]
+]
+]
+},
+"b8e9b14792a74b47898b784fa86f76fb": {
+"st": "ak",
+"title": "Land Revaluation in the Mat-Su Borough_TopTen",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/fX5IGselyy1TirdY/arcgis/rest/services/TopTenIncrease/FeatureServer",
+"owner": "MatSuBorough",
+"mod": "2026-01",
+"ext": [
+[
+-149.07,
+61.5
+],
+[
+-148.94,
+61.67
+]
+],
+"snip": "This layer consists of the top ten properties with the greatest difference between 2025 assessed price and the sale price. This list was pro",
+"layers": [
+[
+"https://services.arcgis.com/fX5IGselyy1TirdY/arcgis/rest/services/TopTenIncrease/FeatureServer/0",
+"Cadastral_ParcelsPt_TopTen",
+10,
+[
+"OBJECTID",
+"TAXID_LOKI",
+"ACRES",
+"SALE__",
+"Acres_1",
+"F2025_Assmt",
+"F2026_Assmt",
+"Value_Diff",
+"Pct_Change",
+"Sale_Price",
+"Sale_Date",
+"Time_Adj_Sale",
+"Ratio",
+"percent_difference"
+]
+]
+]
+},
+"e40bcb1168f845fb9327201e83510616": {
+"st": "ak",
+"title": "Land Revaluation in the Mat-Su Borough_AssessmentArea1",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/fX5IGselyy1TirdY/arcgis/rest/services/Assessment_Area_1/FeatureServer",
+"owner": "MatSuBorough",
+"mod": "2026-01",
+"ext": [
+[
+-149.24,
+61.42
+],
+[
+-148.63,
+61.73
+]
+],
+"snip": "This layer consists of the study area (Area 1)  used by the Matanuska-Susitna Borough assessors to understand the land revaluation problem i",
+"layers": [
+[
+"https://services.arcgis.com/fX5IGselyy1TirdY/arcgis/rest/services/Assessment_Area_1/FeatureServer/0",
+"Area 1 Full Boundary",
+12,
+[
+"OBJECTID",
+"NBHD_",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"969452ed524847aeb6c7a1555b416234": {
+"st": "ak",
+"title": "Abandoned Vehicles",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/Abandoned_Vehicles/FeatureServer",
+"owner": "KIB_USER",
+"mod": "2019-11",
+"ext": [
+[
+-156.76,
+56.81
+],
+[
+-148.32,
+58.34
+]
+],
+"snip": "Abandoned vehicles",
+"layers": [
+[
+"https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/Abandoned_Vehicles/FeatureServer/0",
+"Abandoned Vehicles",
+0,
+[
+"OBJECTID",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"MAKE",
+"MODEL",
+"COLOR",
+"NOTES",
+"DATE_REPORTED"
+]
+]
+]
+},
+"073db0e114ad496489b8393b49090c88": {
+"st": "ak",
+"title": "YukonAbandonedMines view",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/bwohQix8s7zRvYC9/arcgis/rest/services/YukonAbandonedMines_view/FeatureServer",
+"owner": "Yukon.government.mining",
+"mod": "2023-07",
+"ext": [
+[
+-140.71,
+61.53
+],
+[
+-132.26,
+64.45
+]
+],
+"snip": "Type II mine sites in the Yukon",
+"layers": [
+[
+"https://services.arcgis.com/bwohQix8s7zRvYC9/arcgis/rest/services/YukonAbandonedMines_view/FeatureServer/0",
+"YukonAbandonedMines",
+7,
+[
+"OBJECTID",
+"LAT",
+"LONG",
+"DESCRIPTION",
+"FID"
+]
+]
+]
+},
+"46b1f6c3413642d2a94bcb3732eaa401": {
+"st": "ak",
+"title": "YukonAbandonedMines",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/bwohQix8s7zRvYC9/arcgis/rest/services/YukonAbandonedMines/FeatureServer",
+"owner": "Yukon.government.mining",
+"mod": "2023-07",
+"ext": [
+[
+-140.71,
+61.53
+],
+[
+-132.26,
+64.45
+]
+],
+"snip": "Type II mine sites in the Yukon",
+"layers": [
+[
+"https://services.arcgis.com/bwohQix8s7zRvYC9/arcgis/rest/services/YukonAbandonedMines/FeatureServer/0",
+"YukonAbandonedMines",
+7,
+[
+"OBJECTID",
+"LAT",
+"LONG",
+"DESCRIPTION",
+"FID"
+]
+]
+]
+},
+"fe9acb0ae0b64692ac133359b3a634ab": {
+"st": "ak",
+"title": "Problems_Abandoned_Vehicle",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Problems_ABANDONED_VEHICLE_DEV/FeatureServer",
+"owner": "svc_CitizenEngagement",
+"mod": "2022-02",
+"ext": [
+[
+-149.58,
+64.66
+],
+[
+-144.77,
+65.4
+]
+],
+"snip": "Abandoned Vehicle category to workaround the issue where road services and code enforcement overlap duties. ",
+"layers": [
+[
+"https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Problems_ABANDONED_VEHICLE_DEV/FeatureServer/0",
+"Problems_DEV",
+18,
+[
+"OBJECTID",
+"GlobalID",
+"CATEGORY",
+"PROBTYPE",
+"DETAILS",
+"POCFULLNAME",
+"POCFIRSTNAME",
+"POCLASTNAME",
+"POCPHONE",
+"POCEMAIL",
+"STATUS",
+"LOCDESC",
+"USERID",
+"NUMVOTES",
+"ASSIGNEDTO",
+"RESOLUTION",
+"RESOLUTIONDT",
+"EMAILSTATUS",
+"COMMISSIONERDT",
+"probguid",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"case_num"
+]
+]
+]
+},
+"c043c53809f049fcbea5ef3f74a3ca1f": {
+"st": "ak",
+"title": "demo_permits_units_removed_2010_current_v0",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/demo_permits_units_removed_2010_current_v0/FeatureServer",
+"owner": "Quinn.Tracy_CBJ_GIS",
+"mod": "2025-06",
+"ext": [
+[
+-135.09,
+58.24
+],
+[
+-134.3,
+58.87
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/demo_permits_units_removed_2010_current_v0/FeatureServer/0",
+"demo_permits_units_removed_2010_current_v0",
+112,
+[
+"FID",
+"OBJECTID_1",
+"PIN",
+"CASE_",
+"DESCRIPTIO",
+"PCN",
+"YEAR",
+"UNITS_REMO",
+"STATUS",
+"DATE"
+]
+]
+]
+},
+"128346c3a29e4058bb059bf64f7b8de6": {
+"st": "ak",
+"title": "demo_permits_units_removed_2010_2020_v0",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/demo_permits_units_removed_2010_2020_v0/FeatureServer",
+"owner": "Quinn.Tracy_CBJ_GIS",
+"mod": "2020-11",
+"ext": [
+[
+-135.09,
+58.24
+],
+[
+-134.3,
+58.87
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/demo_permits_units_removed_2010_2020_v0/FeatureServer/0",
+"demo_permits_units_removed_2010_2020_v0",
+72,
+[
+"FID",
+"OBJECTID_1",
+"PIN",
+"CASE_",
+"DESCRIPTIO",
+"PCN",
+"YEAR",
+"UNITS_REMO",
+"STATUS",
+"DATE"
+]
+]
+]
+},
+"1e47d7e3833c4b669e091c6dbf0e1b76": {
+"st": "ak",
+"title": "Military_Influence_Noise_Fort_Wainwright_2015",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Military_Influence_Noise_Fort_Wainwright_2015/FeatureServer",
+"owner": "internet_gis_FNSB",
+"mod": "2025-05",
+"ext": [
+[
+-147.72,
+64.75
+],
+[
+-147.46,
+64.87
+]
+],
+"snip": "Polygon data created to be used as a tool for use in the JLUS documents, being completed for USAG Fort Wainwright",
+"layers": [
+[
+"https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Military_Influence_Noise_Fort_Wainwright_2015/FeatureServer/42",
+"Military_Influence_Noise_Fort_Wainwright_2015",
+1,
+[
+"OBJECTID",
+"Text",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"df172d8dba9147b2858f7ecaea67ba67": {
+"st": "ak",
+"title": "Houses",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/E5vyYQKPMX5X3R3H/arcgis/rest/services/Houses/FeatureServer",
+"owner": "geog351_22fa_nhorton",
+"mod": "2022-10",
+"ext": [
+[
+-130.33,
+48.44
+],
+[
+-121.41,
+54.31
+]
+],
+"snip": "Houses slated for demolition Sept 21, 2022",
+"layers": [
+[
+"https://services.arcgis.com/E5vyYQKPMX5X3R3H/arcgis/rest/services/Houses/FeatureServer/0",
+"Houses",
+6004,
+[
+"FID",
+"A",
+"ISSUE_DATE",
+"Street_Vie",
+"REGION",
+"ADDRESS",
+"APPLICANT",
+"APPLICANT_",
+"APPLICAN00",
+"APPLICAN01",
+"PROJECT_TY",
+"PROJECT_ST",
+"PROJECT_00",
+"AMOUNT",
+"CONTRACTOR",
+"NOTES",
+"ACTION_ITE",
+"DATE_TO_FO",
+"REGION1",
+"FULL_ADDRE",
+"add_",
+"U",
+"LAT",
+"LON"
+]
+]
+]
+},
+"9647672bdef44eb182f4dd1bddc23a4a": {
+"st": "ak",
+"title": "FWS_R7_Realty_Arctic_Coastal_Plain_feature_layer",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_R7_Realty_Arctic_Coastal_Plain_feature_layer/FeatureServer",
+"owner": "scott_mcgee@fws.gov_fws",
+"mod": "2022-02",
+"ext": [
+[
+-146.52,
+69.47
+],
+[
+-142.0,
+70.3
+]
+],
+"snip": "This layer depicts the Arctic NWR Coastal Plain (1002 Area) as it is defined in the 2017 Tax Cuts and Jobs Act.",
+"layers": [
+[
+"https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_R7_Realty_Arctic_Coastal_Plain_feature_layer/FeatureServer/0",
+"Arctic NWR Coastal Plain (1002 Area)",
+1,
+[
+"OBJECTID",
+"Legal_Doc",
+"Legal_Doc_Date",
+"Legal_Description",
+"Acres_GIS",
+"Comment",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"21a53329b2274fd09b851baba3bb1a19": {
+"st": "ak",
+"title": "WhaleBeluga_CookInletDPS_20110411",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/WhaleBeluga_CookInletDPS_20110411/FeatureServer",
+"owner": "Jennifer.Schultz_noaa",
+"mod": "2022-04",
+"ext": [
+[
+-154.26,
+59.0
+],
+[
+-148.54,
+61.52
+]
+],
+"snip": "These data represent critical habitat for the beluga whale (Cook Inlet DPS) designated on April 11, 2011 (76 FR 20180).",
+"layers": [
+[
+"https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/WhaleBeluga_CookInletDPS_20110411/FeatureServer/70",
+"WhaleBeluga_CookInletDPS_20110411",
+5,
+[
+"FR",
+"OBJECTID",
+"ID",
+"SCIENAME",
+"COMNAME",
+"LISTENTITY",
+"LISTSTATUS",
+"CHSTATUS",
+"UNIT",
+"TAXON",
+"LEADOFFICE",
+"ECFR",
+"PUBDATE",
+"EFFECTDATE",
+"AREASqKm",
+"CREATEDATE",
+"NOTES",
+"INPORTURL",
+"HABTYPE",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"4bd4e6d056c342f68a8df99724654e3b": {
+"st": "ak",
+"title": "WRST_BisonHuntArea_DI454",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/BisonHuntArea_DI454/FeatureServer",
+"owner": "mebyrne@nps.gov_nps",
+"mod": "2024-05",
+"ext": [
+[
+-145.4,
+61.49
+],
+[
+-143.91,
+62.28
+]
+],
+"snip": "The Alaska Department of Fish and Game - Division of Wildlife Conservation's Hunt Area layers are interpretations of the hunt regulation are",
+"layers": [
+[
+"https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/BisonHuntArea_DI454/FeatureServer/0",
+"BisonHuntArea_DI454",
+1,
+[
+"FID",
+"OBJECTID_1",
+"OBJECTID",
+"SpecCode",
+"Species",
+"Hunttype",
+"HuntSubtyp",
+"Subs",
+"Region",
+"ResCode",
+"HuntID",
+"RelatedHun",
+"webmap",
+"gisName",
+"AreaID",
+"HuntLabel1",
+"HuntLabel2",
+"gisNotes",
+"created_da",
+"created_us",
+"last_edite",
+"last_edi_1",
+"GlobalID",
+"Shape_STAr",
+"Shape_STLe",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"35804bff43274e74b92fc72c52a2c95a": {
+"st": "ak",
+"title": "WRST_Hunt_Area_DI450_LYR",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/DI450/FeatureServer",
+"owner": "mebyrne@nps.gov_nps",
+"mod": "2024-05",
+"ext": [
+[
+-143.32,
+60.96
+],
+[
+-141.16,
+61.54
+]
+],
+"snip": "The Alaska Department of Fish and Game - Division of Wildlife Conservation's Hunt Area layers are interpretations of the hunt regulation are",
+"layers": [
+[
+"https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/DI450/FeatureServer/0",
+"DI450",
+1,
+[
+"FID",
+"OBJECTID",
+"SpecCode",
+"Species",
+"Hunttype",
+"HuntSubtyp",
+"Subs",
+"Region",
+"ResCode",
+"HuntID",
+"RelatedHun",
+"webmap",
+"gisName",
+"AreaID",
+"HuntLabel1",
+"HuntLabel2",
+"gisNotes",
+"created_da",
+"created_us",
+"last_edite",
+"last_edi_1",
+"GlobalID",
+"Shape_STAr",
+"Shape_STLe",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"aaa8e2a8435347a6b8999c947dc1d0fb": {
+"st": "ak",
+"title": "WRST_Hunt_Area_RM291_LYR",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/RM291/FeatureServer",
+"owner": "mebyrne@nps.gov_nps",
+"mod": "2024-05",
+"ext": [
+[
+-144.26,
+61.68
+],
+[
+-142.53,
+62.74
+]
+],
+"snip": "The Alaska Department of Fish and Game - Division of Wildlife Conservation's Hunt Area layers are interpretations of the hunt regulation are",
+"layers": [
+[
+"https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/RM291/FeatureServer/0",
+"RM291",
+1,
+[
+"FID",
+"OBJECTID",
+"SpecCode",
+"Species",
+"MapID",
+"Hunttype",
+"HuntSubtyp",
+"Subs",
+"Region",
+"ResCode",
+"HuntLabel1",
+"HuntLabel2",
+"Desc_",
+"AreaID",
+"sqmi",
+"gisNotes",
+"HuntID",
+"RelatedHun",
+"webmap",
+"hunttypeco",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"44470e55b8804b4b8463a43c5af008fd": {
+"st": "ak",
+"title": "code_enforcement_test_location",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/code_enforcement_test_location/FeatureServer",
+"owner": "Quinn.Tracy_CBJ_GIS",
+"mod": "2021-02",
+"ext": [
+[
+-134.5,
+58.36
+],
+[
+-134.5,
+58.36
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/code_enforcement_test_location/FeatureServer/0",
+"code_enforcement_test_location",
+28,
+[
+"FID",
+"Name",
+"Address",
+"Case_No",
+"Notes"
+]
+]
+]
+},
+"e82cfb06be8946409359c7f699e75a64": {
+"st": "ak",
+"title": "Condos - Surveyed",
+"type": "Feature Service",
+"url": "https://mapservices.gov.yk.ca/arcgis/rest/services/GeoYukon/GY_LandTenure/MapServer/30",
+"owner": "Yukon.government",
+"mod": "2021-01",
+"ext": [
+[
+-139.44,
+60.5
+],
+[
+-134.98,
+64.2
+]
+],
+"snip": "This data is used to depict the cadastral framework for the specified Canada Lands. This cadastral framework provides a parcel base of prope",
+"layers": [
+[
+"https://mapservices.gov.yk.ca/arcgis/rest/services/GeoYukon/GY_LandTenure/MapServer/30",
+"Condos - Surveyed",
+2975,
+[
+"SURVEY_CONDO_ID",
+"PARCEL_ID_NUMBER",
+"LAND_PARCEL_PIN",
+"UNIQUE_PARCEL_ID",
+"PARCEL_DESIGNATOR",
+"APARTMENT",
+"FLOOR",
+"CLSR_PLAN",
+"LTO_PLAN",
+"GEO_ADMIN_CODE",
+"SURVEY_STATUS",
+"REMARKS",
+"PARCEL_STATE",
+"GIS_CREATION_DATE",
+"OBJECTID",
+"GEOMETRY",
+"GEOMETRY.AREA",
+"GEOMETRY.LEN"
+]
+]
+]
+},
+"00e38183c1c24830a170cc80916f66f6": {
+"st": "ak",
+"title": "Yakutat Tax Parcels",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/gRKiTtxkoTx0gERB/arcgis/rest/services/ParcelsOnline/FeatureServer",
+"owner": "yakutatGIS",
+"mod": "2026-10",
+"ext": [
+[
+-144.04,
+58.51
+],
+[
+-137.48,
+60.8
+]
+],
+"snip": "City and Borough of Yakutat Tax Parcels",
+"layers": [
+[
+"https://services2.arcgis.com/gRKiTtxkoTx0gERB/arcgis/rest/services/ParcelsOnline/FeatureServer/0",
+"Yakutat Tax Parcels",
+1394,
+[
+"OBJECTID",
+"TaxParcelBook",
+"TaxParcelPage",
+"TaxParcel",
+"ParcelID",
+"Subdivision",
+"Lot",
+"Block",
+"Tract",
+"OwnType",
+"Owner",
+"Zoning",
+"Landuse",
+"Plat",
+"DNRHyperlink",
+"Locale",
+"GISAcres",
+"EditStatus",
+"LastEdited",
+"Editor",
+"Notes",
+"BookPage",
+"PhysicalAddress",
+"MailingAddress",
+"City",
+"State",
+"Zip",
+"TaxYear",
+"LandValue",
+"ImprovedValue",
+"TotalValue",
+"SiteArea",
+"FirstOwner",
+"SecondOwner",
+"Company",
+"ExemptValue",
+"Survey",
+"Township",
+"Range",
+"Section",
+"LegalDescription",
+"TaxableValue",
+"PlatDocNum",
+"PlatDocLink",
+"DeedDocNum"
+]
+]
+]
+},
+"46a1f425410b444f974e6cb016e041a7": {
+"st": "ak",
+"title": "Anchorage_Parcels_20151113",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/2zRtyrQ6q4mGrLJK/arcgis/rest/services/Anchorage_Parcels_20151113/FeatureServer",
+"owner": "ScottMoorePNW",
+"mod": "2015-11",
+"ext": [
+[
+-150.28,
+60.77
+],
+[
+-148.83,
+61.48
+]
+],
+"snip": "PARCELS is a polygon feature class that represents individual parcel locations within the Municipality of Anchorage.",
+"layers": []
+},
+"c032e29955d845659772b8d06765cca6": {
+"st": "ak",
+"title": "KIB_Parcels",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/KIB_Parcels/FeatureServer",
+"owner": "KIB_USER",
+"mod": "2026-08",
+"ext": [
+[
+-156.82,
+55.76
+],
+[
+-151.79,
+58.98
+]
+],
+"snip": "Kodiak Island Borough tax parcels by ownership",
+"layers": [
+[
+"https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/KIB_Parcels/FeatureServer/0",
+"KIB_Parcels",
+8739,
+[
+"OBJECTID",
+"Parcels_prop_id",
+"PACS_Data_TCA",
+"PACS_Data_S",
+"PACS_Data_geo_id",
+"PACS_Data_Exempt_Code_1",
+"PACS_Data_Zone_Type",
+"PACS_Data_Usage",
+"PACS_Data_first_name",
+"PACS_Data_last_name",
+"PACS_Data_Legal_Description",
+"PACS_Data_Street_Num",
+"PACS_Data_Street_Name",
+"PACS_Data_Street_Direction",
+"PACS_Data_Unit",
+"PACS_Data_Mail_Line_1",
+"PACS_Data_Mail_Line_2",
+"PACS_Data_Mail_City",
+"PACS_Data_Mail_State",
+"PACS_Data_Mail_Zip",
+"PACS_Data_Land_UOM",
+"PACS_Data_Land_Units",
+"PACS_Data_Acres",
+"PACS_Data_file_as_name",
+"PACS_Data_HTML",
+"CertifiedRoll2025_OBJECTID",
+"CertifiedRoll2025_Value_Year",
+"CertifiedRoll2025_Land_Value",
+"CertifiedRoll2025_Build_Value",
+"CertifiedRoll2025_Total_Value",
+"HTML",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"a0afeffdcf3749beb4b7f024429221bd": {
+"st": "ak",
+"title": "Parcels Native Allotment Public",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_Native_Allotment_Public/FeatureServer",
+"owner": "roderick_cvrf",
+"mod": "2025-10",
+"ext": [
+[
+-167.45,
+58.56
+],
+[
+-160.59,
+62.15
+]
+],
+"snip": "The purpose of this geodatabase is to store GIS information for the  member communities of the Coastal Villages Region Fund (CVRF). Data the",
+"layers": [
+[
+"https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_Native_Allotment_Public/FeatureServer/5",
+"Parcels",
+2449,
+[
+"OBJECTID",
+"ParcelID",
+"Subdivision",
+"Lot",
+"Block",
+"Tract",
+"Plat",
+"PlatLink",
+"Community",
+"PhysicalAddress",
+"Acres",
+"Survey",
+"Township",
+"Range",
+"Section",
+"LegalDescription",
+"GeneralOwner",
+"RecordDistrict",
+"PlatDate",
+"SquareFeet",
+"GeometrySource",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"826cb7b69c08497ebe22a1f88efd572e": {
+"st": "ak",
+"title": "State Survey Boundary",
+"type": "Map Service",
+"url": "https://arcgis.dnr.alaska.gov/arcgis/rest/services/OpenData/Survey_StateSurveysMonuments/MapServer",
+"owner": "irm_admin",
+"mod": "2025-08",
+"ext": [
+[
+-151.11,
+59.77
+],
+[
+-150.73,
+59.92
+]
+],
+"snip": "This data set was developed to provide the general public with easy access to land records information\nas it appears on the State status pla",
+"layers": [
+[
+"https://arcgis.dnr.alaska.gov/arcgis/rest/services/OpenData/Survey_StateSurveysMonuments/MapServer/0",
+"State Control Survey - Point",
+947,
+[
+"OBJECTID",
+"CASE_ID",
+"CSTYPDSCRP",
+"SPCLCDDSCR",
+"CSSTTSDSCR",
+"FILE_TYPE",
+"FILENUMBER",
+"CASE_TYPE",
+"SPCLCD",
+"CASESTATUS",
+"SURVEYNAME",
+"MNMNTNM",
+"NTRYMTHD",
+"MI_LABEL",
+"DISPLAY",
+"INFO_LINK",
+"RFRSHDT",
+"Shape",
+"GlobalID"
+]
+],
+[
+"https://arcgis.dnr.alaska.gov/arcgis/rest/services/OpenData/Survey_StateSurveysMonuments/MapServer/1",
+"Survey Boundary - Line",
+2642,
+[
+"OBJECTID",
+"CASE_ID",
+"CSTYPDSCRP",
+"SPCLCDDSCR",
+"CSSTTSDSCR",
+"FILE_TYPE",
+"FILENUMBER",
+"CASE_TYPE",
+"SPCLCD",
+"CASESTATUS",
+"SURVEYNAME",
+"SRVYBLCK",
+"SCTNNMBR",
+"TRACT",
+"LOT",
+"CLAIM_NAME",
+"MNMNTNM",
+"NET_ACRES",
+"DECIMALS",
+"NTRYMTHD",
+"MI_LABEL",
+"DISPLAY",
+"INFO_LINK",
+"RFRSHDT",
+"Shape",
+"Shape.STLength()",
+"GlobalID"
+]
+],
+[
+"https://arcgis.dnr.alaska.gov/arcgis/rest/services/OpenData/Survey_StateSurveysMonuments/MapServer/2",
+"Survey Boundary - Polygon",
+148484,
+[
+"OBJECTID",
+"CASE_ID",
+"CSTYPDSCRP",
+"SPCLCDDSCR",
+"CSSTTSDSCR",
+"FILE_TYPE",
+"FILENUMBER",
+"CASE_TYPE",
+"SPCLCD",
+"CASESTATUS",
+"SURVEYNAME",
+"SRVYBLCK",
+"SCTNNMBR",
+"TRACT",
+"LOT",
+"CLAIM_NAME",
+"MNMNTNM",
+"NET_ACRES",
+"DECIMALS",
+"NTRYMTHD",
+"MI_LABEL",
+"DISPLAY",
+"INFO_LINK",
+"RFRSHDT",
+"Shape",
+"Shape.STArea()",
+"Shape.STLength()",
+"GlobalID"
+]
+],
+[
+"https://arcgis.dnr.alaska.gov/arcgis/rest/services/OpenData/Survey_StateSurveysMonuments/MapServer/3",
+"Unorganized Borough Platting Authority - Survey Boundary - Polygon",
+9160,
+[
+"OBJECTID",
+"CASE_ID",
+"CSTYPDSCRP",
+"SPCLCDDSCR",
+"CSSTTSDSCR",
+"FILE_TYPE",
+"FILENUMBER",
+"CASE_TYPE",
+"SPCLCD",
+"CASESTATUS",
+"SURVEYNAME",
+"SRVYBLCK",
+"SCTNNMBR",
+"TRACT",
+"LOT",
+"CLAIM_NAME",
+"MNMNTNM",
+"NET_ACRES",
+"DECIMALS",
+"NTRYMTHD",
+"MI_LABEL",
+"DISPLAY",
+"INFO_LINK",
+"RFRSHDT",
+"Shape",
+"Shape.STArea()",
+"Shape.STLength()",
+"GlobalID"
+]
+]
+]
+},
+"0fbb809f62824f04b08b4ed190f2cbc7": {
+"st": "ak",
+"title": "KIB_Parcels_Foreclosures",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/KIB_Parcels_Foreclosures/FeatureServer",
+"owner": "KIB_USER",
+"mod": "2026-08",
+"ext": [
+[
+-154.46,
+57.21
+],
+[
+-152.3,
+58.49
+]
+],
+"snip": "Kodiak Island Borough tax parcels by ownership",
+"layers": [
+[
+"https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/KIB_Parcels_Foreclosures/FeatureServer/0",
+"KIB Foreclosed Parcels",
+17,
+[
+"OBJECTID",
+"TCA",
+"S",
+"PROP_ID",
+"GEO_ID",
+"EXEMPT_CODE",
+"ZONE_TYPE",
+"USAGE",
+"FIRST_NAME",
+"LAST_NAME",
+"LEGAL_DESCRIPTION",
+"STREET_NUMBER",
+"STREET_NAME",
+"STREET_DIRECTION",
+"UNIT",
+"MAIL_LINE_1",
+"MAIL_LINE_2",
+"MAIL_CITY",
+"MAIL_STATE",
+"MAIL_ZIP",
+"LAND_UOM",
+"LAND_UNITS",
+"ACRES",
+"FILE_AS_NAME",
+"VALUE_YEAR",
+"LAND_VALUE",
+"BUILD_VALUE",
+"TOTAL_VALUE",
+"HTML",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"4c7259f4d84f4f6fb7e490d309b53449": {
+"st": "ak",
+"title": "Agricultural Land Parcels - Surveyed",
+"type": "Feature Service",
+"url": "https://mapservices.gov.yk.ca/arcgis/rest/services/GeoYukon/GY_LandTenure/MapServer/64",
+"owner": "Yukon.government",
+"mod": "2025-10",
+"ext": [
+[
+-135.15,
+60.11
+],
+[
+-128.65,
+61.05
+]
+],
+"snip": "Surveyed parcels that fall under the Agricultural Development Area Regulations or are within an agricultural zone as defined in a Developmen",
+"layers": [
+[
+"https://mapservices.gov.yk.ca/arcgis/rest/services/GeoYukon/GY_LandTenure/MapServer/64",
+"Agricultural Land Parcels - Surveyed",
+524,
+[
+"OBJECTID",
+"SHAPE",
+"PARCEL_ID_NUMBER",
+"PARCEL_DESIGNATOR",
+"REMAINDER_IND",
+"CLSR_PLAN",
+"LTO_PLAN",
+"TITLE_DESCRIPTION",
+"SHAPE.AREA",
+"SHAPE.LEN"
+]
+]
+]
+},
+"19e8b13b7db54353bfbc83fd53533d6b": {
+"st": "ak",
+"title": "Parcels HPB Public",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_HPB_Public/FeatureServer",
+"owner": "roderick_cvrf",
+"mod": "2026-11",
+"ext": [
+[
+-167.45,
+58.56
+],
+[
+-160.59,
+62.15
+]
+],
+"snip": "The purpose of this feature layer is to store GIS information for Hooper Bay.  Data themes related to parcels.",
+"layers": [
+[
+"https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_HPB_Public/FeatureServer/5",
+"Parcels",
+350,
+[
+"OBJECTID",
+"ParcelID",
+"Subdivision",
+"Lot",
+"Block",
+"Tract",
+"Plat",
+"PlatLink",
+"Community",
+"PhysicalAddress",
+"Acres",
+"Survey",
+"Township",
+"Range",
+"Section",
+"LegalDescription",
+"RecordDistrict",
+"PlatDate",
+"SquareFeet",
+"GeometrySource",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"2e688d12505b4c19a3ca523c53ea638d": {
+"st": "ak",
+"title": "Parcels_2015_OFFICIAL.shp",
+"type": "Shapefile",
+"url": null,
+"owner": "d.vanhorn",
+"mod": "2016-02",
+"ext": [
+[
+-135.38,
+59.43
+],
+[
+-135.09,
+59.71
+]
+],
+"snip": "Parcel boundaries and parcel numbers for properties within the Municipality of Skagway, Alaska.",
+"layers": []
+},
+"b7d68df61ee344f7947e088ba69f5662": {
+"st": "ak",
+"title": "KIB_Parcels_BoroughOwned",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/KIB_Parcels_BoroughOwned/FeatureServer",
+"owner": "KIB_USER",
+"mod": "2026-08",
+"ext": [
+[
+-154.44,
+57.2
+],
+[
+-152.21,
+58.1
+]
+],
+"snip": "Kodiak Island Borough tax parcels by ownership",
+"layers": [
+[
+"https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/KIB_Parcels_BoroughOwned/FeatureServer/0",
+"KIB Borough Owned Parcels",
+187,
+[
+"OBJECTID",
+"TCA",
+"S",
+"PROP_ID",
+"GEO_ID",
+"EXEMPT_CODE",
+"ZONE_TYPE",
+"USAGE",
+"FIRST_NAME",
+"LAST_NAME",
+"LEGAL_DESCRIPTION",
+"STREET_NUMBER",
+"STREET_NAME",
+"STREET_DIRECTION",
+"UNIT",
+"MAIL_LINE_1",
+"MAIL_LINE_2",
+"MAIL_CITY",
+"MAIL_STATE",
+"MAIL_ZIP",
+"LAND_UOM",
+"LAND_UNITS",
+"ACRES",
+"FILE_AS_NAME",
+"VALUE_YEAR",
+"LAND_VALUE",
+"BUILD_VALUE",
+"TOTAL_VALUE",
+"HTML",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"7ddfe5d6e3e74a98988f7878d9376d19": {
+"st": "ak",
+"title": "Parcels KPN Public",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_KPN_Public/FeatureServer",
+"owner": "roderick_cvrf",
+"mod": "2025-10",
+"ext": [
+[
+-167.45,
+58.56
+],
+[
+-160.59,
+62.15
+]
+],
+"snip": "The purpose of this feature layer is to store GIS information for Napakiak.  Data themes related to parcels.",
+"layers": [
+[
+"https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_KPN_Public/FeatureServer/5",
+"Parcels",
+109,
+[
+"OBJECTID",
+"ParcelID",
+"Subdivision",
+"Lot",
+"Block",
+"Tract",
+"Plat",
+"PlatLink",
+"Community",
+"PhysicalAddress",
+"Acres",
+"Survey",
+"Township",
+"Range",
+"Section",
+"LegalDescription",
+"RecordDistrict",
+"PlatDate",
+"SquareFeet",
+"GeometrySource",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"1a947b8799ae4493b8e3765950b51081": {
+"st": "ak",
+"title": "Parcels KWN Public",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_KWN_Public/FeatureServer",
+"owner": "roderick_cvrf",
+"mod": "2025-10",
+"ext": [
+[
+-167.45,
+58.56
+],
+[
+-160.59,
+62.15
+]
+],
+"snip": "The purpose of this feature layer is to store GIS information for Quinhagak.  Data themes related to parcels.",
+"layers": [
+[
+"https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_KWN_Public/FeatureServer/5",
+"Parcels",
+258,
+[
+"OBJECTID",
+"ParcelID",
+"Subdivision",
+"Lot",
+"Block",
+"Tract",
+"Plat",
+"PlatLink",
+"Community",
+"PhysicalAddress",
+"Acres",
+"Survey",
+"Township",
+"Range",
+"Section",
+"LegalDescription",
+"RecordDistrict",
+"PlatDate",
+"SquareFeet",
+"GeometrySource",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"fc4678db60904429be0efc12e37bb80e": {
+"st": "ak",
+"title": "Parcels KKH Public",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_KKH_Public/FeatureServer",
+"owner": "roderick_cvrf",
+"mod": "2025-10",
+"ext": [
+[
+-167.45,
+58.56
+],
+[
+-160.59,
+62.15
+]
+],
+"snip": "The purpose of this feature layer is to store GIS information for Kongiganak.  Data themes related to parcels.",
+"layers": [
+[
+"https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_KKH_Public/FeatureServer/5",
+"Parcels",
+107,
+[
+"OBJECTID",
+"ParcelID",
+"Subdivision",
+"Lot",
+"Block",
+"Tract",
+"Plat",
+"PlatLink",
+"Community",
+"PhysicalAddress",
+"Acres",
+"Survey",
+"Township",
+"Range",
+"Section",
+"LegalDescription",
+"RecordDistrict",
+"PlatDate",
+"SquareFeet",
+"GeometrySource",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"d481bae7f6dc4ec8a38425c5b1bccbea": {
+"st": "ak",
+"title": "Parcels WNA Public",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_WNA_Public/FeatureServer",
+"owner": "roderick_cvrf",
+"mod": "2025-10",
+"ext": [
+[
+-167.45,
+58.56
+],
+[
+-160.59,
+62.15
+]
+],
+"snip": "The purpose of this feature layer is to store GIS information for Napakiak.  Data themes related to parcels.",
+"layers": [
+[
+"https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_WNA_Public/FeatureServer/5",
+"Parcels",
+191,
+[
+"OBJECTID",
+"ParcelID",
+"Subdivision",
+"Lot",
+"Block",
+"Tract",
+"Plat",
+"PlatLink",
+"Community",
+"PhysicalAddress",
+"Acres",
+"Survey",
+"Township",
+"Range",
+"Section",
+"LegalDescription",
+"RecordDistrict",
+"PlatDate",
+"SquareFeet",
+"GeometrySource",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"f6aa8a65dafd47e69229f38991870aa2": {
+"st": "ak",
+"title": "Parcels OSC Public",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_OSC_Public/FeatureServer",
+"owner": "roderick_cvrf",
+"mod": "2025-10",
+"ext": [
+[
+-167.45,
+58.56
+],
+[
+-160.59,
+62.15
+]
+],
+"snip": "The purpose of this feature layer is to store GIS information for Oscarville.  Data themes related to parcels.",
+"layers": [
+[
+"https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_OSC_Public/FeatureServer/5",
+"Parcels",
+26,
+[
+"OBJECTID",
+"ParcelID",
+"Subdivision",
+"Lot",
+"Block",
+"Tract",
+"Plat",
+"PlatLink",
+"Community",
+"PhysicalAddress",
+"Acres",
+"Survey",
+"Township",
+"Range",
+"Section",
+"LegalDescription",
+"RecordDistrict",
+"PlatDate",
+"SquareFeet",
+"GeometrySource",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"e703d635e9f24caeb0e77b2dc837255a": {
+"st": "ak",
+"title": "27Remote_Parcels",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/27Remote_Parcels/FeatureServer",
+"owner": "KIB_USER",
+"mod": "2026-08",
+"ext": [
+[
+-154.44,
+56.92
+],
+[
+-153.15,
+57.58
+]
+],
+"snip": "Kodiak Island Borough tax parcels by ownership",
+"layers": [
+[
+"https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/27Remote_Parcels/FeatureServer/0",
+"27Remote_Parcels",
+80,
+[
+"OBJECTID",
+"Parcels_prop_id",
+"PACS_Data_TCA",
+"PACS_Data_S",
+"PACS_Data_geo_id",
+"PACS_Data_Exempt_Code_1",
+"PACS_Data_Zone_Type",
+"PACS_Data_Usage",
+"PACS_Data_first_name",
+"PACS_Data_last_name",
+"PACS_Data_Legal_Description",
+"PACS_Data_Street_Num",
+"PACS_Data_Street_Name",
+"PACS_Data_Street_Direction",
+"PACS_Data_Unit",
+"PACS_Data_Mail_Line_1",
+"PACS_Data_Mail_Line_2",
+"PACS_Data_Mail_City",
+"PACS_Data_Mail_State",
+"PACS_Data_Mail_Zip",
+"PACS_Data_Land_UOM",
+"PACS_Data_Land_Units",
+"PACS_Data_Acres",
+"PACS_Data_file_as_name",
+"PACS_Data_HTML",
+"CertifiedRoll2025_OBJECTID",
+"CertifiedRoll2025_Value_Year",
+"CertifiedRoll2025_Land_Value",
+"CertifiedRoll2025_Build_Value",
+"CertifiedRoll2025_Total_Value",
+"HTML",
+"prop_id",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"8ec6c29e681b4b1382a96d68db80668d": {
+"st": "ak",
+"title": "Parcels NME Public",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_NME_Public/FeatureServer",
+"owner": "roderick_cvrf",
+"mod": "2025-10",
+"ext": [
+[
+-167.45,
+58.91
+],
+[
+-161.48,
+62.15
+]
+],
+"snip": "The purpose of this feature layer is to store GIS informatino for Nightmute.  Data themes related to parcels.",
+"layers": [
+[
+"https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_NME_Public/FeatureServer/5",
+"Parcels",
+300,
+[
+"OBJECTID",
+"ParcelID",
+"Subdivision",
+"Lot",
+"Block",
+"Tract",
+"Plat",
+"PlatLink",
+"Community",
+"PhysicalAddress",
+"Acres",
+"Survey",
+"Township",
+"Range",
+"Section",
+"LegalDescription",
+"RecordDistrict",
+"PlatDate",
+"SquareFeet",
+"GeometrySource",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"afdfea89e3d94a5e936f3d0853f15860": {
+"st": "ak",
+"title": "Official_Community_Plan_ZBL",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/8EOm8mhQvNQBgTUi/arcgis/rest/services/Official_Community_Plan_ZBL/FeatureServer",
+"owner": "hussain.malik_trondek",
+"mod": "2026-11",
+"ext": [
+[
+-139.48,
+64.02
+],
+[
+-139.28,
+64.08
+]
+],
+"snip": "The City of Dawson master Land Parcel dataset",
+"layers": [
+[
+"https://services6.arcgis.com/8EOm8mhQvNQBgTUi/arcgis/rest/services/Official_Community_Plan_ZBL/FeatureServer/0",
+"Official_Community_Plan_ZBL",
+2621,
+[
+"FID",
+"designator",
+"zone",
+"ocp_dsg",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length",
+"Block_Info",
+"GlobalID"
+]
+]
+]
+},
+"0f8e9f136aae4905b0a41641ff2c1958": {
+"st": "ak",
+"title": "Parcels MYU Public",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_MYU_Public/FeatureServer",
+"owner": "roderick_cvrf",
+"mod": "2025-10",
+"ext": [
+[
+-167.45,
+58.91
+],
+[
+-161.48,
+62.15
+]
+],
+"snip": "The purpose of this feature layer is to store GIS information for Mekoryuk.  Data themes related to parcels.",
+"layers": [
+[
+"https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_MYU_Public/FeatureServer/5",
+"Parcels",
+233,
+[
+"OBJECTID",
+"ParcelID",
+"Subdivision",
+"Lot",
+"Block",
+"Tract",
+"Plat",
+"PlatLink",
+"Community",
+"GISAcres",
+"PhysicalAddress",
+"Acres",
+"Survey",
+"Township",
+"Range",
+"Section",
+"LegalDescription",
+"Book",
+"Page",
+"Parcel",
+"RecordDistrict",
+"PlatDate",
+"SquareFeet",
+"GeometrySource",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"100fa8aee96742ec9dd2d3fa43ed4eb8": {
+"st": "ak",
+"title": "PGC Parcels",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/1rTPZSG1VFV9ZUK8/arcgis/rest/services/PGC_Parcels_August_2023/FeatureServer",
+"owner": "pgc_corp",
+"mod": "2025-08",
+"ext": [
+[
+-151.95,
+59.1
+],
+[
+-149.62,
+59.95
+]
+],
+"snip": "Updated Parcel Fabric and Land Administration Framework.",
+"layers": []
+},
+"ceb7adf31dd3486fbde1fee1f55d4d91": {
+"st": "ak",
+"title": "KIB_BuildingOnly",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/KIB_MobileHomes/FeatureServer",
+"owner": "KIB_USER",
+"mod": "2026-08",
+"ext": [
+[
+-153.55,
+57.21
+],
+[
+-152.35,
+58.01
+]
+],
+"snip": "Kodiak Island Borough Building Only Tax Parcels. \n\nIncludes Mobile Homes and other Types of Buildings and not the Land Underneath Said Build",
+"layers": [
+[
+"https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/KIB_MobileHomes/FeatureServer/0",
+"KIB_BuildingOnly",
+179,
+[
+"OBJECTID",
+"MobileHomes_prop_id",
+"PACS_Data_TCA",
+"PACS_Data_S",
+"PACS_Data_geo_id",
+"PACS_Data_Exempt_Code_1",
+"PACS_Data_Zone_Type",
+"PACS_Data_Usage",
+"PACS_Data_first_name",
+"PACS_Data_last_name",
+"PACS_Data_Legal_Description",
+"PACS_Data_Street_Num",
+"PACS_Data_Street_Name",
+"PACS_Data_Street_Direction",
+"PACS_Data_Unit",
+"PACS_Data_Mail_Line_1",
+"PACS_Data_Mail_Line_2",
+"PACS_Data_Mail_City",
+"PACS_Data_Mail_State",
+"PACS_Data_Mail_Zip",
+"PACS_Data_Land_UOM",
+"PACS_Data_Land_Units",
+"PACS_Data_Acres",
+"PACS_Data_file_as_name",
+"PACS_Data_HTML",
+"CertifiedRoll2025_OBJECTID",
+"CertifiedRoll2025_Value_Year",
+"CertifiedRoll2025_Land_Value",
+"CertifiedRoll2025_Build_Value",
+"CertifiedRoll2025_Total_Value",
+"HTML",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"bfa06e49e3e94dc9b25fa3c68188b8f2": {
+"st": "ak",
+"title": "Parcels OOK Public",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_OOK_Public/FeatureServer",
+"owner": "roderick_cvrf",
+"mod": "2025-10",
+"ext": [
+[
+-167.45,
+58.91
+],
+[
+-161.48,
+62.15
+]
+],
+"snip": "The purpose of this feature layer is to store GIS information for Toksook Bay.  Data themes related to parcels.",
+"layers": [
+[
+"https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_OOK_Public/FeatureServer/5",
+"Parcels",
+293,
+[
+"OBJECTID",
+"ParcelID",
+"Subdivision",
+"Lot",
+"Block",
+"Tract",
+"Plat",
+"PlatLink",
+"Community",
+"PhysicalAddress",
+"Acres",
+"Survey",
+"Township",
+"Range",
+"Section",
+"LegalDescription",
+"RecordDistrict",
+"PlatDate",
+"SquareFeet",
+"GeometrySource",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"4b2af229785e46baa31c40fadd91fcc3": {
+"st": "ak",
+"title": "Parcels KWK Public",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_KWK_Public/FeatureServer",
+"owner": "roderick_cvrf",
+"mod": "2025-10",
+"ext": [
+[
+-167.45,
+58.91
+],
+[
+-161.48,
+62.15
+]
+],
+"snip": "The purpose of this feature layer is to store GIS information for Kwigillingok.  Data themes related to parcels.",
+"layers": [
+[
+"https://services8.arcgis.com/HXv92wfqHcYIh2KB/arcgis/rest/services/Parcels_KWK_Public/FeatureServer/5",
+"Parcels",
+243,
+[
+"OBJECTID",
+"ParcelID",
+"Subdivision",
+"Lot",
+"Block",
+"Tract",
+"Plat",
+"PlatLink",
+"Community",
+"GISAcres",
+"PhysicalAddress",
+"Acres",
+"Survey",
+"Township",
+"Range",
+"Section",
+"LegalDescription",
+"Book",
+"Page",
+"Parcel",
+"RecordDistrict",
+"PlatDate",
+"SquareFeet",
+"GeometrySource",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"69cd70e7c20f45a4a7677772203e05bb": {
+"st": "ak",
+"title": "KIFSP Land Owners 2",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/ZDfLUoYSzsbsoFLU/arcgis/rest/services/KIFSP_Land_Owners_2/FeatureServer",
+"owner": "baidarkabob",
+"mod": "2021-12",
+"ext": [
+[
+-133.65,
+55.21
+],
+[
+-132.76,
+55.74
+]
+],
+"snip": "This data is intended for read-only use. The SurfaceOwnership layer supports Forest Service Land Status and Land Survey business functions.",
+"layers": [
+[
+"https://services3.arcgis.com/ZDfLUoYSzsbsoFLU/arcgis/rest/services/KIFSP_Land_Owners_2/FeatureServer/15",
+"KIFSP Land Owners 2",
+8,
+[
+"OBJECTID",
+"LandOwner",
+"Acres",
+"Hectares",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"9e6cd47e56544f82b8a975088ca1a795": {
+"st": "ak",
+"title": "WasillaWater_ServiceAreaParcels_PublicViewing",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/4BUCUauRizArVHgH/arcgis/rest/services/WasillaWater_ServiceAreaParcels_PublicViewing/FeatureServer",
+"owner": "sklaysmat_COW",
+"mod": "2025-10",
+"ext": [
+[
+-149.57,
+61.54
+],
+[
+-149.25,
+61.63
+]
+],
+"snip": "Layer for public viewing of Wasilla service area parcels.",
+"layers": [
+[
+"https://services8.arcgis.com/4BUCUauRizArVHgH/arcgis/rest/services/WasillaWater_ServiceAreaParcels_PublicViewing/FeatureServer/0",
+"Wasilla_Service_Area_Parcels",
+12435,
+[
+"FID",
+"GENOWN",
+"ServiceCon",
+"Loaction_A",
+"ServiceTyp",
+"Supply",
+"PZ_2",
+"Active",
+"additionaldevice",
+"GlobalID_2"
+]
+]
+]
+},
+"bb5461ebad7e438399c81d9ad8bc8602": {
+"st": "ak",
+"title": "Placer Baseline - Surveyed",
+"type": "Feature Service",
+"url": "https://mapservices.gov.yk.ca/arcgis/rest/services/GeoYukon/GY_Mining/MapServer/14",
+"owner": "Yukon.government",
+"mod": "2021-01",
+"ext": [
+[
+-141.0,
+60.63
+],
+[
+-133.27,
+64.41
+]
+],
+"snip": "This data is used to depict the cadastral framework for the specified Canada Lands. This cadastral framework provides a parcel base of prope",
+"layers": [
+[
+"https://mapservices.gov.yk.ca/arcgis/rest/services/GeoYukon/GY_Mining/MapServer/14",
+"Placer Baseline - Surveyed",
+1881,
+[
+"SURVEY_PLACER_BASE_ID",
+"GRIDDIRECTION",
+"GRIDDISTANCE",
+"GRIDRADIUS",
+"GRIDTANGENT",
+"GRIDARCLENGTH",
+"DIRECTION",
+"DISTANCE",
+"DELTA",
+"RADIUS",
+"TANGENT",
+"ARCLENGTH",
+"SIDE",
+"NAME",
+"AUTOCAD_LAYER",
+"GEOMETRY",
+"GEOMETRY.LEN",
+"OBJECTID"
+]
+]
+]
+},
+"e559586cc62a4cd9886158dea208fcf8": {
+"st": "ak",
+"title": "Lot Base (Polygon)",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/bJ7zMMbMv45WoBgc/arcgis/rest/services/Lot_Base_(Polygon)/FeatureServer",
+"owner": "nirby_CRWeng",
+"mod": "2025-08",
+"ext": [
+[
+-148.75,
+60.77
+],
+[
+-148.48,
+60.82
+]
+],
+"snip": "Lot Base (Polygon) - Boundaries Data - City of Whittier GIS",
+"layers": [
+[
+"https://services8.arcgis.com/bJ7zMMbMv45WoBgc/arcgis/rest/services/Lot_Base_(Polygon)/FeatureServer/5",
+"Lot Base",
+1121,
+[
+"OBJECTID",
+"PIN",
+"Category",
+"Identifier",
+"Subdivision",
+"Phys_Address",
+"Owner",
+"Leasee",
+"Tax_Value",
+"Bld_Value",
+"Land_Value",
+"Rec_Acres",
+"GIS_Acres",
+"PlatOrigin",
+"Description",
+"Shape__Area",
+"Shape__Length",
+"id_CityNumber",
+"Mailing_Addr",
+"LegalPlat",
+"LegalLot",
+"LegalBlock",
+"LegalTract",
+"LegalDescription",
+"LandDetailSiteArea",
+"TotalsTaxableLand",
+"TotalsTaxableImp",
+"TotalsTaxableTotal",
+"ParcelInfoZoning",
+"ParcelInfoUseCode",
+"ExemptType1",
+"id_TaxYear",
+"map_scale_",
+"map_order_",
+"map_display_name_"
+]
+]
+]
+},
+"c77c834967eb4a368210dc0bf2a0ea65": {
+"st": "ak",
+"title": "KIB_Leases",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/KIB_Leases/FeatureServer",
+"owner": "KIB_USER",
+"mod": "2026-08",
+"ext": [
+[
+-154.77,
+56.4
+],
+[
+-152.19,
+58.58
+]
+],
+"snip": "Kodiak Island Borough leases",
+"layers": [
+[
+"https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/KIB_Leases/FeatureServer/0",
+"KIB_Leases",
+348,
+[
+"OBJECTID",
+"Leases_prop_id",
+"PACS_Data_TCA",
+"PACS_Data_S",
+"PACS_Data_geo_id",
+"PACS_Data_Exempt_Code_1",
+"PACS_Data_Zone_Type",
+"PACS_Data_Usage",
+"PACS_Data_first_name",
+"PACS_Data_last_name",
+"PACS_Data_Legal_Description",
+"PACS_Data_Street_Num",
+"PACS_Data_Street_Name",
+"PACS_Data_Street_Direction",
+"PACS_Data_Unit",
+"PACS_Data_Mail_Line_1",
+"PACS_Data_Mail_Line_2",
+"PACS_Data_Mail_City",
+"PACS_Data_Mail_State",
+"PACS_Data_Mail_Zip",
+"PACS_Data_Land_UOM",
+"PACS_Data_Land_Units",
+"PACS_Data_Acres",
+"PACS_Data_file_as_name",
+"PACS_Data_HTML",
+"CertifiedRoll2025_OBJECTID",
+"CertifiedRoll2025_Value_Year",
+"CertifiedRoll2025_Land_Value",
+"CertifiedRoll2025_Build_Value",
+"CertifiedRoll2025_Total_Value",
+"HTML",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"9c2800a6341641b6a10c9e0c11c428ee": {
+"st": "ak",
+"title": "Potential_Brownfield_Sites_2003_2011",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/noQgLDaT49DPPIkW/arcgis/rest/services/Potential_Brownfield_Sites_2003_2011/FeatureServer",
+"owner": "BS_ArcGISOnline",
+"mod": "2015-09",
+"ext": [
+[
+-159.06,
+56.31
+],
+[
+-157.31,
+59.46
+]
+],
+"snip": "The data in this service was derived from 6 different Brownfield assessment reports for the Bristol Bay region that were published between 2",
+"layers": []
+},
+"29d2f1c14c0a47b69f807d7ced48ad43": {
+"st": "ak",
+"title": "BBNA_Brownfield_Photo_Points",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/noQgLDaT49DPPIkW/arcgis/rest/services/BBNA_Brownfield_Photo_Points/FeatureServer",
+"owner": "BS_ArcGISOnline",
+"mod": "2015-09",
+"ext": [
+[
+-159.06,
+56.32
+],
+[
+-157.31,
+59.46
+]
+],
+"snip": "Photos collected onsite, or from Brownfield assessment reports of potential and/or existing Brownfield sites.",
+"layers": []
+},
+"caf521f2409c4fd4997ae54a200da3bf": {
+"st": "ak",
+"title": "BBNA_Communities",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/noQgLDaT49DPPIkW/arcgis/rest/services/BBNA_Communities/FeatureServer",
+"owner": "BS_ArcGISOnline",
+"mod": "2016-05",
+"ext": [
+[
+-160.38,
+55.91
+],
+[
+-154.82,
+59.75
+]
+],
+"snip": "BBNA Communities",
+"layers": []
+},
+"bec87de23bab49f49c7e8a9b74c36aac": {
+"st": "ak",
+"title": "Tongass \u2013 Ketchikan Misty Fjords Existing Vegetation \u2013 Gross Board Feet",
+"type": "Map Service",
+"url": "https://tiles.arcgis.com/tiles/gGHDlz6USftL5Pau/arcgis/rest/services/Ketchikan_Misty_Fjords_Existing_Vegetation_2022_Gross_Board_Feet/MapServer",
+"owner": "USFSRegion10",
+"mod": "2024-05",
+"ext": [
+[
+-132.38,
+54.65
+],
+[
+-129.72,
+56.48
+]
+],
+"snip": "This raster depicts an estimate of the Gross Board Feet (GBF) for the Tongass National Forest, Ketchikan Misty Fjords Project Area for trees",
+"layers": [
+[
+"https://tiles.arcgis.com/tiles/gGHDlz6USftL5Pau/arcgis/rest/services/Ketchikan_Misty_Fjords_Existing_Vegetation_2022_Gross_Board_Feet/MapServer/0",
+"Ketchikan Misty Fjords Existing Vegetation 2022 Gross Board Feet GTE 9 in DBH",
+null,
+[]
+]
+]
+},
+"c16c4437bdfc40109e89410352354059": {
+"st": "ak",
+"title": "Tongass \u2013 Ketchikan Misty Fjords Existing Vegetation \u2013 Gross Board Feet",
+"type": "Map Service",
+"url": "https://tiles.arcgis.com/tiles/gGHDlz6USftL5Pau/arcgis/rest/services/KMRD_ExistingVegetation_2022_GBF_GTE9inDBH/MapServer",
+"owner": "USFSRegion10",
+"mod": "2024-05",
+"ext": [
+[
+-132.32,
+54.7
+],
+[
+-129.89,
+56.43
+]
+],
+"snip": "This raster depicts an estimate of the Gross Board Feet (GBF) for the Tongass National Forest, Ketchikan Misty Fjords Project Area for trees",
+"layers": [
+[
+"https://tiles.arcgis.com/tiles/gGHDlz6USftL5Pau/arcgis/rest/services/KMRD_ExistingVegetation_2022_GBF_GTE9inDBH/MapServer/0",
+"KMRD_ExistingVegetation_2022_GBF_GTE9inDBH.tif",
+null,
+[
+"OID",
+"Value",
+"Count"
+]
+]
+]
+},
+"0459171875fa4e4295438353744a0c78": {
+"st": "ak",
+"title": "Gross Board Feet - Central Tongass NF - Existing Vegetation ",
+"type": "Map Service",
+"url": "https://tiles.arcgis.com/tiles/gGHDlz6USftL5Pau/arcgis/rest/services/CentralTongass_GBF/MapServer",
+"owner": "USFSRegion10",
+"mod": "2025-05",
+"ext": [
+[
+-134.44,
+55.82
+],
+[
+-130.87,
+57.44
+]
+],
+"snip": "This raster layer contains Gross Board Feet (GBF) information for the Central Tongass project area (containing the Wrangell and Petersburg R",
+"layers": [
+[
+"https://tiles.arcgis.com/tiles/gGHDlz6USftL5Pau/arcgis/rest/services/CentralTongass_GBF/MapServer/0",
+"CentralTongass_GBF_2024.tif",
+null,
+[]
+]
+]
+},
+"26a74e1bdc2e4f1d853e46dc0478ac67": {
+"st": "ak",
+"title": "Gross Board Feet - Northern Tongass NF - Existing Vegetation",
+"type": "Map Service",
+"url": "https://tiles.arcgis.com/tiles/gGHDlz6USftL5Pau/arcgis/rest/services/NorthernTongass_GBF/MapServer",
+"owner": "USFSRegion10",
+"mod": "2025-05",
+"ext": [
+[
+-139.95,
+56.03
+],
+[
+-132.26,
+60.13
+]
+],
+"snip": "This raster layer contains Gross Board Feet (GBF) information for the Northern Tongass project area (containing the Sitka, Hoonah, Juneau, Y",
+"layers": [
+[
+"https://tiles.arcgis.com/tiles/gGHDlz6USftL5Pau/arcgis/rest/services/NorthernTongass_GBF/MapServer/0",
+"NorthernTongass_GBF_2024.tif",
+null,
+[]
+]
+]
+},
+"070ed78dcf6b4bf4910b951106e23df2": {
+"st": "ak",
+"title": "Tongass \u2013 Ketchikan Misty Fjords Existing Vegetation \u2013 Vegetation Type",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/KMRD_ExistingVegetation_2022/FeatureServer",
+"owner": "USFSRegion10",
+"mod": "2024-05",
+"ext": [
+[
+-132.32,
+54.7
+],
+[
+-129.89,
+56.43
+]
+],
+"snip": "Features Class for the Ketchikan Misty Fjords Existing Vegetation Project.",
+"layers": [
+[
+"https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/KMRD_ExistingVegetation_2022/FeatureServer/0",
+"Ketchikan Misty Project Area Existing Vegetation",
+1436302,
+[
+"OBJECTID",
+"Acres",
+"Map_Group",
+"Vegetation_Type",
+"TreeCC_PCT",
+"TreeCC",
+"TreeCC_Class",
+"TreeSize",
+"BIOMASS_GTE2inDBH",
+"GBF_GTE9inDBH",
+"QMD_GTE2inDBH",
+"QMD_GTE9inDBH",
+"SDI_GTE9inDBH",
+"TPA_GTE1ftTall",
+"TPA_GTE6inDBH",
+"Source_Extent",
+"Harvested",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"8d4b3a385bc64d9b9dce9e499a5ccd29": {
+"st": "ak",
+"title": "Geodatabase - Northern Tongass - Existing Vegetation",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Geodatabase_NorthernTongass_ExistingVegetation/FeatureServer",
+"owner": "USFSRegion10",
+"mod": "2025-05",
+"ext": [
+[
+-136.61,
+57.35
+],
+[
+-134.82,
+58.4
+]
+],
+"snip": "This database contains vegetation information for the Northern Tongass project area (containing the Sitka, Hoonah, Juneau, Yakutat Ranger Di",
+"layers": [
+[
+"https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Geodatabase_NorthernTongass_ExistingVegetation/FeatureServer/0",
+"Admiralty_Chilkat_ExistingVegetation_2024",
+103323,
+[
+"OBJECTID",
+"Project_Area",
+"Map_Group",
+"Vegetation_Type",
+"TreeCC_PCT",
+"TreeCC_Class",
+"TreeSize_Class",
+"Change_PCT",
+"Change_Year",
+"BIOMASS_GTE2inDBH",
+"CCF",
+"GBF",
+"QMD_GTE2inDBH",
+"QMD_GTE9inDBH",
+"Rumple_Index",
+"SDI_GTE9inDBH",
+"TPA_GTE1ftTall",
+"TPA_GTE6inDBH",
+"Source_Extent",
+"Acres",
+"SHAPE__Area",
+"SHAPE__Length"
+]
+],
+[
+"https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Geodatabase_NorthernTongass_ExistingVegetation/FeatureServer/1",
+"Baranof_ExistingVegetation_2024",
+95741,
+[
+"OBJECTID",
+"Project_Area",
+"Map_Group",
+"Vegetation_Type",
+"TreeCC_PCT",
+"TreeCC_Class",
+"TreeSize_Class",
+"Change_PCT",
+"Change_Year",
+"BIOMASS_GTE2inDBH",
+"CCF",
+"GBF",
+"QMD_GTE2inDBH",
+"QMD_GTE9inDBH",
+"Rumple_Index",
+"SDI_GTE9inDBH",
+"TPA_GTE1ftTall",
+"TPA_GTE6inDBH",
+"Source_Extent",
+"Acres",
+"SHAPE__Area",
+"SHAPE__Length"
+]
+],
+[
+"https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Geodatabase_NorthernTongass_ExistingVegetation/FeatureServer/2",
+"Chichagof_ExistingVegetation_2024",
+0,
+[
+"OBJECTID",
+"Project_Area",
+"Map_Group",
+"Vegetation_Type",
+"TreeCC_PCT",
+"TreeCC_Class",
+"TreeSize_Class",
+"Change_PCT",
+"Change_Year",
+"BIOMASS_GTE2inDBH",
+"CCF",
+"GBF",
+"QMD_GTE2inDBH",
+"QMD_GTE9inDBH",
+"Rumple_Index",
+"SDI_GTE9inDBH",
+"TPA_GTE1ftTall",
+"TPA_GTE6inDBH",
+"Source_Extent",
+"Acres",
+"SHAPE__Area",
+"SHAPE__Length"
+]
+],
+[
+"https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Geodatabase_NorthernTongass_ExistingVegetation/FeatureServer/3",
+"Mainland_North_ExistingVegetation_2024",
+522961,
+[
+"OBJECTID",
+"Project_Area",
+"Map_Group",
+"Vegetation_Type",
+"TreeCC_PCT",
+"TreeCC_Class",
+"TreeSize_Class",
+"Change_PCT",
+"Change_Year",
+"BIOMASS_GTE2inDBH",
+"CCF",
+"GBF",
+"QMD_GTE2inDBH",
+"QMD_GTE9inDBH",
+"Rumple_Index",
+"SDI_GTE9inDBH",
+"TPA_GTE1ftTall",
+"TPA_GTE6inDBH",
+"Source_Extent",
+"Acres",
+"SHAPE__Area",
+"SHAPE__Length"
+]
+],
+[
+"https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Geodatabase_NorthernTongass_ExistingVegetation/FeatureServer/4",
+"Yakutat_ExistingVegetation_2024",
+211499,
+[
+"OBJECTID",
+"Project_Area",
+"Map_Group",
+"Vegetation_Type",
+"TreeCC_PCT",
+"TreeCC_Class",
+"TreeSize_Class",
+"Change_PCT",
+"Change_Year",
+"BIOMASS_GTE2inDBH",
+"CCF",
+"GBF",
+"QMD_GTE2inDBH",
+"QMD_GTE9inDBH",
+"Rumple_Index",
+"SDI_GTE9inDBH",
+"TPA_GTE1ftTall",
+"TPA_GTE6inDBH",
+"Source_Extent",
+"Acres",
+"SHAPE__Area",
+"SHAPE__Length"
+]
+],
+[
+"https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Geodatabase_NorthernTongass_ExistingVegetation/FeatureServer/5",
+"NorthernTongass_ExistingVegetation_2024_Ocean",
+2,
+[
+"OBJECTID",
+"Project_Area",
+"Map_Group",
+"Vegetation_Type",
+"TreeCC_PCT",
+"TreeCC_Class",
+"TreeSize_Class",
+"Change_PCT",
+"Change_Year",
+"BIOMASS_GTE2inDBH",
+"CCF",
+"GBF",
+"QMD_GTE2inDBH",
+"QMD_GTE9inDBH",
+"Rumple_Index",
+"SDI_GTE9inDBH",
+"TPA_GTE1ftTall",
+"TPA_GTE6inDBH",
+"Source_Extent",
+"Acres",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"25713c99407642e6886bba317c8b7d8f": {
+"st": "ak",
+"title": "Geodatabase - Central Tongass - Existing Vegetation",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Geodatabase_CentralTongass_ExistingVegetation/FeatureServer",
+"owner": "USFSRegion10",
+"mod": "2025-05",
+"ext": [
+[
+-136.61,
+57.35
+],
+[
+-134.82,
+58.4
+]
+],
+"snip": "This database contains vegetation information for the Central Tongass project area (containing the Wrangell and Petersburg Ranger Districts)",
+"layers": [
+[
+"https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Geodatabase_CentralTongass_ExistingVegetation/FeatureServer/0",
+"CentralTongass_ExistingVegetation_2024",
+1085288,
+[
+"OBJECTID",
+"Project_Area",
+"Map_Group",
+"Vegetation_Type",
+"TreeCC_PCT",
+"TreeCC_Class",
+"TreeSize_Class",
+"Change_PCT",
+"Change_Year",
+"BIOMASS_GTE2inDBH",
+"CCF",
+"GBF",
+"QMD_GTE2inDBH",
+"QMD_GTE9inDBH",
+"Rumple_Index",
+"SDI_GTE9inDBH",
+"TPA_GTE1ftTall",
+"TPA_GTE6inDBH",
+"Source_Extent",
+"Acres",
+"SHAPE__Area",
+"SHAPE__Length"
+]
+],
+[
+"https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Geodatabase_CentralTongass_ExistingVegetation/FeatureServer/1",
+"CentralTongass_ExistingVegetation_2024_Ocean",
+1,
+[
+"OBJECTID",
+"Project_Area",
+"Map_Group",
+"Vegetation_Type",
+"TreeCC_PCT",
+"TreeCC_Class",
+"TreeSize_Class",
+"Change_PCT",
+"Change_Year",
+"BIOMASS_GTE2inDBH",
+"CCF",
+"GBF",
+"QMD_GTE2inDBH",
+"QMD_GTE9inDBH",
+"Rumple_Index",
+"SDI_GTE9inDBH",
+"TPA_GTE1ftTall",
+"TPA_GTE6inDBH",
+"Source_Extent",
+"Acres",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"6c970be7cdd14275a3263e9e1562e811": {
+"st": "ak",
+"title": "Tongass \u2013 Ketchikan Misty Fjords Existing Vegetation \u2013 Reference Data",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/KetchikanMistyFjords_ReferenceData/FeatureServer",
+"owner": "USFSRegion10",
+"mod": "2024-05",
+"ext": [
+[
+-132.15,
+54.96
+],
+[
+-130.0,
+56.09
+]
+],
+"snip": "This feature class contains reference data points with specific site information on vegetation dominance type and tree size for the existing",
+"layers": [
+[
+"https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/KetchikanMistyFjords_ReferenceData/FeatureServer/0",
+"KetchikanMistyFjords_ReferenceData",
+2305,
+[
+"OBJECTID",
+"SiteID",
+"Source",
+"QC_DomType",
+"QC_TreeSize",
+"QC_Notes"
+]
+]
+]
+},
+"7114fce27f3549f8a9b3eec54859c29a": {
+"st": "ak",
+"title": "Place names",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/5WLoMmqnjOy3x2nb/arcgis/rest/services/Place_names/FeatureServer",
+"owner": "cmacneil_yukonu5",
+"mod": "2025-04",
+"ext": [
+[
+-135.15,
+60.11
+],
+[
+-128.65,
+61.05
+]
+],
+"snip": "To be used to identify official and official alternative place names in the Yukon.  It is intended to be a general reference for high level ",
+"layers": [
+[
+"https://services7.arcgis.com/5WLoMmqnjOy3x2nb/arcgis/rest/services/Place_names/FeatureServer/0",
+"Place_names",
+9,
+[
+"FID",
+"CGNDB_KEY",
+"NAME",
+"ALTNAME1",
+"ALTNAME2",
+"ALTNAME3",
+"FEATURE",
+"NTSMAP50K",
+"LATITUDE",
+"LONGITUDE"
+]
+]
+]
+},
+"6d5b6dc1ef544609a629f9d120ff9230": {
+"st": "ak",
+"title": "Board of Fire Underwriters Polygons  (Sanborn Map 1908)",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/XXjVYS79YSu2RDpt/arcgis/rest/services/Board_of_Fire_Underwriters_Polygons__Sanborn_Map_1908_/FeatureServer",
+"owner": "TomDuncan_GIS",
+"mod": "2020-10",
+"ext": [
+[
+-147.96,
+64.79
+],
+[
+-147.94,
+64.8
+]
+],
+"snip": "Polygons from Board of Fire Underwriters Map created by Sanborn Map Co, October, 1908.",
+"layers": [
+[
+"https://services7.arcgis.com/XXjVYS79YSu2RDpt/arcgis/rest/services/Board_of_Fire_Underwriters_Polygons__Sanborn_Map_1908_/FeatureServer/0",
+"Board of Fire Underwriters Polygons (Sanborn Map 1908)",
+2405,
+[
+"OBJECTID",
+"Entity",
+"Handle",
+"Layer",
+"LyrFrzn",
+"LyrOn",
+"Color",
+"Linetype",
+"Elevation",
+"LineWt",
+"RefName",
+"DocUpdate",
+"DocId",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"df3676fe1200482b9b104539efefcdaf": {
+"st": "ak",
+"title": "Board of Fire Underwriters Multipatch (Sanborn Map 1908)",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/XXjVYS79YSu2RDpt/arcgis/rest/services/Board_of_Fire_Underwriters_Multipatch_Sanborn_Map_1908/FeatureServer",
+"owner": "TomDuncan_GIS",
+"mod": "2020-10",
+"ext": [
+[
+-147.96,
+64.79
+],
+[
+-147.94,
+64.8
+]
+],
+"snip": "Multipatch features from Board of Fire Underwriters Map created by Sanborn Map Co, October, 1908.",
+"layers": [
+[
+"https://services7.arcgis.com/XXjVYS79YSu2RDpt/arcgis/rest/services/Board_of_Fire_Underwriters_Multipatch_Sanborn_Map_1908/FeatureServer/0",
+"Board of Fire Underwriters Multipatch (Sanborn Map 1908)",
+2404,
+[
+"OBJECTID",
+"Entity",
+"Handle",
+"Layer",
+"LyrFrzn",
+"LyrOn",
+"Color",
+"Linetype",
+"Elevation",
+"LineWt",
+"RefName",
+"DocUpdate",
+"DocId",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"6a2fe4768ac34735951761ea90974c81": {
+"st": "ak",
+"title": "Derelict Vessels",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/ag0PQXb0mBxAuSZw/arcgis/rest/services/Derelict_Vessels/FeatureServer",
+"owner": "seasketchuser1_mappocean",
+"mod": "2024-03",
+"ext": [
+[
+-132.73,
+50.05
+],
+[
+-125.25,
+54.74
+]
+],
+"snip": "This layer captures Derelict Vessels.",
+"layers": [
+[
+"https://services8.arcgis.com/ag0PQXb0mBxAuSZw/arcgis/rest/services/Derelict_Vessels/FeatureServer/3",
+"Derelict Vessels",
+27,
+[
+"OBJECTID",
+"Location",
+"Constructi",
+"Size__feet",
+"Type_of_Ha",
+"Types_Quan"
+]
+]
+]
+},
+"ac2f1da11b8442abb945a11659a4c22a": {
+"st": "ak",
+"title": "KPB Previous Land Sales",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/ba4DH9pIcqkXJVfl/arcgis/rest/services/KPB_Previous_Land_Sales/FeatureServer",
+"owner": "KPBAdmin",
+"mod": "2025-02",
+"ext": [
+[
+-152.39,
+59.46
+],
+[
+-148.62,
+61.15
+]
+],
+"snip": "Kenai Peninsula Borough Previous Land Sales, including tax foreclosure, outcry auction, over the counter, and sealed bid.",
+"layers": [
+[
+"https://services.arcgis.com/ba4DH9pIcqkXJVfl/arcgis/rest/services/KPB_Previous_Land_Sales/FeatureServer/0",
+"KPB_Previous_Land_Sales",
+425,
+[
+"OBJECTID",
+"PARCEL_ID",
+"SalePrice",
+"Description",
+"Location",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"7cf86aa9913f432d98dec81b79a648ee": {
+"st": "ak",
+"title": "private_vacant_land_urban_service",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/private_vacant_land_urban_service/FeatureServer",
+"owner": "Quinn.Tracy_CBJ_GIS",
+"mod": "2025-06",
+"ext": [
+[
+-134.67,
+58.27
+],
+[
+-134.38,
+58.41
+]
+],
+"snip": "Vacant land within urban service area. Excludes Industrial zoned land.",
+"layers": [
+[
+"https://services6.arcgis.com/BWss3QchpgiQNW02/arcgis/rest/services/private_vacant_land_urban_service/FeatureServer/0",
+"private_vacant_land_urban_service",
+617,
+[
+"FID",
+"OBJECTID",
+"PIN",
+"Shape_Leng",
+"Shape_Area",
+"Parcel_Num",
+"Zoning",
+"Acreage",
+"Comp_Plan",
+"CDD_Use_Co",
+"Geographic",
+"Hsg_Units",
+"Housing_Ty",
+"Housing_Ca",
+"Property_U",
+"Property_C",
+"Property_T",
+"FID_1",
+"Shape_ar_1",
+"Shape_len",
+"feat_type",
+"layer_name",
+"tax_id",
+"site_addrs",
+"owners",
+"mail_addrs",
+"legal_desc",
+"prc_sqft",
+"prc_acres",
+"zone_code",
+"zone_desc",
+"road_sys",
+"fire_svc",
+"wtr_avail",
+"swr_avail",
+"AE_CDDWTR",
+"AE_CDDSWR",
+"AE_YRBUILT",
+"AE_LIVAREA",
+"AE_TAXYR",
+"AE_CAMAVAL",
+"AE_LANDVAL",
+"AE_BLDGVAL",
+"AE_EXMPVAL",
+"AE_PREVOWN"
+]
+]
+]
+},
+"b18476829bb244c7a6e1ae02d04c040c": {
+"st": "ak",
+"title": "Kachemak Bay Alaska feature service",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Kachemak_Bay_Scene_WFL1/FeatureServer",
+"owner": "ross.whippo_noaa",
+"mod": "2020-09",
+"ext": [
+[
+-151.97,
+59.2
+],
+[
+-150.29,
+60.06
+]
+],
+"snip": "Kachemak Bay Scene with configured popups of benthic habitat, biological, and contaminate data",
+"layers": [
+[
+"https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Kachemak_Bay_Scene_WFL1/FeatureServer/0",
+"Study Area",
+10,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Kachemak_Bay_Scene_WFL1/FeatureServer/1",
+"Drop camera sites",
+511,
+[
+"OBJECTID",
+"Site_Type",
+"Assessment",
+"M_STRUCT",
+"POINT_X",
+"POINT_Y",
+"Class",
+"Subst_Orig",
+"Subst_Cla",
+"Sub_Subcl",
+"Sub_Grp",
+"Sub_Subgr",
+"Modifier",
+"Co_oc_el1",
+"Modifier_1",
+"Co_oc_el2",
+"Modifier_2",
+"Co_oc_el3",
+"Modifier_3",
+"Co_oc_el4",
+"Modifier_4",
+"Year",
+"Date1",
+"Video_ID",
+"VideoExists",
+"Site_ID",
+"PhotoCount"
+]
+],
+[
+"https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Kachemak_Bay_Scene_WFL1/FeatureServer/2",
+"Benthic Habitat",
+1167,
+[
+"OBJECTID",
+"ASSIGNED_C",
+"Subst_Orig",
+"Subst_Cla",
+"Sub_Subcl",
+"Sub_grp",
+"Co_oc_el1",
+"Modifier",
+"Co_oc_el2",
+"Modifier_2",
+"Sub_subgr",
+"area",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Kachemak_Bay_Scene_WFL1/FeatureServer/3",
+"Seagrass",
+55,
+[
+"OBJECTID",
+"Id",
+"Hab_Class",
+"hectares",
+"Subst_Orig",
+"Subst_Cla",
+"Sub_Subcl",
+"Sub_Grp",
+"Co_oc_el1",
+"Modifier_1",
+"Co_oc_el2",
+"Modifier_2",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Kachemak_Bay_Scene_WFL1/FeatureServer/4",
+"Intertidal Habitat Segments",
+4207,
+[
+"OBJECTID",
+"DATE_",
+"LOCATION",
+"OBSERVER",
+"SHORELINE_",
+"Segment",
+"Orientatio",
+"NetshoreDr",
+"Exposure",
+"Energy",
+"RockType",
+"Debris",
+"H_Energy",
+"H_Slope",
+"H_Dynamism",
+"H_PrimaryS",
+"H_Secondar",
+"H_Intersti",
+"H_PrimaryR",
+"H_Second_1",
+"H_Relief",
+"H_Use",
+"H_Barnacle",
+"H_Verrucar",
+"H_Fucus",
+"H_Algae",
+"HM_Energy",
+"HM_Slope",
+"HM_Dynamis",
+"HM_Primary",
+"HM_Seconda",
+"HM_Interst",
+"HM_Prima_1",
+"HM_Secon_1",
+"HM_Relief",
+"HM_Use",
+"HM_Barnacl",
+"HM_Mussels",
+"HM_Fucus",
+"HM_Algae",
+"LM_Energy",
+"LM_Slope",
+"LM_Dynamis",
+"LM_Primary",
+"LM_Seconda"
+]
+],
+[
+"https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Kachemak_Bay_Scene_WFL1/FeatureServer/5",
+"Salt marsh",
+935,
+[
+"OBJECTID",
+"PLANTCOMM",
+"COMMCODE",
+"VEGFORM",
+"Hectares",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Kachemak_Bay_Scene_WFL1/FeatureServer/7",
+"Kelp 2000",
+173,
+[
+"OBJECTID",
+"Id",
+"class",
+"Subst_Orig",
+"Subst_Cla",
+"Sub_Grp",
+"CMECS",
+"Co_oc_el1",
+"CMECS_1",
+"Sub_Subcl",
+"Hectares",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Kachemak_Bay_Scene_WFL1/FeatureServer/8",
+"Kelp 2001",
+147,
+[
+"OBJECTID",
+"ID",
+"class",
+"Subst_Orig",
+"Subst_Cla",
+"Sub_Subcl",
+"Group_",
+"CMECS",
+"Co_oc_el1",
+"CMECS_1",
+"Hectares",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Kachemak_Bay_Scene_WFL1/FeatureServer/9",
+"Kelp 2002",
+148,
+[
+"OBJECTID",
+"ID",
+"class",
+"Subst_Orig",
+"Subst_Cla",
+"Sub_Subcl",
+"Group_",
+"CMECS",
+"Co_oc_el1",
+"CMECS_1",
+"Hectares",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Kachemak_Bay_Scene_WFL1/FeatureServer/11",
+"Mussel Watch 2008",
+1,
+[
+"OBJECTID",
+"Site",
+"Latitude",
+"Longitude",
+"Sample_Year",
+"Gen_Location",
+"Location",
+"Species",
+"Metals_status",
+"Metals_trend",
+"Organic_status",
+"Organic_trend",
+"AS_ppm",
+"AS_status",
+"AS_trend",
+"CD_ppm",
+"CD_status",
+"CD_trend",
+"CU_ppm",
+"CU_status",
+"CU_trend",
+"HG_ppm",
+"HG_status",
+"HG_trend",
+"NI_ppm",
+"NI_status",
+"NI_trend",
+"PB_ppm",
+"PB_status",
+"PB_trend",
+"SN_ppm",
+"SN_status",
+"SN_trend",
+"ZN_ppm",
+"ZN_status",
+"ZN_trend",
+"Butylins_ppb",
+"Chlordanes_ppm",
+"DDTs_ppm",
+"Dieldrins_ppm",
+"PAHs_ppm",
+"PCBs_ppm",
+"Butylins_status",
+"Butylins_trend",
+"Chlordanes_status"
+]
+],
+[
+"https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Kachemak_Bay_Scene_WFL1/FeatureServer/12",
+"Mussel Watch 2009",
+2,
+[
+"OBJECTID",
+"Site",
+"Latitude",
+"Longitude",
+"Sample_Year",
+"Gen_Location",
+"Location",
+"PBDE_status",
+"lipid_wt_ppb",
+"dry_wt_ppb",
+"Citation",
+"URL"
+]
+],
+[
+"https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Kachemak_Bay_Scene_WFL1/FeatureServer/13",
+"National Status and Trends 2007",
+34,
+[
+"OBJECTID",
+"Study_Name",
+"Sample_Month_Year",
+"NST_Site",
+"Latitude",
+"Longitude",
+"General_Location",
+"Surface_water_depth_m",
+"Percent_silt_clay",
+"Surface_temp_C",
+"Surface_salinity_ppt",
+"Surface_DO_mg_L",
+"Bottom_temp_C",
+"Bottom_salinity_ppt",
+"Bottom_DO_mg_L",
+"Water_clarity_secchi_m",
+"Sediment_Ag_ppm",
+"Sediment_As_ppm",
+"Sediment_Cd_ppm",
+"Sediment_Cr_ppm",
+"Sediment_Cu_ppm",
+"Sediment_Hg_ppm",
+"Sediment_Pb_ppm",
+"Sediment_Ni_ppm",
+"Sediment_Zn_ppm",
+"Metals_notes",
+"Total_alkanes_ppm",
+"Petroleum_hydrocarbons_ppm",
+"Benthic_node",
+"Benthic_number_of_taxa",
+"Benthic_density_num_m2",
+"Toxicology_Ampelisca_survival_a",
+"Toxicology_Eohaustorius_surviva",
+"Toxicology_notes",
+"Citation",
+"URL_of_Citation",
+"F36"
+]
+]
+]
+},
+"1ae873824bac4b118c370c50eac36bac": {
+"st": "ak",
+"title": "Beaches and Harbor Marina del Rey Slip Vacancy Report",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Beaches_and_Harbor_Marina_del_Rey_Slip_Vacancy_Report/FeatureServer",
+"owner": "LACountyCIO",
+"mod": "2025-04",
+"ext": [],
+"snip": "",
+"layers": []
+},
+"0a39dacba08d4b43826aa049a38068b8": {
+"st": "ak",
+"title": "MOA - Buildable Land Supply, 2016",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/Ce3DhLRthdwbHlfF/arcgis/rest/services/Buildable_Land_Supply/FeatureServer",
+"owner": "MOAGIS",
+"mod": "2026-07",
+"ext": [
+[
+-150.07,
+60.8
+],
+[
+-148.91,
+61.47
+]
+],
+"snip": "MOA - Net Buildable Land Supply, 2016",
+"layers": [
+[
+"https://services2.arcgis.com/Ce3DhLRthdwbHlfF/arcgis/rest/services/Buildable_Land_Supply/FeatureServer/0",
+"Urban Service Constraints",
+28,
+[
+"OBJECTID",
+"LEGEND"
+]
+],
+[
+"https://services2.arcgis.com/Ce3DhLRthdwbHlfF/arcgis/rest/services/Buildable_Land_Supply/FeatureServer/1",
+"ResidentialZoningDistrict",
+1,
+[
+"OBJECTID",
+"LEGEND"
+]
+],
+[
+"https://services2.arcgis.com/Ce3DhLRthdwbHlfF/arcgis/rest/services/Buildable_Land_Supply/FeatureServer/2",
+"Land Use Commitments",
+314,
+[
+"OBJECTID",
+"LEGEND"
+]
+],
+[
+"https://services2.arcgis.com/Ce3DhLRthdwbHlfF/arcgis/rest/services/Buildable_Land_Supply/FeatureServer/3",
+"Environmental Constraints on Vacant Land",
+181281,
+[
+"OBJECTID",
+"LEGEND"
+]
+],
+[
+"https://services2.arcgis.com/Ce3DhLRthdwbHlfF/arcgis/rest/services/Buildable_Land_Supply/FeatureServer/4",
+"Environmental Constraints on Partially Vacant Land",
+14499,
+[
+"OBJECTID",
+"LEGEND"
+]
+]
+]
+},
+"f23df92b710541b7b428f40cb875caf1": {
+"st": "ak",
+"title": "MOA - Housing_Stock_Density, 2016",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/Ce3DhLRthdwbHlfF/arcgis/rest/services/Existing_Housing_Stock_Density/FeatureServer",
+"owner": "MOAGIS",
+"mod": "2026-07",
+"ext": [
+[
+-150.28,
+60.99
+],
+[
+-149.12,
+61.48
+]
+],
+"snip": "MOA - Housing_Stock_Density, 2016",
+"layers": [
+[
+"https://services2.arcgis.com/Ce3DhLRthdwbHlfF/arcgis/rest/services/Existing_Housing_Stock_Density/FeatureServer/0",
+"Recent Development (2011-2015)",
+1624,
+[
+"OBJECTID",
+"PARCEL_NUM",
+"UNIQUEID",
+"Activity",
+"LU_Function",
+"Structure",
+"Site",
+"RES_UNIT",
+"LIKE_UNIT",
+"LOT_TOTRES",
+"LATEST_BUILT_YR",
+"LU_H_TYPE",
+"LU_MAP_TYPE",
+"ZONING_DESIGNATIONS",
+"HSI_ZONING_CATEGORY",
+"ACRES"
+]
+],
+[
+"https://services2.arcgis.com/Ce3DhLRthdwbHlfF/arcgis/rest/services/Existing_Housing_Stock_Density/FeatureServer/1",
+"UCIOA or MCH Lot",
+1286,
+[
+"OBJECTID",
+"PARCEL_NUM",
+"UNIQUEID",
+"Activity",
+"LU_Function",
+"Structure",
+"Site",
+"Prime_Structure",
+"Prime_Site",
+"RES_UNIT",
+"LIKE_UNIT",
+"LOT_TOTRES",
+"SUBNAME",
+"HSD_ZONING_CATEGORY",
+"ZONING_DESIGNATIONS",
+"IN_HSD_ANALYSIS",
+"DUA",
+"ACRES",
+"DUA_GROUPING"
+]
+],
+[
+"https://services2.arcgis.com/Ce3DhLRthdwbHlfF/arcgis/rest/services/Existing_Housing_Stock_Density/FeatureServer/2",
+"Public Institutional Use",
+16998,
+[
+"OBJECTID",
+"PARCEL_NUM",
+"UNIQUEID",
+"Activity",
+"LU_Function",
+"Structure",
+"Site",
+"Prime_Structure",
+"Prime_Site",
+"RES_UNIT",
+"LIKE_UNIT",
+"LOT_TOTRES",
+"SUBNAME",
+"HSD_ZONING_CATEGORY",
+"ZONING_DESIGNATIONS",
+"IN_HSD_ANALYSIS",
+"ACRES",
+"Land_Use_Function"
+]
+],
+[
+"https://services2.arcgis.com/Ce3DhLRthdwbHlfF/arcgis/rest/services/Existing_Housing_Stock_Density/FeatureServer/3",
+"Open Space and Parkland",
+1083,
+[
+"OBJECTID",
+"PARCEL_NUM",
+"UNIQUEID",
+"Activity",
+"LU_Function",
+"Structure",
+"Site",
+"Prime_Structure",
+"Prime_Site",
+"RES_UNIT",
+"LIKE_UNIT",
+"LOT_TOTRES",
+"SUBNAME",
+"HSD_ZONING_CATEGORY",
+"ZONING_DESIGNATIONS",
+"IN_HSD_ANALYSIS",
+"ACRES",
+"Land_Use_Function"
+]
+],
+[
+"https://services2.arcgis.com/Ce3DhLRthdwbHlfF/arcgis/rest/services/Existing_Housing_Stock_Density/FeatureServer/4",
+"Vacant",
+2285,
+[
+"OBJECTID",
+"PARCEL_NUM",
+"UNIQUEID",
+"Activity",
+"LU_Function",
+"Structure",
+"Site",
+"Prime_Structure",
+"Prime_Site",
+"RES_UNIT",
+"LIKE_UNIT",
+"LOT_TOTRES",
+"SUBNAME",
+"HSD_ZONING_CATEGORY",
+"ZONING_DESIGNATIONS",
+"IN_HSD_ANALYSIS",
+"ACRES",
+"Land_Use_Function"
+]
+],
+[
+"https://services2.arcgis.com/Ce3DhLRthdwbHlfF/arcgis/rest/services/Existing_Housing_Stock_Density/FeatureServer/5",
+"DUA",
+60261,
+[
+"OBJECTID",
+"PARCEL_NUM",
+"UNIQUEID",
+"Activity",
+"LU_Function",
+"Structure",
+"Site",
+"Prime_Structure",
+"Prime_Site",
+"RES_UNIT",
+"LIKE_UNIT",
+"LOT_TOTRES",
+"SUBNAME",
+"HSD_ZONING_CATEGORY",
+"ZONING_DESIGNATIONS",
+"IN_HSD_ANALYSIS",
+"DUA",
+"ACRES",
+"DUA_GROUPING"
+]
+]
+]
+},
+"533972a159be45c9bfb9972d77f69d1d": {
+"st": "ak",
+"title": "Building_footprints",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/736PU2r8uJwEOjhj/arcgis/rest/services/Building_footprints/FeatureServer",
+"owner": "Agnew_Beck_Consulting",
+"mod": "2016-10",
+"ext": [
+[
+-149.75,
+61.21
+],
+[
+-149.73,
+61.21
+]
+],
+"snip": "Building footprints in the Creekside Neighborhood",
+"layers": [
+[
+"https://services6.arcgis.com/736PU2r8uJwEOjhj/arcgis/rest/services/Building_footprints/FeatureServer/0",
+"Building_footprints",
+129,
+[
+"FID",
+"OBJECTID",
+"ADDRESS",
+"CITY",
+"BLDG_USE",
+"SUB_USE",
+"TITLE",
+"SHORT_NAME",
+"OWNERSHIP",
+"TAXCODE",
+"SHELTER_TY",
+"CAPACITY",
+"DISPLAYNAM",
+"EDITOR",
+"EDIT_DATE",
+"SOURCE",
+"SOURCE_DAT",
+"CONCANT_ID",
+"Status"
+]
+]
+]
+},
+"8d470a9a984b46bcb6346c9f1c1bc900": {
+"st": "ak",
+"title": "Census 2020 Blocks - external data",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Census_2020_Blocks/FeatureServer",
+"owner": "internet_gis_FNSB",
+"mod": "2025-05",
+"ext": [
+[
+-148.75,
+64.24
+],
+[
+-143.86,
+65.45
+]
+],
+"snip": "2020 Census Blocks for the Fairbanks North Star Borough",
+"layers": [
+[
+"https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Census_2020_Blocks/FeatureServer/16",
+"Census_2020_Blocks",
+2867,
+[
+"OBJECTID",
+"STATEFP20",
+"COUNTYFP20",
+"TRACTCE20",
+"BLOCKCE20",
+"GEOID20",
+"NAME20",
+"MTFCC20",
+"UR20",
+"UACE20",
+"UATYPE20",
+"FUNCSTAT20",
+"ALAND20",
+"AWATER20",
+"INTPTLAT20",
+"INTPTLON20",
+"GEOCODE",
+"P0010001",
+"P0010002",
+"P0010003",
+"P0010004",
+"P0010005",
+"P0010006",
+"P0010007",
+"P0010008",
+"P0010009",
+"P0010010",
+"P0010011",
+"P0010012",
+"P0010013",
+"P0010014",
+"P0010015",
+"P0010016",
+"P0010017",
+"P0010018",
+"P0010019",
+"P0010020",
+"P0010021",
+"P0010022",
+"P0010023",
+"P0010024",
+"P0010025",
+"P0010026",
+"P0010027",
+"P0010028"
+]
+]
+]
+},
+"4fa57420d117429baf6bf182f170d599": {
+"st": "ak",
+"title": "Census 2020 Block Groups - external data",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Census_2020_Block_Groups/FeatureServer",
+"owner": "internet_gis_FNSB",
+"mod": "2025-05",
+"ext": [
+[
+-148.75,
+64.24
+],
+[
+-143.86,
+65.45
+]
+],
+"snip": "2020 Census Block Groups for the Fairbanks North Star Borough",
+"layers": [
+[
+"https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Census_2020_Block_Groups/FeatureServer/17",
+"Census_2020_Block_Groups",
+63,
+[
+"OBJECTID",
+"STATEFP20",
+"COUNTYFP20",
+"TRACTCE20",
+"BLKGRPCE20",
+"GEOID20",
+"NAMELSAD20",
+"MTFCC20",
+"FUNCSTAT20",
+"ALAND20",
+"AWATER20",
+"INTPTLAT20",
+"INTPTLON20",
+"GEOCODE",
+"P0010001",
+"P0010002",
+"P0010003",
+"P0010004",
+"P0010005",
+"P0010006",
+"P0010007",
+"P0010008",
+"P0010009",
+"P0010010",
+"P0010011",
+"P0010012",
+"P0010013",
+"P0010014",
+"P0010015",
+"P0010016",
+"P0010017",
+"P0010018",
+"P0010019",
+"P0010020",
+"P0010021",
+"P0010022",
+"P0010023",
+"P0010024",
+"P0010025",
+"P0010026",
+"P0010027",
+"P0010028",
+"P0010029",
+"P0010030",
+"P0010031"
+]
+]
+]
+},
+"d7752d478e5c4478856bc3337b44d1be": {
+"st": "ak",
+"title": "Census 2020 Tracts - external data",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Census_2020_Tracts/FeatureServer",
+"owner": "internet_gis_FNSB",
+"mod": "2025-05",
+"ext": [
+[
+-148.75,
+64.24
+],
+[
+-143.86,
+65.45
+]
+],
+"snip": "2020 Census Tracts for the Fairbanks North Star Borough",
+"layers": [
+[
+"https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Census_2020_Tracts/FeatureServer/19",
+"Census_2020_Tracts",
+22,
+[
+"OBJECTID",
+"STATEFP20",
+"COUNTYFP20",
+"TRACTCE20",
+"GEOID20",
+"NAME20",
+"NAMELSAD20",
+"MTFCC20",
+"FUNCSTAT20",
+"ALAND20",
+"AWATER20",
+"INTPTLAT20",
+"INTPTLON20",
+"GEOCODE",
+"P0010001",
+"P0010002",
+"P0010003",
+"P0010004",
+"P0010005",
+"P0010006",
+"P0010007",
+"P0010008",
+"P0010009",
+"P0010010",
+"P0010011",
+"P0010012",
+"P0010013",
+"P0010014",
+"P0010015",
+"P0010016",
+"P0010017",
+"P0010018",
+"P0010019",
+"P0010020",
+"P0010021",
+"P0010022",
+"P0010023",
+"P0010024",
+"P0010025",
+"P0010026",
+"P0010027",
+"P0010028",
+"P0010029",
+"P0010030",
+"P0010031"
+]
+]
+]
+},
+"39e21da5c3c34b7ca74c9852d5bff57b": {
+"st": "ak",
+"title": "Census 2020 Borough - external data",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Census_2020_Borough/FeatureServer",
+"owner": "internet_gis_FNSB",
+"mod": "2025-05",
+"ext": [
+[
+-148.75,
+64.24
+],
+[
+-143.86,
+65.45
+]
+],
+"snip": "2020 U.S. Census Fairbanks North Star Borough Boundary",
+"layers": [
+[
+"https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Census_2020_Borough/FeatureServer/111",
+"Census_2020_Borough",
+1,
+[
+"OBJECTID",
+"STATEFP20",
+"COUNTYFP20",
+"COUSUBFP20",
+"COUSUBNS20",
+"GEOID20",
+"NAME20",
+"NAMELSAD20",
+"LSAD20",
+"CLASSFP20",
+"MTFCC20",
+"CNECTAFP20",
+"NECTAFP20",
+"NCTADVFP20",
+"FUNCSTAT20",
+"ALAND20",
+"AWATER20",
+"INTPTLAT20",
+"INTPTLON20",
+"GEOCODE",
+"P0010001",
+"P0010002",
+"P0010003",
+"P0010004",
+"P0010005",
+"P0010006",
+"P0010007",
+"P0010008",
+"P0010009",
+"P0010010",
+"P0010011",
+"P0010012",
+"P0010013",
+"P0010014",
+"P0010015",
+"P0010016",
+"P0010017",
+"P0010018",
+"P0010019",
+"P0010020",
+"P0010021",
+"P0010022",
+"P0010023",
+"P0010024",
+"P0010025"
+]
+]
+]
+},
+"fc765771dfc54b4696d13d8533436b0c": {
+"st": "ak",
+"title": "Census 2000 Tracts - external data",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Census_2000_Tracts/FeatureServer",
+"owner": "internet_gis_FNSB",
+"mod": "2025-05",
+"ext": [
+[
+-148.73,
+64.24
+],
+[
+-143.85,
+65.45
+]
+],
+"snip": "The 2000 Census Tract boundaries for the Fairbanks North Star Borough",
+"layers": [
+[
+"https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Census_2000_Tracts/FeatureServer/10",
+"Census_2000_Tracts",
+19,
+[
+"OBJECTID",
+"ID",
+"FIPSSTCO",
+"TRACT2000",
+"BLOCK2000",
+"STATE",
+"COUNTY",
+"TRACT",
+"STFID",
+"POP2000",
+"WHITE",
+"BLACK",
+"AMERI_ES",
+"ASIAN",
+"HAWN_PI",
+"OTHER",
+"MULT_RACE",
+"HISPANIC",
+"MALES",
+"FEMALES",
+"AGE_UNDER5",
+"AGE_5_17",
+"AGE_18_21",
+"AGE_22_29",
+"AGE_30_39",
+"AGE_40_49",
+"AGE_50_64",
+"AGE_65_UP",
+"MED_AGE",
+"MED_AGE_M",
+"MED_AGE_F",
+"HOUSEHOLDS",
+"AVE_HH_SZ",
+"HSEHLD_1_M",
+"HSEHLD_1_F",
+"MARHH_CHD",
+"MARHH_NO_C",
+"MHH_CHILD",
+"FHH_CHILD",
+"FAMILIES",
+"AVE_FAM_SZ",
+"HSE_UNITS",
+"URBAN",
+"RURAL",
+"VACANT"
+]
+]
+]
+},
+"76d2b808f5ba47f0a0c820342afc169a": {
+"st": "ak",
+"title": "Census 2000 Blocks - external data",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Census_2000_Blocks/FeatureServer",
+"owner": "internet_gis_FNSB",
+"mod": "2025-05",
+"ext": [
+[
+-148.73,
+64.24
+],
+[
+-143.85,
+65.45
+]
+],
+"snip": "The 2000 Census Block boundaries for the Fairbanks North Star Borough",
+"layers": [
+[
+"https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Census_2000_Blocks/FeatureServer/7",
+"Census_2000_Blocks",
+2606,
+[
+"OBJECTID",
+"ID",
+"FIPSSTCO",
+"TRACT2000",
+"BLOCK2000",
+"STFID",
+"OID_",
+"POP2000",
+"WHITE",
+"BLACK",
+"AMERI_ES",
+"ASIAN",
+"HAWN_PI",
+"OTHER",
+"MULT_RACE",
+"HISPANIC",
+"MALES",
+"FEMALES",
+"AGE_UNDER5",
+"AGE_5_17",
+"AGE_18_21",
+"AGE_22_29",
+"AGE_30_39",
+"AGE_40_49",
+"AGE_50_64",
+"AGE_65_UP",
+"MED_AGE",
+"MED_AGE_M",
+"MED_AGE_F",
+"HOUSEHOLDS",
+"AVE_HH_SZ",
+"HSEHLD_1_M",
+"HSEHLD_1_F",
+"MARHH_CHD",
+"MARHH_NO_C",
+"MHH_CHILD",
+"FHH_CHILD",
+"FAMILIES",
+"AVE_FAM_SZ",
+"HSE_UNITS",
+"URBAN",
+"RURAL",
+"VACANT",
+"OWNER_OCC",
+"RENTER_OCC"
+]
+]
+]
+},
+"9116c121217c4bb0beb8f66171c0cd35": {
+"st": "ak",
+"title": "Census 2000 Block Groups - external data",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Census_2000_Block_Groups/FeatureServer",
+"owner": "internet_gis_FNSB",
+"mod": "2025-05",
+"ext": [
+[
+-148.73,
+64.24
+],
+[
+-143.85,
+65.45
+]
+],
+"snip": "The 2000 Census Block Group boundaries for the Fairbanks North Star Borough",
+"layers": [
+[
+"https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Census_2000_Block_Groups/FeatureServer/9",
+"Census_2000_Block_Groups",
+62,
+[
+"OBJECTID",
+"ID",
+"FIPSSTCO",
+"STFID",
+"STATE",
+"COUNTY",
+"TRACT",
+"BLKGRP",
+"POP2000",
+"WHITE",
+"BLACK",
+"AMERI_ES",
+"ASIAN",
+"HAWN_PI",
+"OTHER",
+"MULT_RACE",
+"HISPANIC",
+"MALES",
+"FEMALES",
+"AGE_UNDER5",
+"AGE_5_17",
+"AGE_18_21",
+"AGE_22_29",
+"AGE_30_39",
+"AGE_40_49",
+"AGE_50_64",
+"AGE_65_UP",
+"MED_AGE",
+"MED_AGE_M",
+"MED_AGE_F",
+"HOUSEHOLDS",
+"AVE_HH_SZ",
+"HSEHLD_1_M",
+"HSEHLD_1_F",
+"MARHH_CHD",
+"MARHH_NO_C",
+"MHH_CHILD",
+"FHH_CHILD",
+"FAMILIES",
+"AVE_FAM_SZ",
+"HSE_UNITS",
+"URBAN",
+"RURAL",
+"VACANT",
+"OWNER_OCC"
+]
+]
+]
+},
+"7b68816b78a344498c6eda0577113d3a": {
+"st": "ak",
+"title": "Building Outlines 2023 Pictometry - external data",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Building_Outlines_2023_Pictometry/FeatureServer",
+"owner": "internet_gis_FNSB",
+"mod": "2026-08",
+"ext": [
+[
+-148.68,
+64.26
+],
+[
+-145.6,
+65.26
+]
+],
+"snip": "Polygon layer depicting perimeters of building outlines identified from 2023 Pictometry Aerial Imagery coverage.",
+"layers": [
+[
+"https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Building_Outlines_2023_Pictometry/FeatureServer/22",
+"Building_Outlines_2023_Pictometry",
+81216,
+[
+"OBJECTID",
+"outline_id",
+"PAN",
+"x",
+"y",
+"status",
+"area",
+"prev_area",
+"pct_change",
+"redrawn",
+"comment",
+"NEIGHBORHO",
+"NAME",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+]
+]
+},
+"33df911743dd48ea969fc67d1869081d": {
+"st": "ak",
+"title": "FNSB Building Outlines 2026 Pictometry",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/FNSB_Building_Outlines_2026_Pictometry/FeatureServer",
+"owner": "internet_gis_FNSB",
+"mod": "2026-10",
+"ext": [
+[
+-148.68,
+64.26
+],
+[
+-145.6,
+65.26
+]
+],
+"snip": "Polygon layer depicting building outlines identified from 2026 EagleView Pictometry Aerial Imagery.",
+"layers": [
+[
+"https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/FNSB_Building_Outlines_2026_Pictometry/FeatureServer/202",
+"Building Outlines 2026 Pictometry",
+78775,
+[
+"OBJECTID",
+"outline_id",
+"PAN",
+"x",
+"y",
+"status",
+"area",
+"prev_area",
+"pct_change",
+"redrawn",
+"comment",
+"NEIGHBORHO",
+"Name",
+"PARCEL_TYP",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"4d22f0f959554d859c07ea600b71f367": {
+"st": "ak",
+"title": "Building Outlines 2026 Pictometry - external data",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Building_Outlines_2026_Pictometry/FeatureServer",
+"owner": "internet_gis_FNSB",
+"mod": "2026-09",
+"ext": [
+[
+-148.68,
+64.26
+],
+[
+-145.6,
+65.26
+]
+],
+"snip": "Polygon layer depicting building outlines identified from 2026 EagleView Pictometry Aerial Imagery.",
+"layers": [
+[
+"https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/Building_Outlines_2026_Pictometry/FeatureServer/202",
+"Building Outlines 2026 Pictometry",
+78775,
+[
+"OBJECTID",
+"outline_id",
+"PAN",
+"x",
+"y",
+"status",
+"area",
+"prev_area",
+"pct_change",
+"redrawn",
+"comment",
+"NEIGHBORHO",
+"Name",
+"PARCEL_TYP",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"87e3fc446de2496b892a10404871bee5": {
+"st": "ak",
+"title": "FNSB Building Outlines 2023 Pictometry",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/FNSB_Building_Outlines_2023_Pictometry/FeatureServer",
+"owner": "internet_gis_FNSB",
+"mod": "2026-10",
+"ext": [
+[
+-148.68,
+64.26
+],
+[
+-145.6,
+65.26
+]
+],
+"snip": "Polygon layer depicting perimeters of building outlines identified from 2023 Pictometry Aerial Imagery coverage.",
+"layers": [
+[
+"https://services.arcgis.com/f4rR7WnIfGBdVYFd/arcgis/rest/services/FNSB_Building_Outlines_2023_Pictometry/FeatureServer/22",
+"Building_Outlines_2023_Pictometry",
+76794,
+[
+"OBJECTID",
+"outline_id",
+"PAN",
+"x",
+"y",
+"status",
+"area",
+"prev_area",
+"pct_change",
+"redrawn",
+"comment",
+"NEIGHBORHO",
+"NAME",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+]
+]
+},
+"4c5fe914968b427c8ff50b614a05c22c": {
+"st": "ak",
+"title": "FMH Building Footprints",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/FFmev4rxD8vQbosO/arcgis/rest/services/FMH_Building_Footprints/FeatureServer",
+"owner": "hannah.weekley@kinneyeng.com",
+"mod": "2024-08",
+"ext": [
+[
+-147.74,
+64.83
+],
+[
+-147.73,
+64.83
+]
+],
+"snip": "Building footprints for Fairbanks Medical Hospital. The footprints were obtained through the North Star Borough GIS website",
+"layers": [
+[
+"https://services5.arcgis.com/FFmev4rxD8vQbosO/arcgis/rest/services/FMH_Building_Footprints/FeatureServer/2",
+"Building_Footprints",
+14,
+[
+"OBJECTID",
+"Name",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"2b9e2603939d4887b229a6a71f9a45e9": {
+"st": "ak",
+"title": "Vacant Parcels _Alternative 2_",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/fX5IGselyy1TirdY/arcgis/rest/services/Vacant_Parcels__Alternative_2_/FeatureServer",
+"owner": "MatSuBorough",
+"mod": "2024-03",
+"ext": [
+[
+-149.34,
+61.54
+],
+[
+-149.24,
+61.57
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services.arcgis.com/fX5IGselyy1TirdY/arcgis/rest/services/Vacant_Parcels__Alternative_2_/FeatureServer/4",
+"Vacant Parcels (Alternative 2)",
+53,
+[
+"OBJECTID",
+"ParcelType",
+"P_ID",
+"ACCOUNT",
+"TAXID_LOKI",
+"ACRES",
+"TAXACRE",
+"ORIGACRE",
+"FTYPE",
+"GENOWN",
+"BUYLEASE",
+"OWNER_1",
+"NAME_2",
+"MAILING_ADDRESS_LINE_A",
+"MAILING_ADDRESS_LINE_B",
+"MAILING_ADDRESS_CITY",
+"MAILING_ADDRESS_STATE",
+"MAILING_ADDRESS_ZIP",
+"Buyer_Name",
+"Buyer_Name_2",
+"Buyer_Mailing_Address_A",
+"Buyer_Mailing_Address_B",
+"Buyer_Mailing_Address_City",
+"Buyer_Mailing_Address_State",
+"Buyer_Mailing_Address_Zip",
+"MERIDIAN",
+"TWP_NUM",
+"TWP_NS",
+"RNG_NUM",
+"RNG_EW",
+"SECT_NUM",
+"GRIDNAME",
+"GRIDNUM",
+"LANDVALUE",
+"LANDASSD",
+"BLDGVALUE",
+"BLDGASSD",
+"GENAREA",
+"NBHD",
+"TAXZONE",
+"CITY",
+"COMMCOUN",
+"FSA",
+"RSA",
+"SSA_1"
+]
+]
+]
+},
+"12968c739e5b4977b617648e1fd69930": {
+"st": "ak",
+"title": "Vacant Parcels _Alternative 1_",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/fX5IGselyy1TirdY/arcgis/rest/services/Vacant_Parcels__Alternative_1_/FeatureServer",
+"owner": "MatSuBorough",
+"mod": "2024-03",
+"ext": [
+[
+-149.45,
+61.59
+],
+[
+-149.2,
+61.62
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services.arcgis.com/fX5IGselyy1TirdY/arcgis/rest/services/Vacant_Parcels__Alternative_1_/FeatureServer/2",
+"Vacant Parcels (Alternative 1)",
+205,
+[
+"OBJECTID",
+"ParcelType",
+"P_ID",
+"ACCOUNT",
+"TAXID_LOKI",
+"ACRES",
+"TAXACRE",
+"ORIGACRE",
+"FTYPE",
+"GENOWN",
+"BUYLEASE",
+"OWNER_1",
+"NAME_2",
+"MAILING_ADDRESS_LINE_A",
+"MAILING_ADDRESS_LINE_B",
+"MAILING_ADDRESS_CITY",
+"MAILING_ADDRESS_STATE",
+"MAILING_ADDRESS_ZIP",
+"Buyer_Name",
+"Buyer_Name_2",
+"Buyer_Mailing_Address_A",
+"Buyer_Mailing_Address_B",
+"Buyer_Mailing_Address_City",
+"Buyer_Mailing_Address_State",
+"Buyer_Mailing_Address_Zip",
+"MERIDIAN",
+"TWP_NUM",
+"TWP_NS",
+"RNG_NUM",
+"RNG_EW",
+"SECT_NUM",
+"GRIDNAME",
+"GRIDNUM",
+"LANDVALUE",
+"LANDASSD",
+"BLDGVALUE",
+"BLDGASSD",
+"GENAREA",
+"NBHD",
+"TAXZONE",
+"CITY",
+"COMMCOUN",
+"FSA",
+"RSA",
+"SSA_1"
+]
+]
+]
+},
+"37dbb2dc53764458a65fb0c015683f25": {
+"st": "ak",
+"title": "Kachemak Bay, AK: National Status and Trends 2009 (2017)",
+"type": "Feature Service",
+"url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/nccos/BenthicMapping_KachemakBay/MapServer/205",
+"owner": "nccos_noaa",
+"mod": "2026-01",
+"ext": [],
+"snip": "This National Status and Trends dataset is part of the NCCOS Developing Spatial Products for the Kachemak Bay Habitat Focus Area to Support ",
+"layers": [
+[
+"https://gis.ngdc.noaa.gov/arcgis/rest/services/nccos/BenthicMapping_KachemakBay/MapServer/205",
+"National Status and Trends 2009",
+31,
+[
+"OBJECTID",
+"Study_Name",
+"Sample_Month_Year",
+"NST_Site",
+"General_Location",
+"Specific_Location",
+"Latitude",
+"Longitude",
+"Middle_water_depth_m",
+"Percent_silt_clay",
+"Surface_temp_C",
+"Surface_salinity_ppt",
+"Surface_DO_mg_L",
+"Bottom_temp_C",
+"Bottom_salinity_ppt",
+"Bottom_DO_mg_L",
+"Water_clarity_secchi_m",
+"Benthic_number_of_taxa",
+"Benthic_density_num_m2",
+"Benthic_diversity",
+"Sediment_Ag_ppm",
+"Sediment_As_ppm",
+"Sediment_Cd_ppm",
+"Sediment_Cr_ppm",
+"Sediment_Cu_ppm",
+"Sediment_Hg_ppm",
+"Sediment_Pb_ppm",
+"Sediment_Ni_ppm",
+"Sediment_Zn_ppm",
+"Metals_notes",
+"Total_alkanes_ppm",
+"Petroleum_hydrocarbons_ppm",
+"Citation",
+"URL_of_Citation",
+"Shape"
+]
+]
+]
+},
+"851a9e80f1cd4c23a4f7bd3348630118": {
+"st": "ak",
+"title": "KIB_Vacant",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/KIB_Vacant/FeatureServer",
+"owner": "KIB_USER",
+"mod": "2026-08",
+"ext": [
+[
+-157.04,
+55.74
+],
+[
+-151.74,
+58.99
+]
+],
+"snip": "Vacant Lands",
+"layers": [
+[
+"https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/KIB_Vacant/FeatureServer/0",
+"KIB_Parcels",
+2894,
+[
+"OBJECTID",
+"PROP_ID",
+"LAST_NAME",
+"FIRST_NAME",
+"STREET_NUMBER",
+"STREET_NAME",
+"LAND_UOM",
+"LAND_UNITS",
+"ZONE_TYPE",
+"TCA",
+"S",
+"GEO_ID",
+"EXEMPT_CODE",
+"USAGE",
+"LEGAL_DESCRIPTION",
+"STREET_DIRECTION",
+"UNIT",
+"MAIL_LINE_1",
+"MAIL_LINE_2",
+"MAIL_CITY",
+"MAIL_STATE",
+"MAIL_ZIP",
+"ACRES",
+"FILE_AS_NAME",
+"VALUE_YEAR",
+"LAND_VALUE",
+"BUILD_VALUE",
+"TOTAL_VALUE",
+"HTML",
+"Shape__Area",
+"Shape__Length",
+"Symbol"
+]
+]
+]
+},
+"0abf466d84724a33ae451a29f401af35": {
+"st": "ak",
+"title": "KIB_BuildingFootprints",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/KIB_BuildingFootprints/FeatureServer",
+"owner": "KIB_USER",
+"mod": "2026-08",
+"ext": [
+[
+-152.61,
+57.69
+],
+[
+-152.33,
+57.84
+]
+],
+"snip": "Kodiak Island Borough Building Footprints",
+"layers": [
+[
+"https://services1.arcgis.com/R5BNizttyFKxRSMm/arcgis/rest/services/KIB_BuildingFootprints/FeatureServer/0",
+"KIB Building Footprints",
+4139,
+[
+"OBJECTID",
+"NAME",
+"TYPE",
+"SYMBOL",
+"LABEL",
+"SOURCE",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"aff9ebc4e8b146ccb47db4de0203ce75": {
+"st": "ak",
+"title": "Buildings (Polygon)",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/bJ7zMMbMv45WoBgc/arcgis/rest/services/Buildings_(Polygon)/FeatureServer",
+"owner": "nirby_CRWeng",
+"mod": "2025-08",
+"ext": [
+[
+-148.82,
+60.77
+],
+[
+-148.66,
+60.79
+]
+],
+"snip": "Buildings (Polygon) - Structures Data - City of Whittier GIS",
+"layers": [
+[
+"https://services8.arcgis.com/bJ7zMMbMv45WoBgc/arcgis/rest/services/Buildings_(Polygon)/FeatureServer/2",
+"Buildings",
+103,
+[
+"OBJECTID",
+"Category",
+"Note",
+"SqFt",
+"LAT",
+"LON",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+}
+}

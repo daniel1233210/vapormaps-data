@@ -1,0 +1,8506 @@
+{
+"3b5d81ef7c1f44febf5800da0f46ffdd": {
+"st": "me",
+"title": "PhotoSurvey",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/4nU7cbKqLfftauX2/arcgis/rest/services/PhotoSurvey/FeatureServer",
+"owner": "AccessAuburnAdmin",
+"mod": "2025-09",
+"ext": [
+[
+-70.26,
+44.08
+],
+[
+-70.23,
+44.15
+]
+],
+"snip": "Photo collection and survey for the community.",
+"layers": [
+[
+"https://services1.arcgis.com/4nU7cbKqLfftauX2/arcgis/rest/services/PhotoSurvey/FeatureServer/0",
+"PhotoPoints",
+182,
+[
+"OBJECTID",
+"STRUCT",
+"OVERGROWTH",
+"FOUNDCOND",
+"GRAFFITI",
+"BOARDED",
+"overgrowth_prb",
+"boarded_prb",
+"graffiti_prb",
+"STAIRCOND",
+"ROOFCOND",
+"GUTTERCOND",
+"EXTCOND",
+"PAINTCOND",
+"BROKEN",
+"HOUSENUM",
+"VACANT",
+"SECONDSTRUCT",
+"SECONDSTRCOND",
+"FENCING",
+"FENCECOND",
+"TREESSHRUBS",
+"VEHICLES",
+"TRASH",
+"PAVECOND",
+"NOTES",
+"SURVEYBY",
+"parcelid",
+"REVERSE",
+"DateTime",
+"Direction",
+"BSTPHOTOID",
+"SRVNAME",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+]
+]
+},
+"5823e3355ee24a6cb62ac2e8f66a8b6e": {
+"st": "me",
+"title": "Vacant Buildings for CED",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/Vacant_Buildings_for_CED/FeatureServer",
+"owner": "BangorGIS",
+"mod": "2019-12",
+"ext": [
+[
+-68.88,
+44.78
+],
+[
+-68.72,
+44.87
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/Vacant_Buildings_for_CED/FeatureServer/0",
+"vacant_buildings",
+99,
+[
+"OBJECTID",
+"addressnumber",
+"streetname",
+"registeredvacant",
+"approxdatevacant",
+"notes",
+"dateplacarded",
+"ownername",
+"propertymanager",
+"banklender",
+"dwellingunits",
+"inspectiondate",
+"applicationdate",
+"reapplicationdate",
+"sold",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"buildingid",
+"generalnotes"
+]
+]
+]
+},
+"261b51048e5143a498633554590b95ed": {
+"st": "me",
+"title": "Biddeford Online TaxMap _Parcels and Buildings_",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford_Online_TaxMap__Parcels_and_Buildings_/FeatureServer",
+"owner": "gregcopeland",
+"mod": "2021-10",
+"ext": [
+[
+-70.6,
+43.39
+],
+[
+-70.3,
+43.55
+]
+],
+"snip": "Biddeford's Live Online Tax Map",
+"layers": [
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford_Online_TaxMap__Parcels_and_Buildings_/FeatureServer/0",
+"Building Footprints",
+9885,
+[
+"OBJECTID",
+"LinkID",
+"Map",
+"PID",
+"BuildingID",
+"Bldg_Num",
+"Notes",
+"Building_Type",
+"GlobalID",
+"REM_PID",
+"obxf_code",
+"obxf_desc",
+"obxf_line_num",
+"obxf_LB",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford_Online_TaxMap__Parcels_and_Buildings_/FeatureServer/1",
+"Parcels",
+null,
+[
+"OBJECTID",
+"Property_Location",
+"Vision_PID",
+"Vision_Card_URL_Link",
+"Map",
+"Block",
+"Lot",
+"LinkID",
+"Polytype",
+"Ward",
+"SenateDist",
+"HouseDist",
+"SurveyBound",
+"MeSPC_Loc",
+"LUZone",
+"Contract_Zone",
+"OL_APO",
+"OL_CFMA",
+"OL_GD",
+"OL_GD2",
+"OL_LC",
+"OL_LRD",
+"OL_MHP",
+"OL_RP",
+"OL_RP_1",
+"OL_SP",
+"Hist_Dist",
+"Pine_Tr_Zn",
+"Updated",
+"Updated_By",
+"TM_update_YR",
+"Census_GeoID10",
+"census_state",
+"census_county",
+"census_tract",
+"census_block",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford_Online_TaxMap__Parcels_and_Buildings_/FeatureServer/2",
+"Parcel Map-Block-Lot ID",
+8256,
+[
+"OBJECTID",
+"Map",
+"Lot",
+"SubLot",
+"Polytype",
+"LinkID",
+"Updated",
+"Updated_By",
+"TM_update_YR",
+"Lot_Sub",
+"Block",
+"label_designation",
+"X10D_ID",
+"rotation",
+"LeaseLot",
+"GlobalID"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford_Online_TaxMap__Parcels_and_Buildings_/FeatureServer/3",
+"Condo and Lease Area Map-Block-Lot ID",
+244,
+[
+"OBJECTID",
+"Map",
+"Lot",
+"SubLot",
+"Polytype",
+"LinkID",
+"Updated",
+"Updated_By",
+"TM_update_YR",
+"Lot_Sub",
+"label_designation",
+"X10D_ID",
+"rotation",
+"Block",
+"LeaseLot",
+"GlobalID"
+]
+]
+]
+},
+"c3249f32826648968a97b708dd521147": {
+"st": "me",
+"title": "Biddeford _Online_Tax_Map _Parcels_and_Buildings_Related_Tables",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford__Online_Tax_Map__Parcels_and_Buildings_Related_Tables/FeatureServer",
+"owner": "gregcopeland",
+"mod": "2022-06",
+"ext": [
+[
+-70.6,
+43.39
+],
+[
+-70.3,
+43.55
+]
+],
+"snip": "Biddeford's Live Online Tax Map",
+"layers": [
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford__Online_Tax_Map__Parcels_and_Buildings_Related_Tables/FeatureServer/0",
+"Subdivision Lot Web Labels",
+2137,
+[
+"OBJECTID",
+"TextString",
+"Map_Name",
+"Map_Date",
+"Map_Author",
+"cob_file_num",
+"Tax_Map_Num",
+"Lease_Lot"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford__Online_Tax_Map__Parcels_and_Buildings_Related_Tables/FeatureServer/1",
+"Parcel Map-Block-Lot ID",
+8256,
+[
+"OBJECTID",
+"Map",
+"Lot",
+"SubLot",
+"Polytype",
+"LinkID",
+"Updated",
+"Updated_By",
+"TM_update_YR",
+"Lot_Sub",
+"Block",
+"label_designation",
+"X10D_ID",
+"rotation",
+"LeaseLot",
+"GlobalID"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford__Online_Tax_Map__Parcels_and_Buildings_Related_Tables/FeatureServer/2",
+"Condo and Lease Area Map-Block-Lot ID",
+244,
+[
+"OBJECTID",
+"Map",
+"Lot",
+"SubLot",
+"Polytype",
+"LinkID",
+"Updated",
+"Updated_By",
+"TM_update_YR",
+"Lot_Sub",
+"label_designation",
+"X10D_ID",
+"rotation",
+"Block",
+"LeaseLot",
+"GlobalID"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford__Online_Tax_Map__Parcels_and_Buildings_Related_Tables/FeatureServer/3",
+"Parcels",
+8516,
+[
+"OBJECTID",
+"Property_Location",
+"Vision_PID",
+"Vision_Card_URL_Link",
+"Map",
+"Block",
+"Lot",
+"LinkID",
+"Polytype",
+"Ward",
+"SenateDist",
+"HouseDist",
+"SurveyBound",
+"MeSPC_Loc",
+"LUZone",
+"Contract_Zone",
+"OL_APO",
+"OL_CFMA",
+"OL_GD",
+"OL_GD2",
+"OL_LC",
+"OL_LRD",
+"OL_MHP",
+"OL_RP",
+"OL_RP_1",
+"OL_SP",
+"Hist_Dist",
+"Pine_Tr_Zn",
+"Updated",
+"Updated_By",
+"TM_update_YR",
+"Census_GeoID10",
+"census_state",
+"census_county",
+"census_tract",
+"census_block",
+"GlobalID",
+"Ward_2022",
+"House_2022",
+"Senate_2022",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford__Online_Tax_Map__Parcels_and_Buildings_Related_Tables/FeatureServer/4",
+"Building Footprints",
+10208,
+[
+"OBJECTID",
+"LinkID",
+"Map",
+"PID",
+"BuildingID",
+"Bldg_Num",
+"Notes",
+"Building_Type",
+"GlobalID",
+"REM_PID",
+"obxf_code",
+"obxf_desc",
+"obxf_line_num",
+"obxf_LB",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"119e1f3e4746459794bede23ca7ae8c1": {
+"st": "me",
+"title": "Placard Buildings for CED",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/Placard_Buildings_for_CED/FeatureServer",
+"owner": "BangorGIS",
+"mod": "2019-12",
+"ext": [
+[
+-68.84,
+44.78
+],
+[
+-68.73,
+44.87
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/Placard_Buildings_for_CED/FeatureServer/0",
+"placard_vacant_data",
+75,
+[
+"OBJECTID",
+"buildingid",
+"addressnumber",
+"streetname",
+"safteylevel",
+"dateadded",
+"reason",
+"firecomments",
+"generalcomments",
+"waterdisconnected",
+"authorizinginspector",
+"lastinspection",
+"lastinspector",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+]
+]
+},
+"254cb39b9a0d453da1379f1e7635d639": {
+"st": "me",
+"title": "Biddeford Online TaxMap _Parcels and Buildings_2_WFL1",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford_Online_TaxMap__Parcels_and_Buildings_2_WFL1/FeatureServer",
+"owner": "gregcopeland",
+"mod": "2021-11",
+"ext": [
+[
+-70.6,
+43.39
+],
+[
+-70.3,
+43.55
+]
+],
+"snip": "Biddeford's Live Online Tax Map",
+"layers": [
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford_Online_TaxMap__Parcels_and_Buildings_2_WFL1/FeatureServer/0",
+"Building Footprints",
+9885,
+[
+"OBJECTID",
+"LinkID",
+"Map",
+"PID",
+"BuildingID",
+"Bldg_Num",
+"Notes",
+"Building_Type",
+"GlobalID",
+"REM_PID",
+"obxf_code",
+"obxf_desc",
+"obxf_line_num",
+"obxf_LB",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford_Online_TaxMap__Parcels_and_Buildings_2_WFL1/FeatureServer/1",
+"Parcels",
+null,
+[
+"OBJECTID",
+"Property_Location",
+"Vision_PID",
+"Vision_Card_URL_Link",
+"Map",
+"Block",
+"Lot",
+"LinkID",
+"Polytype",
+"Ward",
+"SenateDist",
+"HouseDist",
+"SurveyBound",
+"MeSPC_Loc",
+"LUZone",
+"Contract_Zone",
+"OL_APO",
+"OL_CFMA",
+"OL_GD",
+"OL_GD2",
+"OL_LC",
+"OL_LRD",
+"OL_MHP",
+"OL_RP",
+"OL_RP_1",
+"OL_SP",
+"Hist_Dist",
+"Pine_Tr_Zn",
+"Updated",
+"Updated_By",
+"TM_update_YR",
+"Census_GeoID10",
+"census_state",
+"census_county",
+"census_tract",
+"census_block",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford_Online_TaxMap__Parcels_and_Buildings_2_WFL1/FeatureServer/2",
+"Parcel Map-Block-Lot ID",
+8256,
+[
+"OBJECTID",
+"Map",
+"Lot",
+"SubLot",
+"Polytype",
+"LinkID",
+"Updated",
+"Updated_By",
+"TM_update_YR",
+"Lot_Sub",
+"Block",
+"label_designation",
+"X10D_ID",
+"rotation",
+"LeaseLot",
+"GlobalID"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford_Online_TaxMap__Parcels_and_Buildings_2_WFL1/FeatureServer/3",
+"Condo and Lease Area Map-Block-Lot ID",
+244,
+[
+"OBJECTID",
+"Map",
+"Lot",
+"SubLot",
+"Polytype",
+"LinkID",
+"Updated",
+"Updated_By",
+"TM_update_YR",
+"Lot_Sub",
+"label_designation",
+"X10D_ID",
+"rotation",
+"Block",
+"LeaseLot",
+"GlobalID"
+]
+]
+]
+},
+"7d61198613ab416285bbafec9a0801e8": {
+"st": "me",
+"title": "Online_Parcel_Map",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Online_Parcel_Map/FeatureServer",
+"owner": "gregcopeland",
+"mod": "2025-07",
+"ext": [
+[
+-70.6,
+43.39
+],
+[
+-70.3,
+43.55
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Online_Parcel_Map/FeatureServer/0",
+"Building Footprints",
+10238,
+[
+"OBJECTID",
+"Building_Type",
+"Yes_No",
+"Map",
+"LinkID",
+"Bldg_Num",
+"FrmVisSketch",
+"BuildingID",
+"OID_Copy",
+"Dups",
+"PID",
+"Notes",
+"GlobalID",
+"REM_PID",
+"obxf_code",
+"obxf_desc",
+"obxf_line_num",
+"obxf_LB",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Online_Parcel_Map/FeatureServer/1",
+"Parcels",
+8613,
+[
+"OBJECTID",
+"Map",
+"Lot",
+"SubLot",
+"Polytype",
+"LinkID",
+"Ward",
+"SenateDist",
+"HouseDist",
+"MeSPC_Loc",
+"Updated",
+"Updated_By",
+"SurveyBound",
+"LUZone",
+"Contract_Zone",
+"OL_APO",
+"OL_GD",
+"OL_LRD",
+"OL_MHP",
+"OL_RP",
+"OL_RP_1",
+"OL_SP",
+"Plan_Area_SF",
+"TM_update_YR",
+"Hist_Dist",
+"Pine_Tr_Zn",
+"OL_CAC",
+"Lot_Sub",
+"Ward_2013",
+"label_on_2k_map",
+"house_2013",
+"senate_2013",
+"ward_2003",
+"house_2003",
+"senate_2003",
+"Export_Vision_Website",
+"FD",
+"PD",
+"X10D_ID",
+"x_Coord",
+"y_Coord",
+"Vision_PID",
+"Census_GeoID10",
+"census_state",
+"census_county"
+]
+]
+]
+},
+"cf897a275a8e4c9292c5498a3ae5dbe9": {
+"st": "me",
+"title": "Heat_Vulnerabilty_Index_2023",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/dkWT1XL4nglP5MLP/arcgis/rest/services/Heat_Vulnerabilty_Index_2023/FeatureServer",
+"owner": "COVIDGISLEAD",
+"mod": "2025-06",
+"ext": [
+[
+-75.83,
+39.33
+],
+[
+-68.55,
+44.87
+]
+],
+"snip": "Heat_Vulnerabilty_Index_2023",
+"layers": [
+[
+"https://services1.arcgis.com/dkWT1XL4nglP5MLP/arcgis/rest/services/Heat_Vulnerabilty_Index_2023/FeatureServer/46",
+"Heat_Vulnerabi_ExportFeature",
+9623,
+[
+"E_AIAN",
+"E_ASIAN",
+"E_AFAM",
+"E_DAYPOP",
+"E_HISP",
+"E_NOINT",
+"E_NHPI",
+"EP_AIAN",
+"EP_ASIAN",
+"EP_AFAM",
+"EP_HISP",
+"EP_NOINT",
+"EP_NHPI",
+"EP_OTHERRACE",
+"EP_TWOMORE",
+"E_OTHERRACE",
+"E_TWOMORE",
+"ALANDHIST_COUSUB",
+"TEETHLOST_AdjPrev",
+"TEETHLOST_Adj95CI",
+"TEETHLOST_CrudePrev",
+"TEETHLOST_Crude95CI",
+"CHECKUP_AdjPrev",
+"CHECKUP_Adj95CI",
+"CHECKUP_CrudePrev",
+"CHECKUP_Crude95CI",
+"ARTHRITIS_AdjPrev",
+"ARTHRITIS_Adj95CI",
+"ARTHRITIS_CrudePrev",
+"ARTHRITIS_Crude95CI",
+"MEAN_Heat_Anom",
+"MEAN_Heat_Anom_Z_SCORE",
+"AWATERHIST_COUSUB",
+"BASENAME_ZCTA",
+"BASENAME_COUSUB",
+"BINGE_AdjPrev",
+"BINGE_Adj95CI",
+"BINGE_CrudePrev",
+"BINGE_Crude95CI",
+"CANCER_AdjPrev95L",
+"CANCER_AdjPrev",
+"CANCER_CrudePrev",
+"CANCER_Crude95CI",
+"CENTLAT_ZCTA",
+"CENTLON_ZCTA"
+]
+]
+]
+},
+"3a512374047748c08521f0dc35b8edf9": {
+"st": "me",
+"title": "ChronicDisease_and_CDC_SVI_2020",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/dkWT1XL4nglP5MLP/arcgis/rest/services/ChronicDisease_and_CDC_SVI_2020/FeatureServer",
+"owner": "COVIDGISLEAD",
+"mod": "2025-06",
+"ext": [
+[
+-75.83,
+39.33
+],
+[
+-68.55,
+44.87
+]
+],
+"snip": "ChronicDisease_and_CDC_SVI_2020",
+"layers": [
+[
+"https://services1.arcgis.com/dkWT1XL4nglP5MLP/arcgis/rest/services/ChronicDisease_and_CDC_SVI_2020/FeatureServer/387",
+"ChronicDisease_and_CDC_SVI_300_Mi_2020",
+10492,
+[
+"OBJECTID",
+"HEALTHZONE",
+"ZCTA5",
+"NAME_12_13",
+"BASENAME_12",
+"ZCTA_12_13",
+"ZCTA_12",
+"WEBSITE",
+"CONTACT",
+"ST",
+"LOCATION",
+"E_TOTPOP",
+"E_HU",
+"E_HH",
+"E_POV150",
+"E_UNEMP",
+"E_HBURD",
+"E_NOHSDP",
+"E_UNINSUR",
+"E_AGE65",
+"E_AGE17",
+"E_DISABL",
+"E_SNGPNT",
+"E_LIMENG",
+"E_MINRTY",
+"E_MUNIT",
+"E_MOBILE",
+"E_CROWD",
+"E_NOVEH",
+"E_GROUPQ",
+"EP_POV150",
+"EP_UNEMP",
+"EP_HBURD",
+"EP_NOHSDP",
+"EP_UNINSUR",
+"EP_AGE65",
+"EP_AGE17",
+"EP_DISABL",
+"EP_SNGPNT",
+"EP_LIMENG",
+"EP_MINRTY",
+"EP_MUNIT",
+"EP_MOBILE",
+"EP_CROWD",
+"EP_NOVEH"
+]
+]
+]
+},
+"103bef5cb40f4e10abd21e8e32bc2f87": {
+"st": "me",
+"title": "Batiments_Infrastructures",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/jJ9BCntksycSGAMU/arcgis/rest/services/Batiments_Infrastructures/FeatureServer",
+"owner": "cadman1",
+"mod": "2022-10",
+"ext": [
+[
+-68.42,
+47.34
+],
+[
+-68.22,
+47.62
+]
+],
+"snip": "Batiments et infrastructures (a part les conduites) appartenant \u00e0 la ville d'Edmundston",
+"layers": [
+[
+"https://services8.arcgis.com/jJ9BCntksycSGAMU/arcgis/rest/services/Batiments_Infrastructures/FeatureServer/0",
+"Actifs_Batiments",
+153,
+[
+"OBJECTID",
+"Actifs_Batiments_FACILITYID",
+"Actifs_Batiments_PID",
+"Actifs_Batiments_Service",
+"Actifs_Batiments_Description",
+"Actifs_Batiments_Adresse",
+"Actifs_Batiments_CUR_EVAL",
+"Actifs_Batiments_CUR_LEVEE",
+"Actifs_Batiments_EVAL_2017",
+"Actifs_Batiments_LEVEE_2017",
+"Actifs_Batiments_Description2",
+"Actifs_Batiments_Category",
+"Actifs_Batiments_Link1A",
+"Actifs_Batiments_Land_Only",
+"Actifs_Batiments_PGAI_Build",
+"Assurances_csv_Link1",
+"Assurances_csv_Fiche",
+"Assurances_csv_Description",
+"Assurances_csv_Adresse",
+"Assurances_csv_Charpente",
+"Assurances_csv_Rev_Ext",
+"Assurances_csv_Fondation",
+"Assurances_csv_Toit_Struct",
+"Assurances_csv_Etages",
+"Assurances_csv_SousSol",
+"Assurances_csv_Sys_Chauff",
+"Assurances_csv_Built_Yr",
+"Assurances_csv_Sq_Feet",
+"Assurances_csv_Historique",
+"Assurances_csv_Sprinklers",
+"Assurances_csv_Fire_Central",
+"Assurances_csv_Fire_Police",
+"Assurances_csv_Vol_Alarme",
+"Assurances_csv_Vol_Centrale",
+"Assurances_csv_Vol_Police",
+"Assurances_csv_Vol_Comment",
+"Assurances_csv_Vacant",
+"Assurances_csv_Visites",
+"Assurances_csv_Reno_toit",
+"Assurances_csv_Reno_Plomb",
+"Assurances_csv_Reno_Chauff",
+"Assurances_csv_Reno_Elect",
+"Assurances_csv_Reno_Autre",
+"Assurances_csv_Reno_Com",
+"Assurances_csv_Remplacement_Val"
+]
+]
+]
+},
+"57f218828ecc4bddafc6684848959d94": {
+"st": "me",
+"title": "myNeighborhood Health Data",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/dkWT1XL4nglP5MLP/arcgis/rest/services/myNeighborhood_Health_Data/FeatureServer",
+"owner": "COVIDGISLEAD",
+"mod": "2025-06",
+"ext": [
+[
+-75.83,
+39.33
+],
+[
+-68.55,
+44.87
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services1.arcgis.com/dkWT1XL4nglP5MLP/arcgis/rest/services/myNeighborhood_Health_Data/FeatureServer/0",
+"myNeighborhood_Health_Data",
+10583,
+[
+"OBJECTID",
+"GEO_ID_TRACT",
+"LOCATION_TRACT",
+"ZCTA",
+"HEZ",
+"WEB",
+"POC",
+"STATE_FIPS",
+"STATE_NAME",
+"COUNTY_FIPS",
+"COUNTY_NAME",
+"COUSUB_FIPS",
+"COSUB_NAME",
+"TRACT_FIPS",
+"TRACT_NAME",
+"VTD",
+"V_1",
+"AREA_SQMI",
+"E_TOTPOP",
+"E_HU",
+"E_HH",
+"E_POV150",
+"E_UNEMP",
+"E_HBURD",
+"E_NOHSDP",
+"E_UNINSUR",
+"E_AGE65",
+"E_AGE17",
+"E_DISABL",
+"E_SNGPNT",
+"E_LIMENG",
+"E_MINRTY",
+"E_MUNIT",
+"E_MOBILE",
+"E_CROWD",
+"E_NOVEH",
+"E_GROUPQ",
+"EP_POV150",
+"EP_UNEMP",
+"EP_HBURD",
+"EP_NOHSDP",
+"EP_UNINSUR",
+"EP_AGE65",
+"EP_AGE17",
+"EP_DISABL"
+]
+]
+]
+},
+"69ef99ed48ed4a5bbc39bae8d8f4d5ae": {
+"st": "me",
+"title": "Washington County Housing Summit Map v2_WFL1",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/qSt2aGzXtminsti6/arcgis/rest/services/Washington_County_Housing_Summit_Map_v2_WFL1/FeatureServer",
+"owner": "trish_scec",
+"mod": "2026-12",
+"ext": [
+[
+-68.11,
+44.3
+],
+[
+-66.85,
+45.75
+]
+],
+"snip": "Housing summit web map showing affordability, ownership patterns, latent housing parcels, short-term rentals, utilities, and related housing",
+"layers": [
+[
+"https://services5.arcgis.com/qSt2aGzXtminsti6/arcgis/rest/services/Washington_County_Housing_Summit_Map_v2_WFL1/FeatureServer/0",
+"Housing Affordabiltiy",
+9,
+[
+"TOWN",
+"OBJECTID",
+"Population",
+"Housing_Units2020",
+"OccupiedUnits2020",
+"VacantUnits2020",
+"Median_House_Price_",
+"HH_Median_Income_Needed_",
+"Actual_Median_Income__",
+"Affordability_Gap",
+"F__Homes_Unaffordable_to_Median_Income_HH_",
+"Data_Year_",
+"Pop_Data_Year",
+"HousingUnitSource",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/qSt2aGzXtminsti6/arcgis/rest/services/Washington_County_Housing_Summit_Map_v2_WFL1/FeatureServer/1",
+"Opportunity Zones",
+3,
+[
+"Town",
+"TRACT",
+"Rural",
+"OBJECTID",
+"STATE_NAME",
+"Shape__Area",
+"Shape__Length",
+"OZ_period"
+]
+],
+[
+"https://services5.arcgis.com/qSt2aGzXtminsti6/arcgis/rest/services/Washington_County_Housing_Summit_Map_v2_WFL1/FeatureServer/2",
+"Dilapidated Housing ",
+54,
+[
+"OBJECTID",
+"USER_Town",
+"USER_address",
+"USER_notes"
+]
+],
+[
+"https://services5.arcgis.com/qSt2aGzXtminsti6/arcgis/rest/services/Washington_County_Housing_Summit_Map_v2_WFL1/FeatureServer/3",
+"Latent Housing Parcels",
+78,
+[
+"OBJECTID",
+"TOWN",
+"Address",
+"Acres",
+"MAP_BK_LOT",
+"Street_Name",
+"Property_Status",
+"Book_Page",
+"Notes",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/qSt2aGzXtminsti6/arcgis/rest/services/Washington_County_Housing_Summit_Map_v2_WFL1/FeatureServer/4",
+"Short-Term Rentals ",
+361,
+[
+"Town",
+"Property_Type",
+"Listing_Type",
+"Bedrooms",
+"Entire_Home",
+"First_Active_Month",
+"Latest_Active_Month",
+"Months_Active",
+"Total_Active_Nights",
+"Avg_Occupancy_Rate",
+"Avg_ADR",
+"Currently_Active",
+"OBJECTID",
+"Property_ID"
+]
+],
+[
+"https://services5.arcgis.com/qSt2aGzXtminsti6/arcgis/rest/services/Washington_County_Housing_Summit_Map_v2_WFL1/FeatureServer/5",
+"Housing Ownership ",
+12883,
+[
+"Town",
+"Place_addr",
+"USER_Has_Building",
+"USER_Exemption_Type",
+"USER_Map_Lot",
+"ObjectID",
+"PlaceName",
+"USER_Owner_Type"
+]
+],
+[
+"https://services5.arcgis.com/qSt2aGzXtminsti6/arcgis/rest/services/Washington_County_Housing_Summit_Map_v2_WFL1/FeatureServer/6",
+"Utility Lines",
+1524,
+[
+"OBJECTID",
+"Town",
+"Utility_Type",
+"Pipe_Diameter",
+"Material",
+"Souce",
+"Notes",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/qSt2aGzXtminsti6/arcgis/rest/services/Washington_County_Housing_Summit_Map_v2_WFL1/FeatureServer/7",
+"Town Tax Parcels",
+14729,
+[
+"OBJECTID",
+"TOWN",
+"MAP_BK_LOT",
+"PROP_LOC",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/qSt2aGzXtminsti6/arcgis/rest/services/Washington_County_Housing_Summit_Map_v2_WFL1/FeatureServer/8",
+"Washington County Towns",
+44,
+[
+"OBJECTID",
+"TOWN",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/qSt2aGzXtminsti6/arcgis/rest/services/Washington_County_Housing_Summit_Map_v2_WFL1/FeatureServer/9",
+"Focus Area Towns",
+9,
+[
+"OBJECTID",
+"TOWN",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/qSt2aGzXtminsti6/arcgis/rest/services/Washington_County_Housing_Summit_Map_v2_WFL1/FeatureServer/10",
+"Washington County Boundary",
+1,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"396c3190ec3f45b2aee05f341026055e": {
+"st": "me",
+"title": "New Hampshire Housing Market2_WFL1",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/4eSmkZn4Z1xN6dXf/arcgis/rest/services/New_Hampshire_Housing_Market2_WFL1/FeatureServer",
+"owner": "jte1009_myunh",
+"mod": "2022-12",
+"ext": [
+[
+-72.56,
+42.7
+],
+[
+-70.7,
+45.31
+]
+],
+"snip": "New Hampshire Housing Market2",
+"layers": [
+[
+"https://services8.arcgis.com/4eSmkZn4Z1xN6dXf/arcgis/rest/services/New_Hampshire_Housing_Market2_WFL1/FeatureServer/0",
+"Vacant Properties by County",
+10,
+[
+"OBJECTID_1",
+"OBJECTID",
+"POP2000",
+"VACANT_00",
+"NAME10",
+"OWNER",
+"RENTER",
+"VACANT1",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services8.arcgis.com/4eSmkZn4Z1xN6dXf/arcgis/rest/services/New_Hampshire_Housing_Market2_WFL1/FeatureServer/1",
+"Owned Properties by County",
+10,
+[
+"OBJECTID_1",
+"OBJECTID",
+"POP2000",
+"VACANT_00",
+"NAME10",
+"OWNER",
+"RENTER",
+"VACANT1",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services8.arcgis.com/4eSmkZn4Z1xN6dXf/arcgis/rest/services/New_Hampshire_Housing_Market2_WFL1/FeatureServer/2",
+"Rented Properties by County",
+10,
+[
+"OBJECTID_1",
+"OBJECTID",
+"POP2000",
+"OWNER",
+"RENTER",
+"NAME10",
+"VACANT_00",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services8.arcgis.com/4eSmkZn4Z1xN6dXf/arcgis/rest/services/New_Hampshire_Housing_Market2_WFL1/FeatureServer/3",
+"NH Counties",
+10,
+[
+"OBJECTID_1",
+"OBJECTID",
+"POP2000",
+"VACANT_00",
+"NAME10",
+"OWNER_OCC",
+"RENTER_OCC",
+"OWNER",
+"RENTER",
+"VACANT1",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"13158387464144b5a7bce76a515b27c5": {
+"st": "me",
+"title": "Vision_Parcels_20211101",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Vision_Parcels_20211101/FeatureServer",
+"owner": "gregcopeland",
+"mod": "2022-05",
+"ext": [
+[
+-70.57,
+43.39
+],
+[
+-70.33,
+43.55
+]
+],
+"snip": "Parcels with select vision Data",
+"layers": [
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Vision_Parcels_20211101/FeatureServer/0",
+".Vision Parcels 20211101",
+7914,
+[
+"OBJECTID",
+"Property_Location",
+"Vision_PID",
+"Vision_Card_URL_Link",
+"Map",
+"Block",
+"Lot",
+"LinkID",
+"Polytype",
+"Ward",
+"SenateDist",
+"HouseDist",
+"SurveyBound",
+"MeSPC_Loc",
+"Updated",
+"Updated_By",
+"TM_update_YR",
+"LUZone",
+"Contract_Zone",
+"OL_APO",
+"OL_CFMA",
+"OL_GD",
+"OL_GD2",
+"OL_LC",
+"OL_LRD",
+"OL_MHP",
+"OL_RP",
+"OL_RP_1",
+"OL_SP",
+"Hist_Dist",
+"Pine_Tr_Zn",
+"GlobalID",
+"Account_Number",
+"State_Use",
+"Owner_Name_1",
+"Owner_Name_2",
+"Care_Of",
+"Mailing_Address_1",
+"Mailing_Address_2",
+"Mailing_Address_3",
+"Mailing_City",
+"Mailing_State",
+"Mailing_ZIP_Code",
+"Topo_Line_1_Code",
+"Topo_Line_1_Desc"
+]
+]
+]
+},
+"7bc8bc1474414e1d925f086a5076ae01": {
+"st": "me",
+"title": "New Hampshire Housing Market_WFL1",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/4eSmkZn4Z1xN6dXf/arcgis/rest/services/New_Hampshire_Housing_Market_WFL1/FeatureServer",
+"owner": "jte1009_myunh",
+"mod": "2022-12",
+"ext": [
+[
+-72.56,
+42.7
+],
+[
+-70.7,
+45.31
+]
+],
+"snip": "New Hampshire Housing Market",
+"layers": [
+[
+"https://services8.arcgis.com/4eSmkZn4Z1xN6dXf/arcgis/rest/services/New_Hampshire_Housing_Market_WFL1/FeatureServer/0",
+"Vacant Properties by County",
+10,
+[
+"OBJECTID_1",
+"OBJECTID",
+"POP2000",
+"VACANT_00",
+"NAME10",
+"OWNER",
+"RENTER",
+"VACANT1",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services8.arcgis.com/4eSmkZn4Z1xN6dXf/arcgis/rest/services/New_Hampshire_Housing_Market_WFL1/FeatureServer/1",
+"Owned Properties by County",
+10,
+[
+"OBJECTID_1",
+"OBJECTID",
+"POP2000",
+"VACANT_00",
+"NAME10",
+"OWNER",
+"RENTER",
+"VACANT1",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services8.arcgis.com/4eSmkZn4Z1xN6dXf/arcgis/rest/services/New_Hampshire_Housing_Market_WFL1/FeatureServer/2",
+"Rented Properties by County",
+10,
+[
+"OBJECTID_1",
+"OBJECTID",
+"POP2000",
+"OWNER",
+"RENTER",
+"NAME10",
+"VACANT_00",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services8.arcgis.com/4eSmkZn4Z1xN6dXf/arcgis/rest/services/New_Hampshire_Housing_Market_WFL1/FeatureServer/3",
+"NH Counties",
+10,
+[
+"OBJECTID_1",
+"OBJECTID",
+"POP2000",
+"VACANT_00",
+"NAME10",
+"OWNER",
+"RENTER",
+"VACANT1",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"79700568c7754c3da7d5a276fd575e47": {
+"st": "me",
+"title": "New Hampshire Housing Market1_WFL1",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/4eSmkZn4Z1xN6dXf/arcgis/rest/services/New_Hampshire_Housing_Market1_WFL1/FeatureServer",
+"owner": "jte1009_myunh",
+"mod": "2022-12",
+"ext": [
+[
+-72.56,
+42.7
+],
+[
+-70.7,
+45.31
+]
+],
+"snip": "New Hampshire Housing Market1",
+"layers": [
+[
+"https://services8.arcgis.com/4eSmkZn4Z1xN6dXf/arcgis/rest/services/New_Hampshire_Housing_Market1_WFL1/FeatureServer/0",
+"Vacant Properties by County",
+10,
+[
+"OBJECTID_1",
+"OBJECTID",
+"POP2000",
+"VACANT_00",
+"NAME10",
+"OWNER",
+"RENTER",
+"VACANT1",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services8.arcgis.com/4eSmkZn4Z1xN6dXf/arcgis/rest/services/New_Hampshire_Housing_Market1_WFL1/FeatureServer/1",
+"Owned Properties by County",
+10,
+[
+"OBJECTID_1",
+"OBJECTID",
+"POP2000",
+"VACANT_00",
+"NAME10",
+"OWNER",
+"RENTER",
+"VACANT1",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services8.arcgis.com/4eSmkZn4Z1xN6dXf/arcgis/rest/services/New_Hampshire_Housing_Market1_WFL1/FeatureServer/2",
+"Rented Properties by County",
+10,
+[
+"OBJECTID_1",
+"OBJECTID",
+"POP2000",
+"OWNER",
+"RENTER",
+"NAME10",
+"VACANT_00",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services8.arcgis.com/4eSmkZn4Z1xN6dXf/arcgis/rest/services/New_Hampshire_Housing_Market1_WFL1/FeatureServer/3",
+"NH Counties",
+10,
+[
+"OBJECTID_1",
+"OBJECTID",
+"POP2000",
+"VACANT_00",
+"NAME10",
+"OWNER_OCC",
+"RENTER_OCC",
+"OWNER",
+"RENTER",
+"VACANT1",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"768de5383ff74a9db358f39595505fba": {
+"st": "me",
+"title": "Site selection January 11th 2023",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/Site_selection_January_11th_2023/FeatureServer",
+"owner": "anja.collette@bangormaine.gov_bangor",
+"mod": "2026-12",
+"ext": [
+[
+-68.84,
+44.78
+],
+[
+-68.74,
+44.84
+]
+],
+"snip": "Vacant parcels with infrastructure between 1.5 and 3 acres in size (with a few exceptions), with little to no significant habitat, in commer",
+"layers": [
+[
+"https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/Site_selection_January_11th_2023/FeatureServer/121",
+"Vacant_parcels_1pt5to3ac_w_infrastructure",
+17,
+[
+"OBJECTID_1",
+"MAP",
+"LOT",
+"UNIT",
+"MAPLOTUNIT",
+"TAX_ACCT",
+"OwnCount",
+"OwnPct",
+"Attachment",
+"Plan_Name",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"OBJECTID",
+"RE_ACCT",
+"CARD",
+"MAP_LOT",
+"PROP_LOC",
+"OWNER",
+"OWNER2",
+"OWN_ADD1",
+"OWN_ADD2",
+"ACRES",
+"VALUE_LAND",
+"VALUE_BLDG",
+"VALUE_TOT",
+"EXEMPTION",
+"TREE_GRWTH",
+"ASSESSMENT",
+"EST_TAXES",
+"RES_YR_BLT",
+"RES_YR_RMD",
+"COM_YR_BLT",
+"COM_YR_RMD",
+"SALE_DATE",
+"SALE_PRICE",
+"SALE_TYPE",
+"TRAN_TYPE",
+"RES_UNITS",
+"RES_SF",
+"RES_BMT_SF",
+"RES_BEDS",
+"RES_F_BATH",
+"RES_H_BATH"
+]
+]
+]
+},
+"d60907af88eb43a7b0ad8397e68717a0": {
+"st": "me",
+"title": "CityOwnedProperty2016",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/4nU7cbKqLfftauX2/arcgis/rest/services/CityOwnedProperty2016/FeatureServer",
+"owner": "AccessAuburnAdmin",
+"mod": "2025-09",
+"ext": [
+[
+-70.3,
+44.01
+],
+[
+-70.22,
+44.18
+]
+],
+"snip": "Unused City Owned Property 2016",
+"layers": [
+[
+"https://services1.arcgis.com/4nU7cbKqLfftauX2/arcgis/rest/services/CityOwnedProperty2016/FeatureServer/0",
+"City Owned Vacant Parcels",
+84,
+[
+"OBJECTID",
+"ParcelID",
+"Owner",
+"Address",
+"LUC",
+"LUC2",
+"Acreage",
+"LandValue",
+"YardItems",
+"BldgValue",
+"TotalValue",
+"Use_"
+]
+]
+]
+},
+"388e987ccc644d319b92ef0e37226220": {
+"st": "me",
+"title": "Poughkeepise_NRI_GIS_Data",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/HXuDXoXgsUiaeXTG/arcgis/rest/services/Poughkeepise_NRI_GIS_Data/FeatureServer",
+"owner": "necurri_Vassar",
+"mod": "2019-08",
+"ext": [
+[
+-75.89,
+38.45
+],
+[
+-70.92,
+43.3
+]
+],
+"snip": "Poughkeepsie NRI GIS Layers",
+"layers": [
+[
+"https://services2.arcgis.com/HXuDXoXgsUiaeXTG/arcgis/rest/services/Poughkeepise_NRI_GIS_Data/FeatureServer/0",
+"City of Poughkeepsie Boundary",
+1,
+[
+"OBJECTID",
+"WEBLINK",
+"NAME",
+"MUNICODE",
+"SWIS",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/HXuDXoXgsUiaeXTG/arcgis/rest/services/Poughkeepise_NRI_GIS_Data/FeatureServer/1",
+"Recreational Features",
+45,
+[
+"OBJECTID",
+"NAME",
+"TYPE"
+]
+],
+[
+"https://services2.arcgis.com/HXuDXoXgsUiaeXTG/arcgis/rest/services/Poughkeepise_NRI_GIS_Data/FeatureServer/2",
+"Street Trees",
+9479,
+[
+"OBJECTID",
+"Status",
+"Score",
+"Match_type",
+"Match_addr",
+"Side",
+"Ref_ID",
+"User_fld",
+"Addr_type",
+"ARC_Street",
+"ARC_City",
+"Address",
+"Assigned",
+"Street",
+"Add1",
+"Add2",
+"PreDir",
+"AddressFull",
+"Municipality",
+"OnStreet",
+"FromStreet",
+"ToStreet",
+"Ward",
+"Tree",
+"SideOfLot",
+"DBH",
+"MgmtNeed",
+"TreeSpecies",
+"Condition",
+"Location",
+"Replace",
+"SiteType",
+"PlantingArea",
+"Utilities",
+"FurtherInspection",
+"Comments",
+"Inspector",
+"Date",
+"Y_Coord",
+"X_Coord",
+"Long",
+"Lat",
+"VC_Notes"
+]
+],
+[
+"https://services2.arcgis.com/HXuDXoXgsUiaeXTG/arcgis/rest/services/Poughkeepise_NRI_GIS_Data/FeatureServer/3",
+"EAB Present",
+35,
+[
+"OBJECTID",
+"Address",
+"Assigned",
+"Street",
+"Add1",
+"Add2",
+"PreDir",
+"AddressFull",
+"Municipality",
+"OnStreet",
+"FromStreet",
+"ToStreet",
+"Ward",
+"Tree",
+"SideOfLot",
+"DBH",
+"MgmtNeed",
+"TreeSpecies",
+"Condition",
+"Location",
+"Replace",
+"SiteType",
+"PlantingArea",
+"Utilities",
+"FurtherInspection",
+"Comments",
+"Inspector",
+"Date_",
+"DuplicateAddress",
+"GlobalID",
+"Inspection_Status",
+"EAB_Present",
+"Symptoms_NoEAB",
+"Tree_Measured",
+"Tree_Found",
+"Photo"
+]
+],
+[
+"https://services2.arcgis.com/HXuDXoXgsUiaeXTG/arcgis/rest/services/Poughkeepise_NRI_GIS_Data/FeatureServer/4",
+"EAB Symptoms Present",
+240,
+[
+"OBJECTID",
+"Address",
+"Assigned",
+"Street",
+"Add1",
+"Add2",
+"PreDir",
+"AddressFull",
+"Municipality",
+"OnStreet",
+"FromStreet",
+"ToStreet",
+"Ward",
+"Tree",
+"SideOfLot",
+"DBH",
+"MgmtNeed",
+"TreeSpecies",
+"Condition",
+"Location",
+"Replace",
+"SiteType",
+"PlantingArea",
+"Utilities",
+"FurtherInspection",
+"Comments",
+"Inspector",
+"Date_",
+"DuplicateAddress",
+"GlobalID",
+"Inspection_Status",
+"EAB_Present",
+"Symptoms_NoEAB",
+"Tree_Measured",
+"Tree_Found",
+"Photo"
+]
+],
+[
+"https://services2.arcgis.com/HXuDXoXgsUiaeXTG/arcgis/rest/services/Poughkeepise_NRI_GIS_Data/FeatureServer/5",
+"EAB Symptoms Absent (Healthy)",
+388,
+[
+"OBJECTID",
+"Address",
+"Street",
+"Add1",
+"Add2",
+"PreDir",
+"AddressFull",
+"Municipality",
+"OnStreet",
+"FromStreet",
+"ToStreet",
+"Ward",
+"DBH",
+"TreeSpecies",
+"Condition",
+"SiteType",
+"PlantingArea",
+"Utilities",
+"Comments",
+"Date_",
+"GlobalID",
+"Inspection_Status",
+"EAB_Present",
+"Symptoms_NoEAB",
+"Tree_Found",
+"Photo"
+]
+],
+[
+"https://services2.arcgis.com/HXuDXoXgsUiaeXTG/arcgis/rest/services/Poughkeepise_NRI_GIS_Data/FeatureServer/6",
+"EAB Not Assessed",
+36,
+[
+"OBJECTID",
+"Address",
+"Assigned",
+"Street",
+"Add1",
+"Add2",
+"PreDir",
+"AddressFul",
+"Municipali",
+"OnStreet",
+"FromStreet",
+"ToStreet",
+"Ward",
+"Tree",
+"SideOfLot",
+"DBH",
+"MgmtNeed",
+"TreeSpecie",
+"Condition",
+"Location",
+"Replace",
+"SiteType",
+"PlantingAr",
+"Utilities",
+"FurtherIns",
+"Comments",
+"Inspector",
+"Date",
+"DuplicateA",
+"GlobalID",
+"Inspection",
+"EAB_Presen",
+"Symptoms_N",
+"Tree_Measu",
+"Tree_Found",
+"Photo",
+"Legend"
+]
+],
+[
+"https://services2.arcgis.com/HXuDXoXgsUiaeXTG/arcgis/rest/services/Poughkeepise_NRI_GIS_Data/FeatureServer/7",
+"MS4 Outfalls",
+62,
+[
+"OBJECTID",
+"Entity",
+"Layer",
+"Color",
+"Linetype",
+"Elevation",
+"LineWt",
+"RefName",
+"Angle",
+"ESTCODE",
+"F0",
+"F000"
+]
+],
+[
+"https://services2.arcgis.com/HXuDXoXgsUiaeXTG/arcgis/rest/services/Poughkeepise_NRI_GIS_Data/FeatureServer/8",
+"MSGP Facilities",
+4,
+[
+"OBJECTID",
+"Loc_name",
+"Status",
+"Score",
+"Match_type",
+"Match_addr",
+"LongLabel",
+"ShortLabel",
+"Addr_type",
+"Type",
+"PlaceName",
+"Place_addr",
+"Phone",
+"URL",
+"Rank",
+"AddBldg",
+"AddNum",
+"AddNumFrom",
+"AddNumTo",
+"AddRange",
+"Side",
+"StPreDir",
+"StPreType",
+"StName",
+"StType",
+"StDir",
+"BldgType",
+"BldgName",
+"LevelType",
+"LevelName",
+"UnitType",
+"UnitName",
+"SubAddr",
+"StAddr",
+"Block",
+"Sector",
+"Nbrhd",
+"District",
+"City",
+"MetroArea",
+"Subregion",
+"Region",
+"RegionAbbr",
+"Territory",
+"Zone"
+]
+],
+[
+"https://services2.arcgis.com/HXuDXoXgsUiaeXTG/arcgis/rest/services/Poughkeepise_NRI_GIS_Data/FeatureServer/9",
+"SPDES Facilities",
+4,
+[
+"OBJECTID",
+"SPDESNUM",
+"DECID",
+"FACILITYNA",
+"LOCATIONDI",
+"LOCATIONCI",
+"LOCATIONST",
+"LOCATIONZI",
+"OWNER",
+"STREET1",
+"STREET2",
+"CITY",
+"STATE",
+"ZIP",
+"ZIP4",
+"NYTMN",
+"NYTME",
+"DISCHARGEC"
+]
+],
+[
+"https://services2.arcgis.com/HXuDXoXgsUiaeXTG/arcgis/rest/services/Poughkeepise_NRI_GIS_Data/FeatureServer/10",
+"CSO Outfalls",
+6,
+[
+"OBJECTID",
+"CSO_LABEL"
+]
+],
+[
+"https://services2.arcgis.com/HXuDXoXgsUiaeXTG/arcgis/rest/services/Poughkeepise_NRI_GIS_Data/FeatureServer/11",
+"CSO Outfall Pipes",
+4,
+[
+"OBJECTID",
+"FID_",
+"Entity",
+"Layer",
+"Color",
+"Linetype",
+"Elevation",
+"LineWt",
+"RefName",
+"Shape__Length"
+]
+]
+]
+},
+"209aabc4597547a0b6616ba8e50eb390": {
+"st": "me",
+"title": "Water and Gas Utilities",
+"type": "Map Service",
+"url": "https://gis.biddefordmaine.org/wa2/rest/services/SewerMapMaster/Water_and_Gas_Utilities/MapServer",
+"owner": "gregcopeland",
+"mod": "2025-05",
+"ext": [
+[
+-70.54,
+43.4
+],
+[
+-70.34,
+43.54
+]
+],
+"snip": "This web map layer is a portion of the City of Biddeford's web sewer map.",
+"layers": [
+[
+"https://gis.biddefordmaine.org/wa2/rest/services/SewerMapMaster/Water_and_Gas_Utilities/MapServer/17",
+"Biddeford Hydrants",
+647,
+[
+"OBJECTID",
+"FACILITYID",
+"INSTALLDATE",
+"LOCATION",
+"ROTATION",
+"MANUFACTURER",
+"LASTUPDATE",
+"LASTEDITOR",
+"FLOW20",
+"STATUS",
+"STREET",
+"TOWN",
+"DEPTH",
+"FLOWGPM",
+"RESIDUAL",
+"GPS_Y",
+"GPS_X",
+"CREATEDBY",
+"CREATIONDATE",
+"OWNEDBY",
+"MAINTBY",
+"STATE",
+"PWSID",
+"HYD_ID",
+"MODEL",
+"FLOWCARD",
+"HYDRANTCARD",
+"OPERATIONALDIR",
+"GPSDATE",
+"DRAIN",
+"MS4",
+"OUTOFSERVICEDATE",
+"SERVICEAREA",
+"GlobalID",
+"HYDRANTCARDLINK",
+"FLOWDATE",
+"NOTES",
+"YEAR",
+"HYDTOVALVE",
+"STATIC",
+"WMPROJECTTYPE",
+"PROJECTID",
+"CARDURL",
+"LOCSOURCE",
+"Shape"
+]
+],
+[
+"https://gis.biddefordmaine.org/wa2/rest/services/SewerMapMaster/Water_and_Gas_Utilities/MapServer/18",
+"Biddeford Water Mains",
+2277,
+[
+"OBJECTID",
+"INSTALLDATE",
+"MATERIAL",
+"DIAMETER",
+"WATERTYPE",
+"LENGTH",
+"STREET",
+"TOWN",
+"NOTES",
+"OWNEDBY",
+"MAINTBY",
+"LocSource",
+"PCLASS",
+"CREATEDBY",
+"CREATIONDATE",
+"PWSID",
+"STATE",
+"STATUS",
+"OUTOFSERVICEDATE",
+"SERVICEAREA",
+"GlobalID",
+"PIPEDIMENSION",
+"WMPROJECTTYPE",
+"PROJECTID",
+"YEAR",
+"HYD_ID",
+"Shape",
+"Data_Source",
+"Field",
+"Shape.STLength()"
+]
+],
+[
+"https://gis.biddefordmaine.org/wa2/rest/services/SewerMapMaster/Water_and_Gas_Utilities/MapServer/19",
+"Biddeford Gas Lines",
+43,
+[
+"OBJECTID",
+"Id",
+"Type",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"Shape",
+"GlobalID",
+"Shape.STLength()"
+]
+]
+]
+},
+"9f27641171f348d5b0a576ed341c9db2": {
+"st": "me",
+"title": "Parcels and Addressing",
+"type": "Map Service",
+"url": "https://gis.biddefordmaine.org/wa2/rest/services/SewerMapMaster/Parcels_and_Addressing/MapServer",
+"owner": "gregcopeland",
+"mod": "2025-05",
+"ext": [
+[
+-70.6,
+43.39
+],
+[
+-70.3,
+43.55
+]
+],
+"snip": "This web map layer is a portion of the City of Biddeford's web sewer map.",
+"layers": [
+[
+"https://gis.biddefordmaine.org/wa2/rest/services/SewerMapMaster/Parcels_and_Addressing/MapServer/1",
+"Address Numbers",
+7438,
+[
+"OBJECTID",
+"FeatureID",
+"ZOrder",
+"AnnotationClassID",
+"Element",
+"SymbolID",
+"Status",
+"TextString",
+"FontName",
+"FontSize",
+"Underline",
+"VerticalAlignment",
+"HorizontalAlignment",
+"XOffset",
+"YOffset",
+"Angle",
+"FontLeading",
+"WordSpacing",
+"CharacterWidth",
+"CharacterSpacing",
+"FlipAngle",
+"Override",
+"Tax_Map_Num",
+"FontStyle",
+"ORIG_FID",
+"SHAPE",
+"GlobalID"
+]
+],
+[
+"https://gis.biddefordmaine.org/wa2/rest/services/SewerMapMaster/Parcels_and_Addressing/MapServer/22",
+"Parcels",
+9123,
+[
+"OBJECTID",
+"Map",
+"Lot",
+"Polytype",
+"LinkID",
+"Ward",
+"SenateDist",
+"HouseDist",
+"MeSPC_Loc",
+"Updated",
+"Updated_By",
+"SurveyBound",
+"LUZone",
+"Contract_Zone",
+"OL_APO",
+"OL_GD",
+"OL_LRD",
+"OL_MHP",
+"OL_RP",
+"OL_RP_1",
+"OL_SP",
+"Plan_Area_SF",
+"TM_update_YR",
+"Hist_Dist",
+"Pine_Tr_Zn",
+"Lot_Sub",
+"Ward_2013",
+"label_on_2k_map",
+"house_2013",
+"senate_2013",
+"ward_2003",
+"house_2003",
+"senate_2003",
+"Export_Vision_Website",
+"FD",
+"PD",
+"X10D_ID",
+"x_Coord",
+"y_Coord",
+"Vision_PID",
+"Census_GeoID10",
+"census_state",
+"census_county",
+"census_tract",
+"census_block"
+]
+]
+]
+},
+"ead5b85843c842e7884dd0d2fc55a196": {
+"st": "me",
+"title": "Gravity Mains _ Sanitary and Combined_MIL1",
+"type": "Feature Service",
+"url": "https://gis.biddefordmaine.org/wa2/rest/services/SewerMapMaster/Gravity_Mains___Sanitary_and_Combined_MIL1/FeatureServer",
+"owner": "gregcopeland",
+"mod": "2024-11",
+"ext": [
+[
+-70.84,
+43.43
+],
+[
+-70.35,
+43.61
+]
+],
+"snip": "This web map layer is a portion of the City of Biddeford's web sewer map.",
+"layers": []
+},
+"ca61773df10c4609b72991786841807e": {
+"st": "me",
+"title": "Sewer Layers Editable_MIL1",
+"type": "Feature Service",
+"url": "https://gis.biddefordmaine.org/wa2/rest/services/Sewer_Layers_Editable_MIL1/FeatureServer",
+"owner": "gregcopeland",
+"mod": "2025-08",
+"ext": [
+[
+-70.84,
+43.42
+],
+[
+-70.34,
+43.61
+]
+],
+"snip": "This web map layer is a portion of the City of Biddeford's web sewer map.",
+"layers": []
+},
+"e9cbdcbe7057452db5fd62f09195dd1d": {
+"st": "me",
+"title": "MDI Beaver Dams _ Abandoned Risk",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/0EOqWPtpCmgQr2ay/arcgis/rest/services/MDI_Beaver_Dams___Abandoned_Risk/FeatureServer",
+"owner": "jharkness25@COAGIS",
+"mod": "2022-11",
+"ext": [
+[
+-68.38,
+44.25
+],
+[
+-68.18,
+44.43
+]
+],
+"snip": "Abandoned dam point locations as surveyed from 2020 15cm orthoimagery for Bar Harbor and Mount Desert and 2018 NAIP imagery for Tremont and ",
+"layers": [
+[
+"https://services1.arcgis.com/0EOqWPtpCmgQr2ay/arcgis/rest/services/MDI_Beaver_Dams___Abandoned_Risk/FeatureServer/0",
+"MDI Beaver Dams - Abandoned Risk",
+26,
+[
+"OBJECTID",
+"Name",
+"RiskIndex",
+"Risk"
+]
+]
+]
+},
+"8fc5ee3fedbf49119adf5a9e72677817": {
+"st": "me",
+"title": "MDI Beaver Dams _ Abandoned",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/0EOqWPtpCmgQr2ay/arcgis/rest/services/MDI_Beaver_Dams___Abandoned/FeatureServer",
+"owner": "jharkness25@COAGIS",
+"mod": "2022-11",
+"ext": [
+[
+-68.38,
+44.25
+],
+[
+-68.18,
+44.43
+]
+],
+"snip": "Points of abandoned beaver dams on Mount Desert Island, ME created from aerial imagery survey (Bar Harbor, Mount Desert 2020 15cm and NAIP 2",
+"layers": [
+[
+"https://services1.arcgis.com/0EOqWPtpCmgQr2ay/arcgis/rest/services/MDI_Beaver_Dams___Abandoned/FeatureServer/1",
+"MDI Beaver Dams - Abandoned",
+26,
+[
+"OBJECTID"
+]
+]
+]
+},
+"76fb1e5f3f0b4d18942c2f2e6e030b5f": {
+"st": "me",
+"title": "Catchment Basins Abandoned Dams",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/0EOqWPtpCmgQr2ay/arcgis/rest/services/Catchment_Basins_Abandoned_Dams/FeatureServer",
+"owner": "jharkness25@COAGIS",
+"mod": "2022-11",
+"ext": [
+[
+-68.39,
+44.23
+],
+[
+-68.18,
+44.43
+]
+],
+"snip": "Catchment basins for abandoned beaver dams, with dam failure risk index, weighted with basin area, percent of basin which consists of imperv",
+"layers": [
+[
+"https://services1.arcgis.com/0EOqWPtpCmgQr2ay/arcgis/rest/services/Catchment_Basins_Abandoned_Dams/FeatureServer/0",
+"CatchmentBasinAbandoned",
+29,
+[
+"OBJECTID_1",
+"Id",
+"gridcode",
+"OBJECTID",
+"total",
+"sqrt",
+"Name",
+"Risk",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"a45bd1b1ec744027be9f620656fb9e7c": {
+"st": "me",
+"title": "MassGIS trains",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/zkB26wYVlNoTUmsC/arcgis/rest/services/MassGIS_trains/FeatureServer",
+"owner": "jocchipinti",
+"mod": "2022-03",
+"ext": [
+[
+-73.8,
+41.23
+],
+[
+-69.91,
+43.66
+]
+],
+"snip": "The layer includes active passenger, freight, and MBTA Commuter Rail and Rapid Transit railways, along with abandoned rail lines and railroa",
+"layers": [
+[
+"https://services9.arcgis.com/zkB26wYVlNoTUmsC/arcgis/rest/services/MassGIS_trains/FeatureServer/0",
+"TRAINS_NODE",
+385,
+[
+"FID",
+"STATION",
+"C_RAILSTAT",
+"AMTRAK",
+"MAP_STA",
+"LINE_BRNCH",
+"STATE"
+]
+],
+[
+"https://services9.arcgis.com/zkB26wYVlNoTUmsC/arcgis/rest/services/MassGIS_trains/FeatureServer/1",
+"TRAINS_ARC",
+6595,
+[
+"FID",
+"TYPE",
+"SOURCE",
+"COMMRAIL",
+"OWNERSHIP",
+"FREIGHT_OP",
+"PASS_OP",
+"COMM_LINE",
+"LINE_BRNCH",
+"VALPLANNUM",
+"VALPLANOWN",
+"TRACK",
+"KARR_RT",
+"YARD",
+"FREIGHT_ML",
+"STATE",
+"LINE_CODE",
+"RAIL_TRL",
+"SPUR",
+"RT_CLASS",
+"RT_LINE",
+"RT_STATUS",
+"MAP_ONE",
+"DATE_ABAND",
+"ASSET",
+"ASSET_ID",
+"SERV_TYPE",
+"DES_HSPDC",
+"SHAPE_LEN",
+"Shape__Length"
+]
+],
+[
+"https://services9.arcgis.com/zkB26wYVlNoTUmsC/arcgis/rest/services/MassGIS_trains/FeatureServer/2",
+"TRAINS_RTE_TRAIN",
+18,
+[
+"FID",
+"COMM_LINE",
+"COMMRAIL",
+"SHAPE_LEN",
+"Shape__Length"
+]
+]
+]
+},
+"c5f248ae443d4e88b1f3173ec4f10572": {
+"st": "me",
+"title": "Demolitions of Primary Structures",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/Z84SVYy1QoXoOXkk/arcgis/rest/services/Demolitions_of_Primary_Structures/FeatureServer",
+"owner": "zpowell_PortlandME",
+"mod": "2026-10",
+"ext": [
+[
+-70.68,
+43.64
+],
+[
+-70.1,
+44.11
+]
+],
+"snip": "Demolitions of Primary Structures (2015-2025)",
+"layers": [
+[
+"https://services1.arcgis.com/Z84SVYy1QoXoOXkk/arcgis/rest/services/Demolitions_of_Primary_Structures/FeatureServer/0",
+"Demolitions of Primary Structures (2015-2025)",
+255,
+[
+"OBJECTID",
+"Status",
+"Score",
+"Match_addr",
+"USER_ID",
+"USER_Permit_Number",
+"USER_Address",
+"USER_Status",
+"USER_Primary_or_Accessory",
+"USER_Partial_or_Complete_",
+"USER_Permit_Status",
+"USER_Permit_Issue_Date",
+"USER_Permit_Square_Feet",
+"USER_Primary_Square_Feet",
+"USER_Accessory_Square_Feet",
+"USER_Permit_Description",
+"USER_Residential",
+"USER_Commercial",
+"USER_Industrial",
+"USER_Institutional",
+"USER_Parking__Transportation__Utility",
+"USER_Permit_Work_Class",
+"USER_Permit_Application_Date",
+"USER_Permit_Finaled_Date",
+"USER_Permit_Valuation",
+"USER_Permit_District",
+"USER_Permit_Expiration_Date",
+"USER_Permit_Last_Inspection_Date",
+"USER_Primary_Structure_Age",
+"USER_Emergency_",
+"USER_Decade"
+]
+]
+]
+},
+"c88af8a47b5146ff9e0bbb3669a1603f": {
+"st": "me",
+"title": "Asbestos Disposal Sites",
+"type": "Feature Service",
+"url": "https://gis.des.nh.gov/server/rest/services/Core_GIS_Datasets/DES_Data_Public/MapServer/2",
+"owner": "NHDES1",
+"mod": "2025-06",
+"ext": [
+[
+-72.35,
+42.7
+],
+[
+-70.75,
+43.7
+]
+],
+"snip": "The Asbestos Disposal Sites feature layer, managed by the New Hampshire Department of Environmental Services (NHDES), identifies locations w",
+"layers": [
+[
+"https://gis.des.nh.gov/server/rest/services/Core_GIS_Datasets/DES_Data_Public/MapServer/2",
+"Asbestos Disposal Sites",
+324,
+[
+"OBJECTID",
+"MASTERID",
+"SITE_",
+"SITE_NAME",
+"ADDRESS",
+"TOWN",
+"PROJ_TYPE",
+"PROJ_NO",
+"STAFF",
+"WLP",
+"RISK",
+"GIS_TYPE",
+"COLL_METHO",
+"ONESTOP_LINK",
+"LONGITUDE",
+"LATITUDE",
+"Shape"
+]
+]
+]
+},
+"dc67e812c1754d068c1111a044f3e980": {
+"st": "me",
+"title": "MaineDEP_Active_Licensed_Landfills",
+"type": "Feature Service",
+"url": "https://gis.maine.gov/mapservices/rest/services/dep/MaineDEP_EGAD_Site_Types/MapServer/55",
+"owner": "John.Lynam@maine.gov_maine",
+"mod": "2026-09",
+"ext": [
+[
+-71.22,
+42.84
+],
+[
+-66.75,
+47.62
+]
+],
+"snip": "This dataset is of active landfills in Maine. Active landfills include municipal and regional landfills, as well as private and commercial l",
+"layers": [
+[
+"https://gis.maine.gov/mapservices/rest/services/dep/MaineDEP_EGAD_Site_Types/MapServer/55",
+"Active_Licensed_Landfills",
+33,
+[
+"OBJECTID",
+"Shape",
+"EGAD_ID",
+"SITE_NAME",
+"PHYSICAL_ADDRESS",
+"TOWN",
+"DEP_LICENSE_NUMBER",
+"MELS_ID",
+"NARATIVE_SUMMARY",
+"SITE_DESCRIPTION",
+"LATITUDE",
+"LONGITUDE",
+"MELS_LINK"
+]
+]
+]
+},
+"f4941ec3410e49fe97f847ff2e076474": {
+"st": "me",
+"title": "Sewer_Structures_Public_View",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/BBfIjsWd0M8FjaRI/arcgis/rest/services/Sewer_Structures_Public_View/FeatureServer",
+"owner": "admin_eliot",
+"mod": "2025-10",
+"ext": [
+[
+-70.81,
+43.1
+],
+[
+-70.76,
+43.15
+]
+],
+"snip": "Town of Eliot Sewer Manhole Structures for use on AxisGIS",
+"layers": [
+[
+"https://services5.arcgis.com/BBfIjsWd0M8FjaRI/arcgis/rest/services/Sewer_Structures_Public_View/FeatureServer/0",
+"Sewer Manholes",
+264,
+[
+"OBJECTID",
+"StructureID",
+"StructureType",
+"InstallYear",
+"Ownership",
+"PumpStationContribution",
+"BiDirectional",
+"Accessibility",
+"RimElevation",
+"RimElevationSource",
+"NGS_Vertical_Elevation",
+"CoverType",
+"CoverSize",
+"CoverMake",
+"BCMaterial",
+"Manhole_Depth",
+"Manhole_Depth_Source",
+"HasRiser",
+"NumberOfRisers",
+"RingRiserHeight",
+"HasSteps",
+"BarrelSize",
+"TowerMaterial",
+"RingOnCone",
+"HasChannel",
+"TypeDrop",
+"SideDrop",
+"XY_Coord_Source",
+"XY_Coord_Type",
+"Notes",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+]
+]
+},
+"cbbde6b999634f86b34ff39622d39669": {
+"st": "me",
+"title": "Land Banks",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/4nU7cbKqLfftauX2/arcgis/rest/services/Land_Banks/FeatureServer",
+"owner": "AccessAuburnAdmin",
+"mod": "2025-09",
+"ext": [
+[
+-70.29,
+44.0
+],
+[
+-70.2,
+44.06
+]
+],
+"snip": "Land Banks used for SNRB Recommendation Map. January 2023",
+"layers": [
+[
+"https://services1.arcgis.com/4nU7cbKqLfftauX2/arcgis/rest/services/Land_Banks/FeatureServer/42",
+"LandBanks_Merge",
+3,
+[
+"OBJECTID",
+"Label",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"381de22b46dd40ffa12ab876f0eedbcc": {
+"st": "me",
+"title": "Habitat Management Areas 20180409",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Habitat_Management_Areas_20180409/FeatureServer",
+"owner": "talya.tenbrink_noaa",
+"mod": "2020-06",
+"ext": [
+[
+-70.25,
+40.86
+],
+[
+-67.01,
+44.13
+]
+],
+"snip": "Beginning in 2010 and in response to mounting requests for digital depictions of NMFS Regulated Areas in Northeast and Mid-Atlantic Waters (",
+"layers": [
+[
+"https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Habitat_Management_Areas_20180409/FeatureServer/0",
+"Habitat_Management_Areas_20180409",
+10,
+[
+"FID",
+"GARFO_ID",
+"AREANAME",
+"COMMNAME",
+"AREAGROUP",
+"DESCRIBE",
+"CFRTITLE",
+"CFRPT",
+"CFRPTTXT",
+"CFRSUB",
+"CFRSUBTXT",
+"CFRSXN",
+"CFRSXNTXT",
+"CFRPARA",
+"CFRPARATXT",
+"FRCITE",
+"FRDATE",
+"EFFECTDATE",
+"SOURCE",
+"RECURST",
+"RECUREND",
+"GISAUTHOR",
+"CREATED",
+"AREANOTES",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"bf2452c3f97e4356beca53920f8a7079": {
+"st": "me",
+"title": "New Hampshire State Boundary with Marine Jurisdiction",
+"type": "Feature Service",
+"url": "https://gis.des.nh.gov/server/rest/services/Hosted/New_Hampshire_State_Boundary_with_Marine_Jurisdiction/FeatureServer",
+"owner": "NHDES1",
+"mod": "2026-12",
+"ext": [
+[
+-72.58,
+42.62
+],
+[
+-70.29,
+45.26
+]
+],
+"snip": "This feature layer shows the boundary of the State of New Hampshire. The data comes from the U.S. Department of Commerce, U.S. Census Bureau",
+"layers": [
+[
+"https://gis.des.nh.gov/server/rest/services/Hosted/New_Hampshire_State_Boundary_with_Marine_Jurisdiction/FeatureServer/0",
+"USGS National Boundary Dataset (NBD) in New Hampshire State or Territory (published 20260212)",
+1,
+[
+"objectid",
+"permanent_",
+"source_fea",
+"source_dat",
+"source_d_1",
+"source_ori",
+"data_secur",
+"distributi",
+"loaddate",
+"fcode",
+"state_fips",
+"state_name",
+"population",
+"areasqkm",
+"gnis_id",
+"gnis_name",
+"globalid",
+"shape_leng",
+"objectid_1",
+"SHAPE__Length",
+"SHAPE__Area"
+]
+]
+]
+},
+"2ed2ee7694754355b73f4ff51e3fd0f5": {
+"st": "me",
+"title": "LandBankProperties v2",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/Fn6fPZi3nJdsppqD/arcgis/rest/services/LandBankProperties_v2/FeatureServer",
+"owner": "gismap1998",
+"mod": "2022-06",
+"ext": [
+[
+-70.33,
+43.64
+],
+[
+-70.22,
+43.73
+]
+],
+"snip": "Properties purchased by the Land Bank committee of Portland, Maine",
+"layers": []
+},
+"d65797d2c7384722a1fcbc1fc0a6bdd6": {
+"st": "me",
+"title": "New Hampshire Law Enforcement",
+"type": "Feature Service",
+"url": "https://nhgeodata.unh.edu/hosting/rest/services/Hosted/CSD_HSIP_ServiceFacilities/FeatureServer/4",
+"owner": "NHGRANIT",
+"mod": "2025-05",
+"ext": [
+[
+-72.49,
+42.73
+],
+[
+-70.72,
+45.05
+]
+],
+"snip": "Homeland Security Use Cases: Use cases describe how the data may be used and help to define and clarify requirements. 1. An assessment of wh",
+"layers": [
+[
+"https://nhgeodata.unh.edu/hosting/rest/services/Hosted/CSD_HSIP_ServiceFacilities/FeatureServer/4",
+"HSIP_law_enforcemt",
+245,
+[
+"objectid",
+"id",
+"secclass",
+"name",
+"telephone",
+"address",
+"address2",
+"city",
+"state",
+"zip",
+"zipp4",
+"county",
+"fips",
+"directions",
+"emergtitle",
+"emergtel",
+"emergext",
+"contdate",
+"conthow",
+"geodate",
+"geohow",
+"naicscode",
+"naicsdescr",
+"geolinkid",
+"x",
+"y",
+"st_vendor",
+"st_version",
+"geoprec",
+"phoneloc",
+"qc_qa",
+"state_id",
+"ori",
+"lemas_id",
+"seclevel",
+"factype",
+"agency",
+"inmate_men",
+"inmate_wom",
+"inmate_juv",
+"inmate_coe",
+"capacity",
+"totalpop",
+"emerphone",
+"perm_id"
+]
+]
+]
+},
+"9b4e69b6386345149d5c91f4dc8d7ff7": {
+"st": "me",
+"title": "New Hampshire Correctional Institutions",
+"type": "Feature Service",
+"url": "https://nhgeodata.unh.edu/hosting/rest/services/Hosted/CSD_HSIP_ServiceFacilities/FeatureServer/0",
+"owner": "NHGRANIT",
+"mod": "2025-05",
+"ext": [
+[
+-72.47,
+42.73
+],
+[
+-70.75,
+44.99
+]
+],
+"snip": "Homeland Security Use Cases: Use cases describe how the data may be used and help to define and clarify requirements. 1. A threat to cause t",
+"layers": [
+[
+"https://nhgeodata.unh.edu/hosting/rest/services/Hosted/CSD_HSIP_ServiceFacilities/FeatureServer/0",
+"HSIP_correct_insts",
+117,
+[
+"objectid",
+"id",
+"secclass",
+"name",
+"telephone",
+"address",
+"address2",
+"city",
+"state",
+"zip",
+"zipp4",
+"county",
+"fips",
+"directions",
+"emergtitle",
+"emergtel",
+"emergext",
+"contdate",
+"conthow",
+"geodate",
+"geohow",
+"naicscode",
+"naicsdescr",
+"geolinkid",
+"x",
+"y",
+"st_vendor",
+"st_version",
+"geoprec",
+"phoneloc",
+"qc_qa",
+"state_id",
+"seclevel",
+"factype",
+"agency",
+"inmate_men",
+"inmate_wom",
+"inmate_juv",
+"inmate_coe",
+"capacity",
+"totalpop",
+"emerphone",
+"perm_id",
+"gnis_id",
+"ps"
+]
+]
+]
+},
+"91bffc476216422481b511a48796a327": {
+"st": "me",
+"title": "TreeInventory",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/4nU7cbKqLfftauX2/arcgis/rest/services/TreeInventory/FeatureServer",
+"owner": "AccessAuburnAdmin",
+"mod": "2026-03",
+"ext": [
+[
+-70.32,
+44.0
+],
+[
+-70.17,
+44.19
+]
+],
+"snip": "Auburn's Street Tree Inventory, as of 7/2016, updated summer 2017",
+"layers": [
+[
+"https://services1.arcgis.com/4nU7cbKqLfftauX2/arcgis/rest/services/TreeInventory/FeatureServer/0",
+"Trees",
+6121,
+[
+"OBJECTID",
+"ID",
+"AREA",
+"COMMON",
+"BOTANICAL",
+"CULTIVAR",
+"DBH",
+"STEMS",
+"COND",
+"MAINTPRIM",
+"INSPECT",
+"NOTES",
+"DATE",
+"TIME",
+"STAFF",
+"XCOORD",
+"YCOORD",
+"FAILURE",
+"LIKELIHOOD",
+"TARGET",
+"CONSEQ",
+"RISK",
+"UNIQUEID",
+"EDITTIME",
+"OHUTILITY",
+"SIDE",
+"ASSIGNED",
+"ADDRESS",
+"STREET",
+"ON_",
+"GlobalID",
+"SizeCategory",
+"TreeRemoved",
+"StumpRemoved",
+"UniqueName",
+"ObjID"
+]
+]
+]
+},
+"346131b710a645ffb624f448a9cba6d4": {
+"st": "me",
+"title": "Maine Parcels Organized Towns Feature",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer",
+"owner": "Emily.Pettit@maine.gov_maine",
+"mod": "2026-12",
+"ext": [
+[
+-71.02,
+42.91
+],
+[
+-66.87,
+47.47
+]
+],
+"snip": "Available digital tax parcel data for Organized Towns in Maine. Join with \"Maine Parcels Organized Towns ADB\" table for ownership informatio",
+"layers": [
+[
+"https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+"Maine_Parcels_Organized_Towns",
+708422,
+[
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"GlobalID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"CNTYCODE",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"a89cebf4df42495ba4665fff86de74ae": {
+"st": "me",
+"title": "Parcels",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Parcels/FeatureServer",
+"owner": "donald.katnik@maine.gov_maine",
+"mod": "2023-12",
+"ext": [
+[
+-71.17,
+42.97
+],
+[
+-66.85,
+47.46
+]
+],
+"snip": "Maine Parcels Statewide",
+"layers": [
+[
+"https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Parcels/FeatureServer/38",
+"Parcels",
+716593,
+[
+"OBJECTID",
+"GlobalID",
+"Parcel_ID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"ec3d8f46d95c4736baa981f945015deb": {
+"st": "me",
+"title": "Parcels: Organized Towns July 2023",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/0EOqWPtpCmgQr2ay/arcgis/rest/services/Maine_Parcels_Organized_Towns_July_2023/FeatureServer",
+"owner": "coagis_org",
+"mod": "2024-02",
+"ext": [
+[
+-71.13,
+42.97
+],
+[
+-66.85,
+47.36
+]
+],
+"snip": "Maine Parcels Organized Towns",
+"layers": [
+[
+"https://services1.arcgis.com/0EOqWPtpCmgQr2ay/arcgis/rest/services/Maine_Parcels_Organized_Towns_July_2023/FeatureServer/0",
+"Maine_Parcels_Organized_Towns_ExportFeature",
+680477,
+[
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"GlobalID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"CNTYCODE",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"fb03aa8b266e46b5a28adc5d18ef31c7": {
+"st": "me",
+"title": "Frenchboro Parcels",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/ZPe1JFmhdSkQVj8o/arcgis/rest/services/Frenchboro_Parcels/FeatureServer",
+"owner": "addisonhcpc",
+"mod": "2025-07",
+"ext": [
+[
+-68.48,
+44.1
+],
+[
+-68.24,
+44.23
+]
+],
+"snip": "Frenchboro, Maine parcels as of 20250703. Updates made as a part of the vulnerability assessment.",
+"layers": [
+[
+"https://services7.arcgis.com/ZPe1JFmhdSkQVj8o/arcgis/rest/services/Frenchboro_Parcels/FeatureServer/0",
+"Frenchboro Parcels",
+145,
+[
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MBLU",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"CNTYCODE",
+"acres",
+"FM_NOTE",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"43d0a4d2774540ce8b368e24fda3aafc": {
+"st": "me",
+"title": "parcels20260506",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/ZPe1JFmhdSkQVj8o/arcgis/rest/services/parcels20260506/FeatureServer",
+"owner": "addisonhcpc",
+"mod": "2026-05",
+"ext": [
+[
+-68.82,
+44.1
+],
+[
+-68.08,
+44.58
+]
+],
+"snip": "Parcels for Deer Isle, Surry, Sullivan, and Frenchboro. Updates funded by the Housing Opportunity Program and Community Action Grants.  ",
+"layers": [
+[
+"https://services7.arcgis.com/ZPe1JFmhdSkQVj8o/arcgis/rest/services/parcels20260506/FeatureServer/0",
+"parcels20260506",
+5561,
+[
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PROP_LOC",
+"PROPLOCNUM",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"acres",
+"notes",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"88b083f033004efbb8308689cfe5fa8f": {
+"st": "me",
+"title": "Lubec Town Parcels",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/Hi6kEmQzn9cl2oYk/arcgis/rest/services/Lubec_Town_Parcels/FeatureServer",
+"owner": "ummgis",
+"mod": "2023-06",
+"ext": [
+[
+-67.08,
+44.8
+],
+[
+-66.98,
+44.88
+]
+],
+"snip": "Parcels owned by the town of Lubec, ME or the Lubec Water District",
+"layers": [
+[
+"https://services1.arcgis.com/Hi6kEmQzn9cl2oYk/arcgis/rest/services/Lubec_Town_Parcels/FeatureServer/2",
+"Lubec_Town_Parcels",
+45,
+[
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape_STAr",
+"Shape_STLe",
+"TOWNOWN",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"302fbf23e0b946b48b8ca13c7943b377": {
+"st": "me",
+"title": "deer_isle_parcels20260114_trio",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/ZPe1JFmhdSkQVj8o/arcgis/rest/services/deer_isle_parcels20260114_trio/FeatureServer",
+"owner": "addisonhcpc",
+"mod": "2026-01",
+"ext": [
+[
+-68.82,
+44.17
+],
+[
+-68.55,
+44.31
+]
+],
+"snip": "Deer Isle, Maine parcels updated 2026 with some assessing data attached. Created by the Hancock County Planning Commission with funding from",
+"layers": [
+[
+"https://services7.arcgis.com/ZPe1JFmhdSkQVj8o/arcgis/rest/services/deer_isle_parcels20260114_trio/FeatureServer/0",
+"deer_isle_parcels20260114_trio",
+2455,
+[
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"last_edite",
+"last_edi_1",
+"acres",
+"notes",
+"Shape_Leng",
+"OBJECTID_1",
+"Account_Number",
+"Card_Number",
+"Owner_s_Name",
+"Street_Number",
+"Apartment",
+"Street_Name",
+"Map_Lot",
+"Reference_1",
+"Reference_2",
+"Address_1",
+"Address_2",
+"Address_3",
+"City",
+"State",
+"Zip",
+"Zip4",
+"Telephone_Number",
+"Acreage",
+"Current_Land_Value",
+"Current_Building_Value",
+"Current_Total_Value",
+"Exemption_Amount",
+"Square_Foot_Living_Area__SFLA_",
+"growth",
+"vacant",
+"growth_area_name",
+"shoreland"
+]
+]
+]
+},
+"5abc248ece3045c9bd98025872f56168": {
+"st": "me",
+"title": "Parcels_From_FGDB_TWM",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Parcels_From_FGDB_TWM/FeatureServer",
+"owner": "Todd.Metzler@maine.gov_maine",
+"mod": "2026-11",
+"ext": [
+[
+-71.13,
+42.97
+],
+[
+-66.85,
+47.36
+]
+],
+"snip": "Maine Parcels Organized Towns",
+"layers": [
+[
+"https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Parcels_From_FGDB_TWM/FeatureServer/1",
+"Parcels",
+708382,
+[
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"GlobalID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"CNTYCODE",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"93618669d871467880eea43ff8baffe3": {
+"st": "me",
+"title": "PRLT_Region_Parcels",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/qpe7jLTem7Hj2ex1/arcgis/rest/services/PRLT_Region_Parcels/FeatureServer",
+"owner": "PresumpscotRLT",
+"mod": "2026-01",
+"ext": [
+[
+-70.81,
+43.45
+],
+[
+-70.21,
+44.02
+]
+],
+"snip": "PRLT Region Parcels with '26 Cons Plan scores",
+"layers": [
+[
+"https://services3.arcgis.com/qpe7jLTem7Hj2ex1/arcgis/rest/services/PRLT_Region_Parcels/FeatureServer/2",
+"PRLT_Region_Parcels",
+41757,
+[
+"OBJECTID",
+"CleanWater",
+"SigHabitat",
+"WildlifeCorridors",
+"ClimateResilience",
+"CommAccess",
+"EqandIncl",
+"Education",
+"ValueTotal",
+"SizeAdjustedValue",
+"Size",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"c2535f8ab45f4c0cbb09f9c143ec126d": {
+"st": "me",
+"title": "bhp_parcels_trio_hop",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/ZPe1JFmhdSkQVj8o/arcgis/rest/services/bhp_parcels_trio_hop/FeatureServer",
+"owner": "addisonhcpc",
+"mod": "2026-11",
+"ext": [
+[
+-68.86,
+44.17
+],
+[
+-68.43,
+44.56
+]
+],
+"snip": "selected parcels on the Blue Hill Peninsula, Maine",
+"layers": [
+[
+"https://services7.arcgis.com/ZPe1JFmhdSkQVj8o/arcgis/rest/services/bhp_parcels_trio_hop/FeatureServer/0",
+"bhp_parcels_trio_hop",
+6199,
+[
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"CNTYCODE",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"acres",
+"Owner_s_Name",
+"Street_Number",
+"Street_Name",
+"Map_Lot",
+"City",
+"State",
+"Zip",
+"Acreage",
+"Current_Land_Value",
+"Current_Building_Value",
+"Current_Total_Value",
+"Exemption_Amount",
+"Zone",
+"growth",
+"vacant",
+"hancock_county",
+"maine",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"f9fde9bc249d436b8605ae5d65c66310": {
+"st": "me",
+"title": "SL_Parcels",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/f2oHMtUUfQTsDme6/arcgis/rest/services/SL_Parcels/FeatureServer",
+"owner": "treadwood.sgc.admin",
+"mod": "2022-09",
+"ext": [
+[
+-68.93,
+44.45
+],
+[
+-67.8,
+46.96
+]
+],
+"snip": "Maine Parcels along the SL route",
+"layers": []
+},
+"86d8d90bbd064095940f4baa8cf8c658": {
+"st": "me",
+"title": "Parcels___Organized",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/0EOqWPtpCmgQr2ay/arcgis/rest/services/Parcels___Organized/FeatureServer",
+"owner": "coagis_org",
+"mod": "2023-06",
+"ext": [
+[
+-71.01,
+42.98
+],
+[
+-66.95,
+47.36
+]
+],
+"snip": "To provide a statewide digital tax parcel dataset for Maine. Property maps are a fundamental base for many municipal activities. Although GI",
+"layers": [
+[
+"https://services1.arcgis.com/0EOqWPtpCmgQr2ay/arcgis/rest/services/Parcels___Organized/FeatureServer/0",
+"Parcels___Organized",
+665902,
+[
+"FID",
+"town",
+"county",
+"geocode",
+"state_id",
+"map_bk_lot",
+"type",
+"st_area_sh",
+"st_length_",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"501e21f73d4d40acad0303f013cb8350": {
+"st": "me",
+"title": "Maine_Parcels_Organized_Towns__1678001747127380602",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/8xxmLDhcEyk14WlO/arcgis/rest/services/Maine_Parcels_Organized_Towns__1678001747127380602/FeatureServer",
+"owner": "esanderson@cariboumaine.org",
+"mod": "2026-08",
+"ext": [
+[
+-71.13,
+42.97
+],
+[
+-66.85,
+47.36
+]
+],
+"snip": "Maine Parcels Organized Towns",
+"layers": [
+[
+"https://services6.arcgis.com/8xxmLDhcEyk14WlO/arcgis/rest/services/Maine_Parcels_Organized_Towns__1678001747127380602/FeatureServer/0",
+"Maine_Parcels_Organized_Towns__1678001747127380602",
+704335,
+[
+"FID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"CNTYCODE",
+"Shape__Area",
+"Shape__Length",
+"Zoning"
+]
+]
+]
+},
+"2849b9d9daa2445fbca3cbb4d00e892d": {
+"st": "me",
+"title": "GPMCT_Land_Parcels",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GPMCT_Land_Parcels/FeatureServer",
+"owner": "sean.horan_UMS",
+"mod": "2026-02",
+"ext": [
+[
+-71.02,
+42.91
+],
+[
+-66.87,
+47.47
+]
+],
+"snip": "Maine Parcels Organized Towns",
+"layers": [
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GPMCT_Land_Parcels/FeatureServer/0",
+"GPMCT_Land_Parcels",
+26,
+[
+"FID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"CNTYCODE",
+"Area",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"0495c088fdd34d5e825d673311ae57ed": {
+"st": "me",
+"title": "Maine Parcels",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/twkmYeJyzo9j6Vvz/arcgis/rest/services/Maine_Parcels/FeatureServer",
+"owner": "nbrcgis@nbrc.gov",
+"mod": "2026-12",
+"ext": [
+[
+-71.02,
+42.91
+],
+[
+-66.87,
+47.47
+]
+],
+"snip": "Maine Parcels Organized Towns",
+"layers": [
+[
+"https://services1.arcgis.com/twkmYeJyzo9j6Vvz/arcgis/rest/services/Maine_Parcels/FeatureServer/0",
+"Maine_Parcels",
+716593,
+[
+"FID",
+"GlobalID",
+"Parcel_ID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"638a0e8e95f54364b2843f800a83742b": {
+"st": "me",
+"title": "otis_parcel_2026_Final",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/sUTGVJQpZEsbqdVy/arcgis/rest/services/otis_parcel_2025_Final/FeatureServer",
+"owner": "TownofOtis",
+"mod": "2026-11",
+"ext": [
+[
+-68.53,
+44.65
+],
+[
+-68.42,
+44.76
+]
+],
+"snip": "The purpose of the municipal grant program was to create and upgrade digital tax parcels data for the creation and publication of a standard",
+"layers": [
+[
+"https://services6.arcgis.com/sUTGVJQpZEsbqdVy/arcgis/rest/services/otis_parcel_2025_Final/FeatureServer/0",
+"otis_parcel_2026_FinalFile_Joined",
+1101,
+[
+"OBJECTID",
+"OBJECTID_1",
+"Map",
+"MAP_BK_LOT",
+"Label",
+"Acct___database",
+"Account_Integer",
+"Street_Integer",
+"Account",
+"Name",
+"Number",
+"Location",
+"Map_Lot",
+"Ref_1",
+"Ref2",
+"Address_1",
+"Address_2",
+"City",
+"State",
+"Zip",
+"Plus_4",
+"Acres",
+"Land_Val",
+"Bldg_Val",
+"Total",
+"Exempt",
+"Taxable",
+"Book_Page",
+"OBJECTID_1_1",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"489deb0bf3a049d5835ce2fbd4c4db3b": {
+"st": "me",
+"title": "Phippsburg ME CWPP Parcels",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/ypdMhhEhrtBXLtQv/arcgis/rest/services/Phippsburg_ME_CWPP_Parcels/FeatureServer",
+"owner": "Erica.Jansen@swca.com_SWCAGIS",
+"mod": "2026-06",
+"ext": [
+[
+-69.89,
+43.69
+],
+[
+-69.77,
+43.88
+]
+],
+"snip": "Phippsburg ME CWPP Parcels",
+"layers": [
+[
+"https://services1.arcgis.com/ypdMhhEhrtBXLtQv/arcgis/rest/services/Phippsburg_ME_CWPP_Parcels/FeatureServer/0",
+"Parcel Boundary",
+2129,
+[
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"CNTYCODE",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"0f0d35e8ccd7440799787d117b9c8bd1": {
+"st": "me",
+"title": "parcels_Topsham",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/BNmOhdvNxJ9doRR3/arcgis/rest/services/parcels_Topsham/FeatureServer",
+"owner": "Colli",
+"mod": "2024-01",
+"ext": [
+[
+-70.06,
+43.91
+],
+[
+-69.86,
+44.01
+]
+],
+"snip": "Maine Parcels Organized Towns",
+"layers": [
+[
+"https://services8.arcgis.com/BNmOhdvNxJ9doRR3/arcgis/rest/services/parcels_Topsham/FeatureServer/0",
+"parcels_Topsham",
+4019,
+[
+"FID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape_STAr",
+"Shape_STLe",
+"Shape__Area",
+"Shape__Length",
+"GlobalID_2"
+]
+]
+]
+},
+"79697cb2b6aa4bd1b05688e2ac27c213": {
+"st": "me",
+"title": "Parcels_SB_Clipped",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/x2uvdMYUAtxdkEd7/arcgis/rest/services/Parcels_SB_Clipped/FeatureServer",
+"owner": "SacoRiverCorridorCommission20",
+"mod": "2020-01",
+"ext": [
+[
+-70.57,
+43.43
+],
+[
+-70.33,
+43.59
+]
+],
+"snip": "To provide a statewide digital tax parcel dataset for Maine. Property maps are a fundamental base for many municipal activities. Although GI",
+"layers": [
+[
+"https://services8.arcgis.com/x2uvdMYUAtxdkEd7/arcgis/rest/services/Parcels_SB_Clipped/FeatureServer/0",
+"Parcels_SB_Clipped",
+10574,
+[
+"FID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"Shape_STAr",
+"Shape_STLe",
+"Shape_ST_1",
+"Shape_ST_2",
+"Shape_Leng",
+"Shape_Area",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"51e26701b9024def8949761ee36b81d5": {
+"st": "me",
+"title": "Parcels with Assessing 2023",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/wo5fW92fw29t7IR3/arcgis/rest/services/Parcels_with_Assessing_2023/FeatureServer",
+"owner": "DurhamME",
+"mod": "2024-04",
+"ext": [
+[
+-70.23,
+43.91
+],
+[
+-70.03,
+44.02
+]
+],
+"snip": "2023 Durham Maine Parcel\\s with assessing data as of 4/1/2023.\n",
+"layers": [
+[
+"https://services.arcgis.com/wo5fW92fw29t7IR3/arcgis/rest/services/Parcels_with_Assessing_2023/FeatureServer/0",
+"Parcels_with_Assessing_2023",
+2138,
+[
+"FID",
+"TOWN",
+"GEOCODE",
+"TYPE",
+"Acres",
+"Map",
+"Lot",
+"MapLot",
+"Map2",
+"TaxAcres",
+"Lot2",
+"EditYear",
+"Account_Nu",
+"Owner",
+"LocNum",
+"LocStreet",
+"Location",
+"MapLot_1",
+"Address",
+"Address2",
+"City",
+"State",
+"Zip",
+"Acres_1",
+"Year_Built",
+"Land_Value",
+"Building_V",
+"Total_Valu",
+"Exempt",
+"Net_Value",
+"Sale_Type",
+"Sale_Price",
+"Sale_Date",
+"TranCode",
+"LandCode",
+"BldgCode",
+"StreetNum",
+"SoftwoodAc",
+"SoftwoodVa",
+"MixedWoodA",
+"MixedWoodV",
+"HardwoodAC",
+"HardwoodVa",
+"OtherAc",
+"ObjectID"
+]
+]
+]
+},
+"088ad020d4354dacb7ced0f8376cf18e": {
+"st": "me",
+"title": "Parcels_withAssessing_2026",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/0d8OdnhcuO35BfES/arcgis/rest/services/Parcels_withAssessing_2026/FeatureServer",
+"owner": "PownalME",
+"mod": "2026-09",
+"ext": [
+[
+-70.25,
+43.84
+],
+[
+-70.12,
+43.95
+]
+],
+"snip": "Developed for use by the town for planning purposes only, not for land transfer of other detailed uses.\nData current as of April 1, 2026",
+"layers": [
+[
+"https://services7.arcgis.com/0d8OdnhcuO35BfES/arcgis/rest/services/Parcels_withAssessing_2026/FeatureServer/0",
+"Parcels_withAssessing_2026",
+963,
+[
+"OBJECTID",
+"Map",
+"Lot",
+"MapLot",
+"Type",
+"Acct",
+"Name",
+"LocNum",
+"Location",
+"Location2",
+"Acres",
+"LandVal",
+"BldgVal",
+"TotalVal",
+"ExemptVal",
+"SaleDate",
+"SalePrice",
+"BookPage",
+"YrBlt",
+"Type_1",
+"TaxMapLink",
+"TaxCardLink",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"46859935dde84686b68a7ddb4a87ceb4": {
+"st": "me",
+"title": "Parcels_2015",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/x2uvdMYUAtxdkEd7/arcgis/rest/services/Parcels_2015/FeatureServer",
+"owner": "SacoRiverCorridorCommission20",
+"mod": "2022-03",
+"ext": [
+[
+-71.0,
+43.42
+],
+[
+-70.33,
+44.16
+]
+],
+"snip": "To provide a statewide digital tax parcel dataset for Maine. Property maps are a fundamental base for many municipal activities. Although GI",
+"layers": [
+[
+"https://services8.arcgis.com/x2uvdMYUAtxdkEd7/arcgis/rest/services/Parcels_2015/FeatureServer/0",
+"Parcels_2015",
+33315,
+[
+"FID",
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"Shape_STAr",
+"Shape_STLe",
+"Shape_ST_1",
+"Shape_ST_2",
+"Shape_Leng",
+"Shape_Area",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"defd88613a9a42dab6654aa59e7eaa7c": {
+"st": "me",
+"title": "MuniParcels_GrayWindhamBuxtonWestbrook",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/qpe7jLTem7Hj2ex1/arcgis/rest/services/MuniParcels_GrayWindhamBuxtonWestbrook/FeatureServer",
+"owner": "PresumpscotRLT",
+"mod": "2026-01",
+"ext": [
+[
+-70.66,
+43.62
+],
+[
+-70.3,
+43.92
+]
+],
+"snip": "Maine Parcels Organized Towns",
+"layers": [
+[
+"https://services3.arcgis.com/qpe7jLTem7Hj2ex1/arcgis/rest/services/MuniParcels_GrayWindhamBuxtonWestbrook/FeatureServer/0",
+"MuniParcels_GrayWindhamBuxtonWestbrook",
+263,
+[
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"CNTYCODE",
+"OBJECTID_1",
+"MAP_BK_LOT_1",
+"GEOCODE_1",
+"STATE_ID_1",
+"OWNER1",
+"OWNER2",
+"OWN_ADDR1",
+"OWN_ADDR2",
+"OWN_CITY",
+"OWN_STATE",
+"OWN_ZIP",
+"OWN_CNTRY",
+"LS_DATE",
+"LS_PRICE",
+"LS_BOOK",
+"LS_PAGE",
+"LAND_VAL",
+"BLDG_VAL",
+"LIV_UNITS",
+"LOT_SIZE",
+"LOT_UNITS",
+"BLDG_SIZE",
+"LAND_USE",
+"LAND_USE_D",
+"YEAR_CREAT",
+"SOURCE",
+"PLAN_ID"
+]
+]
+]
+},
+"f4cfcd7d6b7242d783e61e7a6336d2f1": {
+"st": "me",
+"title": "Value 4 Climate Resilience",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/qpe7jLTem7Hj2ex1/arcgis/rest/services/Value_4_Climate_Resilience/FeatureServer",
+"owner": "PresumpscotRLT",
+"mod": "2026-01",
+"ext": [
+[
+-70.81,
+43.45
+],
+[
+-70.21,
+44.02
+]
+],
+"snip": "Climate resilience score for regional parcels",
+"layers": [
+[
+"https://services3.arcgis.com/qpe7jLTem7Hj2ex1/arcgis/rest/services/Value_4_Climate_Resilience/FeatureServer/0",
+"ResilienceMaxShp",
+41757,
+[
+"OBJECTID",
+"ClimateResilience",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"e6ecdb140c664b85aaea1ae4508df731": {
+"st": "me",
+"title": "TownGreenvilleShoreParcels",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/iTw6xOy3Bqmh62rs/arcgis/rest/services/TownGreenvilleShoreParcels/FeatureServer",
+"owner": "hrowan_ccgis",
+"mod": "2025-06",
+"ext": [
+[
+-69.62,
+45.46
+],
+[
+-69.59,
+45.47
+]
+],
+"snip": "Maine Parcels Organized Towns",
+"layers": [
+[
+"https://services6.arcgis.com/iTw6xOy3Bqmh62rs/arcgis/rest/services/TownGreenvilleShoreParcels/FeatureServer/0",
+"TownGreenvilleShoreParcels",
+7,
+[
+"FID",
+"MAP_BK_LOT",
+"created_da",
+"last_edi_1",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"1f42e97514394df88d0805dcd3c3bdcb": {
+"st": "me",
+"title": "Rockland Parcels",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/sxRlZR40ZIjfNYke/arcgis/rest/services/Rockland_Parcels/FeatureServer",
+"owner": "MussonGroupGIS",
+"mod": "2022-01",
+"ext": [
+[
+-69.19,
+44.08
+],
+[
+-69.08,
+44.17
+]
+],
+"snip": "The purpose of the municipal grant program was to create and upgrade digital tax parcels data for the creation and publication of a standard",
+"layers": [
+[
+"https://services3.arcgis.com/sxRlZR40ZIjfNYke/arcgis/rest/services/Rockland_Parcels/FeatureServer/0",
+"Rockland_Parcels",
+3402,
+[
+"FID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"GEO_LOT",
+"GEOCODE",
+"TOWN",
+"TAG",
+"STAGE",
+"STATEID",
+"FMSRCORG",
+"SHAPE_AREA",
+"SHAPE_LEN",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"6adccede929846a98a13d58e5ba14d35": {
+"st": "me",
+"title": "GRLTParcels_2025_12_03",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/RNSTM2PjXAaMHray/arcgis/rest/services/GRLTParcels_2025_12_03/FeatureServer",
+"owner": "sturich-sgci",
+"mod": "2025-12",
+"ext": [
+[
+-69.34,
+43.94
+],
+[
+-69.05,
+44.46
+]
+],
+"snip": "Maine Parcels Organized Towns",
+"layers": [
+[
+"https://services1.arcgis.com/RNSTM2PjXAaMHray/arcgis/rest/services/GRLTParcels_2025_12_03/FeatureServer/0",
+"GRLTParcels_2025_12_03",
+91,
+[
+"OBJECTID",
+"MAP_BK_LOT",
+"OWNER",
+"GRLT_CODE",
+"PARCEL_NAM",
+"Acq_Date",
+"ORG_OWNER",
+"CONS_TYPE",
+"CONS_OWNER",
+"INTEREST_T",
+"ACQU_YEAR",
+"PUBLIC_ACC",
+"TOWN_1",
+"COUNTY_1",
+"FOCUS_AREA",
+"Deed_Book_",
+"GlobalID__",
+"Shape_Leng",
+"Calculated",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"d92b75ce39a646ccbf1d15c25b25ee79": {
+"st": "me",
+"title": "Maine_Parcels_Organized_Towns",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer",
+"owner": "tkeniston",
+"mod": "2026-09",
+"ext": [
+[
+-71.13,
+42.97
+],
+[
+-66.85,
+47.36
+]
+],
+"snip": "Available digital tax parcel data for Organized Towns in Maine. Join with \"Maine Parcels Organized Towns ADB\" table for ownership informatio",
+"layers": [
+[
+"https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+"Maine_Parcels_Organized_Towns",
+708422,
+[
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"GlobalID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"CNTYCODE",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"dcc9ea4b1145475da54efa465ac30cb2": {
+"st": "me",
+"title": "MaineParcelsFarmington",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/HvbabY0grzgZwGW1/arcgis/rest/services/MaineParcelsFarmington/FeatureServer",
+"owner": "umfesri",
+"mod": "2024-10",
+"ext": [
+[
+-70.23,
+44.59
+],
+[
+-70.06,
+44.76
+]
+],
+"snip": "Farmington Parcels from Maine Parcels Organized Towns, 2024",
+"layers": [
+[
+"https://services6.arcgis.com/HvbabY0grzgZwGW1/arcgis/rest/services/MaineParcelsFarmington/FeatureServer/0",
+"MaineParcelsFarmington",
+3494,
+[
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"GlobalID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"CNTYCODE",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"96313d90814b432a91c4ce07ccc72b8f": {
+"st": "me",
+"title": "City of Bangor Parcels and Sublots Feature Layer",
+"type": "Feature Service",
+"url": "https://mapping.bangormaine.gov/server/rest/services/ParcelViewer/Parcels/FeatureServer",
+"owner": "BangorGIS",
+"mod": "2026-11",
+"ext": [
+[
+-68.86,
+44.78
+],
+[
+-68.72,
+44.88
+]
+],
+"snip": "This item is a registered query-only feature layer of the City of Bangor's Parcels and Sublots data, maintained by the City Assessor. The as",
+"layers": [
+[
+"https://mapping.bangormaine.gov/server/rest/services/ParcelViewer/Parcels/FeatureServer/0",
+"Parcels",
+11237,
+[
+"OBJECTID",
+"MAP",
+"LOT",
+"UNIT",
+"MAPLOTUNIT",
+"TAX_ACCT",
+"OwnCount",
+"OwnPct",
+"Attachment",
+"Plan_Name",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"GlobalID",
+"TaxCardURL",
+"PROP_LOC",
+"OWNER",
+"OWNER2",
+"Shape__Area",
+"Shape__Length",
+"AreaSqFt",
+"Impervious_AreaSqft",
+"StreetViewURL"
+]
+],
+[
+"https://mapping.bangormaine.gov/server/rest/services/ParcelViewer/Parcels/FeatureServer/1",
+"Sublots",
+1307,
+[
+"OBJECTID",
+"ACCOUNT",
+"Unit_Num",
+"SHAPE_Leng",
+"Attachment",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"MobileHome",
+"GlobalID",
+"TaxCardURL",
+"PROP_LOC",
+"OWNER",
+"OWNER2",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"7d0378c230d343b4857aff0352d85f65": {
+"st": "me",
+"title": "52 Poors Mills Rd_Belfast",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/jNM0EEKenj6BUY0U/arcgis/rest/services/52_Poors_Mills_Rd_Belfast/FeatureServer",
+"owner": "brett.m.sykes",
+"mod": "2025-08",
+"ext": [
+[
+-69.07,
+44.42
+],
+[
+-69.06,
+44.43
+]
+],
+"snip": "Maine Parcels Organized Towns",
+"layers": [
+[
+"https://services9.arcgis.com/jNM0EEKenj6BUY0U/arcgis/rest/services/52_Poors_Mills_Rd_Belfast/FeatureServer/0",
+"52_Poors_Mills_Rd_Belfast",
+1,
+[
+"FID",
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"CNTYCODE",
+"Shape_Leng",
+"Shape_Area",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"cd69807afdb94174b88a16929eebc47f": {
+"st": "me",
+"title": "969 Pleasant St_Blue Hill",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/jNM0EEKenj6BUY0U/arcgis/rest/services/969_Pleasant_St_Blue_Hill/FeatureServer",
+"owner": "brett.m.sykes",
+"mod": "2025-08",
+"ext": [
+[
+-68.63,
+44.45
+],
+[
+-68.62,
+44.46
+]
+],
+"snip": "Maine Parcels Organized Towns",
+"layers": [
+[
+"https://services9.arcgis.com/jNM0EEKenj6BUY0U/arcgis/rest/services/969_Pleasant_St_Blue_Hill/FeatureServer/0",
+"969_Pleasant_St_Blue_Hill",
+1,
+[
+"FID",
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"CNTYCODE",
+"Shape_Leng",
+"Shape_Area",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"8015ebe23ae44764a177e62aa12ecacf": {
+"st": "me",
+"title": "SylvanWoods_Boundary",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/SylvanWoods_Boundary/FeatureServer",
+"owner": "sean.horan_UMS",
+"mod": "2026-05",
+"ext": [
+[
+-71.02,
+42.91
+],
+[
+-66.87,
+47.47
+]
+],
+"snip": "Maine Parcels Organized Towns",
+"layers": [
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/SylvanWoods_Boundary/FeatureServer/0",
+"SylvanWoods_Boundary",
+1,
+[
+"FID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"CNTYCODE",
+"Area",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"335d7f98e2be4e2a8e50ff7a93b147fb": {
+"st": "me",
+"title": "FullSylvanWoods_Boundary",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/FullSylvanWoods_Boundary/FeatureServer",
+"owner": "sean.horan_UMS",
+"mod": "2026-05",
+"ext": [
+[
+-71.02,
+42.91
+],
+[
+-66.87,
+47.47
+]
+],
+"snip": "Maine Parcels Organized Towns",
+"layers": [
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/FullSylvanWoods_Boundary/FeatureServer/0",
+"FullSylvanWoods_Boundary",
+2,
+[
+"FID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"CNTYCODE",
+"Area",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"6755eb93e0aa401a88802ac0770f586d": {
+"st": "me",
+"title": "FullSylvanWoods_Boundary",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/6tJOKRxhNrUXG7o2/arcgis/rest/services/FullSylvanWoods_Boundary/FeatureServer",
+"owner": "GoodlotForestry",
+"mod": "2026-08",
+"ext": [
+[
+-71.02,
+42.91
+],
+[
+-66.87,
+47.47
+]
+],
+"snip": "Maine Parcels Organized Towns",
+"layers": [
+[
+"https://services8.arcgis.com/6tJOKRxhNrUXG7o2/arcgis/rest/services/FullSylvanWoods_Boundary/FeatureServer/0",
+"FullSylvanWoods_Boundary",
+2,
+[
+"FID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"CNTYCODE",
+"Area",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"6503fc0c66fe494fa64050d5000d87d2": {
+"st": "me",
+"title": "SylvanWoods_Boundary",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/6tJOKRxhNrUXG7o2/arcgis/rest/services/SylvanWoods_Boundary/FeatureServer",
+"owner": "GoodlotForestry",
+"mod": "2026-08",
+"ext": [
+[
+-71.02,
+42.91
+],
+[
+-66.87,
+47.47
+]
+],
+"snip": "Maine Parcels Organized Towns",
+"layers": [
+[
+"https://services8.arcgis.com/6tJOKRxhNrUXG7o2/arcgis/rest/services/SylvanWoods_Boundary/FeatureServer/0",
+"SylvanWoods_Boundary",
+1,
+[
+"FID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"CNTYCODE",
+"Area",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"1a53bfe574d345aa9ca2ba9f805cb814": {
+"st": "me",
+"title": "MGS Maine Parcels Organized Towns",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/Maine_Parcels_Organized_Towns/FeatureServer",
+"owner": "jonathan.gimilaro",
+"mod": "2025-04",
+"ext": [
+[
+-71.13,
+42.97
+],
+[
+-66.85,
+47.36
+]
+],
+"snip": "Maine organized town parcels for use in Maine Geological Survey projects.",
+"layers": [
+[
+"https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+"Maine_Parcels_Organized_Towns",
+708422,
+[
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"GlobalID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"CNTYCODE",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"5ed537014df3420c91df2fb9d67c4ef6": {
+"st": "me",
+"title": "MidcoastConservancy_ProtectedProperties_FINAL_",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/vD5TDmCwzc0ep6Ra/arcgis/rest/services/MidcoastConservancy_ProtectedProperties_FINAL_/FeatureServer",
+"owner": "maps_midcoastconservancy",
+"mod": "2025-08",
+"ext": [
+[
+-71.3,
+42.9
+],
+[
+-66.8,
+47.6
+]
+],
+"snip": "To provide a statewide digital tax parcel dataset for Maine. Property maps are a fundamental base for many municipal activities. Although GI",
+"layers": [
+[
+"https://services2.arcgis.com/vD5TDmCwzc0ep6Ra/arcgis/rest/services/MidcoastConservancy_ProtectedProperties_FINAL_/FeatureServer/0",
+"MidcoastConservancy_ProtectedProperties_FINAL_",
+218,
+[
+"FID",
+"MCID",
+"PARCEL_NAM",
+"Management",
+"Cons_1_Typ",
+"Holder_1_N",
+"Holder_1_T",
+"Cons_2_Typ",
+"Holder_2_N",
+"Holder_2_T",
+"Purpose",
+"Polygon_So",
+"GAP_Status",
+"Acres",
+"Watershed",
+"Focus_Area",
+"Year_Acq",
+"Date_Acq",
+"Address",
+"Town",
+"County",
+"Map",
+"Lot",
+"Public_Acc",
+"Trail__nam",
+"Hunting",
+"Deed_Easem",
+"Original_O",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"18601fa3cb7a4a3fa59b51739526453e": {
+"st": "me",
+"title": "FarmingtonZoning",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/HvbabY0grzgZwGW1/arcgis/rest/services/FarmingtonZoning/FeatureServer",
+"owner": "umfesri",
+"mod": "2024-10",
+"ext": [
+[
+-70.23,
+44.59
+],
+[
+-70.06,
+44.76
+]
+],
+"snip": "Zoning Layer Non-authoritative",
+"layers": [
+[
+"https://services6.arcgis.com/HvbabY0grzgZwGW1/arcgis/rest/services/FarmingtonZoning/FeatureServer/0",
+"MaineParcelsZoning",
+3494,
+[
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"GlobalID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"CNTYCODE",
+"Zone",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"834bae34213b4d1eaff68d804adc8a61": {
+"st": "me",
+"title": "ANP Acquisition Parcels 2015",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/0EOqWPtpCmgQr2ay/arcgis/rest/services/ANPAcquisitionParcels2015/FeatureServer",
+"owner": "coagis_org",
+"mod": "2023-07",
+"ext": [
+[
+-68.65,
+44.03
+],
+[
+-68.14,
+44.43
+]
+],
+"snip": "ANP Acquisition Parcels 2015",
+"layers": [
+[
+"https://services1.arcgis.com/0EOqWPtpCmgQr2ay/arcgis/rest/services/ANPAcquisitionParcels2015/FeatureServer/0",
+"ANP Acquisition Parcels 2015",
+83,
+[
+"OBJECTID",
+"CLASS2",
+"CLASS",
+"ACRES",
+"HECTARES"
+]
+]
+]
+},
+"5b33d81329194c3eb60c5895ff83f7cb": {
+"st": "me",
+"title": "npackard",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/npackard/FeatureServer",
+"owner": "jwitham_UMS",
+"mod": "2023-10",
+"ext": [
+[
+-69.78,
+43.85
+],
+[
+-69.78,
+43.85
+]
+],
+"snip": "To provide a statewide digital tax parcel dataset for Maine. Property maps are a fundamental base for many municipal activities. Although GI",
+"layers": [
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/npackard/FeatureServer/0",
+"npackard",
+1,
+[
+"FID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"Shape_STAr",
+"Shape_STLe",
+"acres",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"2e3f539963124b72a6ce4e2a53134769": {
+"st": "me",
+"title": "ppackard",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/ppackard/FeatureServer",
+"owner": "jwitham_UMS",
+"mod": "2025-09",
+"ext": [
+[
+-69.78,
+43.85
+],
+[
+-69.78,
+43.85
+]
+],
+"snip": "To provide a statewide digital tax parcel dataset for Maine. Property maps are a fundamental base for many municipal activities. Although GI",
+"layers": [
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/ppackard/FeatureServer/0",
+"ppackard",
+1,
+[
+"FID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"Shape_STAr",
+"Shape_STLe",
+"acres",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"7117cbd2aace49a1802f0b9f5aff562f": {
+"st": "me",
+"title": "Parcels",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/LPbn007C4SUI0Z1s/arcgis/rest/services/Parcels/FeatureServer",
+"owner": "cai_hampdenme",
+"mod": "2024-10",
+"ext": [
+[
+-68.97,
+44.68
+],
+[
+-68.78,
+44.78
+]
+],
+"snip": "Town of Hampden Parcel Layer. Joined to Assessor's database August 2015 by map-lot. Parcel line are not a survey or conveyance. For referenc",
+"layers": [
+[
+"https://services6.arcgis.com/LPbn007C4SUI0Z1s/arcgis/rest/services/Parcels/FeatureServer/0",
+"parcel join fy2016",
+4140,
+[
+"OBJECTID",
+"TYPE",
+"Map_Lot",
+"Account_Nu",
+"Owner_s_Na",
+"Street_Num",
+"Street_Nam",
+"Acreage",
+"Current_La",
+"Current_Bu",
+"Current_To",
+"Exemption",
+"Net_Assess",
+"Square_Foo",
+"Sale_Price",
+"Sale_Date",
+"Book___Pag",
+"Tax_Amount",
+"Date_Updat",
+"Year_Built"
+]
+]
+]
+},
+"27fe2e77ab0740d3b6947d7b3947649d": {
+"st": "me",
+"title": "Land Use Districts",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/8reqIUumvYktzomD/arcgis/rest/services/Land_Use_Districts/FeatureServer",
+"owner": "tallen_KVCOG",
+"mod": "2026-10",
+"ext": [
+[
+-69.78,
+44.58
+],
+[
+-69.58,
+44.7
+]
+],
+"snip": "To provide a statewide digital tax parcel dataset for Maine. Property maps are a fundamental base for many municipal activities. Although GI",
+"layers": [
+[
+"https://services7.arcgis.com/8reqIUumvYktzomD/arcgis/rest/services/Land_Use_Districts/FeatureServer/28",
+"FairfieldZoningDistricts",
+3449,
+[
+"OBJECTID",
+"Zone",
+"TIF_Distri",
+"TMSite",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"8abe9b6ca5a24f80885993e4b19c0bdc": {
+"st": "me",
+"title": "Brownfields and Superfund Sites",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/lDFzr3JyGEn5Eymu/arcgis/rest/services/Brownfields_and_Superfund_Sites/FeatureServer",
+"owner": "GIS_Help_audubon",
+"mod": "2020-05",
+"ext": [
+[
+-70.97,
+43.06
+],
+[
+-66.98,
+47.28
+]
+],
+"snip": "This layer contains the brownfields and superfund sites that are located within the state of Maine. These sites were downloaded from the Env",
+"layers": [
+[
+"https://services1.arcgis.com/lDFzr3JyGEn5Eymu/arcgis/rest/services/Brownfields_and_Superfund_Sites/FeatureServer/0",
+"Brownfields_Superfund_Sites_Clip",
+556,
+[
+"OBJECTID",
+"Name",
+"FolderPath",
+"SymbolID",
+"AltMode",
+"Base",
+"Snippet",
+"PopupInfo",
+"HasLabel",
+"LabelID"
+]
+]
+]
+},
+"4bfcbe1e67694691a8b4a133ba5ad2a5": {
+"st": "me",
+"title": "EconomicDevelopment",
+"type": "Map Service",
+"url": "http://ummgis.umm.maine.edu:6080/arcgis/rest/services/Atlas/EconomicDevelopment/MapServer",
+"owner": "amy.dowley",
+"mod": "2014-09",
+"ext": [
+[
+-67.92,
+44.49
+],
+[
+-66.98,
+45.53
+]
+],
+"snip": "Locations of brownfield sites in Washington County, Maine.",
+"layers": []
+},
+"5c4926c1ba714b9ca2748dae11929c1e": {
+"st": "me",
+"title": "EconomicDevelopment",
+"type": "Map Service",
+"url": "http://ummgis.umm.maine.edu:6080/arcgis/rest/services/Atlas/EconomicDevelopment/MapServer",
+"owner": "amy.dowley",
+"mod": "2014-09",
+"ext": [
+[
+-67.92,
+44.49
+],
+[
+-66.98,
+45.53
+]
+],
+"snip": "Locations of brownfield sites throughout Washington County.",
+"layers": []
+},
+"19c6b524dfea4ab0ba98ff71c8b79594": {
+"st": "me",
+"title": "Brownfields Opportunity Index (Potential sites only)",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/0UEH6aSHSRlnunGR/arcgis/rest/services/Brownfields_Opportunity_Index_(Potential_sites_only)/FeatureServer",
+"owner": "rharbison1",
+"mod": "2021-06",
+"ext": [
+[
+-70.39,
+43.64
+],
+[
+-70.31,
+43.75
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services3.arcgis.com/0UEH6aSHSRlnunGR/arcgis/rest/services/Brownfields_Opportunity_Index_(Potential_sites_only)/FeatureServer/0",
+"Brownfields_Opportunity_Index_Layer",
+7299,
+[
+"FID",
+"OBJECTID_1",
+"OBJECTID",
+"MBL",
+"ZONE_",
+"GIS_ACRES",
+"MAP",
+"MC",
+"BLOCK",
+"BC",
+"LOT",
+"LC",
+"PID",
+"Lot_LC",
+"SqFt",
+"FloodZone1",
+"FloodZone5",
+"VIllageRev",
+"ResourcePr",
+"StreamProt",
+"GeneralDev",
+"LimitedRes",
+"SHEET",
+"Zoning_Bul",
+"Parcel_Num",
+"Full_Num",
+"Feature_ID",
+"OBJECTID_2",
+"ID",
+"ParcelNumb",
+"GisFullNum",
+"CamaFullNu",
+"OWNER_NAME",
+"LOCATION",
+"STREET_NAM",
+"STREET_NUM",
+"STREET_N_1",
+"MAP_1",
+"Map_Cut",
+"BLOCK_1",
+"BLOCK_CUT",
+"LOT_1",
+"LOT_CUT",
+"UNIT",
+"Unit_Cut"
+]
+]
+]
+},
+"b77c37ba93ee4bad94609c80c86e3d00": {
+"st": "me",
+"title": "Brownfields Opportunity Index Layer",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/0UEH6aSHSRlnunGR/arcgis/rest/services/Brownfields_Opportunity_Index_Layer/FeatureServer",
+"owner": "rharbison1",
+"mod": "2021-04",
+"ext": [
+[
+-70.39,
+43.64
+],
+[
+-70.31,
+43.75
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services3.arcgis.com/0UEH6aSHSRlnunGR/arcgis/rest/services/Brownfields_Opportunity_Index_Layer/FeatureServer/0",
+"Brownfields_Opportunity_Index_Layer",
+7299,
+[
+"FID",
+"OBJECTID_1",
+"OBJECTID",
+"MBL",
+"ZONE_",
+"GIS_ACRES",
+"MAP",
+"MC",
+"BLOCK",
+"BC",
+"LOT",
+"LC",
+"PID",
+"Lot_LC",
+"SqFt",
+"FloodZone1",
+"FloodZone5",
+"VIllageRev",
+"ResourcePr",
+"StreamProt",
+"GeneralDev",
+"LimitedRes",
+"SHEET",
+"Zoning_Bul",
+"Parcel_Num",
+"Full_Num",
+"Feature_ID",
+"OBJECTID_2",
+"ID",
+"ParcelNumb",
+"GisFullNum",
+"CamaFullNu",
+"OWNER_NAME",
+"LOCATION",
+"STREET_NAM",
+"STREET_NUM",
+"STREET_N_1",
+"MAP_1",
+"Map_Cut",
+"BLOCK_1",
+"BLOCK_CUT",
+"LOT_1",
+"LOT_CUT",
+"UNIT",
+"Unit_Cut"
+]
+]
+]
+},
+"27993fb5ef6b4336b47a51ccc0ed39de": {
+"st": "me",
+"title": "public_services",
+"type": "Map Service",
+"url": "http://ummgis.umm.maine.edu:6080/arcgis/rest/services/Atlas/public_services/MapServer",
+"owner": "amy.dowley",
+"mod": "2014-04",
+"ext": [
+[
+-71.0,
+43.09
+],
+[
+-66.98,
+47.36
+]
+],
+"snip": "Locations of public services throughout the state of Maine. These include schools, police, hospitals, fire, correctional facilities, and amb",
+"layers": []
+},
+"1626680f7341455c86bf6480b1da3e87": {
+"st": "me",
+"title": "Board and Paddle Events",
+"type": "Feature Service",
+"url": "https://services.northeastoceandata.org/arcgis1/rest/services/RecreationAndCulture/MapServer/21",
+"owner": "NYSDOS_GIS",
+"mod": "2024-10",
+"ext": [
+[
+-73.25,
+41.16
+],
+[
+-68.98,
+44.29
+]
+],
+"snip": "The point locations of competitive board and paddle events as mapped by survey particiants in the Northeast Coastal and Marine Recreational ",
+"layers": [
+[
+"https://services.northeastoceandata.org/arcgis1/rest/services/RecreationAndCulture/MapServer/21",
+"Board and Paddle Events",
+33,
+[
+"OBJECTID",
+"Shape",
+"eventName",
+"eventOrg",
+"eventType",
+"landsideLoc",
+"state",
+"recurrence",
+"timePeriod",
+"noParticipants",
+"supRace",
+"triathlon",
+"surfContest",
+"paddleRow"
+]
+]
+]
+},
+"957abfff46f64bc3876a354ac1c4b67d": {
+"st": "me",
+"title": "cob_par",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/cob_par/FeatureServer",
+"owner": "gregcopeland",
+"mod": "2021-11",
+"ext": [
+[
+-70.6,
+43.39
+],
+[
+-70.3,
+43.55
+]
+],
+"snip": "cob_par",
+"layers": [
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/cob_par/FeatureServer/2",
+"Parcel Map-Block-Lot ID",
+8256,
+[
+"OBJECTID",
+"Map",
+"Lot",
+"SubLot",
+"Polytype",
+"LinkID",
+"Updated",
+"Updated_By",
+"TM_update_YR",
+"Lot_Sub",
+"Block",
+"label_designation",
+"X10D_ID",
+"rotation",
+"LeaseLot",
+"GlobalID"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/cob_par/FeatureServer/1",
+"Condo and Lease Area Map-Block-Lot ID",
+244,
+[
+"OBJECTID",
+"Map",
+"Lot",
+"SubLot",
+"Polytype",
+"LinkID",
+"Updated",
+"Updated_By",
+"TM_update_YR",
+"Lot_Sub",
+"label_designation",
+"X10D_ID",
+"rotation",
+"Block",
+"LeaseLot",
+"GlobalID"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/cob_par/FeatureServer/0",
+"Parcels",
+7914,
+[
+"OBJECTID",
+"Map",
+"Lot",
+"SubLot",
+"Polytype",
+"LinkID",
+"Ward",
+"SenateDist",
+"HouseDist",
+"MeSPC_Loc",
+"Updated",
+"Updated_By",
+"SurveyBound",
+"LUZone",
+"Contract_Zone",
+"OL_APO",
+"OL_GD",
+"OL_LRD",
+"OL_MHP",
+"OL_RP",
+"OL_RP_1",
+"OL_SP",
+"Plan_Area_SF",
+"TM_update_YR",
+"Hist_Dist",
+"Pine_Tr_Zn",
+"OL_CAC",
+"Lot_Sub",
+"Ward_2013",
+"label_on_2k_map",
+"house_2013",
+"senate_2013",
+"ward_2003",
+"house_2003",
+"senate_2003",
+"Export_Vision_Website",
+"FD",
+"PD",
+"X10D_ID",
+"x_Coord",
+"y_Coord",
+"Vision_PID",
+"Census_GeoID10",
+"census_state",
+"census_county"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/cob_par/FeatureServer/11",
+"Building Footprints",
+9885,
+[
+"OBJECTID",
+"LinkID",
+"Map",
+"PID",
+"BuildingID",
+"Bldg_Num",
+"Notes",
+"Building_Type",
+"GlobalID",
+"REM_PID",
+"obxf_code",
+"obxf_desc",
+"obxf_line_num",
+"obxf_LB",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"1c6a396def924c6e8c08377803f36cdb": {
+"st": "me",
+"title": "GEO108 Final v4_WFL1",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_v4_WFL1/FeatureServer",
+"owner": "averi.varney_UMS",
+"mod": "2022-05",
+"ext": [
+[
+-71.08,
+42.97
+],
+[
+-66.95,
+47.46
+]
+],
+"snip": "GEO108 final ",
+"layers": [
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_v4_WFL1/FeatureServer/0",
+"Addresseswithinwalkingdistan3",
+3745,
+[
+"OBJECTID_1",
+"FID_Maine_E911_Addresses_Featur",
+"FID_L0Maine_E911_Addresses_Feat",
+"OBJECTID",
+"SOURCE_OF_",
+"DATEUPDATE",
+"SITE_UID",
+"COUNTRY",
+"STATE",
+"COUNTY",
+"TOWN",
+"ADDRESS_NU",
+"ADDNUMSUF",
+"PREDIR",
+"STREETNAME",
+"SUFFIX",
+"POSTDIR",
+"ESN",
+"MSAGCOMM",
+"POSTCOMM",
+"ZIPCODE",
+"ZIPPLUS4",
+"BUILDING",
+"FLOOR",
+"UNIT",
+"ROOM",
+"SEAT",
+"LOC",
+"LANDMARK",
+"PLACE_TYPE",
+"PLACEMENT",
+"LONGITUDE",
+"LATITUDE",
+"ELEVATION",
+"RDNAME",
+"ADDRESS",
+"SOURCE",
+"MAO_NAME",
+"MAO_DATE",
+"MAO_EXCEPT",
+"STATE_ID",
+"MAP_BK_LOT",
+"TPL",
+"GPL",
+"MSAGCODE"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_v4_WFL1/FeatureServer/1",
+"Addresses within walking distance",
+3745,
+[
+"OBJECTID_1",
+"FID_L0Maine_E911_Addresses_Feat",
+"OBJECTID",
+"SOURCE_OF_",
+"DATEUPDATE",
+"SITE_UID",
+"COUNTRY",
+"STATE",
+"COUNTY",
+"TOWN",
+"ADDRESS_NU",
+"ADDNUMSUF",
+"PREDIR",
+"STREETNAME",
+"SUFFIX",
+"POSTDIR",
+"ESN",
+"MSAGCOMM",
+"POSTCOMM",
+"ZIPCODE",
+"ZIPPLUS4",
+"BUILDING",
+"FLOOR",
+"UNIT",
+"ROOM",
+"SEAT",
+"LOC",
+"LANDMARK",
+"PLACE_TYPE",
+"PLACEMENT",
+"LONGITUDE",
+"LATITUDE",
+"ELEVATION",
+"RDNAME",
+"ADDRESS",
+"SOURCE",
+"MAO_NAME",
+"MAO_DATE",
+"MAO_EXCEPT",
+"STATE_ID",
+"MAP_BK_LOT",
+"TPL",
+"GPL",
+"MSAGCODE",
+"CONGRESS_C"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_v4_WFL1/FeatureServer/34",
+"Cost of Living ",
+637,
+[
+"OBJECTID_12_13",
+"FID_Maine_Town_and_Townships_Bo",
+"FID_Maine_Town_and_Townships__1",
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"GEOCODENUM",
+"CNTYCODE",
+"LAND",
+"TAG",
+"ISLAND",
+"CIREG",
+"LURC",
+"BAXTER",
+"ISLANDID",
+"TYPE",
+"DOT_REGNUM",
+"DOT_REGION",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape__Are",
+"Shape__Len",
+"FID_Pop",
+"OBJECTID_1",
+"TOWN_1",
+"COUNTY_1",
+"GEOCODE_1",
+"GEOCODENUM_1",
+"CNTYCODE_1",
+"LAND_1",
+"TAG_1",
+"ISLAND_1",
+"CIREG_1",
+"LURC_1",
+"BAXTER_1",
+"ISLANDID_1",
+"TYPE_1",
+"DOT_REGNUM_1",
+"DOT_REGION_1",
+"GlobalID_1",
+"created_us_1"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_v4_WFL1/FeatureServer/33",
+"Maine_Town_and_Townships_Bou4",
+8216,
+[
+"OBJECTID_12_13",
+"FID_Maine_Town_and_Townships_Bo",
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"GEOCODENUM",
+"CNTYCODE",
+"LAND",
+"TAG",
+"ISLAND",
+"CIREG",
+"LURC",
+"BAXTER",
+"ISLANDID",
+"TYPE",
+"DOT_REGNUM",
+"DOT_REGION",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape__Are",
+"Shape__Len",
+"FID_Pop",
+"OBJECTID_1",
+"TOWN_1",
+"COUNTY_1",
+"GEOCODE_1",
+"GEOCODENUM_1",
+"CNTYCODE_1",
+"LAND_1",
+"TAG_1",
+"ISLAND_1",
+"CIREG_1",
+"LURC_1",
+"BAXTER_1",
+"ISLANDID_1",
+"TYPE_1",
+"DOT_REGNUM_1",
+"DOT_REGION_1",
+"GlobalID_1",
+"created_us_1",
+"created_da_1"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_v4_WFL1/FeatureServer/31",
+"Pop",
+8214,
+[
+"OBJECTID_12",
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"GEOCODENUM",
+"CNTYCODE",
+"LAND",
+"TAG",
+"ISLAND",
+"CIREG",
+"LURC",
+"BAXTER",
+"ISLANDID",
+"TYPE",
+"DOT_REGNUM",
+"DOT_REGION",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape__Are",
+"Shape__Len",
+"FID",
+"STATEFP",
+"COUNTYFP",
+"COUSUBFP",
+"COUSUBNS",
+"GEOID",
+"NAME",
+"NAMELSAD",
+"LSAD",
+"CLASSFP",
+"MTFCC",
+"CNECTAFP",
+"NECTAFP",
+"NCTADVFP",
+"FUNCSTAT",
+"ALAND",
+"AWATER",
+"INTPTLAT",
+"INTPTLON",
+"COST",
+"OBJECTID_1"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_v4_WFL1/FeatureServer/30",
+"PovertyRate",
+528,
+[
+"OBJECTID_12",
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"GEOCODENUM",
+"CNTYCODE",
+"LAND",
+"TAG",
+"ISLAND",
+"CIREG",
+"LURC",
+"BAXTER",
+"ISLANDID",
+"TYPE",
+"DOT_REGNUM",
+"DOT_REGION",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape__Are",
+"Shape__Len",
+"FID",
+"STATEFP",
+"COUNTYFP",
+"COUSUBFP",
+"COUSUBNS",
+"GEOID",
+"NAME",
+"NAMELSAD",
+"LSAD",
+"CLASSFP",
+"MTFCC",
+"CNECTAFP",
+"NECTAFP",
+"NCTADVFP",
+"FUNCSTAT",
+"ALAND",
+"AWATER",
+"INTPTLAT",
+"INTPTLON",
+"COST",
+"OBJECTID_1"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_v4_WFL1/FeatureServer/29",
+"VehicleAccess",
+528,
+[
+"OBJECTID_12",
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"GEOCODENUM",
+"CNTYCODE",
+"LAND",
+"TAG",
+"ISLAND",
+"CIREG",
+"LURC",
+"BAXTER",
+"ISLANDID",
+"TYPE",
+"DOT_REGNUM",
+"DOT_REGION",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape__Are",
+"Shape__Len",
+"FID",
+"STATEFP",
+"COUNTYFP",
+"COUSUBFP",
+"COUSUBNS",
+"GEOID",
+"NAME",
+"NAMELSAD",
+"LSAD",
+"CLASSFP",
+"MTFCC",
+"CNECTAFP",
+"NECTAFP",
+"NCTADVFP",
+"FUNCSTAT",
+"ALAND",
+"AWATER",
+"INTPTLAT",
+"INTPTLON",
+"COST",
+"OBJECTID_1"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_v4_WFL1/FeatureServer/32",
+"Population",
+9,
+[
+"OBJECTID_1",
+"STATEFP",
+"COUNTYFP",
+"COUSUBFP",
+"COUSUBNS",
+"GEOID",
+"NAME",
+"NAMELSAD",
+"LSAD",
+"CLASSFP",
+"MTFCC",
+"CNECTAFP",
+"NECTAFP",
+"NCTADVFP",
+"FUNCSTAT",
+"ALAND",
+"AWATER",
+"INTPTLAT",
+"INTPTLON",
+"COST",
+"OBJECTID",
+"Label",
+"County",
+"Occupied_2010",
+"F__Occupied_2010",
+"Vacant_2010",
+"F__Vacant_2010",
+"Total_Housing_Units_2010",
+"Occupied_2020",
+"F__Occupied_2020",
+"Vacant_2020",
+"F__Vacant_2020",
+"Total_Housing_Units_2020",
+"Population_2010",
+"Population_2020",
+"F__Population_Change__2010_2020",
+"Housing_Units_Change__2010_2020",
+"Full_GeoID",
+"GeoID_1",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_v4_WFL1/FeatureServer/5",
+"Walk Time ",
+231,
+[
+"OBJECTID",
+"AREA_ID",
+"AREA_DESC",
+"AREA_DESC2",
+"AREA_DESC3",
+"RING",
+"RING_DEFN",
+"STORE_LAT",
+"STORE_LON",
+"Loc_name",
+"Status",
+"Score",
+"Match_type",
+"Match_addr",
+"LongLabel",
+"ShortLabel",
+"Addr_type",
+"Type",
+"PlaceName",
+"Place_addr",
+"Phone",
+"URL",
+"Rank",
+"AddBldg",
+"AddNum",
+"AddNumFrom",
+"AddNumTo",
+"AddRange",
+"Side",
+"StPreDir",
+"StPreType",
+"StName",
+"StType",
+"StDir",
+"BldgType",
+"BldgName",
+"LevelType",
+"LevelName",
+"UnitType",
+"UnitName",
+"SubAddr",
+"StAddr",
+"Block",
+"Sector",
+"Nbrhd"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_v4_WFL1/FeatureServer/9",
+"Drive Time",
+66,
+[
+"OBJECTID",
+"AREA_ID",
+"AREA_DESC",
+"AREA_DESC2",
+"AREA_DESC3",
+"RING",
+"RING_DEFN",
+"STORE_LAT",
+"STORE_LON",
+"Loc_name",
+"Status",
+"Score",
+"Match_type",
+"Match_addr",
+"LongLabel",
+"ShortLabel",
+"Addr_type",
+"Type",
+"PlaceName",
+"Place_addr",
+"Phone",
+"URL",
+"Rank",
+"AddBldg",
+"AddNum",
+"AddNumFrom",
+"AddNumTo",
+"AddRange",
+"Side",
+"StPreDir",
+"StPreType",
+"StName",
+"StType",
+"StDir",
+"BldgType",
+"BldgName",
+"LevelType",
+"LevelName",
+"UnitType",
+"UnitName",
+"SubAddr",
+"StAddr",
+"Block",
+"Sector",
+"Nbrhd"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_v4_WFL1/FeatureServer/10",
+"Smart Locations Database",
+1322,
+[
+"OBJECTID_1",
+"FID_Maine_Town_and_Townships_Bo",
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"GEOCODENUM",
+"CNTYCODE",
+"LAND",
+"TAG",
+"ISLAND",
+"CIREG",
+"LURC",
+"BAXTER",
+"ISLANDID",
+"TYPE",
+"DOT_REGNUM",
+"DOT_REGION",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape__Are",
+"Shape__Len",
+"FID_EPA_SLD_Database_V3",
+"GEOID10",
+"GEOID20",
+"STATEFP",
+"COUNTYFP",
+"TRACTCE",
+"BLKGRPCE",
+"CSA",
+"CSA_Name",
+"CBSA",
+"CBSA_Name",
+"CBSA_POP",
+"CBSA_EMP",
+"CBSA_WRK",
+"Ac_Total",
+"Ac_Water",
+"Ac_Land",
+"Ac_Unpr",
+"TotPop",
+"CountHU"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_v4_WFL1/FeatureServer/11",
+"Smart Locations Database",
+1322,
+[
+"OBJECTID_1",
+"FID_Maine_Town_and_Townships_Bo",
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"GEOCODENUM",
+"CNTYCODE",
+"LAND",
+"TAG",
+"ISLAND",
+"CIREG",
+"LURC",
+"BAXTER",
+"ISLANDID",
+"TYPE",
+"DOT_REGNUM",
+"DOT_REGION",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape__Are",
+"Shape__Len",
+"FID_EPA_SLD_Database_V3",
+"GEOID10",
+"GEOID20",
+"STATEFP",
+"COUNTYFP",
+"TRACTCE",
+"BLKGRPCE",
+"CSA",
+"CSA_Name",
+"CBSA",
+"CBSA_Name",
+"CBSA_POP",
+"CBSA_EMP",
+"CBSA_WRK",
+"Ac_Total",
+"Ac_Water",
+"Ac_Land",
+"Ac_Unpr",
+"TotPop",
+"CountHU"
+]
+]
+]
+},
+"bb1fa72df9f34b359a5f5ffbb277e785": {
+"st": "me",
+"title": "GEO108 Final_WFL1",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_WFL1/FeatureServer",
+"owner": "averi.varney_UMS",
+"mod": "2022-05",
+"ext": [
+[
+-71.08,
+42.97
+],
+[
+-66.95,
+47.46
+]
+],
+"snip": "GEO108 final ",
+"layers": [
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_WFL1/FeatureServer/0",
+"Addresseswithinwalkingdistan3",
+3745,
+[
+"OBJECTID_1",
+"FID_Maine_E911_Addresses_Featur",
+"FID_L0Maine_E911_Addresses_Feat",
+"OBJECTID",
+"SOURCE_OF_",
+"DATEUPDATE",
+"SITE_UID",
+"COUNTRY",
+"STATE",
+"COUNTY",
+"TOWN",
+"ADDRESS_NU",
+"ADDNUMSUF",
+"PREDIR",
+"STREETNAME",
+"SUFFIX",
+"POSTDIR",
+"ESN",
+"MSAGCOMM",
+"POSTCOMM",
+"ZIPCODE",
+"ZIPPLUS4",
+"BUILDING",
+"FLOOR",
+"UNIT",
+"ROOM",
+"SEAT",
+"LOC",
+"LANDMARK",
+"PLACE_TYPE",
+"PLACEMENT",
+"LONGITUDE",
+"LATITUDE",
+"ELEVATION",
+"RDNAME",
+"ADDRESS",
+"SOURCE",
+"MAO_NAME",
+"MAO_DATE",
+"MAO_EXCEPT",
+"STATE_ID",
+"MAP_BK_LOT",
+"TPL",
+"GPL",
+"MSAGCODE"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_WFL1/FeatureServer/1",
+"Addresses within walking distance",
+3745,
+[
+"OBJECTID_1",
+"FID_L0Maine_E911_Addresses_Feat",
+"OBJECTID",
+"SOURCE_OF_",
+"DATEUPDATE",
+"SITE_UID",
+"COUNTRY",
+"STATE",
+"COUNTY",
+"TOWN",
+"ADDRESS_NU",
+"ADDNUMSUF",
+"PREDIR",
+"STREETNAME",
+"SUFFIX",
+"POSTDIR",
+"ESN",
+"MSAGCOMM",
+"POSTCOMM",
+"ZIPCODE",
+"ZIPPLUS4",
+"BUILDING",
+"FLOOR",
+"UNIT",
+"ROOM",
+"SEAT",
+"LOC",
+"LANDMARK",
+"PLACE_TYPE",
+"PLACEMENT",
+"LONGITUDE",
+"LATITUDE",
+"ELEVATION",
+"RDNAME",
+"ADDRESS",
+"SOURCE",
+"MAO_NAME",
+"MAO_DATE",
+"MAO_EXCEPT",
+"STATE_ID",
+"MAP_BK_LOT",
+"TPL",
+"GPL",
+"MSAGCODE",
+"CONGRESS_C"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_WFL1/FeatureServer/33",
+"Maine_Town_and_Townships_Bou4",
+8216,
+[
+"OBJECTID_12_13",
+"FID_Maine_Town_and_Townships_Bo",
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"GEOCODENUM",
+"CNTYCODE",
+"LAND",
+"TAG",
+"ISLAND",
+"CIREG",
+"LURC",
+"BAXTER",
+"ISLANDID",
+"TYPE",
+"DOT_REGNUM",
+"DOT_REGION",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape__Are",
+"Shape__Len",
+"FID_Pop",
+"OBJECTID_1",
+"TOWN_1",
+"COUNTY_1",
+"GEOCODE_1",
+"GEOCODENUM_1",
+"CNTYCODE_1",
+"LAND_1",
+"TAG_1",
+"ISLAND_1",
+"CIREG_1",
+"LURC_1",
+"BAXTER_1",
+"ISLANDID_1",
+"TYPE_1",
+"DOT_REGNUM_1",
+"DOT_REGION_1",
+"GlobalID_1",
+"created_us_1",
+"created_da_1"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_WFL1/FeatureServer/32",
+"Population",
+9,
+[
+"OBJECTID_1",
+"STATEFP",
+"COUNTYFP",
+"COUSUBFP",
+"COUSUBNS",
+"GEOID",
+"NAME",
+"NAMELSAD",
+"LSAD",
+"CLASSFP",
+"MTFCC",
+"CNECTAFP",
+"NECTAFP",
+"NCTADVFP",
+"FUNCSTAT",
+"ALAND",
+"AWATER",
+"INTPTLAT",
+"INTPTLON",
+"COST",
+"OBJECTID",
+"Label",
+"County",
+"Occupied_2010",
+"F__Occupied_2010",
+"Vacant_2010",
+"F__Vacant_2010",
+"Total_Housing_Units_2010",
+"Occupied_2020",
+"F__Occupied_2020",
+"Vacant_2020",
+"F__Vacant_2020",
+"Total_Housing_Units_2020",
+"Population_2010",
+"Population_2020",
+"F__Population_Change__2010_2020",
+"Housing_Units_Change__2010_2020",
+"Full_GeoID",
+"GeoID_1",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_WFL1/FeatureServer/31",
+"Pop",
+8214,
+[
+"OBJECTID_12",
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"GEOCODENUM",
+"CNTYCODE",
+"LAND",
+"TAG",
+"ISLAND",
+"CIREG",
+"LURC",
+"BAXTER",
+"ISLANDID",
+"TYPE",
+"DOT_REGNUM",
+"DOT_REGION",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape__Are",
+"Shape__Len",
+"FID",
+"STATEFP",
+"COUNTYFP",
+"COUSUBFP",
+"COUSUBNS",
+"GEOID",
+"NAME",
+"NAMELSAD",
+"LSAD",
+"CLASSFP",
+"MTFCC",
+"CNECTAFP",
+"NECTAFP",
+"NCTADVFP",
+"FUNCSTAT",
+"ALAND",
+"AWATER",
+"INTPTLAT",
+"INTPTLON",
+"COST",
+"OBJECTID_1"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_WFL1/FeatureServer/30",
+"PovertyRate",
+528,
+[
+"OBJECTID_12",
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"GEOCODENUM",
+"CNTYCODE",
+"LAND",
+"TAG",
+"ISLAND",
+"CIREG",
+"LURC",
+"BAXTER",
+"ISLANDID",
+"TYPE",
+"DOT_REGNUM",
+"DOT_REGION",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape__Are",
+"Shape__Len",
+"FID",
+"STATEFP",
+"COUNTYFP",
+"COUSUBFP",
+"COUSUBNS",
+"GEOID",
+"NAME",
+"NAMELSAD",
+"LSAD",
+"CLASSFP",
+"MTFCC",
+"CNECTAFP",
+"NECTAFP",
+"NCTADVFP",
+"FUNCSTAT",
+"ALAND",
+"AWATER",
+"INTPTLAT",
+"INTPTLON",
+"COST",
+"OBJECTID_1"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_WFL1/FeatureServer/29",
+"VehicleAccess",
+528,
+[
+"OBJECTID_12",
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"GEOCODENUM",
+"CNTYCODE",
+"LAND",
+"TAG",
+"ISLAND",
+"CIREG",
+"LURC",
+"BAXTER",
+"ISLANDID",
+"TYPE",
+"DOT_REGNUM",
+"DOT_REGION",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape__Are",
+"Shape__Len",
+"FID",
+"STATEFP",
+"COUNTYFP",
+"COUSUBFP",
+"COUSUBNS",
+"GEOID",
+"NAME",
+"NAMELSAD",
+"LSAD",
+"CLASSFP",
+"MTFCC",
+"CNECTAFP",
+"NECTAFP",
+"NCTADVFP",
+"FUNCSTAT",
+"ALAND",
+"AWATER",
+"INTPTLAT",
+"INTPTLON",
+"COST",
+"OBJECTID_1"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_WFL1/FeatureServer/28",
+"Cost of Living ",
+9,
+[
+"FID",
+"STATEFP",
+"COUNTYFP",
+"COUSUBFP",
+"COUSUBNS",
+"GEOID",
+"NAME",
+"NAMELSAD",
+"LSAD",
+"CLASSFP",
+"MTFCC",
+"CNECTAFP",
+"NECTAFP",
+"NCTADVFP",
+"FUNCSTAT",
+"ALAND",
+"AWATER",
+"INTPTLAT",
+"INTPTLON",
+"COST",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_WFL1/FeatureServer/5",
+"Walk Time ",
+231,
+[
+"OBJECTID",
+"AREA_ID",
+"AREA_DESC",
+"AREA_DESC2",
+"AREA_DESC3",
+"RING",
+"RING_DEFN",
+"STORE_LAT",
+"STORE_LON",
+"Loc_name",
+"Status",
+"Score",
+"Match_type",
+"Match_addr",
+"LongLabel",
+"ShortLabel",
+"Addr_type",
+"Type",
+"PlaceName",
+"Place_addr",
+"Phone",
+"URL",
+"Rank",
+"AddBldg",
+"AddNum",
+"AddNumFrom",
+"AddNumTo",
+"AddRange",
+"Side",
+"StPreDir",
+"StPreType",
+"StName",
+"StType",
+"StDir",
+"BldgType",
+"BldgName",
+"LevelType",
+"LevelName",
+"UnitType",
+"UnitName",
+"SubAddr",
+"StAddr",
+"Block",
+"Sector",
+"Nbrhd"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_WFL1/FeatureServer/9",
+"Drive Time",
+66,
+[
+"OBJECTID",
+"AREA_ID",
+"AREA_DESC",
+"AREA_DESC2",
+"AREA_DESC3",
+"RING",
+"RING_DEFN",
+"STORE_LAT",
+"STORE_LON",
+"Loc_name",
+"Status",
+"Score",
+"Match_type",
+"Match_addr",
+"LongLabel",
+"ShortLabel",
+"Addr_type",
+"Type",
+"PlaceName",
+"Place_addr",
+"Phone",
+"URL",
+"Rank",
+"AddBldg",
+"AddNum",
+"AddNumFrom",
+"AddNumTo",
+"AddRange",
+"Side",
+"StPreDir",
+"StPreType",
+"StName",
+"StType",
+"StDir",
+"BldgType",
+"BldgName",
+"LevelType",
+"LevelName",
+"UnitType",
+"UnitName",
+"SubAddr",
+"StAddr",
+"Block",
+"Sector",
+"Nbrhd"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_WFL1/FeatureServer/10",
+"Smart Locations Database",
+1322,
+[
+"OBJECTID_1",
+"FID_Maine_Town_and_Townships_Bo",
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"GEOCODENUM",
+"CNTYCODE",
+"LAND",
+"TAG",
+"ISLAND",
+"CIREG",
+"LURC",
+"BAXTER",
+"ISLANDID",
+"TYPE",
+"DOT_REGNUM",
+"DOT_REGION",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape__Are",
+"Shape__Len",
+"FID_EPA_SLD_Database_V3",
+"GEOID10",
+"GEOID20",
+"STATEFP",
+"COUNTYFP",
+"TRACTCE",
+"BLKGRPCE",
+"CSA",
+"CSA_Name",
+"CBSA",
+"CBSA_Name",
+"CBSA_POP",
+"CBSA_EMP",
+"CBSA_WRK",
+"Ac_Total",
+"Ac_Water",
+"Ac_Land",
+"Ac_Unpr",
+"TotPop",
+"CountHU"
+]
+],
+[
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/GEO108_Final_WFL1/FeatureServer/11",
+"Smart Locations Database",
+1322,
+[
+"OBJECTID_1",
+"FID_Maine_Town_and_Townships_Bo",
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"GEOCODENUM",
+"CNTYCODE",
+"LAND",
+"TAG",
+"ISLAND",
+"CIREG",
+"LURC",
+"BAXTER",
+"ISLANDID",
+"TYPE",
+"DOT_REGNUM",
+"DOT_REGION",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Shape__Are",
+"Shape__Len",
+"FID_EPA_SLD_Database_V3",
+"GEOID10",
+"GEOID20",
+"STATEFP",
+"COUNTYFP",
+"TRACTCE",
+"BLKGRPCE",
+"CSA",
+"CSA_Name",
+"CBSA",
+"CBSA_Name",
+"CBSA_POP",
+"CBSA_EMP",
+"CBSA_WRK",
+"Ac_Total",
+"Ac_Water",
+"Ac_Land",
+"Ac_Unpr",
+"TotPop",
+"CountHU"
+]
+]
+]
+},
+"e7a0877dfdd64d52a5383981e033a1a8": {
+"st": "me",
+"title": "JKBradley_Lab6_WFL1",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/XxUCAomfrlQ5WmO5/arcgis/rest/services/JKBradley_Lab6_WFL1/FeatureServer",
+"owner": "jbradley2@bowdoin.edu_bowdoincollege",
+"mod": "2023-04",
+"ext": [
+[
+-70.35,
+43.63
+],
+[
+-70.09,
+43.73
+]
+],
+"snip": "Lab 6 Layers\n\nSea Level Rise scenarios in Portland, Maine.  Flooded parcels at 1.6 feet and 3.9 feet of SLR. ",
+"layers": [
+[
+"https://services5.arcgis.com/XxUCAomfrlQ5WmO5/arcgis/rest/services/JKBradley_Lab6_WFL1/FeatureServer/1",
+"Shoreland Overlay Zone",
+57,
+[
+"OBJECTID",
+"SHO_ID",
+"sde_PORTGIS_ShorelandOverlayZon",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/XxUCAomfrlQ5WmO5/arcgis/rest/services/JKBradley_Lab6_WFL1/FeatureServer/2",
+"Parcels Inudated at 1.6 feet of SLR",
+1114,
+[
+"OBJECTID_1",
+"FID_Portland_Value_LandUse",
+"TownName",
+"StateID",
+"TownID",
+"Type",
+"LandUseCode",
+"Location",
+"Vacant",
+"OBJECTID",
+"TownName_1",
+"StateID_1",
+"TownID_1",
+"LandValue",
+"BldgValue",
+"TotalValue",
+"Style",
+"LandUse",
+"YearBuilt",
+"SFLA",
+"Bedrooms",
+"Acres",
+"Owner",
+"City",
+"State",
+"MailingAddress",
+"PropertyLocation",
+"LivUnits",
+"OID_1",
+"Code",
+"Value",
+"AcresOriginal",
+"FID_Clip_HAT_plus_16_Erase1",
+"OBJECTID_12",
+"NOTES",
+"Scenario",
+"Shape__Are",
+"Shape__Len",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/XxUCAomfrlQ5WmO5/arcgis/rest/services/JKBradley_Lab6_WFL1/FeatureServer/3",
+"Parcels Inudated at 3.9 feet of SLR",
+1504,
+[
+"OBJECTID_1",
+"FID_Portland_Value_LandUse",
+"TownName",
+"StateID",
+"TownID",
+"Type",
+"LandUseCode",
+"Location",
+"Vacant",
+"OBJECTID",
+"TownName_1",
+"StateID_1",
+"TownID_1",
+"LandValue",
+"BldgValue",
+"TotalValue",
+"Style",
+"LandUse",
+"YearBuilt",
+"SFLA",
+"Bedrooms",
+"Acres",
+"Owner",
+"City",
+"State",
+"MailingAddress",
+"PropertyLocation",
+"LivUnits",
+"OID_1",
+"Code",
+"Value",
+"AcresOriginal",
+"FID_Clip_HAT_plus_39_Erase1",
+"OBJECTID_12",
+"NOTES",
+"Scenario",
+"Shape__Are",
+"Shape__Len",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/XxUCAomfrlQ5WmO5/arcgis/rest/services/JKBradley_Lab6_WFL1/FeatureServer/4",
+"PortlandOutline",
+29,
+[
+"OBJECTID",
+"Id",
+"Name",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"0721174db3394ebabe51181bf52e496f": {
+"st": "me",
+"title": "Building Footprints Public View",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/OpN4013XQ19WlWn4/arcgis/rest/services/Building_Footprints_Public_View/FeatureServer",
+"owner": "admin_southportland",
+"mod": "2025-05",
+"ext": [
+[
+-70.32,
+43.6
+],
+[
+-70.22,
+43.65
+]
+],
+"snip": "Public view of Buildings for the City of South Portland Maine.",
+"layers": [
+[
+"https://services5.arcgis.com/OpN4013XQ19WlWn4/arcgis/rest/services/Building_Footprints_Public_View/FeatureServer/0",
+"Buildings",
+13502,
+[
+"OBJECTID",
+"Name",
+"GlobalID",
+"Shape__Area"
+]
+]
+]
+},
+"3674c3f48a0144d7934963aca68d6d68": {
+"st": "me",
+"title": "Potential Sites",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/Potential_Sites/FeatureServer",
+"owner": "anja.collette@bangormaine.gov_bangor",
+"mod": "2026-12",
+"ext": [
+[
+-68.84,
+44.8
+],
+[
+-68.73,
+44.86
+]
+],
+"snip": "Potential sites for a potential project",
+"layers": [
+[
+"https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/Potential_Sites/FeatureServer/118",
+"Parcels_over_5_acres_vacant_total_over_15_ac",
+16,
+[
+"OBJECTID_1",
+"MAP",
+"LOT",
+"UNIT",
+"MAPLOTUNIT",
+"TAX_ACCT",
+"OwnCount",
+"OwnPct",
+"Attachment",
+"Plan_Name",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"GlobalID",
+"OBJECTID",
+"RE_ACCT",
+"CARD",
+"MAP_LOT",
+"PROP_LOC",
+"OWNER",
+"OWNER2",
+"OWN_ADD1",
+"OWN_ADD2",
+"ACRES",
+"VALUE_LAND",
+"VALUE_BLDG",
+"VALUE_TOT",
+"EXEMPTION",
+"TREE_GRWTH",
+"ASSESSMENT",
+"EST_TAXES",
+"RES_YR_BLT",
+"RES_YR_RMD",
+"COM_YR_BLT",
+"COM_YR_RMD",
+"SALE_DATE",
+"SALE_PRICE",
+"SALE_TYPE",
+"TRAN_TYPE",
+"RES_UNITS",
+"RES_SF",
+"RES_BMT_SF",
+"RES_BEDS",
+"RES_F_BATH"
+]
+]
+]
+},
+"a680fef260f6436f84bb7d791bb4ae55": {
+"st": "me",
+"title": "BwH Bangor - Habitat Data",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/BwH_Bangor/FeatureServer",
+"owner": "BangorGIS",
+"mod": "2025-01",
+"ext": [
+[
+-68.86,
+44.78
+],
+[
+-68.72,
+44.88
+]
+],
+"snip": "Maine Beginning with Habitat data clipped to Bangor\nhttps://www.maine.gov/ifw/fish-wildlife/wildlife/beginning-with-habitat/index.html",
+"layers": [
+[
+"https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/BwH_Bangor/FeatureServer/0",
+"Atlantic_Salmon_Habitat",
+207,
+[
+"OBJECTID_1",
+"OBJECTID_2",
+"OBJECTID",
+"JoinID",
+"YrSurvey",
+"SurveyType",
+"HabCat",
+"Area",
+"Rearing",
+"Spawning",
+"SpawnArea",
+"Drainage",
+"Stream",
+"Shape_Leng",
+"GlobalID",
+"Shape__Len",
+"Shape_Le_1",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/BwH_Bangor/FeatureServer/1",
+"Wild_brook_trout_priority_areas",
+1,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/BwH_Bangor/FeatureServer/2",
+"Wetlands_10acOrMore_buffer",
+20,
+[
+"OBJECTID",
+"AREA",
+"PERIMETER",
+"WTLD_ID_DI",
+"WTLD_ID__1",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/BwH_Bangor/FeatureServer/3",
+"Undeveloped_blocks",
+32,
+[
+"OBJECTID_1",
+"OBJECTID",
+"Acres",
+"ORIG_FID",
+"Shape_Leng",
+"Edge_Miles",
+"Acres2Edge",
+"SquareMi",
+"Area2Edge",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/BwH_Bangor/FeatureServer/4",
+"Significant_vernal_pools",
+8,
+[
+"OBJECTID",
+"POOLID",
+"SVPSTATUS",
+"SURVEYDATE",
+"GISSHARING",
+"EXPORTDATE",
+"POOLMAPMETHOD",
+"CENTERX",
+"CENTERY",
+"CENTERLAT",
+"CENTERLONG",
+"BUFFER_ACRES",
+"TOWNSHIP",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/BwH_Bangor/FeatureServer/5",
+"Significant_farmland_soils",
+904,
+[
+"OBJECTID",
+"AREASYMBOL",
+"MUSYM",
+"MUName",
+"FARMCLAC",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/BwH_Bangor/FeatureServer/6",
+"Significant_aquifers",
+7,
+[
+"OBJECTID",
+"PUBCODE",
+"ATYPE",
+"AUTHOR",
+"PUBDATE",
+"TITLE",
+"SOURCE",
+"AQUIFERID",
+"AQUIFERHISTORY",
+"AQUIFERTYPE",
+"TILE",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/BwH_Bangor/FeatureServer/7",
+"Rare_plant_locations",
+5,
+[
+"OBJECTID",
+"ELCODE",
+"SNAME",
+"SCOMNAME",
+"GRANK",
+"SRANK",
+"SPROT",
+"HABITAT",
+"ACRES",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/BwH_Bangor/FeatureServer/8",
+"Rare_exemplary_natural_communities",
+2,
+[
+"OBJECTID",
+"ELCODE",
+"SNAME",
+"SCOMNAME",
+"GRANK",
+"SRANK",
+"SPROT",
+"TOWNS",
+"HABITAT",
+"ACRES",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/BwH_Bangor/FeatureServer/9",
+"Inland_wading_bird_waterfowl_habitat",
+8,
+[
+"OBJECTID",
+"IWWH_ID",
+"TOTAL_ACRE",
+"RATING",
+"NOTES",
+"SZ_ACREAGE",
+"SITE_RATED",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/BwH_Bangor/FeatureServer/10",
+"Focus_areas_of_ecological_significance",
+1,
+[
+"OBJECTID",
+"NAME",
+"COUNT_",
+"TIER",
+"ID",
+"LIP",
+"Acres",
+"Hectares",
+"Area",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/BwH_Bangor/FeatureServer/11",
+"Endangered_threatened_species_habitat",
+11,
+[
+"OBJECTID",
+"FEATURE_ID",
+"SNAME",
+"SCOMNAME",
+"GRANK",
+"SRANK",
+"SPROT",
+"EORANK",
+"SURVEY_SIT",
+"LAST_OBS_D",
+"SURVEY_DAT",
+"FIRST_OBS_",
+"ELCODE",
+"ExtJoinVal",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"c23534b05cfb4208902a601da858c524": {
+"st": "me",
+"title": "City Parcels",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/City_Parcels/FeatureServer",
+"owner": "gregcopeland",
+"mod": "2026-08",
+"ext": [
+[
+-70.57,
+43.39
+],
+[
+-70.33,
+43.55
+]
+],
+"snip": "City Parcels",
+"layers": [
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/City_Parcels/FeatureServer/5",
+"Vacant City Parcels",
+97,
+[
+"OBJECTID",
+"Map",
+"Lot",
+"Polytype",
+"LinkID",
+"Ward",
+"SenateDist",
+"HouseDist",
+"MeSPC_Loc",
+"Updated",
+"Updated_By",
+"SurveyBound",
+"LUZone",
+"Contract_Zone",
+"OL_APO",
+"OL_GD",
+"OL_LRD",
+"OL_MHP",
+"OL_RP",
+"OL_RP_1",
+"OL_SP",
+"Plan_Area_SF",
+"TM_update_YR",
+"Hist_Dist",
+"Pine_Tr_Zn",
+"Lot_Sub",
+"Ward_2013",
+"label_on_2k_map",
+"house_2013",
+"senate_2013",
+"ward_2003",
+"house_2003",
+"senate_2003",
+"Export_Vision_Website",
+"FD",
+"PD",
+"X10D_ID",
+"x_Coord",
+"y_Coord",
+"Vision_PID",
+"Census_GeoID10",
+"census_state",
+"census_county",
+"census_tract",
+"census_block"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/City_Parcels/FeatureServer/1",
+"City Own Parcels",
+121,
+[
+"OBJECTID",
+"Map",
+"Lot",
+"Polytype",
+"LinkID",
+"Ward",
+"SenateDist",
+"HouseDist",
+"MeSPC_Loc",
+"Updated",
+"Updated_By",
+"SurveyBound",
+"LUZone",
+"Contract_Zone",
+"OL_APO",
+"OL_GD",
+"OL_LRD",
+"OL_MHP",
+"OL_RP",
+"OL_RP_1",
+"OL_SP",
+"Plan_Area_SF",
+"TM_update_YR",
+"Hist_Dist",
+"Pine_Tr_Zn",
+"Lot_Sub",
+"Ward_2013",
+"label_on_2k_map",
+"house_2013",
+"senate_2013",
+"ward_2003",
+"house_2003",
+"senate_2003",
+"Export_Vision_Website",
+"FD",
+"PD",
+"X10D_ID",
+"x_Coord",
+"y_Coord",
+"Vision_PID",
+"Census_GeoID10",
+"census_state",
+"census_county",
+"census_tract",
+"census_block"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/City_Parcels/FeatureServer/2",
+"Other Parcels",
+8242,
+[
+"OBJECTID",
+"Map",
+"Lot",
+"Polytype",
+"LinkID",
+"Ward",
+"SenateDist",
+"HouseDist",
+"MeSPC_Loc",
+"Updated",
+"Updated_By",
+"SurveyBound",
+"LUZone",
+"Contract_Zone",
+"OL_APO",
+"OL_GD",
+"OL_LRD",
+"OL_MHP",
+"OL_RP",
+"OL_RP_1",
+"OL_SP",
+"Plan_Area_SF",
+"TM_update_YR",
+"Hist_Dist",
+"Pine_Tr_Zn",
+"Lot_Sub",
+"Ward_2013",
+"label_on_2k_map",
+"house_2013",
+"senate_2013",
+"ward_2003",
+"house_2003",
+"senate_2003",
+"Export_Vision_Website",
+"FD",
+"PD",
+"X10D_ID",
+"x_Coord",
+"y_Coord",
+"Vision_PID",
+"Census_GeoID10",
+"census_state",
+"census_county",
+"census_tract",
+"census_block"
+]
+]
+]
+},
+"f027dfd33b6b4f7797d97297e0148a5e": {
+"st": "me",
+"title": "Biddeford Online Tax Map Parcels and Buildings No tables",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford_Online_Tax_Map_Parcels_and_Buildings_No_tables/FeatureServer",
+"owner": "gregcopeland",
+"mod": "2024-10",
+"ext": [
+[
+-70.6,
+43.39
+],
+[
+-70.3,
+43.55
+]
+],
+"snip": "Biddeford's Tax Map Layers",
+"layers": [
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford_Online_Tax_Map_Parcels_and_Buildings_No_tables/FeatureServer/0",
+"Parcel Map-Block-Lot ID",
+8589,
+[
+"Unit",
+"PID",
+"OBJECTID",
+"Map",
+"Lot",
+"SubLot",
+"Polytype",
+"LinkID",
+"Updated",
+"Updated_By",
+"TM_update_YR",
+"Lot_Sub",
+"Block",
+"label_designation",
+"X10D_ID",
+"rotation",
+"LeaseLot",
+"GlobalID"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford_Online_Tax_Map_Parcels_and_Buildings_No_tables/FeatureServer/1",
+"Condo and Lease Area Map-Block-Lot ID",
+8589,
+[
+"OBJECTID",
+"Map",
+"Lot",
+"SubLot",
+"Polytype",
+"LinkID",
+"Updated",
+"Updated_By",
+"TM_update_YR",
+"Lot_Sub",
+"Block",
+"label_designation",
+"X10D_ID",
+"rotation",
+"LeaseLot",
+"Unit",
+"PID",
+"GlobalID"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford_Online_Tax_Map_Parcels_and_Buildings_No_tables/FeatureServer/2",
+"Parcels",
+8001,
+[
+"OBJECTID",
+"Property_Location",
+"Vision_PID",
+"Vision_Card_URL_Link",
+"Map",
+"Block",
+"Lot",
+"LinkID",
+"Polytype",
+"Ward",
+"SenateDist",
+"HouseDist",
+"SurveyBound",
+"MeSPC_Loc",
+"LUZone",
+"Contract_Zone",
+"OL_APO",
+"OL_CFMA",
+"OL_GD",
+"OL_GD2",
+"OL_LC",
+"OL_LRD",
+"OL_MHP",
+"OL_RP",
+"OL_RP_1",
+"OL_SP",
+"Hist_Dist",
+"Pine_Tr_Zn",
+"Updated",
+"Updated_By",
+"TM_update_YR",
+"Census_GeoID10",
+"census_state",
+"census_county",
+"census_tract",
+"census_block",
+"GlobalID",
+"Export_Vision_Website",
+"Ward_2022",
+"House_2022",
+"Senate_2022",
+"LeaseArea",
+"MBLU",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Biddeford_Online_Tax_Map_Parcels_and_Buildings_No_tables/FeatureServer/3",
+"Building Footprints",
+10232,
+[
+"OBJECTID",
+"LinkID",
+"Map",
+"PID",
+"BuildingID",
+"Bldg_Num",
+"Notes",
+"Building_Type",
+"GlobalID",
+"REM_PID",
+"obxf_code",
+"obxf_desc",
+"obxf_line_num",
+"obxf_LB",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"b518705ec7b2421ab81b070d64ff5b38": {
+"st": "me",
+"title": "Impervious Cover Footprints (Feature to Point with Area)",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/0vd30ZJwMECKNLFu/arcgis/rest/services/ThatcherICFeatureToPoint_WithArea/FeatureServer",
+"owner": "Dhernandez5250",
+"mod": "2020-12",
+"ext": [
+[
+-70.53,
+43.45
+],
+[
+-70.47,
+43.5
+]
+],
+"snip": "Building footprints converted to points with the area field used as a weight to later estimate impervious cover density in the Thatcher Broo",
+"layers": [
+[
+"https://services7.arcgis.com/0vd30ZJwMECKNLFu/arcgis/rest/services/ThatcherICFeatureToPoint_WithArea/FeatureServer/0",
+"ThatcherICFeatureToPoint_WithArea",
+2821,
+[
+"OBJECTID_12",
+"OBJECTID",
+"SHAPE_Leng",
+"Name",
+"Type",
+"SHAPE_Le_1",
+"Parking_lo",
+"Shape_Le_2",
+"ORIG_FID",
+"FID",
+"OBJECTID_1",
+"SHAPE_Leng_1",
+"Name_1",
+"Type_1",
+"SHAPE_Le_12",
+"Parking_lo_1",
+"Shape_Le_23",
+"Shape_Area_1"
+]
+]
+]
+},
+"4be1db89e1604845a70ae519a19479d8": {
+"st": "me",
+"title": "Flood_Zone_1984",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Flood_Zone_1984/FeatureServer",
+"owner": "gregcopeland",
+"mod": "2020-08",
+"ext": [
+[
+-70.75,
+43.32
+],
+[
+-70.14,
+43.62
+]
+],
+"snip": "This map shows the flood zones currently used by the City of Bideford.",
+"layers": [
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Flood_Zone_1984/FeatureServer/0",
+"Flood Zones 1984",
+255,
+[
+"OBJECTID",
+"FIPS",
+"FIRM_PANEL",
+"QUAD",
+"ZONE_",
+"FLOODWAY",
+"COBRA",
+"SFHA",
+"SYMBOL",
+"PANEL_TYP",
+"ST_FIPS",
+"CO_FIPS",
+"STATE",
+"PCOMM",
+"PANEL",
+"LAT",
+"LONG_",
+"QUAD_UNIT",
+"Map_Zone",
+"Elev",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"59cc34b1cbed44318390986667cf4a5e": {
+"st": "me",
+"title": "Buildings",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Buildings/FeatureServer",
+"owner": "gregcopeland",
+"mod": "2020-04",
+"ext": [
+[
+-70.75,
+43.32
+],
+[
+-70.14,
+43.62
+]
+],
+"snip": "Biddeford Building Footprints",
+"layers": [
+[
+"https://services5.arcgis.com/QWn8PC1cSwbsBBh6/arcgis/rest/services/Buildings/FeatureServer/0",
+"Bidd_2012.DBO.Buildings",
+9788,
+[
+"OBJECTID",
+"BUILDING_ID",
+"PARCEL_ID",
+"BUILDING_STYLE_CODE",
+"BUILDING_STYLE_DESCRIPTION",
+"BUILDING_USE_CODE",
+"BUILDING_USE_DESCRIPTION",
+"YEAR_BUILT",
+"BUILDING_CONDITION",
+"EFFECTIVE_AREA",
+"GROSS_AREA",
+"LIVING_AREA",
+"STORIES",
+"NUMBER_OF_RESIDENTIAL_UNITS",
+"NUMBER_OF_COMMERCIAL_UNITS",
+"EXTERIOR_WALL_TYPE_1",
+"EXTERIOR_WALL_TYPE_2",
+"FRAMING_TYPE",
+"INTERIOR_WALL_TYPE_1",
+"INTERIOR_WALL_TYPE_2",
+"INTERIOR_FLOOR_TYPE_1",
+"INTERIOR_FLOOR_TYPE_2",
+"INTERIOR_WALL_HEIGHT",
+"HEATING_FUEL",
+"HEATING_SYSTEM",
+"AC_TYPE",
+"TOTAL_ROOMS",
+"TOTAL_BEDROOMS",
+"TOTAL_BATHROOMS",
+"HALF_BATHS",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"b9a2edbaa9f6437c84fcf48d0fb3ae69": {
+"st": "me",
+"title": "Saco River Impaired Waters",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/vWLlVxbmIfxavLIa/arcgis/rest/services/Saco_River_Impaired_Waters/FeatureServer",
+"owner": "cbusto",
+"mod": "2025-08",
+"ext": [
+[
+-71.08,
+43.03
+],
+[
+-67.12,
+47.49
+]
+],
+"snip": "ATTAINS impaired waters in and around two lowest Saco River watersheds",
+"layers": [
+[
+"https://services8.arcgis.com/vWLlVxbmIfxavLIa/arcgis/rest/services/Saco_River_Impaired_Waters/FeatureServer/197",
+"Impaired Waters",
+389,
+[
+"OBJECTID",
+"submissionid",
+"permid_joinkey",
+"state",
+"region",
+"organizationid",
+"orgtype",
+"tas303d",
+"organizationname",
+"reportingcycle",
+"assessmentunitidentifier",
+"assessmentunitname",
+"waterbodyreportlink",
+"assmnt_joinkey",
+"ircategory",
+"overallstatus",
+"isassessed",
+"isimpaired",
+"isthreatened",
+"on303dlist",
+"hastmdl",
+"has4bplan",
+"hasalternativeplan",
+"hasprotectionplan",
+"visionpriority303d",
+"cultural_use",
+"drinkingwater_use",
+"ecological_use",
+"fishconsumption_use",
+"recreation_use",
+"other_use",
+"algal_growth",
+"ammonia",
+"biotoxins",
+"cause_unknown",
+"cause_unknown_fish_kills",
+"cause_unknown_impaired_biota",
+"chlorine",
+"dioxins",
+"fish_consumption_advisory",
+"flow_alterations",
+"habitat_alterations",
+"hydrologic_alteration",
+"mercury",
+"metals_other_than_mercury"
+]
+]
+]
+},
+"9701cc1f4f9f4ba49c2e137829820a5b": {
+"st": "me",
+"title": "UMBMP_Data_WFL1",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/OvFcVUsTtqEiQ1SJ/arcgis/rest/services/UMBMP_Data_WFL1/FeatureServer",
+"owner": "SpatialAlt",
+"mod": "2026-01",
+"ext": [
+[
+-71.17,
+42.91
+],
+[
+-66.78,
+47.46
+]
+],
+"snip": "All data used in the story map for the UMBMP process.",
+"layers": [
+[
+"https://services3.arcgis.com/OvFcVUsTtqEiQ1SJ/arcgis/rest/services/UMBMP_Data_WFL1/FeatureServer/0",
+"UMBMPFocusArea_MileBuffer",
+1,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/OvFcVUsTtqEiQ1SJ/arcgis/rest/services/UMBMP_Data_WFL1/FeatureServer/1",
+"UMBMP Focus Area",
+1,
+[
+"FID",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/OvFcVUsTtqEiQ1SJ/arcgis/rest/services/UMBMP_Data_WFL1/FeatureServer/3",
+"Combined Sewer Overflow",
+2,
+[
+"OBJECTID_1",
+"OBJECTID",
+"FACILITY_N",
+"OUTFALL_NA",
+"NEPDES_FAC",
+"OUTFALL_ID",
+"MASTERID",
+"CLASS",
+"CATEGORY",
+"LOCATION_A",
+"LOCATION_M",
+"DATA_SOURC",
+"LATITUDE",
+"LONGITUDE",
+"ACTIVE",
+"COMMENT",
+"WATERBODY",
+"Publish",
+"STATUS",
+"MAINE_LICE"
+]
+],
+[
+"https://services3.arcgis.com/OvFcVUsTtqEiQ1SJ/arcgis/rest/services/UMBMP_Data_WFL1/FeatureServer/4",
+"NHD Flowlines",
+144,
+[
+"OBJECTID",
+"Permanent_Identifier",
+"FDate",
+"Resolution",
+"GNIS_ID",
+"GNIS_Name",
+"LengthKM",
+"ReachCode",
+"FlowDir",
+"WBArea_Permanent_Identifier",
+"FType",
+"FCode",
+"MainPath",
+"InNetwork",
+"VisibilityFilter",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/OvFcVUsTtqEiQ1SJ/arcgis/rest/services/UMBMP_Data_WFL1/FeatureServer/5",
+"Aquifers",
+4,
+[
+"OBJECTID",
+"PUBCODE",
+"ATYPE",
+"AUTHOR",
+"PUBDATE",
+"TITLE",
+"SOURCE",
+"AQUIFERID",
+"AQUIFERHISTORY",
+"AQUIFERTYPE",
+"TILE",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/OvFcVUsTtqEiQ1SJ/arcgis/rest/services/UMBMP_Data_WFL1/FeatureServer/6",
+"Drainage Divides",
+9,
+[
+"OBJECTID",
+"MIDAS_DDA",
+"MASTER_ID",
+"THIRD_RIVE",
+"SECOND_RIV",
+"FOURTH_RIV",
+"ACRES",
+"SQMILES",
+"POND98",
+"RIVER",
+"BROOK",
+"LOCAL_",
+"HUC",
+"DRDVDERROR",
+"RISK",
+"JURISDICTI",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/OvFcVUsTtqEiQ1SJ/arcgis/rest/services/UMBMP_Data_WFL1/FeatureServer/8",
+"Machias_Parcels",
+1493,
+[
+"OBJECTID",
+"TOWN",
+"COUNTY",
+"GEOCODE",
+"STATE_ID",
+"MAP_BK_LOT",
+"PARENT",
+"PROP_LOC",
+"PROPLOCNUM",
+"TYPE",
+"FMUPDORG",
+"FMUPDAT",
+"FMSRCORG",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"CNTYCODE",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/OvFcVUsTtqEiQ1SJ/arcgis/rest/services/UMBMP_Data_WFL1/FeatureServer/9",
+"Developed Area",
+8,
+[
+"OBJECTID",
+"SqMi",
+"ORIG_FID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/OvFcVUsTtqEiQ1SJ/arcgis/rest/services/UMBMP_Data_WFL1/FeatureServer/10",
+"e911 Roads",
+309,
+[
+"OBJECTID",
+"SOURCE_OF_DATA",
+"DATEUPDATE",
+"RCL_UID",
+"L_ADD_FROM",
+"L_ADD_TO",
+"R_ADD_FROM",
+"R_ADD_TO",
+"LPARITY",
+"RPARITY",
+"PREDIR",
+"STREETNAME",
+"SUFFIX",
+"POSTDIR",
+"LESN",
+"RESN",
+"LMSAGCOMM",
+"RMSAGCOMM",
+"LCOUNTRY",
+"RCOUNTRY",
+"LSTATE",
+"RSTATE",
+"LCOUNTY",
+"RCOUNTY",
+"LCITY",
+"RCITY",
+"LZIPCODE",
+"RZIPCODE",
+"LPOSTCOMM",
+"RPOSTCOMM",
+"RDCLASS",
+"ONEWAY",
+"SPEED",
+"TOWN",
+"RDNAME",
+"ROUTE_NUM",
+"MAP_LABEL",
+"SOURCE",
+"FEET",
+"LGEOCODE",
+"RGEOCODE",
+"LMSAG_CODE",
+"RMSAG_CODE",
+"PSAP",
+"AMUPDDAT"
+]
+],
+[
+"https://services3.arcgis.com/OvFcVUsTtqEiQ1SJ/arcgis/rest/services/UMBMP_Data_WFL1/FeatureServer/11",
+"Historic Properties",
+5,
+[
+"OBJECTID",
+"HISTPROPHI",
+"HISTPROP_1",
+"HISTPROP_2",
+"HISTPROP_3",
+"HISTPROP_4",
+"HISTPROP_5",
+"HISTPROP_6",
+"HISTPROP_7",
+"HISTPROP_8",
+"HISTPROP_9",
+"HISTPROP10",
+"HISTPROP11",
+"HISTPROP12",
+"HISTPROP13",
+"HISTPROP14",
+"HISTPROP15",
+"HISTPROP16",
+"HISTPROP17",
+"HISTPROP18",
+"HISTPROP19",
+"HISTPROP20",
+"HISTPROP21",
+"HISTPROP22",
+"HISTPROP23",
+"HISTPROP24",
+"HISTPROP25",
+"HISTPROP26",
+"HISTPROP27",
+"HISTPROP28",
+"HISTPROP29",
+"HISTPROP30",
+"HISTPROP31",
+"HISTPROP32",
+"HISTPROP33",
+"HISTPROP34",
+"HISTPROP35",
+"HISTPROP36",
+"HISTPROP37",
+"HISTPROP38",
+"HISTPROP39",
+"HISTPROP40",
+"HISTPROP41",
+"HISTPROP42",
+"HISTPROP43"
+]
+],
+[
+"https://services3.arcgis.com/OvFcVUsTtqEiQ1SJ/arcgis/rest/services/UMBMP_Data_WFL1/FeatureServer/12",
+"Building Footprints",
+1495,
+[
+"OBJECTID",
+"FID_1",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/OvFcVUsTtqEiQ1SJ/arcgis/rest/services/UMBMP_Data_WFL1/FeatureServer/14",
+"Salmon Habitat",
+16,
+[
+"OBJECTID_12",
+"OBJECTID_1",
+"OBJECTID",
+"JoinID",
+"YrSurvey",
+"SurveyType",
+"HabCat",
+"Area",
+"Rearing",
+"Spawning",
+"SpawnArea",
+"Drainage",
+"Stream",
+"Shape_Leng",
+"GlobalID",
+"Shape__Len",
+"Shape__Length"
+]
+]
+]
+},
+"412a079e8a01469bb016145809f5390e": {
+"st": "me",
+"title": "SanfordInventoryLayers",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/2jwcjMWXJROJe17F/arcgis/rest/services/SanfordInventoryLayers/FeatureServer",
+"owner": "dante.c_berrydunn",
+"mod": "2026-02",
+"ext": [
+[
+-71.02,
+43.21
+],
+[
+-70.5,
+43.63
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services5.arcgis.com/2jwcjMWXJROJe17F/arcgis/rest/services/SanfordInventoryLayers/FeatureServer/0",
+"Major Roads",
+520,
+[
+"OBJECTID",
+"Road_Name",
+"Road_Width",
+"Type_of_Road",
+"Year_of_Construction",
+"Sidewalks_Plowed",
+"Snow_Removal",
+"Rubbish",
+"Snow_Plow_Routes",
+"Leaf_Collection",
+"Miles",
+"Layer",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/2jwcjMWXJROJe17F/arcgis/rest/services/SanfordInventoryLayers/FeatureServer/1",
+"Road Centerlines",
+1652,
+[
+"OBJECTID",
+"Road_Name",
+"Road_Width",
+"Type_of_Road",
+"Year_of_Construction",
+"Snow_Removal",
+"Rubbish",
+"Snow_Plow_Routes",
+"Leaf_Collection",
+"Miles",
+"Layer",
+"City_Vehicle",
+"SaltRoute",
+"Sidewalks_Plowed",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/2jwcjMWXJROJe17F/arcgis/rest/services/SanfordInventoryLayers/FeatureServer/2",
+"Sewer Lines",
+2034,
+[
+"FID",
+"Owner",
+"District",
+"Subdistric",
+"Street",
+"PumpStatio",
+"CSOContrib",
+"StructureI",
+"SMHUpstrea",
+"SMHDownstr",
+"RimToInver",
+"RimToInv_1",
+"Slope",
+"PipeUse",
+"YearBuilt",
+"Diameter",
+"PipeShape",
+"Material",
+"Flow",
+"JetCleaned",
+"CCTVInspec",
+"Notes",
+"GlobalID",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"Length_Fee",
+"PipeProble",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/2jwcjMWXJROJe17F/arcgis/rest/services/SanfordInventoryLayers/FeatureServer/3",
+"Sidewalks",
+27,
+[
+"OBJECTID",
+"Id",
+"Name",
+"Recreational_Type",
+"TrailName",
+"Within_Sanford",
+"Paved",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/2jwcjMWXJROJe17F/arcgis/rest/services/SanfordInventoryLayers/FeatureServer/4",
+"Trails",
+97,
+[
+"OBJECTID",
+"Id",
+"Name",
+"Recreational_Type",
+"TrailName",
+"Within_Sanford",
+"Paved",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/2jwcjMWXJROJe17F/arcgis/rest/services/SanfordInventoryLayers/FeatureServer/5",
+"CityBoundary",
+1,
+[
+"OBJECTID",
+"Zone_",
+"Zone_Description",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/2jwcjMWXJROJe17F/arcgis/rest/services/SanfordInventoryLayers/FeatureServer/6",
+"ParcelsWithAssessorData",
+9340,
+[
+"OBJECTID",
+"MBL",
+"Map",
+"Block",
+"Lot",
+"Zone_",
+"Layer",
+"Acres",
+"GIS_ID",
+"GIS_ID_1",
+"Parcel_Num",
+"Full_Num",
+"Feature_ID",
+"OBJECTID_1",
+"REM_PID",
+"REM_MBLU_MAP",
+"REM_MBLU_BLOCK",
+"REM_MBLU_LOT",
+"MBL_1",
+"MUNIS_MBL",
+"REM_GIS_ID",
+"REM_PRCL_LOCN_NUM",
+"REM_PRCL_LOCN_STREET",
+"OWN_NAME1",
+"MAD_MAIL_ADDR1",
+"MAD_MAIL_ADDR2",
+"MAD_MAIL_CITY",
+"MAD_MAIL_STATE",
+"MAD_MAIL_ZIP",
+"SLH_BOOK",
+"SLH_PAGE",
+"SLH_SALE_DATE",
+"SLH_PRICE",
+"LND_ZONE",
+"LND_USE_CODE",
+"LND_USE_DESC",
+"PRC_TTL_LND_AREA_ACRES",
+"PRC_TTL_ASSESS_BLDG",
+"PRC_TTL_ASSESS_XF",
+"PRC_TTL_ASSESS_OB",
+"PRC_TTL_ASSESS_LND",
+"PRC_TTL_ASSESS",
+"VNS_STYLE",
+"VNS_STYLE_DESC",
+"VNS_MDL_DESC"
+]
+],
+[
+"https://services5.arcgis.com/2jwcjMWXJROJe17F/arcgis/rest/services/SanfordInventoryLayers/FeatureServer/7",
+"Parcels",
+9314,
+[
+"OBJECTID",
+"MBL",
+"Map",
+"Block",
+"Lot",
+"Zone_",
+"Layer",
+"Acres",
+"GIS_ID",
+"GIS_ID_1",
+"Parcel_Num",
+"Full_Num",
+"Feature_ID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/2jwcjMWXJROJe17F/arcgis/rest/services/SanfordInventoryLayers/FeatureServer/8",
+"Watersheds",
+8,
+[
+"OBJECTID",
+"HUC12_Basin",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/2jwcjMWXJROJe17F/arcgis/rest/services/SanfordInventoryLayers/FeatureServer/9",
+"PublicWells",
+65,
+[
+"OBJECTID",
+"PWSID",
+"FACID",
+"SRC_TYPE",
+"FMSRC",
+"FMSRCDAT",
+"FMSRCORG",
+"FMPROCSS",
+"FMUPDORG",
+"FMUPDDAT",
+"FMNOTE"
+]
+],
+[
+"https://services5.arcgis.com/2jwcjMWXJROJe17F/arcgis/rest/services/SanfordInventoryLayers/FeatureServer/10",
+"SigVernalPools",
+73,
+[
+"OBJECTID",
+"POOLID",
+"SVPSTATUS",
+"SURVEYDATE",
+"GISSHARING",
+"EXPORTDATE",
+"POOLMAPMETHOD",
+"CENTERX",
+"CENTERY",
+"CENTERLAT",
+"CENTERLONG",
+"BUFFER_ACRES",
+"TOWNSHIP",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/2jwcjMWXJROJe17F/arcgis/rest/services/SanfordInventoryLayers/FeatureServer/11",
+"WaterPoly",
+56,
+[
+"OBJECTID",
+"MBL",
+"Map",
+"Block",
+"Lot",
+"Zone_",
+"Layer",
+"Acres",
+"GIS_ID",
+"GIS_ID_1",
+"Parcel_Num",
+"Full_Num",
+"Feature_ID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+}
+}

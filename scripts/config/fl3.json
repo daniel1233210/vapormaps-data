@@ -1,0 +1,1 @@
+{"layers": [{"name": "fl_dayt", "url": "https://services2.arcgis.com/2rIG17xLqeJd2jOX/arcgis/rest/services/CodeEnforcementData/FeatureServer/1", "where": "RcType='Blighted Property'", "fields": ["Address1", "RcType", "Milestone", "SubmitDt", "ClosedDt"]}]}

@@ -1,0 +1,1562 @@
+{
+"4989621b165e483c8d48cb5934e7e9d3": {
+"st": "pr",
+"title": "FCPR Webmap_V_1_WFL1",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/QnAlpI4OtHhbgGN9/arcgis/rest/services/FCPR_Webmap_V_1_WFL1/FeatureServer",
+"owner": "emelendez_HC",
+"mod": "2024-03",
+"ext": [
+[
+-68.0,
+17.27
+],
+[
+-65.17,
+19.13
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services3.arcgis.com/QnAlpI4OtHhbgGN9/arcgis/rest/services/FCPR_Webmap_V_1_WFL1/FeatureServer/1",
+"Comunidades Especiales Points",
+713,
+[
+"OBJECTID",
+"Nombre",
+"Municipio",
+"Barrio",
+"ID_ADMV",
+"ID_DTOP",
+"ID_GIS",
+"Administra",
+"u_vivienda",
+"Limite_N",
+"Limite_S",
+"Limite_E",
+"Limite_O",
+"Rios",
+"Mar",
+"Laguna",
+"Morfologia",
+"Ubicacion",
+"C_comunal",
+"Biblio",
+"Biblio_ele",
+"Parque_pel",
+"Parque_pas",
+"Cancha",
+"Correo",
+"Iglesia",
+"Esc_pri",
+"Esc_sec",
+"Tipo_com",
+"Tipo_mat",
+"Condicion",
+"rec_basura",
+"contam_rui",
+"contam_air",
+"contam_agu",
+"Deslizamie",
+"Inundable",
+"Agua_pot",
+"Alc_sanita",
+"Alc_pluvia",
+"Pozos_sep",
+"AEE_res",
+"Alumbrado",
+"PRTC",
+"Carreteras"
+]
+],
+[
+"https://services3.arcgis.com/QnAlpI4OtHhbgGN9/arcgis/rest/services/FCPR_Webmap_V_1_WFL1/FeatureServer/2",
+"Communidades Especiales Border",
+713,
+[
+"OBJECTID",
+"Nombre",
+"Municipio",
+"Barrio",
+"ID_ADMV",
+"ID_DTOP",
+"ID_GIS",
+"Administra",
+"u_vivienda",
+"Limite_N",
+"Limite_S",
+"Limite_E",
+"Limite_O",
+"Rios",
+"Mar",
+"Laguna",
+"Morfologia",
+"Ubicacion",
+"C_comunal",
+"Biblio",
+"Biblio_ele",
+"Parque_pel",
+"Parque_pas",
+"Cancha",
+"Correo",
+"Iglesia",
+"Esc_pri",
+"Esc_sec",
+"Tipo_com",
+"Tipo_mat",
+"Condicion",
+"rec_basura",
+"contam_rui",
+"contam_air",
+"contam_agu",
+"Deslizamie",
+"Inundable",
+"Agua_pot",
+"Alc_sanita",
+"Alc_pluvia",
+"Pozos_sep",
+"AEE_res",
+"Alumbrado",
+"PRTC",
+"Carreteras"
+]
+],
+[
+"https://services3.arcgis.com/QnAlpI4OtHhbgGN9/arcgis/rest/services/FCPR_Webmap_V_1_WFL1/FeatureServer/6",
+"Fincas receptoras, 2010",
+110,
+[
+"FID",
+"num_permis",
+"nombre",
+"direccion",
+"sector_bar",
+"pueblo",
+"activo_",
+"aprobada",
+"fecha_apro",
+"cuerpo_de_",
+"cuerpo_de1",
+"cuenca_hid",
+"recibe_des",
+"en_cumplim",
+"cantidad_d",
+"cnty"
+]
+],
+[
+"https://services3.arcgis.com/QnAlpI4OtHhbgGN9/arcgis/rest/services/FCPR_Webmap_V_1_WFL1/FeatureServer/7",
+"Proteccion empresas pecuarias 2008",
+1000,
+[
+"FID",
+"num_permis",
+"municipio",
+"division",
+"tipo_de_em",
+"aio_toma_d",
+"cnty"
+]
+],
+[
+"https://services3.arcgis.com/QnAlpI4OtHhbgGN9/arcgis/rest/services/FCPR_Webmap_V_1_WFL1/FeatureServer/29",
+"Toxic Release Inventory",
+104,
+[
+"OBJECTID",
+"Facility",
+"Address",
+"Municipality",
+"Lat",
+"Long",
+"Ind_SecType",
+"ChemName_1",
+"CarciChem_1",
+"ChemName_2",
+"CarciChem_2",
+"ChemName_3",
+"CarciChem_3",
+"ChemName_4",
+"CarciChem_4",
+"ChemName_5",
+"CarciChem_5",
+"ChemName_6",
+"CarciChem_6",
+"ChemName_7",
+"CarciChem_7",
+"ChemName_8",
+"CarciChem_8",
+"ChemName_9",
+"CarciChem_9",
+"ChemName_10",
+"CarciChem_10",
+"ChemName_11",
+"CarciChem_11",
+"ChemName_12",
+"CarciChem_12"
+]
+],
+[
+"https://services3.arcgis.com/QnAlpI4OtHhbgGN9/arcgis/rest/services/FCPR_Webmap_V_1_WFL1/FeatureServer/30",
+"Superfund Sites",
+25,
+[
+"OBJECTID",
+"Site",
+"Municipality",
+"Hazard_Sum",
+"Site_Desc",
+"NPL_Site",
+"Latitude",
+"Longitude"
+]
+],
+[
+"https://services3.arcgis.com/QnAlpI4OtHhbgGN9/arcgis/rest/services/FCPR_Webmap_V_1_WFL1/FeatureServer/31",
+"Solid Waste Facilities",
+28,
+[
+"OBJECTID",
+"Latitude",
+"Longitude",
+"Landfill_Facility",
+"Address",
+"Municipality",
+"Facility_Operator",
+"RCRA_Comp",
+"Closure_Order",
+"Closing_Status",
+"Recycle_Compost",
+"NewCell_Const"
+]
+],
+[
+"https://services3.arcgis.com/QnAlpI4OtHhbgGN9/arcgis/rest/services/FCPR_Webmap_V_1_WFL1/FeatureServer/32",
+"Landfills and Open Dumps",
+27,
+[
+"OBJECTID",
+"Municipality",
+"Address",
+"Property_Area",
+"Disposal_Area",
+"Lined_Cells",
+"Unlined_Cells",
+"Combination",
+"Operator",
+"Latitude",
+"Longitude"
+]
+],
+[
+"https://services3.arcgis.com/QnAlpI4OtHhbgGN9/arcgis/rest/services/FCPR_Webmap_V_1_WFL1/FeatureServer/33",
+"Disaster Debris Tool",
+53,
+[
+"OBJECTID_1",
+"Company",
+"Address",
+"City",
+"State",
+"Zip",
+"Phone",
+"Latitude",
+"Longitude",
+"Recovery",
+"Landfill",
+"C_D",
+"Composting",
+"Demolition",
+"Electronic",
+"HHW",
+"Metals",
+"Tires",
+"Transfer_S",
+"Vehicles",
+"LF_C_D",
+"LF_HW",
+"LF_MSW",
+"Region",
+"OBJECTID",
+"x",
+"y"
+]
+],
+[
+"https://services3.arcgis.com/QnAlpI4OtHhbgGN9/arcgis/rest/services/FCPR_Webmap_V_1_WFL1/FeatureServer/34",
+"Recycling Diversion Rate (2014)",
+78,
+[
+"OBJECTID",
+"GEOID",
+"NAME",
+"Municipality",
+"STD_2006",
+"TD_2006",
+"STD_2006_PCT",
+"TD_2006_PCT",
+"STD_2009",
+"TD_2009",
+"STD_2009_PCT",
+"TD_2009_PCT",
+"STD_2010",
+"TD_2010",
+"STD_2010_PCT",
+"TD_2010_PCT",
+"STD_2011",
+"TD_2011",
+"STD_2011_PCT",
+"TD_2011_PCT",
+"STD_2012",
+"TD_2012",
+"STD_2012_PCT",
+"TD_2012_PCT",
+"STD_2013",
+"TD_2013",
+"STD_2013_PCT",
+"TD_2013_PCT",
+"STD_2014",
+"TD_2014",
+"STD_2014_PCT",
+"TD_2014_PCT",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/QnAlpI4OtHhbgGN9/arcgis/rest/services/FCPR_Webmap_V_1_WFL1/FeatureServer/36",
+"Fire_Stations_EMS_Stations_ExportFeatures",
+94,
+[
+"OBJECTID",
+"PERMANENT_IDENTIFIER",
+"SOURCE_FEATUREID",
+"SOURCE_DATASETID",
+"SOURCE_DATADESC",
+"SOURCE_ORIGINATOR",
+"DATA_SECURITY",
+"DISTRIBUTION_POLICY",
+"LOADDATE",
+"FTYPE",
+"FCODE",
+"NAME",
+"ISLANDMARK",
+"POINTLOCATIONTYPE",
+"ADMINTYPE",
+"ADDRESSBUILDINGNAME",
+"ADDRESS",
+"CITY",
+"STATE",
+"ZIPCODE",
+"GNIS_ID",
+"FOOT_ID",
+"COMPLEX_ID",
+"GLOBALID"
+]
+],
+[
+"https://services3.arcgis.com/QnAlpI4OtHhbgGN9/arcgis/rest/services/FCPR_Webmap_V_1_WFL1/FeatureServer/37",
+"Ambulance_Services_ExportFeatures",
+17,
+[
+"OBJECTID",
+"PERMANENT_IDENTIFIER",
+"SOURCE_FEATUREID",
+"SOURCE_DATASETID",
+"SOURCE_DATADESC",
+"SOURCE_ORIGINATOR",
+"DATA_SECURITY",
+"DISTRIBUTION_POLICY",
+"LOADDATE",
+"FTYPE",
+"FCODE",
+"NAME",
+"ISLANDMARK",
+"POINTLOCATIONTYPE",
+"ADMINTYPE",
+"ADDRESSBUILDINGNAME",
+"ADDRESS",
+"CITY",
+"STATE",
+"ZIPCODE",
+"GNIS_ID",
+"FOOT_ID",
+"COMPLEX_ID",
+"GLOBALID"
+]
+]
+]
+},
+"8103ef8c5fb447f58b94a123bf3cdde4": {
+"st": "pr",
+"title": "Year_Built",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/MUhnqxO71cMj5hRO/arcgis/rest/services/Year_Built/FeatureServer",
+"owner": "WCRP@FPR",
+"mod": "2020-08",
+"ext": [
+[
+-68.0,
+17.83
+],
+[
+-65.17,
+18.57
+]
+],
+"snip": "Amount of housing units by year built per census tract.",
+"layers": []
+},
+"53d5ece096c64eccbff42698aab285d2": {
+"st": "pr",
+"title": "Enriched_Seminario_(Points)",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/rBQ84laPtPNpzPuQ/arcgis/rest/services/Enriched_Seminario_(Points)/FeatureServer",
+"owner": "economiapr",
+"mod": "2021-10",
+"ext": [
+[
+-66.12,
+18.47
+],
+[
+-66.12,
+18.47
+]
+],
+"snip": "Feature layer generated from Enrich layer",
+"layers": [
+[
+"https://services9.arcgis.com/rBQ84laPtPNpzPuQ/arcgis/rest/services/Enriched_Seminario_(Points)/FeatureServer/0",
+"Enriched_Seminario_(Points)",
+1,
+[
+"OBJECTID",
+"TITLE",
+"VISIBLE",
+"DESCRIPTION",
+"IMAGE_URL",
+"IMAGE_LINK_URL",
+"DATE",
+"TYPEID",
+"ID",
+"sourceCountry",
+"ENRICH_FID",
+"areaType",
+"bufferUnits",
+"bufferUnitsAlias",
+"bufferRadii",
+"aggregationMethod",
+"populationToPolygonSizeRating",
+"apportionmentConfidence",
+"HasData",
+"ACSBLT2010",
+"RELBLT2010",
+"MOEBLT2010",
+"ACSBLT2014",
+"MOEBLT2014",
+"RELBLT2014",
+"ACSBLT2000",
+"MOEBLT2000",
+"RELBLT2000",
+"ACSBLT1990",
+"MOEBLT1990",
+"RELBLT1990",
+"ACSBLT1980",
+"MOEBLT1980",
+"RELBLT1980",
+"ACSBLT1970",
+"MOEBLT1970",
+"RELBLT1970",
+"ACSBLT1960",
+"MOEBLT1960",
+"RELBLT1960",
+"ACSBLT1950",
+"MOEBLT1950",
+"RELBLT1950",
+"ACSBLT1940",
+"MOEBLT1940"
+]
+]
+]
+},
+"2437f6fec9da4653906f79629d2b4de6": {
+"st": "pr",
+"title": "Vacant_housing_BG_2016to2019_PR",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/a523XM128lX5Nsff/arcgis/rest/services/Vacant_housing_BG_2016to2019_PR/FeatureServer",
+"owner": "centrors_HC",
+"mod": "2023-04",
+"ext": [
+[
+-67.95,
+17.88
+],
+[
+-65.22,
+18.52
+]
+],
+"snip": "Vacant and non-recreational vacant housing units in Puerto Rico at the block group level between 2016 to 2019. ",
+"layers": [
+[
+"https://services6.arcgis.com/a523XM128lX5Nsff/arcgis/rest/services/Vacant_housing_BG_2016to2019_PR/FeatureServer/0",
+"Vacant_housing_BG_2016to2019_PR",
+2523,
+[
+"OBJECTID_1",
+"STATEFP",
+"COUNTYFP",
+"TRACTCE",
+"BLKGRPCE",
+"GEOID",
+"NAMELSAD",
+"MTFCC",
+"FUNCSTAT",
+"ALAND",
+"AWATER",
+"INTPTLAT",
+"INTPTLON",
+"GEOID_1",
+"NAME",
+"Total_Vacant_Units_2016",
+"Total_Vacant_Units_2019",
+"F__CHANGE_2016_TO_2019",
+"ABS_CHANGE_2016_TO_2019",
+"F7",
+"Total_Non_rec_Vacant_Units_2016",
+"Total_Non_rec_Vacant_Units_2019",
+"F__CHANGE_2016_TO_20191",
+"ABS_CHANGE_2016_TO_20191",
+"F12",
+"F13",
+"F14",
+"F15",
+"F16",
+"ObjectID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"2cb0e39d68c049a1a0c094d80f44e4f0": {
+"st": "pr",
+"title": "HousingVar_CT_2016to2019_PR",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/a523XM128lX5Nsff/arcgis/rest/services/HousingVar_CT_2016to2019_PR/FeatureServer",
+"owner": "centrors_HC",
+"mod": "2023-04",
+"ext": [
+[
+-67.95,
+17.88
+],
+[
+-65.22,
+18.52
+]
+],
+"snip": "Housing characteristics for Puerto Rico at the Census Tracts level between 2016 and 2019. The following variables include: Median home value",
+"layers": [
+[
+"https://services6.arcgis.com/a523XM128lX5Nsff/arcgis/rest/services/HousingVar_CT_2016to2019_PR/FeatureServer/0",
+"HousingVar_CT_2016to2019_PR",
+913,
+[
+"OBJECTID_1",
+"STATEFP",
+"COUNTYFP",
+"TRACTCE",
+"GEOID",
+"NAME",
+"NAMELSAD",
+"MTFCC",
+"FUNCSTAT",
+"ALAND",
+"AWATER",
+"INTPTLAT",
+"INTPTLON",
+"GEOID_1",
+"NAME_1",
+"TOTAL_HOUSING_UNITS_2016",
+"TOTAL_HOUSING_UNITS_2019",
+"F__CHANGE_2016_TO_2019",
+"ABS_CHANGE_2016_TO_2019",
+"Total_Vacant_Units_2016",
+"Total_Vacant_Units_2019",
+"F__CHANGE_2016_TO_20191",
+"ABS_CHANGE_2016_TO_20191",
+"Total_Non_rec_Vacant_Units_2016",
+"Total_Non_rec_Vacant_Units_2019",
+"F__CHANGE_2016_TO_20192",
+"ABS_CHANGE_2016_TO_20192",
+"Home_owners_2016",
+"Home_owners_2019",
+"F__CHANGE_2016_TO_20193",
+"ABS_CHANGE_2016_TO_20193",
+"Home_renters_2016",
+"Home_renters_2019",
+"F__CHANGE_2016_TO_20194",
+"ABS_CHANGE_2016_TO_20194",
+"Median_Home_Value_2016",
+"Median_Home_Value_2019",
+"F__CHANGE_2016_TO_20195",
+"ABS_CHANGE_2016_TO_20195",
+"ObjectID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"dc59040015a040eabd92b717466526be": {
+"st": "pr",
+"title": "HousingChr_County_PR_2016to2019",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/a523XM128lX5Nsff/arcgis/rest/services/HousingChr_County_PR_2016to2019/FeatureServer",
+"owner": "centrors_HC",
+"mod": "2023-04",
+"ext": [
+[
+-67.95,
+17.88
+],
+[
+-65.22,
+18.52
+]
+],
+"snip": "Housing characteristics for Puerto Rico at the County level between 2016 and 2019. The following variables include: Median home value, housi",
+"layers": [
+[
+"https://services6.arcgis.com/a523XM128lX5Nsff/arcgis/rest/services/HousingChr_County_PR_2016to2019/FeatureServer/0",
+"HousingChr_County_PR_2016to2019",
+78,
+[
+"OBJECTID_1",
+"STATEFP",
+"COUNTYFP",
+"COUNTYNS",
+"AFFGEOID",
+"GEOID",
+"NAME",
+"LSAD",
+"ALAND",
+"AWATER",
+"DIFF",
+"PER",
+"change",
+"percha",
+"TOT_CLOS_N",
+"CHANGE_1",
+"PERCHANGE",
+"popperch",
+"RPL_THEME1",
+"RPL_THEME2",
+"RPL_THEME3",
+"RPL_THEME4",
+"RPL_THEMES",
+"RPL_THEM_1",
+"RPL_THEM_2",
+"RPL_THEM_3",
+"RPL_THEM_4",
+"GEOID_1",
+"NAME_1",
+"TOTAL_HOUSING_UNITS_2016",
+"TOTAL_HOUSING_UNITS_2019",
+"F__CHANGE_2016_TO_2019",
+"ABS_CHANGE_2016_TO_2019",
+"Total_Vacant_Units_2016",
+"Total_Vacant_Units_2019",
+"F__CHANGE_2016_TO_20191",
+"ABS_CHANGE_2016_TO_20191",
+"Total_Non_rec_Vacant_Units_2016",
+"Total_Non_rec_Vacant_Units_2019",
+"F__CHANGE_2016_TO_20192",
+"ABS_CHANGE_2016_TO_20192",
+"Home_owners_2016",
+"Home_owners_2019",
+"F__CHANGE_2016_TO_20193",
+"ABS_CHANGE_2016_TO_20193"
+]
+]
+]
+},
+"0c1633cfaa7f4ac7a883cd13505ec5c0": {
+"st": "pr",
+"title": "PR_Vacant_BG_2019_B25004",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/a523XM128lX5Nsff/arcgis/rest/services/PR_Vacant_BG_2019_B25004/FeatureServer",
+"owner": "centrors_HC",
+"mod": "2023-04",
+"ext": [
+[
+-67.95,
+17.88
+],
+[
+-65.22,
+18.52
+]
+],
+"snip": "Vacant Units at the Block Group level in Puerto Rico (2019). The following variables include: \nB25004_001E Estimate!!Total:\nB25004_002E Esti",
+"layers": [
+[
+"https://services6.arcgis.com/a523XM128lX5Nsff/arcgis/rest/services/PR_Vacant_BG_2019_B25004/FeatureServer/0",
+"PR_VacantUnits_BG_2019_B25004",
+2523,
+[
+"OBJECTID_1",
+"STATEFP",
+"COUNTYFP",
+"TRACTCE",
+"BLKGRPCE",
+"GEOID",
+"NAMELSAD",
+"MTFCC",
+"FUNCSTAT",
+"ALAND",
+"AWATER",
+"INTPTLAT",
+"INTPTLON",
+"GEOID_1",
+"name",
+"totpop",
+"tothousingunits",
+"totvacant",
+"for_rent",
+"rented_notocc",
+"ForSaleOnly",
+"Sold_notocc",
+"for_recreat",
+"forMigrant",
+"othervacant",
+"Nonrec_vacant",
+"owner",
+"renter",
+"medhomeval",
+"state",
+"county",
+"tract",
+"block_group",
+"ObjectID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"d8e538296eb1499f8227915e9260b8df": {
+"st": "pr",
+"title": "2017 ACS  Housing Occupancy Status by Census Tract",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/a523XM128lX5Nsff/arcgis/rest/services/2017_Housing_Occupancy_Status_Census_Tract_2017/FeatureServer",
+"owner": "centrors_HC",
+"mod": "2023-04",
+"ext": [
+[
+-67.95,
+17.88
+],
+[
+-65.22,
+18.52
+]
+],
+"snip": "2017 ACS Housing Occupancy Status",
+"layers": [
+[
+"https://services6.arcgis.com/a523XM128lX5Nsff/arcgis/rest/services/2017_Housing_Occupancy_Status_Census_Tract_2017/FeatureServer/0",
+"T2017_Housing_Occupancy_Status_Census_Tract_2017_Housing_Occupancy_Status_Census_Tract",
+913,
+[
+"OBJECTID",
+"STATEFP",
+"COUNTYFP",
+"TRACTCE",
+"GEOID",
+"Total_Unit",
+"Occupied_U",
+"Vacant_Uni",
+"Occ_Rate",
+"Vac_Rate",
+"Shape__Area",
+"Shape__Length",
+"Total_Population",
+"Geography",
+"Shape__Area_2",
+"Shape__Length_2"
+]
+]
+]
+},
+"eea56cefd2bf4fe19c86374645b2f379": {
+"st": "pr",
+"title": "2017 ACS Housing Occupancy Status by Municpio",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/a523XM128lX5Nsff/arcgis/rest/services/2017_Housing_Occupancy_Status_Municpio/FeatureServer",
+"owner": "centrors_HC",
+"mod": "2023-04",
+"ext": [
+[
+-67.95,
+17.88
+],
+[
+-65.22,
+18.52
+]
+],
+"snip": "ACS 2017 Housing Occupancy Status by Municpio",
+"layers": [
+[
+"https://services6.arcgis.com/a523XM128lX5Nsff/arcgis/rest/services/2017_Housing_Occupancy_Status_Municpio/FeatureServer/0",
+"T2017_Housing_Occupancy_Status_Municpio_2017_Housing_Occupancy_Status_Municpio",
+78,
+[
+"OBJECTID",
+"STATEFP",
+"COUNTYFP",
+"GEOID",
+"NAME",
+"Id",
+"Total_Unit",
+"Occ_Units",
+"Vac_Units",
+"Occ_Rate",
+"Vac_rate",
+"Shape__Area",
+"Shape__Length",
+"TotalPopulation",
+"Shape__Area_2",
+"Shape__Length_2"
+]
+]
+]
+},
+"9bc86a933dee4a72b28a9e3b47805dc8": {
+"st": "pr",
+"title": "Puerto Rico Census 2020 Redistricting Blocks",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/Puerto_Rico_Census_2020_Redistricting_Blocks/FeatureServer",
+"owner": "esri_demographics",
+"mod": "2026-08",
+"ext": [
+[
+-67.27,
+17.92
+],
+[
+-65.3,
+18.52
+]
+],
+"snip": "This layer contains 2020 Decennial Census data at the block level for  Puerto Rico. The attributes come from the 2020 Public Law 94-171 (P.L",
+"layers": [
+[
+"https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/Puerto_Rico_Census_2020_Redistricting_Blocks/FeatureServer/0",
+"Blocks",
+41987,
+[
+"OBJECTID",
+"GEOID",
+"NAME",
+"County_Name",
+"State_Name",
+"P0010001",
+"P0010002",
+"P0010003",
+"P0010004",
+"P0010005",
+"P0010006",
+"P0010007",
+"P0010008",
+"P0010009",
+"P0010010",
+"P0010011",
+"P0010012",
+"P0010013",
+"P0010014",
+"P0010015",
+"P0010016",
+"P0010017",
+"P0010018",
+"P0010019",
+"P0010020",
+"P0010021",
+"P0010022",
+"P0010023",
+"P0010024",
+"P0010025",
+"P0010026",
+"P0010027",
+"P0010028",
+"P0010029",
+"P0010030",
+"P0010031",
+"P0010032",
+"P0010033",
+"P0010034",
+"P0010035",
+"P0010036",
+"P0010037",
+"P0010038",
+"P0010039",
+"P0010040"
+]
+]
+]
+},
+"640a7c29dbf4419e9d9b2bf12df5e620": {
+"st": "pr",
+"title": "impervious_50m_coast_polygon",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/fY2ppNO332OdqLVy/arcgis/rest/services/impervious_50m_coast_polygon/FeatureServer",
+"owner": "whernandez_emcllc",
+"mod": "2026-06",
+"ext": [
+[
+-67.27,
+17.93
+],
+[
+-65.31,
+18.52
+]
+],
+"snip": "layer of polygons extracted from impervious surfaces for a 50m coastline (imagery 2022)",
+"layers": [
+[
+"https://services3.arcgis.com/fY2ppNO332OdqLVy/arcgis/rest/services/impervious_50m_coast_polygon/FeatureServer/0",
+"impervious_50m_coast_polygon",
+6777,
+[
+"OBJECTID",
+"Id",
+"gridcode",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"3937b70b10974a468a591f27a66886ba": {
+"st": "pr",
+"title": "Alquileres a corto plazo en Puerta de Tierra _version final__WFL1",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Alquileres_a_corto_plazo_en_Puerta_de_Tierra__version_final__WFL1/FeatureServer",
+"owner": "upregp",
+"mod": "2024-02",
+"ext": [
+[
+-66.11,
+18.46
+],
+[
+-66.08,
+18.47
+]
+],
+"snip": "Ubicaci\u00f3n de propiedades de alquiler a corto plazo en Puerta de Tierra (2020-2022)",
+"layers": [
+[
+"https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Alquileres_a_corto_plazo_en_Puerta_de_Tierra__version_final__WFL1/FeatureServer/0",
+"Alquiler a corto plazo ( ETI: 2014-2022)",
+581,
+[
+"OBJECTID",
+"Property_ID",
+"Property_Type",
+"Listing_Type",
+"Bedrooms",
+"Reporting_Month",
+"State",
+"City",
+"Zipcode",
+"Latitude",
+"Longitude",
+"Airbnb_Property_ID",
+"NAME"
+]
+],
+[
+"https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Alquileres_a_corto_plazo_en_Puerta_de_Tierra__version_final__WFL1/FeatureServer/1",
+"Alquiler a corto plazo (AirDNA: 2012-2020)",
+302,
+[
+"OBJECTID",
+"Listing_Ty",
+"Created_Da",
+"Latitude",
+"Longitude"
+]
+],
+[
+"https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Alquileres_a_corto_plazo_en_Puerta_de_Tierra__version_final__WFL1/FeatureServer/2",
+"Edificios en Puerta de Tierra (2018)",
+418,
+[
+"OBJECTID",
+"building",
+"addr_stree",
+"building_l",
+"addr_house",
+"height",
+"name",
+"amenity",
+"abandoned",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Alquileres_a_corto_plazo_en_Puerta_de_Tierra__version_final__WFL1/FeatureServer/3",
+"Limite de Puerta de Tierra",
+1,
+[
+"OBJECTID",
+"AREA",
+"PERIMETER",
+"PI_BOUNDS_",
+"PI_BOUNDS1",
+"NOMBRE",
+"X_COORD",
+"Y_COORD",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"f3e3c99e5b5d4c5baac30526e0c99832": {
+"st": "pr",
+"title": "Propiedades de entidades p\u00fablicas en Puerta de Tierra _Version final__WFL1",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Propiedades_de_entidades_p\u00fablicas_en_Puerta_de_Tierra__Version_final__WFL1/FeatureServer",
+"owner": "upregp",
+"mod": "2024-02",
+"ext": [
+[
+-66.11,
+18.46
+],
+[
+-66.08,
+18.47
+]
+],
+"snip": "Ubicaci\u00f3n de propiedades de entidades p\u00fablicas en Puerta de Tierra en el a\u00f1o 2023",
+"layers": []
+},
+"99758ed15c1248c88eea6b296f4a77c5": {
+"st": "pr",
+"title": "Mapa de Servicios _ Final_WFL1",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Mapa_de_Servicios___Final_WFL1/FeatureServer",
+"owner": "upregp",
+"mod": "2024-02",
+"ext": [
+[
+-66.11,
+18.46
+],
+[
+-66.08,
+18.47
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Mapa_de_Servicios___Final_WFL1/FeatureServer/0",
+"Servicios Presentes ",
+395,
+[
+"OBJECTID",
+"Servicios_AddSpatialJoin_10_Lat",
+"Servicios_AddSpatialJoin_10_Lon",
+"Servicios_AddSpatialJoin_10_Lug",
+"Servicios_AddSpatialJoin_10_Ser",
+"Servicios_AddSpatialJoin_10_Est",
+"Servicios_AddSpatialJoin_10_Ano",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Mapa_de_Servicios___Final_WFL1/FeatureServer/7",
+"Servicios Pasado",
+407,
+[
+"OBJECTID",
+"Latitud",
+"Longitud",
+"Lugar",
+"Servicio",
+"Estado",
+"Anotaciones",
+"Estadopasado",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Mapa_de_Servicios___Final_WFL1/FeatureServer/1",
+"Servicios Pasado",
+44,
+[
+"OBJECTID",
+"Latitud",
+"Longitud",
+"Lugar",
+"Servicio",
+"Estado",
+"Anotaciones",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Mapa_de_Servicios___Final_WFL1/FeatureServer/3",
+"Estructuras PDT 2023",
+364,
+[
+"OBJECTID",
+"building",
+"addr_stree",
+"building_l",
+"addr_house",
+"height",
+"name",
+"amenity",
+"abandoned",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Mapa_de_Servicios___Final_WFL1/FeatureServer/4",
+"Limite PDT ",
+1,
+[
+"OBJECTID",
+"AREA",
+"PERIMETER",
+"PI_BOUNDS_",
+"PI_BOUNDS1",
+"NOMBRE",
+"X_COORD",
+"Y_COORD",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"ca1177e593a14383a330e1c9e716e17a": {
+"st": "pr",
+"title": "Mapa de Vivienda _ Final_WFL1",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Mapa_de_Vivienda___Final_WFL1/FeatureServer",
+"owner": "upregp",
+"mod": "2024-02",
+"ext": [
+[
+-66.11,
+18.46
+],
+[
+-66.08,
+18.47
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Mapa_de_Vivienda___Final_WFL1/FeatureServer/0",
+"Viviendas Presente",
+337,
+[
+"OBJECTID",
+"ViviendasPresente_AddSpatialJoi",
+"ViviendasPresente_AddSpatialJ_1",
+"ViviendasPresente_AddSpatialJ_2",
+"Tipo_vivienda",
+"ViviendasPresente_AddSpatialJ_3",
+"Viviendas_Presente",
+"Viviendas_Tipo_de_Vivienda_Pres",
+"ViviendasPresente_AddSpatialJ_4",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Mapa_de_Vivienda___Final_WFL1/FeatureServer/5",
+"Viviendas Pasado ",
+349,
+[
+"OBJECTID",
+"Latitud",
+"Longitud",
+"Lugar",
+"Tipo_de_Vivienda_Pasado",
+"Estado",
+"Presente",
+"Cambio_tipo_vivien",
+"Anotacion",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Mapa_de_Vivienda___Final_WFL1/FeatureServer/2",
+"Estructuras PDT 1998",
+504,
+[
+"OBJECTID",
+"AREA",
+"PERIMETER",
+"BLD5K_",
+"BLD5K_ID",
+"POLY_",
+"SUBCLASS",
+"SUBCLASS_",
+"BLD2K_",
+"BLD2K_ID",
+"BDS_STATUS",
+"BDS_GROUP",
+"HEIGHT",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Mapa_de_Vivienda___Final_WFL1/FeatureServer/1",
+"Estructuras SJ 2023",
+364,
+[
+"OBJECTID",
+"building",
+"addr_stree",
+"building_l",
+"addr_house",
+"height",
+"name",
+"amenity",
+"abandoned",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/iORPee3vp8tlfWnr/arcgis/rest/services/Mapa_de_Vivienda___Final_WFL1/FeatureServer/3",
+"Limite PDT ",
+1,
+[
+"OBJECTID",
+"AREA",
+"PERIMETER",
+"PI_BOUNDS_",
+"PI_BOUNDS1",
+"NOMBRE",
+"X_COORD",
+"Y_COORD",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"9690595c19a446da98a0fbfc430d1c51": {
+"st": "pr",
+"title": "PR_Landfills",
+"type": "Feature Service",
+"url": "https://services4.arcgis.com/egFTQO4U3bwmSTy9/arcgis/rest/services/PR_Landfills/FeatureServer",
+"owner": "ryanmillerGIS",
+"mod": "2023-09",
+"ext": [
+[
+-67.15,
+17.96
+],
+[
+-65.31,
+18.5
+]
+],
+"snip": "This feature class/shapefile was originally developed for the purpose of providing locations of active permitted Municipal Solid Waste facil",
+"layers": [
+[
+"https://services4.arcgis.com/egFTQO4U3bwmSTy9/arcgis/rest/services/PR_Landfills/FeatureServer/0",
+"PR_Landfills",
+65,
+[
+"FID",
+"SWID",
+"NAME",
+"ADDRESS",
+"CITY",
+"STATE",
+"ZIP",
+"ZIP4",
+"TELEPHONE",
+"TYPE",
+"STATUS",
+"COUNTY",
+"COUNTYFIPS",
+"COUNTRY",
+"LATITUDE",
+"LONGITUDE",
+"NAICS_CODE",
+"NAICS_DESC",
+"SOURCE",
+"SOURCEDATE",
+"VAL_METHOD",
+"VAL_DATE",
+"WEBSITE",
+"REG_ID",
+"STATUSDATE",
+"OWNER",
+"CLOSE_DATE",
+"PERMIT_NO"
+]
+]
+]
+},
+"ea957bf5eed64faea074a1c5c1ed184f": {
+"st": "pr",
+"title": "Building (Demolition)",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/QwVReOib6QNUWA6n/arcgis/rest/services/Bldg_demolition_current/FeatureServer",
+"owner": "integradesign",
+"mod": "2026-09",
+"ext": [
+[
+-65.64,
+18.22
+],
+[
+-65.62,
+18.23
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services2.arcgis.com/QwVReOib6QNUWA6n/arcgis/rest/services/Bldg_demolition_current/FeatureServer/0",
+"Bldg_demolition_current",
+9,
+[
+"FID",
+"FID_",
+"OBJECTID_1",
+"Number_",
+"Material",
+"Uso",
+"YRBUILT",
+"Area_SQFT",
+"Name_1",
+"Curr_Use",
+"Occupied",
+"LAT_Y",
+"LONG_X",
+"Area_SQM",
+"Owner",
+"Add_Info",
+"Max_Int_He",
+"Gen_Struct",
+"GenS_Cond",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"7e2617b6c65948468797f739d802b438": {
+"st": "pr",
+"title": "Bldg_demolition",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/QwVReOib6QNUWA6n/arcgis/rest/services/Bldg_demolition/FeatureServer",
+"owner": "integradesign",
+"mod": "2026-12",
+"ext": [
+[
+-65.64,
+18.22
+],
+[
+-65.61,
+18.23
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services2.arcgis.com/QwVReOib6QNUWA6n/arcgis/rest/services/Bldg_demolition/FeatureServer/0",
+"Bldg_demolition",
+11,
+[
+"FID",
+"FID_",
+"OBJECTID_1",
+"Number_",
+"YRBUILT",
+"Name_1",
+"Gen_Struct",
+"GenS_Cond",
+"LAT_Y",
+"LONG_X",
+"Owner",
+"Area_SQFT",
+"Area_SQM",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"f564d93dd66b493e8f4d3ee6bf37d28b": {
+"st": "pr",
+"title": "FEMA_Housing_Assistance_Counties",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/a523XM128lX5Nsff/arcgis/rest/services/FEMA_Housing_Assistance_Counties/FeatureServer",
+"owner": "adeleon_HC",
+"mod": "2021-08",
+"ext": [
+[
+-67.95,
+17.88
+],
+[
+-65.22,
+18.52
+]
+],
+"snip": "Pursuant to section 408 of the Robert T. Stafford Disaster Relief and Emergency Assistance Act, (P.L. 93-288, as ammended, 42 U.S.C. 5174 et",
+"layers": [
+[
+"https://services6.arcgis.com/a523XM128lX5Nsff/arcgis/rest/services/FEMA_Housing_Assistance_Counties/FeatureServer/0",
+"FEMA_Housing_Assistance_Counties",
+78,
+[
+"FID",
+"STATEFP",
+"COUNTYFP",
+"COUNTYNS",
+"GEOID",
+"NAME",
+"NAMELSAD",
+"Population",
+"Pct_Popu",
+"Amt_HA_app",
+"Pct_HA_app",
+"HA_dollars",
+"Pct_HA_awa",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"b1edd8582d50405fa59ab2c0328ce66d": {
+"st": "pr",
+"title": "Brownfields_Report-View",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/LNKNoAjH0Ey2XjpF/arcgis/rest/services/Brownfields_Report-View/FeatureServer",
+"owner": "DNERBrownfields",
+"mod": "2026-05",
+"ext": [
+[
+-66.99,
+17.95
+],
+[
+-65.44,
+18.46
+]
+],
+"snip": "Capa de datos para Reporte de Propiedades BF 2024",
+"layers": []
+},
+"00183bfc64b64d399df06913187000aa": {
+"st": "pr",
+"title": "Pilot Boarding Stations",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/F8VN7MYN9lP1oiiV/arcgis/rest/services/Pilot_Boarding_Stations/FeatureServer",
+"owner": "shon.zimmerman",
+"mod": "2023-02",
+"ext": [
+[
+-67.22,
+17.64
+],
+[
+-64.7,
+18.52
+]
+],
+"snip": "Pilot boarding stations around Puerto Rico.",
+"layers": [
+[
+"https://services7.arcgis.com/F8VN7MYN9lP1oiiV/arcgis/rest/services/Pilot_Boarding_Stations/FeatureServer/0",
+"Pilot_Boarding_Stations",
+13,
+[
+"FID",
+"OBJECTID",
+"Name",
+"Descriptio",
+"Pilot_Boat",
+"Boat_Descr",
+"Source",
+"Pilot_Disp",
+"Source_Dat"
+]
+]
+]
+},
+"a04c69a013724b13bccd4f83a0649af3": {
+"st": "pr",
+"title": "Structure_OLC",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/85ZqtFFgqCh5li9K/arcgis/rest/services/Structure_OLC/FeatureServer",
+"owner": "diaz_dgis",
+"mod": "2019-04",
+"ext": [
+[
+-67.95,
+17.88
+],
+[
+-65.22,
+18.52
+]
+],
+"snip": "The building foot print layer came from the PR CRIM (PR Revenue and Collection Agency).\nThe Puerto Rico Planning Board added the open locati",
+"layers": []
+},
+"436ded53273342989eff947eb980d1aa": {
+"st": "pr",
+"title": "Structure_OLC2",
+"type": "Map Service",
+"url": "https://www.sigela.pr.gov/arcgis/rest/services/Structure_OLC/Structure_OLC2/MapServer",
+"owner": "diaz_dgis",
+"mod": "2018-01",
+"ext": [
+[
+-67.27,
+17.93
+],
+[
+-65.25,
+18.52
+]
+],
+"snip": "The building foot print layer came from the PR CRIM (PR Revenue and Collection Agency).\nThe Puerto Rico Planning Board added the open locati",
+"layers": []
+}
+}

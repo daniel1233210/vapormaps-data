@@ -1,0 +1,11 @@
+{"soda_show":[
+["data.lacity.org","u82d-eh7z",{"select":"aptype,count(*) as n,max(adddttm) as m","group":"aptype","order":"n desc","limit":"40"}],
+["data.lacity.org","u82d-eh7z",{"limit":"1","where":"aptype='VEIP'"}],
+["data.nola.gov","uh5a-f7uw",{"select":"inspectiontype,inspectionresult,count(*) as n","group":"inspectiontype,inspectionresult","where":"inspectiondate > '2023-01-01'","order":"n desc","limit":"40"}],
+["data.sfgov.org","nbtm-fbw5",{"select":"item,nov_item_description,count(*) as n","where":"lower(nov_item_description) like '%vacant%' AND status='active'","group":"item,nov_item_description","order":"n desc","limit":"12"}],
+["data.sfgov.org","nbtm-fbw5",{"limit":"1"}],
+["data.sfgov.org","gm2e-bten",{"limit":"1","where":"lower(complaint_description) like '%vacant%'"}],
+["data.oaklandca.gov","quth-gb8e",{"limit":"1"}]
+],"soda":[["data.nola.gov","u6yx-v2tw","nola_cases",{"select":"caseno,geoaddress,zipcode,stage,o_c,keystatus,statdate,casefiled,geopin","where":"casefiled > '2020-01-01'"}],
+["data.nola.gov","e3wd-h7q2","nola_demo",{"select":"full_address,demolition_complete,program"}]],
+"layers":[]}

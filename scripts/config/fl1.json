@@ -1,0 +1,10 @@
+{"distinct":[["https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/Open_Building_Violations/FeatureServer/0","CASE_TYPE"],
+["https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/BuildingViolation_gdb/FeatureServer/0","CASE_TYPE"],
+["https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/BuildingViolation_gdb/FeatureServer/0","VIOL_NAME","CASE_TYPE LIKE '%UNSAFE%' AND CLOSED_DATE IS NULL"],
+["https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/CodeComplianceViolation_Open_View/FeatureServer/0","PROBLEM_DESC"],
+["https://services2.arcgis.com/2rIG17xLqeJd2jOX/arcgis/rest/services/CodeEnforcementData/FeatureServer/1","cat"],
+["https://services.arcgis.com/ptvDyBs1KkcwzQNJ/arcgis/rest/services/Generalized_Open_Demolition_PPCE_Open_View/FeatureServer/24","Case_Status"],
+["https://services.arcgis.com/ptvDyBs1KkcwzQNJ/arcgis/rest/services/Generalized_Open_Demolition_PPCE_Open_View/FeatureServer/24","Board_Ordered_Status"],
+["https://services.arcgis.com/apTfC6SUmnNfnxuF/arcgis/rest/services/CodeEnforcementCasesMapService/FeatureServer/1","DATA_STATUS"],
+["https://services1.arcgis.com/oDRzuf2MGmdEHAbQ/arcgis/rest/services/Code_Enforcement/FeatureServer/0","CASE_TYPE"]],
+"describe":["https://services2.arcgis.com/Zzhtlau4ccHkQgTu/arcgis/rest/services/Gainesville_Code_Cases_Layer/FeatureServer/0","https://services2.arcgis.com/2rIG17xLqeJd2jOX/arcgis/rest/services/CodeEnforcementData/FeatureServer/1","https://services.arcgis.com/ptvDyBs1KkcwzQNJ/arcgis/rest/services/Generalized_Open_Demolition_PPCE_Open_View/FeatureServer/24"]}

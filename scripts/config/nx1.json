@@ -1,0 +1,12 @@
+{"soda_show":[
+["data.nola.gov","3ehi-je3s",{"select":"codesection,violation,count(*) as n","group":"codesection,violation","where":"violationdate > '2023-01-01'","order":"n desc","limit":"60"}],
+["data.nola.gov","u6yx-v2tw",{"limit":"1","order":"casefiled desc"}],
+["data.nola.gov","u6yx-v2tw",{"select":"stage,o_c,keystatus,count(*) as n","group":"stage,o_c,keystatus","where":"casefiled > '2022-01-01'","order":"n desc","limit":"30"}],
+["data.nola.gov","xv8z-gn8b",{"select":"stage,eventname,o_c,count(*) as n,max(dateenteredabatement) as m","group":"stage,eventname,o_c","order":"n desc","limit":"25"}],
+["data.cityoforlando.net","k6e8-nw6w",{"select":"case_type,casename,count(*) as n","group":"case_type,casename","where":"case_open_year > '2022'","order":"n desc","limit":"60"}],
+["data.lacity.org","u82d-eh7z",{"select":"aptype,apname,stat,count(*) as n","group":"aptype,apname,stat","order":"n desc","limit":"60"}],
+["data.sfgov.org","nbtm-fbw5",{"select":"nov_category_description,count(*) as n","group":"nov_category_description","order":"n desc","limit":"30"}],
+["data.austintexas.gov","6wtj-zbtb",{"limit":"1"}],
+["data.austintexas.gov","6wtj-zbtb",{"select":"case_type,description,count(*) as n","group":"case_type,description","order":"n desc","limit":"40"}],
+["www.dallasopendata.com","x9pz-kdq9",{"select":"type,count(*) as n","group":"type","order":"n desc","limit":"30"}]
+]}

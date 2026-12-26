@@ -1,0 +1,2 @@
+{"layers":[
+{"name":"tx_kxg","url":"https://services2.arcgis.com/kXGqZY4GIOcEYxoF/arcgis/rest/services/Code_Enforcement_Violations_View/FeatureServer/1","where":"ViolationType LIKE '%VACANT%' OR ViolationType LIKE '%SUBSTANDARD%' OR ViolationType LIKE '%DANGEROUS%' OR ViolationType LIKE '%UNSECURE%'","fields":["Address","ViolationType","ViolationStatus","ViolationDate"]}]}

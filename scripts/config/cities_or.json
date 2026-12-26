@@ -1,0 +1,30 @@
+{
+"cities": [
+"Portland Oregon",
+"Multnomah County",
+"Salem Oregon",
+"Eugene",
+"Springfield Oregon",
+"Medford Oregon",
+"Klamath Falls",
+"Bend Oregon",
+"Astoria",
+"Coos Bay",
+"Roseburg",
+"Pendleton",
+"The Dalles",
+"Albany Oregon",
+"Corvallis",
+"Gresham",
+"Grants Pass",
+"Baker City",
+"La Grande",
+"Ontario Oregon",
+"Oregon City",
+"Oregon historic",
+"Oregon brownfields"
+],
+"hosts": [
+"data.oregon.gov"
+]
+}

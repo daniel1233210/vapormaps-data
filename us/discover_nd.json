@@ -1,0 +1,8324 @@
+{
+"992ceb28e6a7460a8b9a7c97498bc37b": {
+"st": "nd",
+"title": "MN_FederalLayers_selection",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/R0IGaIgf2sox9aCY/arcgis/rest/services/MN_FederalLayers_selection/FeatureServer",
+"owner": "bdudek1",
+"mod": "2026-12",
+"ext": [
+[
+-97.24,
+43.5
+],
+[
+-89.49,
+49.38
+]
+],
+"snip": "A selection of Minnesota federal layers showing funded areas across a variety of programs.",
+"layers": [
+[
+"https://services.arcgis.com/R0IGaIgf2sox9aCY/arcgis/rest/services/MN_FederalLayers_selection/FeatureServer/0",
+"FCC ACAM 1 & 2 - Elected/Authorized",
+23677,
+[
+"OBJECTID",
+"GEOID10",
+"shortname",
+"supported_",
+"POP10",
+"HousingUni",
+"Occupied",
+"Vacant",
+"HH_Density",
+"Area_SqMi",
+"TYPE",
+"STctyTRT",
+"sac",
+"non_Tribal",
+"Tribal",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/R0IGaIgf2sox9aCY/arcgis/rest/services/MN_FederalLayers_selection/FeatureServer/1",
+"FCC Deployment Builds of Federal Programs (Zoom-in to see actual locations/labels)",
+152442,
+[
+"OBJECTID",
+"Fund",
+"Company_Name",
+"Deployment_Address",
+"Deployment_City",
+"Deployment_State",
+"Deployment_ZIP_Code",
+"Locations_Deployed",
+"Download_Upload_Speed_Tier",
+"Deployment_Year",
+"Census_Block",
+"Latitude",
+"Longitude",
+"SAC",
+"Technology",
+"Latency"
+]
+],
+[
+"https://services.arcgis.com/R0IGaIgf2sox9aCY/arcgis/rest/services/MN_FederalLayers_selection/FeatureServer/2",
+"FCC CAF Phase 2 Auction Results",
+434,
+[
+"OBJECTID",
+"cbg_id",
+"bidder",
+"tier",
+"latency",
+"locations",
+"tierSpeed",
+"Provider_S",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/R0IGaIgf2sox9aCY/arcgis/rest/services/MN_FederalLayers_selection/FeatureServer/3",
+"FCC CAF Phase 2 Build-Out Commitments",
+29959,
+[
+"GEOID10",
+"ShortName",
+"Locations",
+"OBJECTID",
+"TelcoServe",
+"TelcoUnser",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/R0IGaIgf2sox9aCY/arcgis/rest/services/MN_FederalLayers_selection/FeatureServer/4",
+"FCC CAF Phase 1 Authorized Areas",
+1,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/R0IGaIgf2sox9aCY/arcgis/rest/services/MN_FederalLayers_selection/FeatureServer/5",
+"FCC Rural Broadband Experiments - Authorized Areas",
+1074,
+[
+"OBJECTID",
+"GEOID10",
+"provider",
+"POP10",
+"PopDens",
+"Occupied",
+"Vacant",
+"HousingUni",
+"Area_SqMi",
+"TYPE",
+"STctyTRT",
+"HH_Density",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/R0IGaIgf2sox9aCY/arcgis/rest/services/MN_FederalLayers_selection/FeatureServer/9",
+"FCC Rural Digital Opporunity Fund (RDOF)",
+24244,
+[
+"OBJECTID",
+"County",
+"bidder",
+"Type",
+"Applicant",
+"Winning_Bi",
+"GEOID10",
+"Document",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/R0IGaIgf2sox9aCY/arcgis/rest/services/MN_FederalLayers_selection/FeatureServer/6",
+"NTIA BTOP",
+3,
+[
+"OBJECTID",
+"Provider",
+"ProjName",
+"ProjType",
+"Descript",
+"URL",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/R0IGaIgf2sox9aCY/arcgis/rest/services/MN_FederalLayers_selection/FeatureServer/7",
+"USDA Community Connect",
+6,
+[
+"OBJECTID",
+"company",
+"state",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/R0IGaIgf2sox9aCY/arcgis/rest/services/MN_FederalLayers_selection/FeatureServer/8",
+"USDA RUS BIP Projects",
+114,
+[
+"OBJECTID",
+"APPLICATIO",
+"SERVICEARE",
+"PUBLISHEDD",
+"STATUS",
+"SERVICETYP",
+"SERVICELEV",
+"PROGRAMTYP",
+"COMPANY",
+"PROGRAMSER",
+"SERVICEA_1",
+"SUM_TOTAL_",
+"SUM_HOUSEH",
+"SUM_HOUSIN",
+"Layer",
+"BUFF_DIST",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"b4bad6a66ee54d6b8e24a2b009aefcf0": {
+"st": "nd",
+"title": "Public Parcels",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/ParcelsPublic/FeatureServer",
+"owner": "BismarckGIS",
+"mod": "2026-07",
+"ext": [
+[
+-100.84,
+46.75
+],
+[
+-100.69,
+46.88
+]
+],
+"snip": "This service provides detailed parcel-level data including property classifications, ownership, market valuations, and zoning for Bismarck, ",
+"layers": [
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/ParcelsPublic/FeatureServer/0",
+"ParcelsJoin",
+27636,
+[
+"LANDUSE",
+"Class",
+"Housing_Unit_Counts",
+"PARCEL_ID",
+"Replat_Parcel",
+"GeodesicArea",
+"LOT_DEPTH_FEET",
+"LOT_DEPTH_FEET2",
+"TAX_CODE",
+"TAX_CLASS",
+"TAX_CLASS_DESC",
+"PROPERTY_CLASS",
+"VACANT",
+"MARKET_LAND",
+"MARKET_BUILDING",
+"SALE_PRICE",
+"SALE_DATE",
+"PRICE_PER_SQ_FOOT",
+"BUILDING_MARKET",
+"BUILDING_PROPERTY_CLASS",
+"BUILDING_PROPERTY_CLASS_DESC",
+"PROPERTY_TYPE",
+"BUILDING_STYLE",
+"TOTAL_BASEMENT_1_FINISH",
+"RESIDENTIAL_BUILDING_COUNT",
+"ADDRESS",
+"COMMERCIAL_BLDG_CODE",
+"COMMERCIAL_BLDG_TYPE",
+"HEATING_COOLING_CODE",
+"APT_COUNT",
+"TOTALROOMSABOVE",
+"TOTALROOMSBELOW",
+"TOTALBEDSABOVE",
+"TOTALBEDSBELOW",
+"TOTALBATHS",
+"CERTIFIED_MARKET_LAND",
+"CERTIFIED_MARKET_BUILDING",
+"CERTIFIED_MARKET_TOTAL",
+"BOR_LAND",
+"BOR_DWELLING_RES",
+"BOR_IMPROVEMENTS_COM",
+"BOR_TOTAL",
+"TotImprovementCost",
+"TotOutstandingSpecials",
+"GRADE"
+]
+]
+]
+},
+"f4428abec31b4f80b100b0cb49fdccc4": {
+"st": "nd",
+"title": "Vacant Lots (All Land Use Types) Linton North Dakota",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/MhhE5pgCPypps4To/arcgis/rest/services/Vacant_Lots___All_Land_Use_Types/FeatureServer",
+"owner": "CEC_Administrator",
+"mod": "2022-10",
+"ext": [
+[
+-100.24,
+46.26
+],
+[
+-100.22,
+46.28
+]
+],
+"snip": "Vacant Lot assessment within City Limits of Linton North Dakota.  Locations determined based off of residential and commercial assessed stru",
+"layers": [
+[
+"https://services6.arcgis.com/MhhE5pgCPypps4To/arcgis/rest/services/Vacant_Lots___All_Land_Use_Types/FeatureServer/0",
+"Vacant Lots - All Land Use Types",
+149,
+[
+"OBJECTID_1",
+"Pin",
+"Parcel_TXT",
+"Shape_Leng",
+"Parcel_Number",
+"Owner_Names",
+"Owner_Names_cont",
+"Street_Address",
+"City_State_Zip",
+"Legal_Description",
+"Assessed_Acres",
+"Township_Range",
+"Farm_Land_Value",
+"Residential_Land_Value",
+"Residential_Structure_Value",
+"Commercial_Land_Value",
+"Commercial_Structure_Value",
+"Total_Assessed_Value",
+"Taxable_Value",
+"LANDUSE",
+"Year",
+"Area_Ac",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"563549cdb2fb40209ebe57bd6a0a14d6": {
+"st": "nd",
+"title": "Existing Land Use_ Vacant_WFL1",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/1b6yGJdGpf0VHSAZ/arcgis/rest/services/Existing_Land_Use__Vacant_WFL1/FeatureServer",
+"owner": "Keiki.Howe_interstateeng",
+"mod": "2026-05",
+"ext": [
+[
+-104.05,
+45.94
+],
+[
+-96.57,
+49.0
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services8.arcgis.com/1b6yGJdGpf0VHSAZ/arcgis/rest/services/Existing_Land_Use__Vacant_WFL1/FeatureServer/7",
+"Vacant_Parcels",
+133,
+[
+"OBJECTID",
+"Lot",
+"PIN",
+"Join_",
+"Tax_Year",
+"Parcel",
+"Parcel_Class",
+"Legal_Owner",
+"TAXPAYER",
+"Address1",
+"Address2",
+"City",
+"State",
+"Zip",
+"Zip4",
+"District_ID",
+"District_Name",
+"Sec",
+"Twp",
+"Rng",
+"Qtr",
+"legal_description",
+"School_ID",
+"School_Name",
+"Fire_ID",
+"Fire_Name",
+"Water_ID",
+"Water_Name",
+"Other_ID",
+"Other_Name",
+"Situs_AddressNbr",
+"Situs_StreetName",
+"Situs_Direction",
+"Situs_AptOrBox",
+"Situs_City",
+"Situs_State",
+"Situs_Zip",
+"Lot_1",
+"Block",
+"Subdivision",
+"Ag_Acres",
+"Res_Acres",
+"Comm_Acres",
+"Ag_Valuation",
+"Res_Land_Val"
+]
+],
+[
+"https://services8.arcgis.com/1b6yGJdGpf0VHSAZ/arcgis/rest/services/Existing_Land_Use__Vacant_WFL1/FeatureServer/1",
+"City Limits",
+6,
+[
+"OBJECTID",
+"Entity",
+"Handle",
+"Level_",
+"Layer",
+"LyrFrzn",
+"LyrOn",
+"Color",
+"Linetype",
+"Elevation",
+"CadModel",
+"CadModelID",
+"LineWt",
+"RefName",
+"DocName",
+"DocUpdate",
+"DocId",
+"Shape__Length"
+]
+],
+[
+"https://services8.arcgis.com/1b6yGJdGpf0VHSAZ/arcgis/rest/services/Existing_Land_Use__Vacant_WFL1/FeatureServer/3",
+"Ellendale_Parcels",
+956,
+[
+"OBJECTID",
+"Lot",
+"PIN",
+"Join_",
+"Tax_Year",
+"Parcel",
+"Parcel_Class",
+"Legal_Owner",
+"TAXPAYER",
+"Address1",
+"Address2",
+"City",
+"State",
+"Zip",
+"Zip4",
+"District_ID",
+"District_Name",
+"Sec",
+"Twp",
+"Rng",
+"Qtr",
+"legal_description",
+"School_ID",
+"School_Name",
+"Fire_ID",
+"Fire_Name",
+"Water_ID",
+"Water_Name",
+"Other_ID",
+"Other_Name",
+"Situs_AddressNbr",
+"Situs_StreetName",
+"Situs_Direction",
+"Situs_AptOrBox",
+"Situs_City",
+"Situs_State",
+"Situs_Zip",
+"Lot_1",
+"Block",
+"Subdivision",
+"Ag_Acres",
+"Res_Acres",
+"Comm_Acres",
+"Ag_Valuation",
+"Res_Land_Val"
+]
+],
+[
+"https://services8.arcgis.com/1b6yGJdGpf0VHSAZ/arcgis/rest/services/Existing_Land_Use__Vacant_WFL1/FeatureServer/4",
+"State_and_Federal_Roads (ND)",
+828,
+[
+"OBJECTID",
+"RTE_SIN",
+"HWY",
+"RTE_SUFFIX",
+"DIRECTION",
+"INT_ID",
+"HWY_CHAR",
+"HWY_DIR",
+"HWY_SUFFIX",
+"HWY_SUFFIX_DIR",
+"CREATED_USER",
+"CREATED_DATE",
+"LAST_EDITED_USER",
+"LAST_EDITED_DATE",
+"ROUTE_ID_RIMS",
+"FROMDATE",
+"TODATE",
+"EVENTID",
+"ROUTEID",
+"FROMMEASURE",
+"TOMEASURE",
+"FClass",
+"Shape__Length"
+]
+]
+]
+},
+"a3906c7f25074f29b29636b1d5fba5d6": {
+"st": "nd",
+"title": "PercentVacant_ED",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/sOgvR7QJvm9aWKVZ/arcgis/rest/services/PercentVacant_ED/FeatureServer",
+"owner": "emmanuel.damson",
+"mod": "2025-03",
+"ext": [
+[
+-97.26,
+43.44
+],
+[
+-89.44,
+49.39
+]
+],
+"snip": "This web layer shows the percentage of the housing stock that is vacant for Minnesota counties.",
+"layers": [
+[
+"https://services6.arcgis.com/sOgvR7QJvm9aWKVZ/arcgis/rest/services/PercentVacant_ED/FeatureServer/0",
+"MNcountyhomes",
+87,
+[
+"OBJECTID",
+"NAME",
+"STATE_NAME",
+"STATE_FIPS",
+"CNTY_FIPS",
+"FIPS",
+"POPULATION",
+"POP_SQMI",
+"POP2010",
+"POP10_SQMI",
+"HOUSEHOLDS",
+"AVE_HH_SZ",
+"FAMILIES",
+"AVE_FAM_SZ",
+"HSE_UNITS",
+"VACANT",
+"OWNER_OCC",
+"RENTER_OCC",
+"SQMI",
+"PCT_Vacant",
+"PCT_Owner_OCC",
+"PCT_Renter_OCC",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"ef0d6ab269af4c5da835a0fc5f79255b": {
+"st": "nd",
+"title": "PercentVacant_DGP",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/sOgvR7QJvm9aWKVZ/arcgis/rest/services/PercentVacant_DGP/FeatureServer",
+"owner": "daniela.granadospineda_MNSCU",
+"mod": "2025-03",
+"ext": [
+[
+-97.26,
+43.44
+],
+[
+-89.44,
+49.39
+]
+],
+"snip": "This web layer shows the percentage of the housing stock that is vacant for Minnesota counties",
+"layers": [
+[
+"https://services6.arcgis.com/sOgvR7QJvm9aWKVZ/arcgis/rest/services/PercentVacant_DGP/FeatureServer/0",
+"MNcountyhomes",
+87,
+[
+"OBJECTID",
+"NAME",
+"STATE_NAME",
+"STATE_FIPS",
+"CNTY_FIPS",
+"FIPS",
+"POPULATION",
+"POP_SQMI",
+"POP2010",
+"POP10_SQMI",
+"HOUSEHOLDS",
+"AVE_HH_SZ",
+"FAMILIES",
+"AVE_FAM_SZ",
+"HSE_UNITS",
+"VACANT",
+"OWNER_OCC",
+"RENTER_OCC",
+"SQMI",
+"PCT_Vacant",
+"PCT_Owner_OCC",
+"PCT_Renter_OCC",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"7b85500097074cbaa542bb1627fec380": {
+"st": "nd",
+"title": "Vacant_Parcels",
+"type": "Feature Service",
+"url": "https://gis.bismarcknd.gov/arcgis/rest/services/Vacant_Parcels/FeatureServer",
+"owner": "BismarckGIS",
+"mod": "2021-10",
+"ext": [
+[
+-100.84,
+46.75
+],
+[
+-100.69,
+46.88
+]
+],
+"snip": "Vacant parcels by zone type",
+"layers": []
+},
+"198c9bd0375343699c9260582f35dd99": {
+"st": "nd",
+"title": "ValueChangebyCounty_2022_RuralVacant",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/ValueChangebyCounty_2022_RuralVacant/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2022-09",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "This layer contains data by county for percent  change in estimated market value (EMV) for the land use type: Rural Vacant",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/ValueChangebyCounty_2022_RuralVacant/FeatureServer/0",
+"ValueChangebyCounty_2022_RuralVacant",
+87,
+[
+"OBJECTID_1",
+"Name",
+"Name2",
+"Co_FIPS",
+"DOR_CoCode",
+"MAAORegion",
+"PTCOFeb718",
+"Area",
+"DORCoCode",
+"CoName",
+"PropType",
+"ParcelCount",
+"Perc_ValueChange_2022",
+"TotalNetImprovement_2022",
+"NetImprovement_Perc_2022EMV",
+"ObjectID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"35c1643be43a4509bb37f4617ec1c56f": {
+"st": "nd",
+"title": "Vacant_Residential_Parcels",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/wrXMuRbr2WUut1G0/arcgis/rest/services/Vacant_Residential_Parcels/FeatureServer",
+"owner": "MandanGIS",
+"mod": "2026-10",
+"ext": [
+[
+-100.97,
+46.78
+],
+[
+-100.82,
+46.87
+]
+],
+"snip": "Vacant residential parcels for the City of Mandan, ND as of October 2019.  Data may include non-conforming lots.  Some lots are being intent",
+"layers": [
+[
+"https://services7.arcgis.com/wrXMuRbr2WUut1G0/arcgis/rest/services/Vacant_Residential_Parcels/FeatureServer/0",
+"City_Zones_SpatialJoin",
+7,
+[
+"OBJECTID",
+"Join_Count",
+"TARGET_FID",
+"Id",
+"FID_",
+"Layer",
+"LABEL",
+"Zone",
+"Join_Count_1",
+"TARGET_FID_1",
+"OBJECTID_1",
+"PIN",
+"ACREDIF",
+"ACRES",
+"AVDEED",
+"TILLACRES",
+"TWP",
+"RANGE",
+"SEC",
+"LEGAL",
+"LOT",
+"BLK",
+"SUBDIVISIO",
+"PROP_NUMBE",
+"PROP_STREE",
+"PROP_DIREC",
+"PROPCITY",
+"PROPZIP",
+"OWNER",
+"OWNERADDRE",
+"OWNERADD_1",
+"CITY",
+"STATE",
+"ZIP",
+"PZONE",
+"Shape__Are",
+"Shape__Len",
+"Parcel_Number",
+"PIN_1",
+"PIN_JOIN",
+"PDF_Number",
+"PDF_Name",
+"Map_Number",
+"ZoningDescr",
+"House_Number"
+]
+]
+]
+},
+"8292d7b18d674dcc9cfaa06515d91246": {
+"st": "nd",
+"title": "VacantLots",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/JVhcJQfCdTgGR2OL/arcgis/rest/services/VacantLots/FeatureServer",
+"owner": "Aleesha",
+"mod": "2020-08",
+"ext": [
+[
+-101.35,
+48.19
+],
+[
+-101.18,
+48.29
+]
+],
+"snip": "Vacant lots as of August 2020",
+"layers": [
+[
+"https://services6.arcgis.com/JVhcJQfCdTgGR2OL/arcgis/rest/services/VacantLots/FeatureServer/0",
+"Vacant Parcels",
+3260,
+[
+"OBJECTID",
+"parcelid",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"1ca01ba9e69d4407a3419e0c2d872a9b": {
+"st": "nd",
+"title": "July 2020 Sect 515 Properties",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/July_2020_Sect_515_Properties/FeatureServer",
+"owner": "cgis_UMN",
+"mod": "2021-07",
+"ext": [
+[
+-96.95,
+43.5
+],
+[
+-90.33,
+48.9
+]
+],
+"snip": "July 2020 Sect 515 Properties",
+"layers": [
+[
+"https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/July_2020_Sect_515_Properties/FeatureServer/0",
+"c72020properties_XYTableToPoint",
+456,
+[
+"OBJECTID",
+"PropertyID",
+"F_Borrower_ID",
+"Project_ID",
+"Project_Check_Digit",
+"Latitude",
+"Longitude",
+"State_County_FIPS_Code",
+"Project_Name",
+"Main_Address_Line1",
+"Main_Address_Line2",
+"Main_Address_Line3",
+"City",
+"State_Abbreviation",
+"Zip_Code",
+"County",
+"Region",
+"Project_Size",
+"Rental_Code",
+"Labor_Housing_Type",
+"Revitilization_Indicator",
+"Tax_Status_Indicator",
+"Date_Tax_Credit_Expires",
+"Profit_Type_Code",
+"Management_Name",
+"Date_Of_Operation",
+"Date_Restrictive_Clause_Expires",
+"Restrictive_Clause_Expired",
+"Extimated_Property_Exit_Year",
+"Total_1_Bedroom_Units",
+"Total_2_Bedroom_Units",
+"Total_3_Bedroom_Units",
+"Total_4_Bedroom_Units",
+"Total_5_Bedroom_Units",
+"Total_6_Bedroom_Units",
+"Total_Handicapped_Units",
+"Vacant_Units",
+"Rental_Assistance_Units",
+"Household_Count",
+"Over_30_Percent_Income_Count",
+"No_Income_Tenants_Count",
+"Head_of_Household_Female_Count",
+"Elderly_Count",
+"Disabled_COunt",
+"Handicapped_COunt"
+]
+]
+]
+},
+"3ddf2ec015b0427981b19fdbbf1c5574": {
+"st": "nd",
+"title": "EMV RVL View",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/EMV_RVL_View/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2025-04",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "This is the Estimated Market Value data on the county level for 2025. Updated by Patrick Landisch 4/11/25.",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/EMV_RVL_View/FeatureServer/35",
+"EMVDataFinal",
+87,
+[
+"OBJECTID",
+"PTXCoCde",
+"County_Code",
+"County_Name",
+"Rural_Vacant_Land"
+]
+]
+]
+},
+"7288d1264f5f475f9ead07b89ae07607": {
+"st": "nd",
+"title": "Rural Vacant Land EMV",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/Rural Vacant Land EMV/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2026-04",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "This is intended to be overwritten each year with Estimated Market Value data. Data provided by property tax.",
+"layers": []
+},
+"4c8f1241553e48bda08b2b01ae46f624": {
+"st": "nd",
+"title": "NDGISHUB Abandoned Mines",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Abandoned_Mines/FeatureServer",
+"owner": "NDGISHDP-PSC",
+"mod": "2026-12",
+"ext": [
+[
+-104.04,
+45.96
+],
+[
+-97.85,
+49.0
+]
+],
+"snip": "Data set showing known and reported abandoned underground and surface coal mine locations in North Dakota.  \n\nWARNING!  Abandoned Mines are ",
+"layers": [
+[
+"https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Abandoned_Mines/FeatureServer/0",
+"Abandoned Mines",
+1750,
+[
+"OBJECTID",
+"NAME_SHORT",
+"NAME_LONG",
+"MINE_TYPE",
+"COUNTY",
+"SOURCE",
+"MAP_YR",
+"DATE_OF_OP",
+"REVIEW",
+"STRUCTURE",
+"COMMENTS",
+"DOC_NAME",
+"DOC_PATHHTTP"
+]
+]
+]
+},
+"1ca29b54b4ff47bab694ef493d9aebfe": {
+"st": "nd",
+"title": "Abandoned_Pipelines_View",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/bd4qX9P8cYmDeN2V/arcgis/rest/services/Abandoned_Pipelines_View/FeatureServer",
+"owner": "BeulahUser",
+"mod": "2023-04",
+"ext": [
+[
+-101.78,
+47.26
+],
+[
+-101.77,
+47.28
+]
+],
+"snip": "Abandoned Pipeline Layer",
+"layers": [
+[
+"https://services7.arcgis.com/bd4qX9P8cYmDeN2V/arcgis/rest/services/Abandoned_Pipelines_View/FeatureServer/11",
+"Abandoned Pipelines",
+4,
+[
+"OBJECTID",
+"Infrastructure",
+"Type",
+"Size",
+"Comments",
+"Shape__Length"
+]
+]
+]
+},
+"2ee9c575cf774c3383166bb23bcbb673": {
+"st": "nd",
+"title": "Intersect_of_NDGISHUB_Abandoned_Mines_8513985190552415209_and_Dickinson_Hub",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/c4GSfpVyXP8bSaIw/arcgis/rest/services/Intersect_of_NDGISHUB_Abandoned_Mines_8513985190552415209_and_Dickinson_Hub/FeatureServer",
+"owner": "kthapa_undeerc",
+"mod": "2024-07",
+"ext": [
+[
+-103.06,
+46.79
+],
+[
+-102.66,
+47.01
+]
+],
+"snip": "Feature layer generated from Overlay layers",
+"layers": [
+[
+"https://services.arcgis.com/c4GSfpVyXP8bSaIw/arcgis/rest/services/Intersect_of_NDGISHUB_Abandoned_Mines_8513985190552415209_and_Dickinson_Hub/FeatureServer/0",
+"OverlayedFeatures",
+51,
+[
+"OBJECTID",
+"Join_Count",
+"TARGET_FID",
+"NAME_SHORT",
+"NAME_LONG",
+"MINE_TYPE",
+"COUNTY",
+"SOURCE",
+"MAP_YR",
+"DATE_OF_OP",
+"REVIEW",
+"STRUCTURE",
+"COMMENTS",
+"DOC_NAME",
+"DOC_PATHHT",
+"Name",
+"AreaSqMile"
+]
+]
+]
+},
+"359fdc15d62d477fbf7420ff8843780d": {
+"st": "nd",
+"title": "AbandWells2",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/92HO0J5O9FPqRx5K/arcgis/rest/services/AbandWells2/FeatureServer",
+"owner": "bmladenich_nodak",
+"mod": "2022-03",
+"ext": [
+[
+-103.6,
+47.03
+],
+[
+-100.74,
+48.99
+]
+],
+"snip": "Representation of surface locations for all oil and gas wells in North Dakota",
+"layers": [
+[
+"https://services6.arcgis.com/92HO0J5O9FPqRx5K/arcgis/rest/services/AbandWells2/FeatureServer/0",
+"AbandWells2",
+98,
+[
+"FID",
+"file_no",
+"api_no",
+"operator",
+"well_name",
+"td",
+"spud_date",
+"field_name",
+"qq",
+"sec",
+"twp",
+"rng",
+"feet_ns",
+"fnsl",
+"feet_ew",
+"fewl",
+"latitude",
+"longitude",
+"well_type",
+"status",
+"symbol",
+"api",
+"datecreate",
+"datemodifi",
+"scribe",
+"County",
+"NDICNo",
+"Field1",
+"Field2"
+]
+]
+]
+},
+"007f65ff722645258d29e4cb06f4fb63": {
+"st": "nd",
+"title": "AML_Projects_2018_2019",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/W9iqPyJhy06cNrrs/arcgis/rest/services/AML_Projects_2018_2019/FeatureServer",
+"owner": "mtdeqWasteMngmnt",
+"mod": "2020-01",
+"ext": [
+[
+-112.54,
+45.2
+],
+[
+-104.05,
+48.93
+]
+],
+"snip": "This feature class shows the location for AML projects completed in 2017 and planned projects for 2018.",
+"layers": [
+[
+"https://services3.arcgis.com/W9iqPyJhy06cNrrs/arcgis/rest/services/AML_Projects_2018_2019/FeatureServer/0",
+"AML_Projects_2018_2019",
+29,
+[
+"OBJECTID",
+"Site",
+"County",
+"Lat",
+"Long_",
+"Year_",
+"PhotoNumber",
+"PhotoCaption1",
+"PhotoCaption2",
+"PhotoCaption3",
+"PhotoURL1",
+"PhotoURL2",
+"PhotoURL3",
+"Narrative"
+]
+]
+]
+},
+"65a2c618158144c4b0cd59032789e368": {
+"st": "nd",
+"title": "Abandoned_RW_Pipe",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/cEct75q6PZi92VC0/arcgis/rest/services/Abandoned_RW_Pipe/FeatureServer",
+"owner": "giswill",
+"mod": "2026-07",
+"ext": [
+[
+-103.73,
+48.14
+],
+[
+-103.6,
+48.23
+]
+],
+"snip": "Abandoned rural Water lines within the City of Williston",
+"layers": [
+[
+"https://services2.arcgis.com/cEct75q6PZi92VC0/arcgis/rest/services/Abandoned_RW_Pipe/FeatureServer/0",
+"Abandoned Rural Water Lines",
+188,
+[
+"OBJECTID",
+"DIAMETER",
+"Material",
+"Length",
+"Shape__Length"
+]
+]
+]
+},
+"ad438e42bf1b4ea5b0488c6fd62d527f": {
+"st": "nd",
+"title": "NDGISHUB Railroads",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Railroads/FeatureServer",
+"owner": "NDGISHDP-DOT",
+"mod": "2022-10",
+"ext": [
+[
+-104.05,
+45.93
+],
+[
+-96.56,
+49.0
+]
+],
+"snip": "Shows railroads, active and abandoned, in North Dakota.",
+"layers": [
+[
+"https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Railroads/FeatureServer/0",
+"Railroads",
+1822,
+[
+"OBJECTID",
+"SOURCE_ID",
+"RAIL_TYPE",
+"RAIL_ID",
+"ABAND_YR",
+"Shape__Length"
+]
+]
+]
+},
+"a4c0363aa3fe463f8b959d75195fc852": {
+"st": "nd",
+"title": "AbandWells",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/92HO0J5O9FPqRx5K/arcgis/rest/services/AbandWells/FeatureServer",
+"owner": "bmladenich_nodak",
+"mod": "2022-02",
+"ext": [
+[
+-103.35,
+47.03
+],
+[
+-100.74,
+48.99
+]
+],
+"snip": "abandoned wells",
+"layers": [
+[
+"https://services6.arcgis.com/92HO0J5O9FPqRx5K/arcgis/rest/services/AbandWells/FeatureServer/0",
+"AbandWells",
+93,
+[
+"FID",
+"file_no",
+"api_no",
+"operator",
+"well_name",
+"td",
+"spud_date",
+"field_name",
+"qq",
+"sec",
+"twp",
+"rng",
+"feet_ns",
+"fnsl",
+"feet_ew",
+"fewl",
+"latitude",
+"longitude",
+"well_type",
+"status",
+"symbol",
+"api",
+"datecreate",
+"datemodifi",
+"scribe",
+"County",
+"NDICNo",
+"Field1",
+"Field2"
+]
+]
+]
+},
+"92a520ab91264622b9332b0c50e1f9f9": {
+"st": "nd",
+"title": "Bismarck Stormwater Infrastructure View",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Storm_view/FeatureServer",
+"owner": "BismarckGIS",
+"mod": "2026-07",
+"ext": [
+[
+-100.84,
+46.72
+],
+[
+-100.69,
+46.88
+]
+],
+"snip": "Detailed stormwater infrastructure layers for Bismarck, including pipes, manholes, inlets, valves, pump stations, and detention ponds for co",
+"layers": [
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Storm_view/FeatureServer/0",
+"Valve",
+12,
+[
+"OBJECTID",
+"ID",
+"TWP",
+"SECTION",
+"QUAD",
+"NUM",
+"TYPE",
+"SIZE",
+"OWNER",
+"YEAR",
+"COMMENTS",
+"VALIDATION",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Storm_view/FeatureServer/1",
+"Tee",
+285,
+[
+"OBJECTID",
+"ID",
+"TWP",
+"SECTION",
+"QUAD",
+"NUM",
+"TYPE",
+"OWNER",
+"YEAR",
+"COMMENTS",
+"VALIDATION",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Storm_view/FeatureServer/2",
+"Outfall",
+2104,
+[
+"OBJECTID_1",
+"ID",
+"TWP",
+"SECTION",
+"QUAD",
+"NUM",
+"TYPE",
+"OWNER",
+"YEAR",
+"COMMENTS",
+"VALIDATION",
+"FLOOD_GATE",
+"DRAWING",
+"PIPE_SIZE",
+"LOCATION",
+"ZONE",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Storm_view/FeatureServer/3",
+"Manhole",
+2716,
+[
+"OBJECTID_1",
+"ID",
+"TWP",
+"SECTION",
+"QUAD",
+"NUM",
+"TYPE",
+"OWNER",
+"COMMENTS",
+"VALIDATION",
+"YEAR",
+"VAULT",
+"DESCRIPTION",
+"BRICK",
+"InvertN",
+"InvertE",
+"InvertW",
+"InvertS",
+"InvertOther",
+"InvertOther2",
+"InvertCollection",
+"STRUCTURE",
+"RINGS",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Storm_view/FeatureServer/4",
+"Energy Dissipater",
+15,
+[
+"OBJECTID",
+"ID",
+"TWP",
+"SECTION",
+"QUAD",
+"NUM",
+"TYPE",
+"YEAR",
+"COMMENTS",
+"VALIDATION",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Storm_view/FeatureServer/5",
+"Cleanout",
+629,
+[
+"OBJECTID",
+"ID",
+"TWP",
+"SECTION",
+"QUAD",
+"NUM",
+"TYPE",
+"OWNER",
+"YEAR",
+"COMMENTS",
+"VALIDATION",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Storm_view/FeatureServer/6",
+"Air Release",
+2,
+[
+"OBJECTID",
+"ID",
+"TWP",
+"SECTION",
+"QUAD",
+"NUM",
+"YEAR",
+"COMMENTS",
+"VALIDATION",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Storm_view/FeatureServer/7",
+"Private Manholes",
+324,
+[
+"OBJECTID_1",
+"ID",
+"TWP",
+"SECTION",
+"QUAD",
+"NUM",
+"YEAR",
+"COMMENTS",
+"VALIDATION",
+"VAULT",
+"DESCRIPTION",
+"BRICK",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Storm_view/FeatureServer/8",
+"Pollution Control Structures",
+40,
+[
+"OBJECTID",
+"YEAR",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Storm_view/FeatureServer/9",
+"Inlets",
+6538,
+[
+"OBJECTID",
+"ID",
+"TWP",
+"SECTION",
+"QUAD",
+"NUM",
+"ARC",
+"COMMENTS",
+"TYPE_NAME",
+"YEAR",
+"TYPE",
+"OWNER",
+"INLET_SIZE",
+"VALIDATION",
+"Manufacturer",
+"DESCRIPTION",
+"InvertN",
+"InvertE",
+"InvertS",
+"InvertW",
+"InvertCollection",
+"STRUCTURE",
+"RINGS",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Storm_view/FeatureServer/10",
+"Private Pipe",
+2100,
+[
+"OBJECTID",
+"PIPEID",
+"USMHID",
+"DSMHID",
+"MATERIAL",
+"PIPE_HEIGHT",
+"PLANNED_SLOPE",
+"SHAPE_TYPE",
+"OWNER",
+"YEAR",
+"COMMENTS",
+"Video",
+"GlobalID",
+"Shape__Length",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Storm_view/FeatureServer/11",
+"Pipe",
+8868,
+[
+"OBJECTID",
+"PIPEID",
+"USMHID",
+"DSMHID",
+"PLANNED_SLOPE",
+"PIPE_HEIGHT",
+"LENGTH",
+"TYPE",
+"MATERIAL",
+"SHAPE_TYPE",
+"YEAR",
+"COMMENTS",
+"VALIDATION",
+"Video",
+"LOCATION",
+"FutureWorkYear",
+"GlobalID",
+"Shape__Length",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+]
+]
+},
+"b55bd4ec82f94b7cad03476e7aee9be2": {
+"st": "nd",
+"title": "Bismarck Water Utility Infrastructure View",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Water_View/FeatureServer",
+"owner": "BismarckGIS",
+"mod": "2026-06",
+"ext": [
+[
+-100.84,
+46.75
+],
+[
+-100.69,
+46.88
+]
+],
+"snip": "Comprehensive dataset representing the City of Bismarck's water utility infrastructure, including pipes, valves, hydrants, reservoirs, and a",
+"layers": [
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Water_View/FeatureServer/1",
+"Valves",
+10132,
+[
+"OBJECTID",
+"SIZE",
+"CONNECTION",
+"ZONE",
+"FutureWorkYear",
+"TYPE",
+"MANUFACTURER",
+"RESTRAINED",
+"TurnDirection",
+"STATUS",
+"OWNER",
+"Year",
+"COMMENTS",
+"NumberTurns",
+"CONDITION",
+"Bevel_Direction",
+"PRESSURE",
+"PRESSURE2",
+"BROKEN",
+"Depth",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"Operational_Issue",
+"RecordDrawing"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Water_View/FeatureServer/9",
+"Reservoirs",
+12,
+[
+"OBJECTID",
+"TAG",
+"MATERIAL",
+"TYPE",
+"YEAR_INSTA",
+"ZONE_",
+"GlobalID",
+"GALLONS",
+"DEPTH",
+"OVERFLOW_ELEV",
+"ELEVATION",
+"NAME",
+"M_GAL",
+"GlobalID_1",
+"Shape__Area",
+"Shape__Length",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Water_View/FeatureServer/0",
+"WaterMainBreaks",
+469,
+[
+"OBJECTID",
+"COMMENTS",
+"ADDRESS",
+"BREAKYEAR",
+"REPAIR_TYPE",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Water_View/FeatureServer/2",
+"Manholes",
+54,
+[
+"OBJECTID",
+"TYPE",
+"GND_ELEV",
+"OWNER",
+"Year",
+"COMMENTS",
+"GPS_Verified",
+"Manufacturer",
+"Zone",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Water_View/FeatureServer/3",
+"InvertPoints",
+9347,
+[
+"OBJECTID",
+"TYPE",
+"RESTRAINED",
+"OWNER",
+"Year",
+"COMMENTS",
+"SIZE",
+"CONNECTION",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Water_View/FeatureServer/4",
+"Hydrants",
+5007,
+[
+"OBJECTID",
+"TAG",
+"MANUFACTURER",
+"Connection",
+"GND_ELEV",
+"OWNER",
+"Year",
+"COMMENTS",
+"ENABLED",
+"GPS_Verified",
+"Model",
+"Extensions",
+"SURVEYED",
+"PSI",
+"DESCRIPTION",
+"ELEVATION",
+"MANUF_YR",
+"FLUSH_ZONE",
+"LAT",
+"LONG",
+"EASTING",
+"NORTHING",
+"SIZE",
+"PumpRequired",
+"FutureWorkYear",
+"PumpingZone",
+"Depth",
+"GlobalID",
+"PressureZone",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Water_View/FeatureServer/5",
+"Pipes",
+14742,
+[
+"OBJECTID",
+"TYPE",
+"SIZE",
+"MATERIAL",
+"COMMENTS",
+"ZONE",
+"Manufacturer",
+"LENGTH",
+"Year",
+"MATERIAL_DESC",
+"FutureWorkYear",
+"STANDARD",
+"GlobalID",
+"PressureClass",
+"SDR",
+"JOINT",
+"Shape__Length",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"Status"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Water_View/FeatureServer/6",
+"Abandoned Pipe",
+1061,
+[
+"OBJECTID_1",
+"TYPE",
+"SIZE",
+"MATERIAL",
+"OWNER",
+"COMMENTS",
+"ZONE",
+"MANUFACTUR",
+"LENGTH",
+"CHK_VALVE",
+"YR_INST",
+"Shape_STLe",
+"GlobalID",
+"Shape__Length",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Water_View/FeatureServer/7",
+"PumpStations",
+6,
+[
+"OBJECTID",
+"TAG",
+"TYPE",
+"YEAR_INSTA",
+"OWNERSHIP",
+"COMMENTS",
+"GlobalID",
+"Shape__Area",
+"Shape__Length",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Water_View/FeatureServer/8",
+"Vaults",
+12,
+[
+"OBJECTID",
+"YEAR_INSTA",
+"OWNERSHIP",
+"COMMENTS",
+"GlobalID",
+"Shape__Area",
+"Shape__Length",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+]
+]
+},
+"93d4a4d8bc1247b2a2a66683cbbee0c7": {
+"st": "nd",
+"title": "CERTs_WFL1",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/CERTs_WFL1/FeatureServer",
+"owner": "mncerts_UMN",
+"mod": "2024-06",
+"ext": [
+[
+-97.24,
+43.5
+],
+[
+-89.48,
+49.38
+]
+],
+"snip": "Justice40 demographic map for clean energy programming and outreach.",
+"layers": [
+[
+"https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/CERTs_WFL1/FeatureServer/0",
+"Justice40Tract_Clean_Energy_ExportFeature1",
+1338,
+[
+"OBJECTID",
+"GEOID10",
+"SF",
+"CF",
+"DF_PFS",
+"AF_PFS",
+"HDF_PFS",
+"DSF_PFS",
+"EBF_PFS",
+"EALR_PFS",
+"EBLR_PFS",
+"EPLR_PFS",
+"HBF_PFS",
+"LLEF_PFS",
+"LIF_PFS",
+"LMI_PFS",
+"MHVF_PFS",
+"PM25F_PFS",
+"HSEF",
+"P100_PFS",
+"P200_PFS",
+"LPF_PFS",
+"NPL_PFS",
+"RMP_PFS",
+"TSDF_PFS",
+"TPF",
+"TF_PFS",
+"UF_PFS",
+"WF_PFS",
+"M_WTR",
+"M_WKFC",
+"M_CLT",
+"M_ENY",
+"M_TRN",
+"M_HSG",
+"M_PLN",
+"M_HLTH",
+"SM_C",
+"SM_PFS",
+"EPLRLI",
+"EALRLI",
+"EBLRLI",
+"PM25LI",
+"EBLI",
+"DPMLI"
+]
+],
+[
+"https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/CERTs_WFL1/FeatureServer/1",
+"Justice40Tract_Energy_ExportFeature",
+1335,
+[
+"OBJECTID",
+"GEOID10",
+"SF",
+"CF",
+"DF_PFS",
+"AF_PFS",
+"HDF_PFS",
+"DSF_PFS",
+"EBF_PFS",
+"EALR_PFS",
+"EBLR_PFS",
+"EPLR_PFS",
+"HBF_PFS",
+"LLEF_PFS",
+"LIF_PFS",
+"LMI_PFS",
+"PM25F_PFS",
+"HSEF",
+"P100_PFS",
+"P200_I_PFS",
+"AJDLI_ET",
+"LPF_PFS",
+"KP_PFS",
+"NPL_PFS",
+"RMP_PFS",
+"TSDF_PFS",
+"TPF",
+"TF_PFS",
+"UF_PFS",
+"WF_PFS",
+"UST_PFS",
+"N_WTR",
+"N_WKFC",
+"N_CLT",
+"N_ENY",
+"N_TRN",
+"N_HSG",
+"N_PLN",
+"N_HLTH",
+"SN_C",
+"SN_T",
+"DLI",
+"ALI",
+"PLHSE",
+"LMILHSE"
+]
+],
+[
+"https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/CERTs_WFL1/FeatureServer/2",
+"Justice40 Trac_Disadvantaged_ExportFeature",
+1335,
+[
+"FID",
+"GEOID10",
+"SF",
+"CF",
+"DF_PFS",
+"AF_PFS",
+"HDF_PFS",
+"DSF_PFS",
+"EBF_PFS",
+"EALR_PFS",
+"EBLR_PFS",
+"EPLR_PFS",
+"HBF_PFS",
+"LLEF_PFS",
+"LIF_PFS",
+"LMI_PFS",
+"PM25F_PFS",
+"HSEF",
+"P100_PFS",
+"P200_I_PFS",
+"AJDLI_ET",
+"LPF_PFS",
+"KP_PFS",
+"NPL_PFS",
+"RMP_PFS",
+"TSDF_PFS",
+"TPF",
+"TF_PFS",
+"UF_PFS",
+"WF_PFS",
+"UST_PFS",
+"N_WTR",
+"N_WKFC",
+"N_CLT",
+"N_ENY",
+"N_TRN",
+"N_HSG",
+"N_PLN",
+"N_HLTH",
+"SN_C",
+"SN_T",
+"DLI",
+"ALI",
+"PLHSE",
+"LMILHSE"
+]
+]
+]
+},
+"4b6ed3dcc9294f5ab906f40980b672cb": {
+"st": "nd",
+"title": "SpotBlight",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/JVhcJQfCdTgGR2OL/arcgis/rest/services/SpotBlight/FeatureServer",
+"owner": "Aleesha",
+"mod": "2023-05",
+"ext": [
+[
+-101.32,
+48.18
+],
+[
+-101.21,
+48.24
+]
+],
+"snip": "Spot blight properties",
+"layers": [
+[
+"https://services6.arcgis.com/JVhcJQfCdTgGR2OL/arcgis/rest/services/SpotBlight/FeatureServer/0",
+"Spot Blight",
+36,
+[
+"OBJECTID",
+"featid",
+"parcelid",
+"HouseNum",
+"Project",
+"Misc",
+"Address",
+"Name",
+"SFQC_Com",
+"Comments",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"23001ef7941c43f4baf7106a6f4c1e0f": {
+"st": "nd",
+"title": "MPCA Solid Waste Sites and Monitoring",
+"type": "Feature Service",
+"url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_pca/util_solid_waste/FeatureServer",
+"owner": "commons_etl_user",
+"mod": "2026-12",
+"ext": [
+[
+-97.23,
+43.5
+],
+[
+-89.53,
+49.37
+]
+],
+"snip": "These data are intended to inform environmental research and public inquiries.",
+"layers": [
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_pca/util_solid_waste/FeatureServer/0",
+"MPCA Solid Waste Monitoring",
+2875,
+[
+"objectid",
+"item_id",
+"ai_id",
+"ai_name",
+"int_doc_id",
+"si_cat",
+"si_cat_desc",
+"si_type",
+"si_type_desc",
+"si_designation",
+"si_desc",
+"si_status",
+"permit",
+"act_id",
+"act_class_desc",
+"act_type_code",
+"act_type_desc",
+"effective_flag",
+"expired_flag",
+"effective_start_date",
+"effective_end_date",
+"expiration_date",
+"address1",
+"address2",
+"city",
+"state",
+"zip",
+"county",
+"latitude",
+"longitude",
+"coord_collect_meth_desc"
+]
+],
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_pca/util_solid_waste/FeatureServer/1",
+"MPCA Solid Waste Sites",
+1772,
+[
+"objectid",
+"item_id",
+"ai_id",
+"ai_name",
+"int_doc_id",
+"si_type",
+"si_cat",
+"si_cat_desc",
+"si_type_desc",
+"si_status",
+"permit",
+"act_id",
+"act_class_desc",
+"act_type_code",
+"act_type_desc",
+"address1",
+"address2",
+"city",
+"state",
+"zip",
+"county",
+"latitude",
+"longitude",
+"coord_collect_meth_desc"
+]
+]
+]
+},
+"90731dc1d2274e998bbda8dec1cca0d5": {
+"st": "nd",
+"title": "Mall Demolition",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/t2tplTEKxuL7eSvF/arcgis/rest/services/Mall_Demolition/FeatureServer",
+"owner": "CityOfMoorheadMN",
+"mod": "2023-08",
+"ext": [
+[
+-96.78,
+46.87
+],
+[
+-96.77,
+46.88
+]
+],
+"snip": "Current demolition areas identified at Center Mall.",
+"layers": [
+[
+"https://services.arcgis.com/t2tplTEKxuL7eSvF/arcgis/rest/services/Mall_Demolition/FeatureServer/0",
+"Demolition Areas",
+5,
+[
+"OBJECTID",
+"Phase",
+"Notes",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"64f6de3acf4549f4a87ca0b963e4c367": {
+"st": "nd",
+"title": "MPCA Solid Waste",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/g6eV2CrSSwCZj8Mc/arcgis/rest/services/MPCA_Solid_Waste/FeatureServer",
+"owner": "NBarNahoum_ARO",
+"mod": "2025-07",
+"ext": [
+[
+-97.24,
+43.5
+],
+[
+-89.49,
+49.38
+]
+],
+"snip": "MPCA Solid Waste: Monitoring, Sites, Institutional Controls",
+"layers": [
+[
+"https://services3.arcgis.com/g6eV2CrSSwCZj8Mc/arcgis/rest/services/MPCA_Solid_Waste/FeatureServer/0",
+"Solid Waste Sites",
+1372,
+[
+"OBJECTID",
+"item_id",
+"ai_id",
+"ai_name",
+"int_doc_id",
+"si_type",
+"si_cat",
+"si_cat_desc",
+"si_type_desc",
+"si_status",
+"permit",
+"act_id",
+"act_class_desc",
+"act_type_code",
+"act_type_desc",
+"address1",
+"address2",
+"city",
+"state",
+"zip",
+"county",
+"latitude",
+"longitude",
+"coord_collect_meth_desc"
+]
+],
+[
+"https://services3.arcgis.com/g6eV2CrSSwCZj8Mc/arcgis/rest/services/MPCA_Solid_Waste/FeatureServer/1",
+"Solid Waste Monitoring",
+2863,
+[
+"OBJECTID",
+"item_id",
+"ai_id",
+"ai_name",
+"int_doc_id",
+"si_cat",
+"si_cat_desc",
+"si_type",
+"si_type_desc",
+"si_designation",
+"si_desc",
+"si_status",
+"permit",
+"act_id",
+"act_class_desc",
+"act_type_code",
+"act_type_desc",
+"effective_flag",
+"expired_flag",
+"effective_start_date",
+"effective_end_date",
+"expiration_date",
+"address1",
+"address2",
+"city",
+"state",
+"zip",
+"county",
+"latitude",
+"longitude",
+"coord_collect_meth_desc"
+]
+],
+[
+"https://services3.arcgis.com/g6eV2CrSSwCZj8Mc/arcgis/rest/services/MPCA_Solid_Waste/FeatureServer/3",
+"Institutional Controls Locations",
+1449,
+[
+"OBJECTID",
+"item_id",
+"ai_id",
+"int_doc_id",
+"si_type",
+"si_cat",
+"si_id",
+"si_cat_desc",
+"si_type_desc",
+"ai_name",
+"ai_program",
+"ai_prg_code",
+"ic_site_type",
+"ic_id",
+"ic_name",
+"control_type",
+"acreage",
+"parcel_list",
+"bond_apprp_id",
+"ic_recording_num",
+"inspection_reqd_flag",
+"ic_signed",
+"ic_recorded",
+"ic_terminated",
+"count_inspections",
+"last_inspection",
+"comments",
+"address1",
+"address2",
+"city_name",
+"state_code",
+"zip_code",
+"county_name",
+"county_code",
+"ctu_code",
+"ctu_name",
+"cong_dist",
+"house_dist",
+"senate_dist",
+"huc8",
+"huc8_name",
+"huc10",
+"huc12",
+"huc12_name",
+"dwsma_code"
+]
+],
+[
+"https://services3.arcgis.com/g6eV2CrSSwCZj8Mc/arcgis/rest/services/MPCA_Solid_Waste/FeatureServer/4",
+"Institutional Controls Areas",
+1038,
+[
+"OBJECTID",
+"item_id",
+"ai_id",
+"int_doc_id",
+"si_type",
+"si_cat",
+"si_id",
+"si_cat_desc",
+"si_type_desc",
+"ai_name",
+"ai_program",
+"ai_prg_code",
+"ic_site_type",
+"ic_id",
+"ic_name",
+"control_type",
+"acreage",
+"parcel_list",
+"bond_apprp_id",
+"ic_recording_num",
+"inspection_reqd_flag",
+"ic_signed",
+"ic_recorded",
+"ic_terminated",
+"count_inspections",
+"last_inspection",
+"comments",
+"address1",
+"address2",
+"city_name",
+"state_code",
+"zip_code",
+"county_name",
+"county_code",
+"ctu_code",
+"ctu_name",
+"cong_dist",
+"house_dist",
+"senate_dist",
+"huc8",
+"huc8_name",
+"huc10",
+"huc12",
+"huc12_name",
+"dwsma_code"
+]
+],
+[
+"https://services3.arcgis.com/g6eV2CrSSwCZj8Mc/arcgis/rest/services/MPCA_Solid_Waste/FeatureServer/5",
+"MN State",
+1,
+[
+"OBJECTID",
+"STATE",
+"AgricultureOverview",
+"CensusofAgriculture",
+"FIA_TPO_RerpotingTool",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"f24c1f2b315a43549a494a7cefc643b1": {
+"st": "nd",
+"title": "Minnesota Wetland Banking Program Easements",
+"type": "Feature Service",
+"url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_bwsr/bdry_wetland_banking_easements/FeatureServer",
+"owner": "commons_etl_user",
+"mod": "2026-12",
+"ext": [
+[
+-97.23,
+43.5
+],
+[
+-89.53,
+49.37
+]
+],
+"snip": "The purpose of this spatial data layer is to depict the approximate boundaries of lands protected by State of Minnesota conservation easemen",
+"layers": [
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_bwsr/bdry_wetland_banking_easements/FeatureServer/0",
+"Bdry Wetland Banking Easements",
+584,
+[
+"objectid",
+"county",
+"siteid",
+"easement_number",
+"easement_id",
+"acres",
+"instrument_type",
+"recording_date",
+"boundry_origin",
+"description",
+"updated_date",
+"label",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"013df86de76f4ceca84d5717c53ef64a": {
+"st": "nd",
+"title": "Minnesota Minerals",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/SR1muQK0r6SVF2nb/arcgis/rest/services/Minnesota_Minerals/FeatureServer",
+"owner": "kmk299_CUGIS",
+"mod": "2023-02",
+"ext": [
+[
+-96.73,
+43.5
+],
+[
+-89.58,
+49.32
+]
+],
+"snip": "This digest of the complex mineral resources database is intended\nfor use as reference material supporting mineral resource and\nenvironmenta",
+"layers": [
+[
+"https://services1.arcgis.com/SR1muQK0r6SVF2nb/arcgis/rest/services/Minnesota_Minerals/FeatureServer/0",
+"Minnesota_Minerals",
+2339,
+[
+"FID",
+"dep_id",
+"url",
+"mrds_id",
+"mas_id",
+"site_name",
+"latitude",
+"longitude",
+"region",
+"country",
+"state",
+"county",
+"com_type",
+"commod1",
+"commod2",
+"commod3",
+"oper_type",
+"dep_type",
+"prod_size",
+"dev_stat",
+"ore",
+"gangue",
+"other_matl",
+"orebody_fm",
+"work_type",
+"model",
+"alteration",
+"conc_proc",
+"names",
+"ore_ctrl",
+"reporter",
+"hrock_unit",
+"hrock_type",
+"arock_unit",
+"arock_type",
+"structure",
+"tectonic",
+"ref",
+"yfp_ba",
+"yr_fst_prd",
+"ylp_ba",
+"yr_lst_prd",
+"dy_ba",
+"disc_yr",
+"prod_yrs"
+]
+]
+]
+},
+"cd5612df33074951946be35f7bae0eb2": {
+"st": "nd",
+"title": "Special_Flood_Hazard_Area_SFHA_Burleigh_County_ND",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/8r0lsT7QHelkANsD/arcgis/rest/services/Special_Flood_Hazard_Area_SFHA_Burleigh_County_ND/FeatureServer",
+"owner": "BurleighCounty",
+"mod": "2026-06",
+"ext": [
+[
+-100.96,
+46.64
+],
+[
+-100.25,
+47.16
+]
+],
+"snip": "This layer displays Burleigh County's Special Flood Hazard Area (SFHA). The SFHA was created by selecting out the 100 year flood plain in Bu",
+"layers": [
+[
+"https://services2.arcgis.com/8r0lsT7QHelkANsD/arcgis/rest/services/Special_Flood_Hazard_Area_SFHA_Burleigh_County_ND/FeatureServer/0",
+"Special_Flood_Hazard_Area_SFHA",
+737,
+[
+"OBJECTID",
+"TYPE",
+"Flood_Zone",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"39ccf9855a5846dba10982a2d1c60c93": {
+"st": "nd",
+"title": "Building Permit Activity",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Map1/FeatureServer",
+"owner": "BismarckGIS",
+"mod": "2025-05",
+"ext": [
+[
+-100.89,
+46.71
+],
+[
+-100.65,
+46.93
+]
+],
+"snip": "This layer shows all building permit activity in the City of Bismarck's jurisdiction for the last 5 years.",
+"layers": [
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Map1/FeatureServer/0",
+"BuildingPermitMain",
+22817,
+[
+"OBJECTID",
+"STATUS",
+"PREFIX",
+"YRMO",
+"SEQ_NO",
+"PERMIT_NO",
+"APPLICATION_NO",
+"PLANCHECK_NO",
+"REFERENCE_NO",
+"APPLIED",
+"APPLIED_BY",
+"APPROVED",
+"APPROVED_BY",
+"ISSUED",
+"ISSUED_BY",
+"FINALED",
+"FINALED_BY",
+"EXPIRED",
+"EXPIRED_BY",
+"VALID_FOR",
+"PARENT_PROJECT_NO",
+"PARENT_PERMIT_NO",
+"PermitType",
+"PermitSubType",
+"STATUS_1",
+"OCCUPANCY_TYPE",
+"GROUPCODE",
+"ZONING_CODE1",
+"ZONING_CODE2",
+"CONST_TYPE",
+"SITE_LOT_NO",
+"SITE_BLOCK",
+"SITE_TRACT",
+"SITE_SUBDIVISION",
+"SITE_DESCRIPTION",
+"TAX_RATE_AREA",
+"SCHOOL",
+"CENSUS",
+"FWDODGE",
+"SITE_APN",
+"SITE_ADDR",
+"SITE_NUMBER",
+"SITE_STREETID",
+"SITE_STREETNAME",
+"SITE_UNIT_NO"
+]
+]
+]
+},
+"093ffca65b4e47dfab9034bd99255791": {
+"st": "nd",
+"title": "Tax Parcels",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/pEosvuftL1Kgj1UF/arcgis/rest/services/Tax_Parcels/FeatureServer",
+"owner": "kwikstrom_PWA",
+"mod": "2025-12",
+"ext": [
+[
+-96.84,
+46.63
+],
+[
+-96.17,
+47.15
+]
+],
+"snip": "Authoritative parcel lineage web service providing current tax parcels and historical record features used to trace how parcels were created",
+"layers": [
+[
+"https://services.arcgis.com/pEosvuftL1Kgj1UF/arcgis/rest/services/Tax_Parcels/FeatureServer/1",
+"Tax",
+36981,
+[
+"OBJECTID",
+"Name",
+"CreatedByRecord",
+"RetiredByRecord",
+"StatedArea",
+"StatedAreaUnit",
+"CalculatedArea",
+"GlobalID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"LegalStartDate",
+"LegalEndDate",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"bdf12625cf594a0a9b288669b1a27056": {
+"st": "nd",
+"title": "Records",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/pEosvuftL1Kgj1UF/arcgis/rest/services/Records/FeatureServer",
+"owner": "kwikstrom_PWA",
+"mod": "2026-01",
+"ext": [
+[
+-96.84,
+46.63
+],
+[
+-96.17,
+47.15
+]
+],
+"snip": "Authoritative parcel lineage web service providing current tax parcels and historical record features used to trace how parcels were created",
+"layers": [
+[
+"https://services.arcgis.com/pEosvuftL1Kgj1UF/arcgis/rest/services/Records/FeatureServer/0",
+"Records",
+4322,
+[
+"OBJECTID",
+"Name",
+"RecordType",
+"RecordedDate",
+"GlobalID",
+"ParcelCount",
+"RetiredParcelCount",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"f3e3743d3968484587aed41a97632909": {
+"st": "nd",
+"title": "Section Quadrants ",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/CPSmaVdVctqO5Kqp/arcgis/rest/services/Section_Lines/FeatureServer",
+"owner": "JamestownEngineering",
+"mod": "2023-11",
+"ext": [
+[
+-98.88,
+46.83
+],
+[
+-98.51,
+46.99
+]
+],
+"snip": "The CADNSDI or the Cadastral Publication Data Standard is the cadastral data component of the NSDI.  This is the publication guideline for c",
+"layers": [
+[
+"https://services8.arcgis.com/CPSmaVdVctqO5Kqp/arcgis/rest/services/Section_Lines/FeatureServer/0",
+"Section_Lines",
+680,
+[
+"FID",
+"OBJECTID",
+"PLSSID",
+"REFGRIDNO",
+"REFGRIDNOM",
+"REFGRIDDUP",
+"QSECTION",
+"SHAPE_Leng",
+"SHAPE_Area",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"748d7a951de44568ab0a3b97dd2d8319": {
+"st": "nd",
+"title": "Sections",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/CPSmaVdVctqO5Kqp/arcgis/rest/services/Sections/FeatureServer",
+"owner": "JamestownEngineering",
+"mod": "2023-11",
+"ext": [
+[
+-98.89,
+46.83
+],
+[
+-98.5,
+46.99
+]
+],
+"snip": "The CADNSDI or the Cadastral Publication Data Standard is the cadastral data component of the NSDI.  This is the publication guideline for c",
+"layers": [
+[
+"https://services8.arcgis.com/CPSmaVdVctqO5Kqp/arcgis/rest/services/Sections/FeatureServer/0",
+"Sections",
+180,
+[
+"FID",
+"OBJECTID",
+"FRSTDIVID",
+"FRSTDIVNO",
+"FRSTDIVDUP",
+"FRSTDIVTYP",
+"FRSTDIVTXT",
+"PLSSID",
+"FRSTDIVLAB",
+"SURVTYP",
+"SURVTYPTXT",
+"SHAPE_Leng",
+"SHAPE_Area",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"1f3685e9ae7242e3bca8319bc60b9d2c": {
+"st": "nd",
+"title": "Township, Range, and Section (TRS) Boundaries, Minnesota",
+"type": "Feature Service",
+"url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_mngeo/plan_mngeo_trs/FeatureServer",
+"owner": "commons_etl_user",
+"mod": "2026-09",
+"ext": [
+[
+-97.5,
+43
+],
+[
+-89,
+49.5
+]
+],
+"snip": "Many irregularities occur when the theory of the PLSS is applied to land surveys on the ground. However, the PLSS acts today as the structur",
+"layers": [
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_mngeo/plan_mngeo_trs/FeatureServer/0",
+"Trs",
+86425,
+[
+"objectid",
+"area1",
+"perimeter",
+"trs_",
+"trs_id",
+"fips_coun",
+"coun",
+"town",
+"rang",
+"dir",
+"sect",
+"fraction_t",
+"twp_label",
+"coun_uc",
+"coun_lc",
+"coun_ab",
+"state",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_mngeo/plan_mngeo_trs/FeatureServer/1",
+"Tr",
+2592,
+[
+"objectid",
+"area1",
+"perimeter",
+"tr_",
+"tr_id",
+"town",
+"rang",
+"dir",
+"fraction_t",
+"twp_label",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_mngeo/plan_mngeo_trs/FeatureServer/2",
+"Cty",
+104,
+[
+"objectid",
+"area1",
+"perimeter",
+"cty_",
+"cty_id",
+"fips_coun",
+"coun",
+"coun_uc",
+"coun_lc",
+"coun_ab",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_mngeo/plan_mngeo_trs/FeatureServer/3",
+"Ctr",
+2760,
+[
+"objectid",
+"area1",
+"perimeter",
+"ctr_",
+"ctr_id",
+"fips_coun",
+"coun",
+"town",
+"rang",
+"dir",
+"fraction_t",
+"twp_label",
+"coun_uc",
+"coun_lc",
+"coun_ab",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_mngeo/plan_mngeo_trs/FeatureServer/4",
+"Bndy",
+18,
+[
+"objectid",
+"area1",
+"perimeter",
+"bndy_",
+"bndy_id",
+"state",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"b69e16f09cea4d1a95ec129f1d1ac300": {
+"st": "nd",
+"title": "Remote Sensing Analysis of Crop Residue Levels and Cover Crop Emergence",
+"type": "Feature Service",
+"url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_bwsr/env_cov_crop_res/FeatureServer",
+"owner": "commons_etl_user",
+"mod": "2026-09",
+"ext": [
+[
+-96.82,
+43.44
+],
+[
+-90.84,
+49.27
+]
+],
+"snip": "The purpose of this work is to develop a long-term program to systematically collect data concerning crop residue cover in spring and cover ",
+"layers": [
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_bwsr/env_cov_crop_res/FeatureServer/0",
+"Cover Crop Residue Huc12",
+5684,
+[
+"objectid",
+"minor5",
+"minor_name",
+"major",
+"major_name",
+"residu2016",
+"residu2017",
+"residu2018",
+"residu2019",
+"residu2020",
+"residu2021",
+"residu2022",
+"residu2023",
+"residu2024",
+"residu2025",
+"covacr2016",
+"ccp_rc2016",
+"covacr2018",
+"covacr2019",
+"covacr2020",
+"covacr2021",
+"covacr2022",
+"covacr2023",
+"covacr2024",
+"covacr2025",
+"ccp_rc2018",
+"ccp_rc2019",
+"ccp_rc2020",
+"ccp_rc2021",
+"ccp_rc2022",
+"ccp_rc2023",
+"ccp_rc2024",
+"ccp_rc2025",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_bwsr/env_cov_crop_res/FeatureServer/1",
+"Cover Crop Residue Counties",
+87,
+[
+"objectid",
+"coun",
+"cty_name",
+"cty_abbr",
+"cty_fips",
+"residu2016",
+"residu2017",
+"residu2018",
+"residu2019",
+"residu2020",
+"residu2021",
+"residu2022",
+"residu2023",
+"residu2024",
+"residu2025",
+"covacr2016",
+"covacr2018",
+"covacr2019",
+"covacr2020",
+"covacr2021",
+"covacr2022",
+"covacr2023",
+"covacr2024",
+"covacr2025",
+"ccp_rc2016",
+"ccp_rc2018",
+"ccp_rc2019",
+"ccp_rc2020",
+"ccp_rc2021",
+"ccp_rc2022",
+"ccp_rc2023",
+"ccp_rc2024",
+"ccp_rc2025",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_bwsr/env_cov_crop_res/FeatureServer/2",
+"Cover Crop Residue Agroecoregion",
+35,
+[
+"objectid",
+"ageco_new",
+"id_key",
+"residu2016",
+"residu2017",
+"residu2018",
+"residu2019",
+"residu2020",
+"residu2021",
+"residu2022",
+"residu2023",
+"residu2024",
+"residu2025",
+"covacr2016",
+"covacr2018",
+"covacr2019",
+"covacr2020",
+"covacr2021",
+"covacr2022",
+"covacr2023",
+"covacr2024",
+"covacr2025",
+"ccp_rc2016",
+"ccp_rc2018",
+"ccp_rc2019",
+"ccp_rc2020",
+"ccp_rc2021",
+"ccp_rc2022",
+"ccp_rc2023",
+"ccp_rc2024",
+"ccp_rc2025",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_bwsr/env_cov_crop_res/FeatureServer/3",
+"Cover Crop Residue 1W1P",
+60,
+[
+"objectid",
+"acres",
+"sq_miles",
+"id",
+"plan_number",
+"plan_name",
+"bc_name",
+"cws_name",
+"plan_start_year",
+"status",
+"board_approval_date",
+"plan_range",
+"plan_website",
+"link_to_plan",
+"esri_oid",
+"residu2017",
+"residu2018",
+"residu2019",
+"residu2020",
+"residu2021",
+"residu2022",
+"residu2023",
+"residu2024",
+"residu2025",
+"covacr2018",
+"covacr2019",
+"covacr2020",
+"covacr2021",
+"covacr2022",
+"covacr2023",
+"covacr2024",
+"covacr2025",
+"ccp_rc2018",
+"ccp_rc2019",
+"ccp_rc2020",
+"ccp_rc2021",
+"ccp_rc2022",
+"ccp_rc2023",
+"ccp_rc2024",
+"ccp_rc2025",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"706ec8bdb2f449e8abb743dc9979abbd": {
+"st": "nd",
+"title": "IndividualAssistance_report",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/t2tplTEKxuL7eSvF/arcgis/rest/services/IndividualAssistance_report_6f92aeb935b643e39a4cbc1bbe08e12c/FeatureServer",
+"owner": "CityOfMoorheadMN",
+"mod": "2023-04",
+"ext": [
+[
+-96.99,
+46.77
+],
+[
+-96.49,
+46.98
+]
+],
+"snip": "A layer view used to collect damage report from a windshield assessment or the general public.",
+"layers": [
+[
+"https://services.arcgis.com/t2tplTEKxuL7eSvF/arcgis/rest/services/IndividualAssistance_report_6f92aeb935b643e39a4cbc1bbe08e12c/FeatureServer/0",
+"Damage Reports",
+null,
+[
+"objectid",
+"globalid",
+"incident_id",
+"incident_datetime",
+"horaccuracy",
+"lat",
+"lon",
+"unit_suite",
+"city",
+"state_territory",
+"county",
+"county_label",
+"tribeconfirm",
+"tribe",
+"zip",
+"incident_type",
+"other_incident",
+"immediate_needs",
+"immediateneeds_desc",
+"owner_renter",
+"insurance_yesno",
+"assessment_level",
+"inaccessible_des",
+"inaccesible_homes_count",
+"dwelling_type",
+"impacted_units",
+"primary_residence",
+"functional_utilities",
+"email",
+"user_type",
+"assessment",
+"review_reason",
+"review_flag",
+"status_survey",
+"water_depth",
+"water_location",
+"narrative",
+"survey_version",
+"survey_type",
+"assessment_datetime",
+"uri_deviceid_calculate",
+"created_user_prior",
+"created_date_prior",
+"last_edited_user_prior",
+"last_edited_date_prior"
+]
+]
+]
+},
+"7380fc9786d040fb87bbe7da0d186c85": {
+"st": "nd",
+"title": "MPCA Remediation Activities and Institutional Controls",
+"type": "Map Service",
+"url": "https://pca-gis02.pca.state.mn.us/arcgis/rest/services/agol/remediation_ic/MapServer",
+"owner": "jason.ewert_mpca",
+"mod": "2022-01",
+"ext": [
+[
+-97.22,
+43.5
+],
+[
+-89.6,
+49.34
+]
+],
+"snip": "Remediation sites and institutional controls. ",
+"layers": [
+[
+"https://pca-gis02.pca.state.mn.us/arcgis/rest/services/agol/remediation_ic/MapServer/0",
+"sites with institutional controls",
+1669,
+[
+"item_id",
+"ai_id",
+"int_doc_id",
+"si_type",
+"si_cat",
+"si_id",
+"si_cat_desc",
+"si_type_desc",
+"ai_name",
+"ai_program",
+"ai_prg_code",
+"ic_site_type",
+"ic_id",
+"ic_name",
+"control_type",
+"acreage",
+"parcel_list",
+"bond_apprp_id",
+"ic_recording_num",
+"inspection_reqd_flag",
+"ic_signed",
+"ic_recorded",
+"ic_terminated",
+"count_inspections",
+"last_inspection",
+"comments",
+"address1",
+"address2",
+"city_name",
+"state_code",
+"zip_code",
+"county_name",
+"county_code",
+"ctu_code",
+"ctu_name",
+"cong_dist",
+"house_dist",
+"senate_dist",
+"huc8",
+"huc8_name",
+"huc10",
+"huc12",
+"huc12_name",
+"dwsma_code",
+"dwsma_name"
+]
+],
+[
+"https://pca-gis02.pca.state.mn.us/arcgis/rest/services/agol/remediation_ic/MapServer/1",
+"remediation sites",
+38726,
+[
+"OBJECTID",
+"item_id",
+"ai_id",
+"si_cat",
+"si_id",
+"project_id",
+"ai_name",
+"project_type",
+"project_name",
+"si_type",
+"site_type",
+"acreage",
+"address1",
+"address2",
+"city",
+"state",
+"zip",
+"loc_desc",
+"county",
+"cong_dist",
+"house_dist",
+"senate_dist",
+"huc8",
+"huc8_name",
+"huc10",
+"huc12",
+"huc12_name",
+"dwsma_code",
+"dwsma_name",
+"latitude",
+"longitude",
+"method_desc",
+"status",
+"project_managers",
+"hydrologists",
+"npl",
+"plp",
+"bpet",
+"bvic",
+"sems",
+"unp_dump",
+"federal_reg",
+"fed_state_reg",
+"state_reg",
+"non_reg"
+]
+],
+[
+"https://pca-gis02.pca.state.mn.us/arcgis/rest/services/agol/remediation_ic/MapServer/2",
+"institutional control areas",
+1429,
+[
+"OBJECTID",
+"item_id",
+"ai_id",
+"int_doc_id",
+"si_type",
+"si_cat",
+"si_id",
+"si_cat_desc",
+"si_type_desc",
+"ai_name",
+"ai_program",
+"ai_prg_code",
+"ic_site_type",
+"ic_id",
+"ic_name",
+"control_type",
+"acreage",
+"parcel_list",
+"bond_apprp_id",
+"ic_recording_num",
+"inspection_reqd_flag",
+"ic_signed",
+"ic_recorded",
+"ic_terminated",
+"count_inspections",
+"last_inspection",
+"comments",
+"address1",
+"address2",
+"city_name",
+"state_code",
+"zip_code",
+"county_name",
+"county_code",
+"ctu_code",
+"ctu_name",
+"cong_dist",
+"house_dist",
+"senate_dist",
+"huc8",
+"huc8_name",
+"huc10",
+"huc12",
+"huc12_name",
+"dwsma_code"
+]
+]
+]
+},
+"53bfdc20c89a4aff863706b8cc0a8d0a": {
+"st": "nd",
+"title": "MPCA Remediation Sites",
+"type": "Feature Service",
+"url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_pca/env_remediation_sites/FeatureServer",
+"owner": "commons_etl_user",
+"mod": "2026-12",
+"ext": [
+[
+-97.23,
+43.5
+],
+[
+-89.53,
+49.37
+]
+],
+"snip": "The attributes and locations of remediation sites provide information and context to support decisions on environmental cleanup, emergency m",
+"layers": [
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_pca/env_remediation_sites/FeatureServer/0",
+"MPCA Remediation Sites",
+38725,
+[
+"objectid",
+"item_id",
+"ai_id",
+"si_cat",
+"si_id",
+"project_id",
+"ai_name",
+"project_type",
+"project_name",
+"si_type",
+"site_type",
+"acreage",
+"address1",
+"address2",
+"city",
+"state",
+"zip",
+"loc_desc",
+"county",
+"cong_dist",
+"house_dist",
+"senate_dist",
+"huc8",
+"huc8_name",
+"huc10",
+"huc12",
+"huc12_name",
+"dwsma_code",
+"dwsma_name",
+"latitude",
+"longitude",
+"method_desc",
+"status",
+"project_managers",
+"hydrologists",
+"npl",
+"plp",
+"bpet",
+"bvic",
+"sems",
+"unp_dump",
+"federal_reg",
+"fed_state_reg",
+"state_reg",
+"non_reg"
+]
+]
+]
+},
+"a4394340bbf54f62a1293ac226120773": {
+"st": "nd",
+"title": "What's In My Neighborhood Sites",
+"type": "Feature Service",
+"url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_pca/env_my_neighborhood/FeatureServer",
+"owner": "commons_etl_user",
+"mod": "2026-12",
+"ext": [
+[
+-97.26,
+43.44
+],
+[
+-89.51,
+49.37
+]
+],
+"snip": "The data set was created as part of the Minnesota Pollution Control Agency's What's in My Neighborhood web application, which allows for pub",
+"layers": [
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_pca/env_my_neighborhood/FeatureServer/0",
+"My Neighborhood Sites",
+191678,
+[
+"objectid",
+"site_id",
+"name",
+"active_flag",
+"address_street",
+"address_city",
+"address_state",
+"address_zip",
+"city",
+"county",
+"cong_district",
+"senate_district",
+"house_district",
+"huc8",
+"watershed_name",
+"site_url",
+"activity",
+"activity_list",
+"mpca_id",
+"mpca_id_list",
+"program_code_list",
+"program_name",
+"program_name_list",
+"industrial_classification",
+"ic_flag",
+"latitude",
+"longitude",
+"coord_collect_method_code",
+"coord_collect_method_name"
+]
+]
+]
+},
+"a18a475e17dd458e86388183e1db4aa8": {
+"st": "nd",
+"title": "Minnesota Licensed Nursing and Boarding Care Homes",
+"type": "Feature Service",
+"url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_mngeo/health_facility_nursing_boarding/FeatureServer",
+"owner": "commons_etl_user",
+"mod": "2026-09",
+"ext": [
+[
+-97.23,
+43.5
+],
+[
+-89.53,
+49.37
+]
+],
+"snip": "To provide state agencies and the general public with a basic overview of the locations of nursing and boarding homes that serve the general",
+"layers": [
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_mngeo/health_facility_nursing_boarding/FeatureServer/0",
+"Health Facility Nursing Boarding",
+359,
+[
+"objectid",
+"hfid",
+"name",
+"address",
+"city",
+"state",
+"zip",
+"telephone",
+"adminstrator",
+"license_type",
+"provider_type"
+]
+]
+]
+},
+"fb9e0b7e923c4e5f8a52c716dfe06d76": {
+"st": "nd",
+"title": "NDGISHUB Landmarks GNIS",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Landmarks_GNIS/FeatureServer",
+"owner": "NDGISHub",
+"mod": "2026-05",
+"ext": [
+[
+-104.05,
+45.94
+],
+[
+-96.59,
+49.0
+]
+],
+"snip": "The Geographic Names Information System contains information about physical and cultural geographic features of all types in the United Stat",
+"layers": [
+[
+"https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Landmarks_GNIS/FeatureServer/0",
+"Landmarks GNIS",
+5346,
+[
+"OBJECTID",
+"FEATURE_ID",
+"FEATURE_NAME",
+"FEATURE_CLASS",
+"STATE_NAME",
+"STATE_NUMERIC",
+"COUNTY_NAME",
+"COUNTY_NUMERIC",
+"MAP_NAME",
+"DATE_CREATED",
+"DATE_EDITED",
+"BGN_TYPE",
+"BGN_AUTHORITY",
+"BGN_DATE",
+"PRIM_LAT_DMS",
+"PRIM_LONG_DMS",
+"PRIM_LAT_DEC",
+"PRIM_LONG_DEC",
+"SOURCE_LAT_DMS",
+"SOURCE_LONG_DMS",
+"SOURCE_LAT_DEC",
+"SOURCE_LONG_DEC"
+]
+]
+]
+},
+"d628f0b23ba54582818b70c45256da58": {
+"st": "nd",
+"title": "Souris River Native Lands API",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/FOAjZu7OcdPEtbC0/arcgis/rest/services/Souris_River_Native_Lands_API/FeatureServer",
+"owner": "IJC_Authoritative",
+"mod": "2025-03",
+"ext": [
+[
+-104.79,
+47.7
+],
+[
+-98.95,
+50.55
+]
+],
+"snip": "Souris River Basin: This feature layer represents transboundary river basins along the shared Canada-U.S. boundary, derived through the Inte",
+"layers": [
+[
+"https://services2.arcgis.com/FOAjZu7OcdPEtbC0/arcgis/rest/services/Souris_River_Native_Lands_API/FeatureServer/0",
+"Souris_NLAPI_Clip",
+8,
+[
+"OBJECTID",
+"Name",
+"ID",
+"Slug",
+"description",
+"color",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"56cea28c38114c3e9f772e2f72eab35e": {
+"st": "nd",
+"title": "Address Locations plus ZIP4, Opt-In Open Counties, Minnesota",
+"type": "Feature Service",
+"url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_mngeo/loc_addresses_zip9_open/FeatureServer",
+"owner": "commons_etl_user",
+"mod": "2026-09",
+"ext": [
+[
+-97.23,
+43.5
+],
+[
+-89.53,
+49.37
+]
+],
+"snip": "This dataset provides additional value to the source data by appending the Zip+4 attribute code to opt-in open address points.",
+"layers": [
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_mngeo/loc_addresses_zip9_open/FeatureServer/0",
+"USPS Matched",
+1929626,
+[
+"objectid",
+"addnum_pre",
+"add_number",
+"addnum_suf",
+"addno_full",
+"st_premod",
+"st_predir",
+"st_pretyp",
+"st_presep",
+"st_name",
+"st_postyp",
+"st_posdir",
+"st_posmod",
+"stnam_full",
+"building",
+"floor",
+"unit",
+"room",
+"seat",
+"addtl_loc",
+"subaddress",
+"landmkname",
+"county",
+"inc_muni",
+"post_city",
+"census_plc",
+"uninc_comm",
+"nbrhd_comm",
+"natamarea",
+"natamsub",
+"urbnztn_pr",
+"placeother",
+"placenmtyp",
+"state",
+"zip_code",
+"plus_4",
+"uuid",
+"addauth",
+"addrrefsys",
+"longitude",
+"latitude",
+"natgrid",
+"elevation",
+"placement",
+"addrpoint"
+]
+]
+]
+},
+"40c4aaacfc7249cba8cafacf07bc8d8c": {
+"st": "nd",
+"title": "Emergency Service Zones, Compiled from Opt-In Open Counties, Minnesota",
+"type": "Feature Service",
+"url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_mngeo/bdry_emerg_serv_zones_open/FeatureServer",
+"owner": "commons_etl_user",
+"mod": "2026-12",
+"ext": [
+[
+-97.23,
+43.5
+],
+[
+-89.53,
+49.37
+]
+],
+"snip": "This dataset was developed to enable Minnesota state agency personnel to perform statewide geospatial analysis, research, and mapping for in",
+"layers": [
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_mngeo/bdry_emerg_serv_zones_open/FeatureServer/0",
+"Minnesota Open Emergency Service Zones",
+2508,
+[
+"objectid",
+"esz_id",
+"wrln_psap",
+"esn",
+"law_name",
+"fire_name",
+"ems_name",
+"mfr_name",
+"wrls_psap",
+"voip_psap",
+"text_psap",
+"state_code",
+"co_name",
+"gis911poc",
+"eff_date",
+"ret_date",
+"edit_date",
+"edit_org",
+"comments",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_mngeo/bdry_emerg_serv_zones_open/FeatureServer/1",
+"Minnesota Open Emergency Serivce Zones Metadata Layer",
+78,
+[
+"objectid",
+"agency_county",
+"supplier_key",
+"s2e_date_esz",
+"county_name",
+"county_code",
+"county_fips",
+"county_gnis",
+"gac_open",
+"ng911_upload",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"eadf2fab3cc14d30a68f3d74d9b5c20a": {
+"st": "nd",
+"title": "Archived Minnesota Local General Sales and Use Tax Area Boundaries",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/bdry_salestax_areas_archive_2026Q4_gdb/FeatureServer",
+"owner": "karl.hahn_mdor",
+"mod": "2026-12",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "This hosted feature layer contains archived Minnesota local general sales and use tax area boundary layers published by the Minnesota Depart",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/bdry_salestax_areas_archive_2026Q4_gdb/FeatureServer/0",
+"local_general_salestax_areas_2018Q4",
+123,
+[
+"OBJECTID",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/bdry_salestax_areas_archive_2026Q4_gdb/FeatureServer/1",
+"local_general_salestax_areas_2019Q1",
+123,
+[
+"OBJECTID",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/bdry_salestax_areas_archive_2026Q4_gdb/FeatureServer/2",
+"local_general_salestax_areas_2019Q2",
+123,
+[
+"OBJECTID",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/bdry_salestax_areas_archive_2026Q4_gdb/FeatureServer/3",
+"local_general_salestax_areas_2019Q3",
+123,
+[
+"OBJECTID",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/bdry_salestax_areas_archive_2026Q4_gdb/FeatureServer/4",
+"local_general_salestax_areas_2019Q4",
+132,
+[
+"OBJECTID",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/bdry_salestax_areas_archive_2026Q4_gdb/FeatureServer/5",
+"local_general_salestax_areas_2020Q1",
+139,
+[
+"OBJECTID_1",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/bdry_salestax_areas_archive_2026Q4_gdb/FeatureServer/6",
+"local_general_salestax_areas_2020Q2",
+139,
+[
+"OBJECTID",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"code_join",
+"Latitude",
+"Longitude",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/bdry_salestax_areas_archive_2026Q4_gdb/FeatureServer/7",
+"local_general_salestax_areas_2020Q3",
+139,
+[
+"OBJECTID_1",
+"code_join",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/bdry_salestax_areas_archive_2026Q4_gdb/FeatureServer/8",
+"local_general_salestax_areas_2020Q4",
+138,
+[
+"OBJECTID",
+"code_join",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/bdry_salestax_areas_archive_2026Q4_gdb/FeatureServer/9",
+"local_general_salestax_areas_2021Q1",
+138,
+[
+"OBJECTID",
+"code_join",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/bdry_salestax_areas_archive_2026Q4_gdb/FeatureServer/10",
+"local_general_salestax_areas_2021Q2",
+138,
+[
+"OBJECTID",
+"code_join",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"SpecFrmal",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/bdry_salestax_areas_archive_2026Q4_gdb/FeatureServer/11",
+"local_general_salestax_areas_2021Q3",
+138,
+[
+"OBJECTID",
+"sst_code",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local_",
+"taxst",
+"code_join",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"82b24f41e4da45ecae257e961eb787c0": {
+"st": "nd",
+"title": "Current Minnesota Local General Sales and Use Tax Area Boundaries",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/Current_Minnesota_Local_General_Sales_and_Use_Tax_Area_Boundaries_2026Q4/FeatureServer",
+"owner": "karl.hahn_mdor",
+"mod": "2026-12",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "This data is used to inform tax payers and tax collectors about local general sales and use tax rates in Minnesota as part of a national con",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/Current_Minnesota_Local_General_Sales_and_Use_Tax_Area_Boundaries_2026Q4/FeatureServer/3",
+"local_general_salestax_areas_2027Q1",
+156,
+[
+"OBJECTID",
+"code_joinSTA",
+"OBJECTID_1",
+"code_join",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"taxsp03",
+"taxsp04",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"Spec01Frmal",
+"Spec02Frmal",
+"Spec03Frmal",
+"Spec04Frmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"LabelSpec01",
+"LabelSpec02",
+"LabelSpec03",
+"LabelSpec04",
+"Local",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/Current_Minnesota_Local_General_Sales_and_Use_Tax_Area_Boundaries_2026Q4/FeatureServer/2",
+"local_general_salestax_areas_2026Q4",
+157,
+[
+"OBJECTID",
+"code_joinSTA",
+"code_join",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"taxsp03",
+"taxsp04",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"Spec01Frmal",
+"Spec02Frmal",
+"Spec03Frmal",
+"Spec04Frmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"LabelSpec01",
+"LabelSpec02",
+"LabelSpec03",
+"LabelSpec04",
+"Local",
+"ObjectID_1",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"ae3c217508ac4f58bab63dfaefcf641a": {
+"st": "nd",
+"title": "locgnrl_sales_usetax_areas_2019Q1",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2019Q1/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2019-07",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "This dataset contains boundaries for local general sales and use tax areas in Minnesota, along wtih rates and descriptions for each area for",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2019Q1/FeatureServer/0",
+"locgnrl_sales_usetax_areas_2019Q1",
+123,
+[
+"OBJECTID",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"SHAPE__Area",
+"SHAPE__Length"
+]
+]
+]
+},
+"5d23eb895cf24cf696a7a0dd43425d6c": {
+"st": "nd",
+"title": "locgnrl_sales_usetax_areas_2018Q3",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2018Q3/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2019-07",
+"ext": [
+[
+-97.24,
+43.5
+],
+[
+-89.49,
+49.38
+]
+],
+"snip": "This dataset contains boundaries for local general sales and use tax areas in Minnesota, along with rates and descriptions for each area. ",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2018Q3/FeatureServer/0",
+"locgnrl_sales_usetax_areas_2018Q3",
+124,
+[
+"OBJECTID",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"SHAPE__Area",
+"SHAPE__Length"
+]
+]
+]
+},
+"a1e0115aa365484cac21baaf0b8d93ba": {
+"st": "nd",
+"title": "locgnrl_sales_usetax_areas_2019Q2",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2019Q2/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2019-07",
+"ext": [
+[
+-97.24,
+43.5
+],
+[
+-89.49,
+49.38
+]
+],
+"snip": "This dataset contains boundaries for local general sales and use tax areas in Minnesota, along with rates and descriptions for each area for",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2019Q2/FeatureServer/0",
+"locgnrl_sales_usetax_areas_2019Q2",
+123,
+[
+"OBJECTID",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"SHAPE__Area",
+"SHAPE__Length"
+]
+]
+]
+},
+"d5c717f3e478479aae05235c1d3a0338": {
+"st": "nd",
+"title": "locgnrl_sales_usetax_areas_2018Q4",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2018Q4/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2019-07",
+"ext": [
+[
+-97.24,
+43.5
+],
+[
+-89.49,
+49.38
+]
+],
+"snip": "This dataset contains boundaries for local general sales and use tax areas in Minnesota, along with rates and descriptions for each area. ",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2018Q4/FeatureServer/0",
+"locgnrl_sales_usetax_areas_2018Q4",
+123,
+[
+"OBJECTID",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"SHAPE__Area",
+"SHAPE__Length"
+]
+]
+]
+},
+"9063a856784849d58593847010cab2a2": {
+"st": "nd",
+"title": "locgnrl_sales_usetax_areas_2021Q2",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2021Q2/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2022-09",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "Boundaries for local general sales and use tax areas in Minnesota, along with rates and descriptions for each area for April 1, 2021 through",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2021Q2/FeatureServer/0",
+"local_general_salestax_areas_2021Q2",
+138,
+[
+"OBJECTID",
+"code_join",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"788ed69342a34cd5afdb7b447d96a8f0": {
+"st": "nd",
+"title": "locgnrl_sales_usetax_areas_2021Q3",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2021Q3/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2022-09",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "Boundaries for local general sales and use tax areas in Minnesota, along with rates and descriptions for each area for July 1, 2021, through",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2021Q3/FeatureServer/0",
+"local_general_salestax_areas_2021Q3",
+138,
+[
+"OBJECTID",
+"sst_code",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local_",
+"taxst",
+"code_join",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"621885d8692d40f78da34a4875bb3818": {
+"st": "nd",
+"title": "locgnrl_sales_usetax_areas_2021Q1",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2021Q1/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2022-09",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "Boundaries for local general sales and use tax areas in Minnesota, along with rates and descriptions for each area for January 1, 2021 throu",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2021Q1/FeatureServer/0",
+"local_general_salestax_areas_2021Q1",
+138,
+[
+"OBJECTID",
+"code_join",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"edc00ca34fc344f5ae427339f53f7865": {
+"st": "nd",
+"title": "locgnrl_sales_usetax_areas_2020Q1",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2020Q1/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2022-09",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "Boundaries for local general sales and use tax areas in Minnesota, along with rates and descriptions for each area for January 1, 2020 throu",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2020Q1/FeatureServer/0",
+"local_general_salestax_areas_2020Q1",
+139,
+[
+"OBJECTID_1",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"021ab60f272c4c53bccad7b889106863": {
+"st": "nd",
+"title": "locgnrl_sales_usetax_areas_2019Q4",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2019Q4/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2022-09",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "Boundaries for local general sales and use tax areas in Minnesota, along with rates and descriptions for each area for October 1, 2019 throu",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2019Q4/FeatureServer/0",
+"local_general_salestax_areas_2019Q4",
+132,
+[
+"OBJECTID",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"3ef1c2b05a3a4f3caa2e2c103bb33c98": {
+"st": "nd",
+"title": "locgnrl_sales_usetax_areas_2020Q2",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2020Q2/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2022-09",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "Boundaries for local general sales and use tax areas in Minnesota, along with rates and descriptions for each area for April 1, 2020 through",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2020Q2/FeatureServer/0",
+"local_general_salestax_areas_2020Q2",
+139,
+[
+"OBJECTID_1",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"9ff658b01e5d4ab5b01da8d57ad99e16": {
+"st": "nd",
+"title": "locgnrl_sales_usetax_areas_2020Q4",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2020Q4/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2022-09",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "Boundaries for local general sales and use tax areas in Minnesota, along with rates and descriptions for each area for October 1, 2020 throu",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2020Q4/FeatureServer/0",
+"local_general_salestax_areas_2020Q4",
+138,
+[
+"OBJECTID",
+"code_join",
+"sst_code",
+"taxst",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"627a946260ea44f2b12c4ac9d20548de": {
+"st": "nd",
+"title": "locgnrl_sales_usetax_areas_2023Q1",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2023Q1/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2022-12",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "This web map contains boundaries for local general sales and use tax areas in Minnesota, along with rates and descriptions for each area for",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2023Q1/FeatureServer/0",
+"local_general_salestax_areas_2023Q1",
+139,
+[
+"OBJECTID",
+"sst_code",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local_",
+"taxst",
+"code_join",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"d32c92a1533d46d78b3940a95afb459a": {
+"st": "nd",
+"title": "Tax Foreclosures",
+"type": "Feature Service",
+"url": "https://gis.co.polk.mn.us/arcgis/rest/services/Assessor/TaxForeclosures/FeatureServer",
+"owner": "PolkGIS",
+"mod": "2020-12",
+"ext": [
+[
+-97.33,
+47.22
+],
+[
+-95.36,
+48.44
+]
+],
+"snip": "Delinquent properties subject to potential land sale.",
+"layers": [
+[
+"https://gis.co.polk.mn.us/arcgis/rest/services/Assessor/TaxForeclosures/FeatureServer/0",
+"Tax Foreclosures",
+2,
+[
+"PARCELID",
+"SITEADDRESS",
+"CVTTXDSCRP",
+"PRPRTYDSCRP",
+"RESSTRTYPE",
+"RESFLRAREA",
+"RESYRBLT",
+"TOTCNTTXOD",
+"TOTALFEE",
+"POSTED",
+"VACANT",
+"RESTACCESS",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"GlobalID",
+"POSTEDDT",
+"SALEPRICE",
+"ParentGuid",
+"OBJECTID"
+]
+]
+]
+},
+"1ada0e39fa2f42b1a262881765ecda25": {
+"st": "nd",
+"title": "locgnrl_sales_usetax_areas_2022Q3",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2022Q3/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2022-05",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "Sales tax jurisdictional boundary layer for Q3 of 2022. ",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2022Q3/FeatureServer/0",
+"local_general_salestax_areas_2022Q3",
+139,
+[
+"OBJECTID",
+"sst_code",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local_",
+"taxst",
+"code_join",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"d677fe0b1d8f4407a7baa4e6e4b5be82": {
+"st": "nd",
+"title": "locgnrl_sales_usetax_areas_2023Q2",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2023Q2/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2023-02",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "Local sales and use boundary layer for 2023 Q2. This layer includes multiple new jurisdictions, including: Cloquet (Rate Change), Edina, Gra",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2023Q2/FeatureServer/0",
+"local_general_salestax_areas_2023Q2",
+147,
+[
+"OBJECTID",
+"sst_code",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local_",
+"taxst",
+"code_join",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"bff169cebe974fb59212121b71f5948a": {
+"st": "nd",
+"title": "locgnrl_sales_usetax_areas_2022Q2",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2022Q2/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2022-09",
+"ext": [
+[
+-97.72,
+43.42
+],
+[
+-89.09,
+49.46
+]
+],
+"snip": "This layer contains the sales tax rate jurisdictions for 2022_Q2 - April  - June 2022. It has been projected to WGS84 for use in the Sales T",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2022Q2/FeatureServer/0",
+"local_general_salestax_areas_2022Q2_WGS84",
+138,
+[
+"OBJECTID",
+"sst_code",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local_",
+"taxst",
+"code_join",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"5193391f6023430a84f6470d3975adf0": {
+"st": "nd",
+"title": "local_general_salestax_areas_2022Q4",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2022Q4/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2022-08",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "This web map contains boundaries for local general sales and use tax areas in Minnesota, along with rates and descriptions for each area for",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2022Q4/FeatureServer/0",
+"local_general_salestax_areas_2022Q4",
+139,
+[
+"OBJECTID",
+"sst_code",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local_",
+"taxst",
+"code_join",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"1c13d2b1557d4b46915c0a036fc898ed": {
+"st": "nd",
+"title": "locgnrl_sales_usetax_areas_2022Q1",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2022_Q1/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2022-09",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "This layer represents the local sales tax boundary areas for SSUTA 2022_Q1",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2022_Q1/FeatureServer/0",
+"local_general_salestax_areas_2022Q1",
+138,
+[
+"OBJECTID",
+"sst_code",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local_",
+"taxst",
+"code_join",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"e56a5366dff44120b90fe70038be183d": {
+"st": "nd",
+"title": "local_general_salestax_areas_2021Q4",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2021Q4/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2022-09",
+"ext": [
+[
+-97.24,
+43.5
+],
+[
+-89.49,
+49.38
+]
+],
+"snip": "Boundaries for local general sales and use tax areas in Minnesota, along with rates and descriptions for each area for October 1, 2021, thro",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/local_general_salestax_areas_2021Q4/FeatureServer/0",
+"local_general_salestax_areas_2021Q4",
+138,
+[
+"OBJECTID",
+"sst_code",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"SpecFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"LabelCity",
+"LabelCty",
+"LabelSpec",
+"Local_",
+"taxst",
+"code_join",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"332f3018ccd44ce9ae01ecf717433018": {
+"st": "nd",
+"title": "Tax Foreclosures",
+"type": "Map Service",
+"url": "https://gis.co.polk.mn.us/arcgis/rest/services/Assessor/TaxForeclosures/MapServer",
+"owner": "PolkGIS",
+"mod": "2020-12",
+"ext": [
+[
+-97.33,
+47.22
+],
+[
+-95.36,
+48.44
+]
+],
+"snip": "Delinquent properties subject to potential land sale.",
+"layers": [
+[
+"https://gis.co.polk.mn.us/arcgis/rest/services/Assessor/TaxForeclosures/MapServer/0",
+"Tax Foreclosures",
+2,
+[
+"PARCELID",
+"SITEADDRESS",
+"CVTTXDSCRP",
+"PRPRTYDSCRP",
+"RESSTRTYPE",
+"RESFLRAREA",
+"RESYRBLT",
+"TOTCNTTXOD",
+"TOTALFEE",
+"POSTED",
+"VACANT",
+"RESTACCESS",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"GlobalID",
+"POSTEDDT",
+"SALEPRICE",
+"ParentGuid",
+"SHAPE",
+"OBJECTID"
+]
+]
+]
+},
+"d7338caeb72d4d7d869863fac8b96250": {
+"st": "nd",
+"title": "locgnrl_sales_usetax_areas_2024Q2",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2024Q2/FeatureServer",
+"owner": "P.Landisch_MDOR",
+"mod": "2024-02",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "Local general sales tax and use areas for Q2 of 2024",
+"layers": [
+[
+"https://services9.arcgis.com/LLh6i97mwBitl1k5/arcgis/rest/services/locgnrl_sales_usetax_areas_2024Q2/FeatureServer/0",
+"local_general_salestax_areas_2024Q2",
+150,
+[
+"OBJECTID",
+"sst_code",
+"taxcity",
+"taxcty",
+"taxsp01",
+"taxsp02",
+"taxsp03",
+"taxsp04",
+"NameLabel",
+"NameFrmal",
+"CountyName",
+"Type1Frmal",
+"Type2Frmal",
+"StFrmal",
+"CityFrmal",
+"CtyFrmal",
+"TotalFrmal",
+"COFIPSGNIS",
+"COFIPS",
+"DataSource",
+"Spec01Frmal",
+"Spec02Frmal",
+"Spec03Frmal",
+"Spec04Frmal",
+"LabelSpec01",
+"LabelSpec02",
+"LabelSpec03",
+"LabelSpec04",
+"LabelCity",
+"LabelCty",
+"Local",
+"taxst",
+"code_join",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"27eb54f28c53451ca4bbd439f1e80550": {
+"st": "nd",
+"title": "Tax Parcel Sales",
+"type": "Feature Service",
+"url": "https://gisweb.co.wilkin.mn.us/arcgis/rest/services/Assessor/TaxParcels_public/FeatureServer/4",
+"owner": "Wilkin",
+"mod": "2026-06",
+"ext": [
+[
+-96.79,
+46.02
+],
+[
+-96.27,
+46.63
+]
+],
+"snip": "Qualified sales, or a legally binding agreement between two parties, that results in the purchase or transfer of real property.",
+"layers": [
+[
+"https://gisweb.co.wilkin.mn.us/arcgis/rest/services/Assessor/TaxParcels_public/FeatureServer/4",
+"Tax Parcel Sales",
+558,
+[
+"OBJECTID",
+"GlobalID",
+"PARCELID",
+"SITEADDRESS",
+"CVTTXCD",
+"DOCNAME",
+"RECORDDT",
+"TRANSDT",
+"GRANTOR",
+"GRANTEE",
+"LIBER",
+"PAGE",
+"SALEAMNT",
+"CNTASSDVAL",
+"SALESRATIO",
+"RESSTRTYPE",
+"RESYRBLT",
+"RESFLRAREA",
+"NGHBRHDCD",
+"LASTUPDATE",
+"SALE_PROPERTY_CLASS",
+"SALE_VACANT_IMPROVED",
+"CITY_TWP_NAME",
+"DEEDED_ACRES",
+"SALE_CODE_DESC",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"SALECYCLE",
+"SALESRATIOCAT",
+"Shape__Area",
+"Shape__Length",
+"ADJUSTED_SALE_PRICE"
+]
+]
+]
+},
+"a02e1dec6839420aa89a740acf1857b1": {
+"st": "nd",
+"title": "DLH Aviation Map_WFL1",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/4i2Ne2TbgUFXSe6g/arcgis/rest/services/DLH_Aviation_Map_WFL1/FeatureServer",
+"owner": "mmoll@sehinc.com_SEH",
+"mod": "2023-11",
+"ext": [
+[
+-97.27,
+43.44
+],
+[
+-89.4,
+49.4
+]
+],
+"snip": "A map of various aviation features at DLH.",
+"layers": [
+[
+"https://services1.arcgis.com/4i2Ne2TbgUFXSe6g/arcgis/rest/services/DLH_Aviation_Map_WFL1/FeatureServer/0",
+"Airport Safety Zoning",
+9,
+[
+"OBJECTID",
+"ZONE",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+],
+[
+"https://services1.arcgis.com/4i2Ne2TbgUFXSe6g/arcgis/rest/services/DLH_Aviation_Map_WFL1/FeatureServer/1",
+"Existing Noise Contours",
+4,
+[
+"OBJECTID",
+"Contour",
+"Closed",
+"Perc",
+"CumPerc",
+"MetricType",
+"MetricName",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+],
+[
+"https://services1.arcgis.com/4i2Ne2TbgUFXSe6g/arcgis/rest/services/DLH_Aviation_Map_WFL1/FeatureServer/2",
+"Future Noise Contours",
+4,
+[
+"OBJECTID",
+"Contour",
+"Closed",
+"Perc",
+"CumPerc",
+"MetricType",
+"MetricName",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+],
+[
+"https://services1.arcgis.com/4i2Ne2TbgUFXSe6g/arcgis/rest/services/DLH_Aviation_Map_WFL1/FeatureServer/3",
+"Buildings",
+962,
+[
+"OBJECTID",
+"NAME",
+"DESCRIP",
+"BUILDINGNO",
+"STRTYPE",
+"STATUS",
+"NOCUROCC",
+"AREAINSIDE",
+"STRUCTHGHT",
+"AREAFLOOR",
+"LIGHTING",
+"MARKINGF",
+"COLOR",
+"USERFLAG",
+"ALTERNATIVE",
+"INTEGR",
+"REVDATE",
+"SOURCE",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+],
+[
+"https://services1.arcgis.com/4i2Ne2TbgUFXSe6g/arcgis/rest/services/DLH_Aviation_Map_WFL1/FeatureServer/4",
+"Airport Parcels",
+105,
+[
+"OBJECTID",
+"NAME",
+"DESCRIP",
+"STATUS",
+"AUTHORITY",
+"ACQUISITIO",
+"COSTTOACQU",
+"DATEACQUIR",
+"GRANTPROJE",
+"HOWACQUIRE",
+"MARKETVALU",
+"YEARASSESS",
+"YEARBUILT",
+"USERFLAG",
+"USEPARC",
+"ALTERNATIV",
+"ACQPURPOSE",
+"ASSDVALUE",
+"DEEDREF",
+"LEGALDESC",
+"PFCNUMBER",
+"PARCNUM",
+"PREVOWNER",
+"AREA",
+"INTEGR",
+"REVDATE",
+"SOURCE",
+"CONVEYANCE",
+"STATEGRANTPROJE",
+"ACRES",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+],
+[
+"https://services1.arcgis.com/4i2Ne2TbgUFXSe6g/arcgis/rest/services/DLH_Aviation_Map_WFL1/FeatureServer/12",
+"Airport Property",
+3,
+[
+"FID",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+],
+[
+"https://services1.arcgis.com/4i2Ne2TbgUFXSe6g/arcgis/rest/services/DLH_Aviation_Map_WFL1/FeatureServer/13",
+"County Parcels",
+59158,
+[
+"FID",
+"OBJECTID",
+"PRCL_NBR",
+"ACREAGE",
+"Ownership",
+"TAX_DIST_N",
+"OWNIDN",
+"OWNAME",
+"OWADR1",
+"OWADR2",
+"OWADR3",
+"OWADR4",
+"TAXIDN",
+"TXNAME",
+"TXADR1",
+"TXADR2",
+"TXADR3",
+"TXADR4",
+"TOWNSHIP",
+"RANGE",
+"SECTION",
+"PLDESC",
+"LAKE_NBR",
+"LAKE_NAME",
+"LEGAL",
+"DEEDED_ACR",
+"SCH_DIST",
+"TPCLSCode1",
+"TPCLS1",
+"TPCLSCode2",
+"TPCLS2",
+"TPCLSCode3",
+"TPCLS3",
+"HSTD_CHOIC",
+"HSTD_CODE1",
+"HSTD_Desc1",
+"HSTD_CODE2",
+"HSTD_Desc2",
+"HSTD_CODE3",
+"HSTD_Desc3",
+"LAND_EST",
+"BUILDING",
+"EstTotalVa",
+"TAXABLE_BU",
+"TAXABLE_LA"
+]
+],
+[
+"https://services1.arcgis.com/4i2Ne2TbgUFXSe6g/arcgis/rest/services/DLH_Aviation_Map_WFL1/FeatureServer/6",
+"Airport Surveillance Radar",
+1,
+[
+"OBJECTID",
+"NAME",
+"DESCRIP",
+"FAAFACILID",
+"NAVAIDEQ",
+"NAVAIDSY",
+"USECODE",
+"ANTENTDIST",
+"CENTLNDIST",
+"STOPENDIST",
+"OFFSETDIST",
+"OFFSETDIRE",
+"LIGHTCONFT",
+"STATUS",
+"OWNER",
+"RWYENDID",
+"REFPOINTEH",
+"REFPOINTTH",
+"THRESHOLDC",
+"HIGHANGLE",
+"USERFLAG",
+"ELLIPSOIDE",
+"ALTERNATIV",
+"INTEGR",
+"REVDATE",
+"SOURCE",
+"GlobalID"
+]
+],
+[
+"https://services1.arcgis.com/4i2Ne2TbgUFXSe6g/arcgis/rest/services/DLH_Aviation_Map_WFL1/FeatureServer/7",
+"ASR Critical Area",
+1,
+[
+"OBJECTID",
+"NAME",
+"DESCRIP",
+"STATUS",
+"DIMENSIONX",
+"DIMENSIONY",
+"USERFLAG",
+"ALTERNATIV",
+"INTEGR",
+"REVDATE",
+"SOURCE",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+],
+[
+"https://services1.arcgis.com/4i2Ne2TbgUFXSe6g/arcgis/rest/services/DLH_Aviation_Map_WFL1/FeatureServer/8",
+"Lease Area",
+16,
+[
+"OBJECTID",
+"NAME",
+"DESCRIP",
+"TENANTNAME",
+"PERMITUSE",
+"LEASEDAREA",
+"ACTUALAREA",
+"DATELSEXP",
+"LEGALDESC",
+"STATUS",
+"USERFLAG",
+"ALTERNATIV",
+"INTEGR",
+"REVDATE",
+"SOURCE",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+],
+[
+"https://services1.arcgis.com/4i2Ne2TbgUFXSe6g/arcgis/rest/services/DLH_Aviation_Map_WFL1/FeatureServer/9",
+"Municpal Boundary",
+3,
+[
+"OBJECTID",
+"GNIS_ID_I",
+"County_num",
+"Acres",
+"Name",
+"Fcode",
+"GNIS_ID_T",
+"CTU_Type",
+"LoadDate",
+"AREA",
+"LEN",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+]
+]
+},
+"b6f20966d7a347a38885c188ed33c460": {
+"st": "nd",
+"title": "School Buffers",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/School_Buffers/FeatureServer",
+"owner": "BismarckGIS",
+"mod": "2022-11",
+"ext": [
+[
+-100.83,
+46.77
+],
+[
+-100.7,
+46.87
+]
+],
+"snip": "1,000 foot buffers",
+"layers": [
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/School_Buffers/FeatureServer/1",
+"School Points",
+39,
+[
+"OBJECTID",
+"PARCEL_ID",
+"PROPERTY_ADDRESS",
+"ADDITION_NUMBER",
+"BLOCK_NUMBER",
+"LOT_NUMBER",
+"ADDITION_NAME",
+"LEGAL_ONE",
+"LEGAL_TWO",
+"LEGAL_THREE",
+"LEGAL_FOUR",
+"HOUSE_NUMBER",
+"PROPERTY_OWNER",
+"MAILING_ADDRESS1",
+"MAILING_ADDRESS2",
+"CITY_STATE",
+"ZIP",
+"LOT_FRONT_FEET",
+"LOT_REAR_FEET",
+"LOT_DEPTH_FEET",
+"LOT_DEPTH_FEET2",
+"LOT_SQ_FEET",
+"TAX_CODE",
+"ZONE_CODE",
+"ZONING_DESC",
+"TAX_CLASS",
+"TAX_CLASS_DESC",
+"EXEMPT_DESC",
+"PROPERTY_CLASS",
+"LAND_PROPERTY_CLASS_DESC",
+"VACANT",
+"MARKET_LAND",
+"MARKET_BUILDING",
+"MARKET_TOTAL",
+"SALE_PRICE",
+"SALE_DATE",
+"PRICE_PER_SQ_FOOT",
+"BUILDING_MARKET",
+"BUILDING_PROPERTY_CLASS",
+"BUILDING_PROPERTY_CLASS_DESC",
+"YEAR_BUILT",
+"UNITS",
+"PROPERTY_TYPE",
+"PROPERTY_TYPE_DESC",
+"BUILDING_STYLE"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/School_Buffers/FeatureServer/4",
+"School Property Lines",
+37,
+[
+"OBJECTID",
+"PARCEL_ID",
+"PROPERTY_ADDRESS",
+"ADDITION_NUMBER",
+"BLOCK_NUMBER",
+"LOT_NUMBER",
+"ADDITION_NAME",
+"LEGAL_ONE",
+"LEGAL_TWO",
+"LEGAL_THREE",
+"LEGAL_FOUR",
+"HOUSE_NUMBER",
+"PROPERTY_OWNER",
+"MAILING_ADDRESS1",
+"MAILING_ADDRESS2",
+"CITY_STATE",
+"ZIP",
+"LOT_FRONT_FEET",
+"LOT_REAR_FEET",
+"LOT_DEPTH_FEET",
+"LOT_DEPTH_FEET2",
+"LOT_SQ_FEET",
+"TAX_CODE",
+"ZONE_CODE",
+"ZONING_DESC",
+"TAX_CLASS",
+"TAX_CLASS_DESC",
+"EXEMPT_DESC",
+"PROPERTY_CLASS",
+"LAND_PROPERTY_CLASS_DESC",
+"VACANT",
+"MARKET_LAND",
+"MARKET_BUILDING",
+"MARKET_TOTAL",
+"SALE_PRICE",
+"SALE_DATE",
+"PRICE_PER_SQ_FOOT",
+"BUILDING_MARKET",
+"BUILDING_PROPERTY_CLASS",
+"BUILDING_PROPERTY_CLASS_DESC",
+"YEAR_BUILT",
+"UNITS",
+"PROPERTY_TYPE",
+"PROPERTY_TYPE_DESC",
+"BUILDING_STYLE"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/School_Buffers/FeatureServer/2",
+"1,000 foot Points Buffer",
+39,
+[
+"OBJECTID",
+"PARCEL_ID",
+"PROPERTY_ADDRESS",
+"ADDITION_NUMBER",
+"BLOCK_NUMBER",
+"LOT_NUMBER",
+"ADDITION_NAME",
+"LEGAL_ONE",
+"LEGAL_TWO",
+"LEGAL_THREE",
+"LEGAL_FOUR",
+"HOUSE_NUMBER",
+"PROPERTY_OWNER",
+"MAILING_ADDRESS1",
+"MAILING_ADDRESS2",
+"CITY_STATE",
+"ZIP",
+"LOT_FRONT_FEET",
+"LOT_REAR_FEET",
+"LOT_DEPTH_FEET",
+"LOT_DEPTH_FEET2",
+"LOT_SQ_FEET",
+"TAX_CODE",
+"ZONE_CODE",
+"ZONING_DESC",
+"TAX_CLASS",
+"TAX_CLASS_DESC",
+"EXEMPT_DESC",
+"PROPERTY_CLASS",
+"LAND_PROPERTY_CLASS_DESC",
+"VACANT",
+"MARKET_LAND",
+"MARKET_BUILDING",
+"MARKET_TOTAL",
+"SALE_PRICE",
+"SALE_DATE",
+"PRICE_PER_SQ_FOOT",
+"BUILDING_MARKET",
+"BUILDING_PROPERTY_CLASS",
+"BUILDING_PROPERTY_CLASS_DESC",
+"YEAR_BUILT",
+"UNITS",
+"PROPERTY_TYPE",
+"PROPERTY_TYPE_DESC",
+"BUILDING_STYLE"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/School_Buffers/FeatureServer/0",
+"1,000 foot Property Buffer",
+37,
+[
+"OBJECTID",
+"PARCEL_ID",
+"PROPERTY_ADDRESS",
+"ADDITION_NUMBER",
+"BLOCK_NUMBER",
+"LOT_NUMBER",
+"ADDITION_NAME",
+"LEGAL_ONE",
+"LEGAL_TWO",
+"LEGAL_THREE",
+"LEGAL_FOUR",
+"HOUSE_NUMBER",
+"PROPERTY_OWNER",
+"MAILING_ADDRESS1",
+"MAILING_ADDRESS2",
+"CITY_STATE",
+"ZIP",
+"LOT_FRONT_FEET",
+"LOT_REAR_FEET",
+"LOT_DEPTH_FEET",
+"LOT_DEPTH_FEET2",
+"LOT_SQ_FEET",
+"TAX_CODE",
+"ZONE_CODE",
+"ZONING_DESC",
+"TAX_CLASS",
+"TAX_CLASS_DESC",
+"EXEMPT_DESC",
+"PROPERTY_CLASS",
+"LAND_PROPERTY_CLASS_DESC",
+"VACANT",
+"MARKET_LAND",
+"MARKET_BUILDING",
+"MARKET_TOTAL",
+"SALE_PRICE",
+"SALE_DATE",
+"PRICE_PER_SQ_FOOT",
+"BUILDING_MARKET",
+"BUILDING_PROPERTY_CLASS",
+"BUILDING_PROPERTY_CLASS_DESC",
+"YEAR_BUILT",
+"UNITS",
+"PROPERTY_TYPE",
+"PROPERTY_TYPE_DESC",
+"BUILDING_STYLE"
+]
+]
+]
+},
+"2072b508cf734b2d85c86dfad8fa5768": {
+"st": "nd",
+"title": "Development in School Districts",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Development_in_School_Districts/FeatureServer",
+"owner": "BismarckGIS",
+"mod": "2025-08",
+"ext": [
+[
+-100.94,
+46.65
+],
+[
+-100.58,
+47.04
+]
+],
+"snip": "This layer displays parcels built within the last 5 years by school districts in the City of Bismarck.",
+"layers": [
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Development_in_School_Districts/FeatureServer/1",
+"Parcels Built by School District",
+1913,
+[
+"PARCEL_ID",
+"YEAR_BUILT",
+"MS_SCHOOL_NAM",
+"ES_SCHOOL_NAME",
+"HS_SCHOOL",
+"OBJECTID",
+"Join_Count",
+"TARGET_FID",
+"LANDUSE",
+"Replat_Parcel",
+"SITE_PLAN",
+"ASSESS_YEAR",
+"Class",
+"Housing_Unit_Counts",
+"ADDITION_NUMBER",
+"BLOCK_NUMBER",
+"LOT_NUMBER",
+"ADDITION_NAME",
+"LEGAL_ONE",
+"LEGAL_TWO",
+"LEGAL_THREE",
+"LEGAL_FOUR",
+"HOUSE_NUMBER",
+"PRIVATECODE",
+"TOTALROOMSABOVE",
+"TOTALROOMSBELOW",
+"TOTALBEDSABOVE",
+"TOTALBEDSBELOW",
+"TOTALBATHS",
+"CERTIFIED_MARKET_LAND",
+"CERTIFIED_MARKET_BUILDING",
+"CERTIFIED_MARKET_TOTAL",
+"PROPERTY_OWNER",
+"MAILING_ADDRESS1",
+"MAILING_ADDRESS2",
+"CITY_STATE",
+"ZIP",
+"LOT_FRONT_FEET",
+"LOT_REAR_FEET",
+"LOT_DEPTH_FEET",
+"LOT_DEPTH_FEET2",
+"LOT_SQ_FEET",
+"TAX_CODE",
+"ZONE_CODE",
+"ZONING_DESC"
+]
+],
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Development_in_School_Districts/FeatureServer/0",
+"School District Boundaries",
+20,
+[
+"OBJECTID",
+"ES_SCHOOL_NAME",
+"MS_SCHOOL_NAM",
+"HS_SCHOOL",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"2afab1bb43934b869e35e8c62b2ec131": {
+"st": "nd",
+"title": "Tenure Linton North Dakota",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/MhhE5pgCPypps4To/arcgis/rest/services/Tenure_Linton_North_Dakota/FeatureServer",
+"owner": "CEC_Administrator",
+"mod": "2022-10",
+"ext": [
+[
+-100.24,
+46.26
+],
+[
+-100.22,
+46.28
+]
+],
+"snip": "Tenure refers to the ownership of the property: owner-occupied or renter-occupied. The highlighted parcels are identified as residential uni",
+"layers": [
+[
+"https://services6.arcgis.com/MhhE5pgCPypps4To/arcgis/rest/services/Tenure_Linton_North_Dakota/FeatureServer/0",
+"Tenure",
+550,
+[
+"OBJECTID_1",
+"Pin",
+"Measured_A",
+"Parcel_TXT",
+"Owner",
+"Address",
+"Legal",
+"Deeded_Acr",
+"Square_Fee",
+"Shape_Leng",
+"LANDUSE",
+"Parcel_Number",
+"Owner_Names",
+"Owner_Names_cont",
+"Street_Address",
+"City_State_Zip",
+"Legal_Description",
+"Assessed_Acres",
+"Township_Range",
+"Farm_Land_Value",
+"Residential_Land_Value",
+"Residential_Structure_Value",
+"Commercial_Land_Value",
+"Commercial_Structure_Value",
+"Total_Assessed_Value",
+"Taxable_Value",
+"Year",
+"District_Number",
+"Township_City_Number",
+"School_District_Number",
+"Fire_District_Number",
+"Working_Note",
+"VACANT",
+"TENURE",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"df766f53a5654c02bc0660914cf2d4ca": {
+"st": "nd",
+"title": "Population Density_WFL1",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/kycwcva1achR3cJA/arcgis/rest/services/Population_Density_WFL1/FeatureServer",
+"owner": "samantha.huggettWF",
+"mod": "2025-01",
+"ext": [
+[
+-97.11,
+46.79
+],
+[
+-96.81,
+47.06
+]
+],
+"snip": "Used in the Fire Department Community Risk Assessment Story Map",
+"layers": [
+[
+"https://services.arcgis.com/kycwcva1achR3cJA/arcgis/rest/services/Population_Density_WFL1/FeatureServer/0",
+"City Boundary",
+1,
+[
+"OBJECTID",
+"Polygon",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/kycwcva1achR3cJA/arcgis/rest/services/Population_Density_WFL1/FeatureServer/1",
+"EsriPopulationDensity2023",
+10,
+[
+"OBJECTID",
+"ID",
+"NAME",
+"COUNTY_NAME",
+"ST_ABBREV",
+"STATE_NAME",
+"TOTPOP_CY",
+"HHPOP_CY",
+"GQPOP_CY",
+"POPDENS_CY",
+"TOTHH_CY",
+"AVGHHSZ_CY",
+"TOTHU_CY",
+"OWNER_CY",
+"RENTER_CY",
+"VACANT_CY",
+"POPGRW20CY",
+"HHGRW20CY",
+"HAI_CY",
+"INCMORT_CY",
+"WLTHINDXCY",
+"SEI_CY",
+"GENALPHACY",
+"GENZ_CY",
+"MILLENN_CY",
+"GENX_CY",
+"BABYBOOMCY",
+"OLDRGENSCY",
+"GENBASE_CY",
+"CHILD_CY",
+"WORKAGE_CY",
+"SENIOR_CY",
+"CHLDDEP_CY",
+"AGEDEP_CY",
+"SENRDEP_CY",
+"POP0_CY",
+"POP5_CY",
+"POP10_CY",
+"POP15_CY",
+"POP20_CY",
+"POP25_CY",
+"POP30_CY",
+"POP35_CY",
+"POP40_CY",
+"POP45_CY"
+]
+]
+]
+},
+"191fb0ebd81842d98b0b1a42b2d5bd24": {
+"st": "nd",
+"title": "Bismark Water View",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/6zLyTrVw8kcDHhup/arcgis/rest/services/Bismark_Water_View/FeatureServer",
+"owner": "thats_admin",
+"mod": "2025-10",
+"ext": [
+[
+-100.84,
+46.76
+],
+[
+-100.69,
+46.88
+]
+],
+"snip": "Official water distribution dataset for viewing Bismarck Utility Operations only.",
+"layers": [
+[
+"https://services1.arcgis.com/6zLyTrVw8kcDHhup/arcgis/rest/services/Bismark_Water_View/FeatureServer/0",
+"WaterMainBreaks",
+464,
+[
+"OBJECTID",
+"COMMENTS",
+"ADDRESS",
+"BREAKYEAR",
+"REPAIR_TYPE",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/6zLyTrVw8kcDHhup/arcgis/rest/services/Bismark_Water_View/FeatureServer/1",
+"Valves",
+9971,
+[
+"OBJECTID",
+"SIZE",
+"CONNECTION",
+"ZONE",
+"FutureWorkYear",
+"TYPE",
+"MANUFACTURER",
+"RESTRAINED",
+"TurnDirection",
+"STATUS",
+"OWNER",
+"Year",
+"COMMENTS",
+"NumberTurns",
+"CONDITION",
+"Bevel_Direction",
+"PRESSURE",
+"PRESSURE2",
+"BROKEN",
+"Depth",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"Operational_Issue"
+]
+],
+[
+"https://services1.arcgis.com/6zLyTrVw8kcDHhup/arcgis/rest/services/Bismark_Water_View/FeatureServer/2",
+"Manholes",
+51,
+[
+"OBJECTID",
+"TYPE",
+"GND_ELEV",
+"OWNER",
+"Year",
+"COMMENTS",
+"GPS_Verified",
+"Manufacturer",
+"Zone",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/6zLyTrVw8kcDHhup/arcgis/rest/services/Bismark_Water_View/FeatureServer/3",
+"InvertPoints",
+9078,
+[
+"OBJECTID",
+"TYPE",
+"RESTRAINED",
+"OWNER",
+"Year",
+"COMMENTS",
+"SIZE",
+"CONNECTION",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/6zLyTrVw8kcDHhup/arcgis/rest/services/Bismark_Water_View/FeatureServer/4",
+"Hydrants",
+4967,
+[
+"OBJECTID",
+"TAG",
+"MANUFACTURER",
+"Connection",
+"GND_ELEV",
+"OWNER",
+"Year",
+"COMMENTS",
+"ENABLED",
+"GPS_Verified",
+"Model",
+"Extensions",
+"SURVEYED",
+"PSI",
+"DESCRIPTION",
+"ELEVATION",
+"MANUF_YR",
+"FLUSH_ZONE",
+"LAT",
+"LONG",
+"EASTING",
+"NORTHING",
+"SIZE",
+"PumpRequired",
+"FutureWorkYear",
+"PumpingZone",
+"Depth",
+"GlobalID",
+"PressureZone",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+],
+[
+"https://services1.arcgis.com/6zLyTrVw8kcDHhup/arcgis/rest/services/Bismark_Water_View/FeatureServer/5",
+"Pipes",
+14655,
+[
+"OBJECTID",
+"TYPE",
+"SIZE",
+"MATERIAL",
+"COMMENTS",
+"ZONE",
+"Manufacturer",
+"LENGTH",
+"Year",
+"MATERIAL_DESC",
+"FutureWorkYear",
+"STANDARD",
+"GlobalID",
+"PressureClass",
+"SDR",
+"JOINT",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"SHAPE__Length"
+]
+],
+[
+"https://services1.arcgis.com/6zLyTrVw8kcDHhup/arcgis/rest/services/Bismark_Water_View/FeatureServer/6",
+"Abandoned_Pipe",
+1049,
+[
+"OBJECTID_1",
+"TYPE",
+"SIZE",
+"MATERIAL",
+"OWNER",
+"COMMENTS",
+"ZONE",
+"MANUFACTUR",
+"LENGTH",
+"CHK_VALVE",
+"YR_INST",
+"Shape_STLe",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"SHAPE__Length"
+]
+],
+[
+"https://services1.arcgis.com/6zLyTrVw8kcDHhup/arcgis/rest/services/Bismark_Water_View/FeatureServer/7",
+"PumpStations",
+6,
+[
+"OBJECTID",
+"TAG",
+"TYPE",
+"YEAR_INSTA",
+"OWNERSHIP",
+"COMMENTS",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"SHAPE__Area",
+"SHAPE__Length"
+]
+],
+[
+"https://services1.arcgis.com/6zLyTrVw8kcDHhup/arcgis/rest/services/Bismark_Water_View/FeatureServer/8",
+"Vaults",
+12,
+[
+"OBJECTID",
+"YEAR_INSTA",
+"OWNERSHIP",
+"COMMENTS",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"SHAPE__Area",
+"SHAPE__Length"
+]
+],
+[
+"https://services1.arcgis.com/6zLyTrVw8kcDHhup/arcgis/rest/services/Bismark_Water_View/FeatureServer/9",
+"Reservoirs",
+12,
+[
+"OBJECTID",
+"TAG",
+"MATERIAL",
+"TYPE",
+"YEAR_INSTA",
+"ZONE_",
+"GlobalID",
+"GALLONS",
+"DEPTH",
+"OVERFLOW_ELEV",
+"ELEVATION",
+"NAME",
+"M_GAL",
+"GlobalID_1",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"SHAPE__Area",
+"SHAPE__Length"
+]
+]
+]
+},
+"b439765e97a2401987f8dc2a7b7dae1c": {
+"st": "nd",
+"title": "Building_Footprints_Burleigh_County_ND",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/8r0lsT7QHelkANsD/arcgis/rest/services/Building_Footprints_Burleigh_County_ND/FeatureServer",
+"owner": "BurleighCounty",
+"mod": "2026-07",
+"ext": [
+[
+-100.95,
+46.63
+],
+[
+-100.07,
+47.33
+]
+],
+"snip": "Building footprints in Burleigh County, ND. The layer also includes building footprints copied from the City of Bismarck GIS data for buildi",
+"layers": [
+[
+"https://services2.arcgis.com/8r0lsT7QHelkANsD/arcgis/rest/services/Building_Footprints_Burleigh_County_ND/FeatureServer/0",
+"Building_Footprints_All",
+58755,
+[
+"OBJECTID",
+"NAME",
+"TYPE",
+"SUBTYPE",
+"SOURCE",
+"Floodway",
+"Floodplain100yr",
+"Floodplain500yr",
+"SFloodHazardArea",
+"PrimaryBuilding",
+"Address",
+"NumberOfAddresses",
+"MarketValueResidentialBuilding",
+"MarketValueCommercialBuilding",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"fddfff7d44d04a0a8ec58c10f62a5658": {
+"st": "nd",
+"title": "City of Bismarck, ND Buildings",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/Do88DoK2xjTUCXd1/arcgis/rest/services/Bismarck_ND_Buildings/FeatureServer",
+"owner": "dkensok_osm",
+"mod": "2021-09",
+"ext": [
+[
+-100.85,
+46.73
+],
+[
+-100.71,
+46.88
+]
+],
+"snip": "This layer contains building footprints for Bismarck, North Dakota that have been prepared to be added to OpenStreetMap.",
+"layers": [
+[
+"https://services6.arcgis.com/Do88DoK2xjTUCXd1/arcgis/rest/services/Bismarck_ND_Buildings/FeatureServer/0",
+"Bismarck_ND_Buildings",
+31677,
+[
+"OBJECTID",
+"building",
+"addr_state",
+"name",
+"source"
+]
+]
+]
+},
+"af3629d8f0eb4e4c87df449b8bffc500": {
+"st": "nd",
+"title": "Building Footprints",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Building_Footprints/FeatureServer",
+"owner": "BismarckGIS",
+"mod": "2025-06",
+"ext": [
+[
+-100.89,
+46.71
+],
+[
+-100.65,
+46.92
+]
+],
+"snip": "Building Footprints in the City of Bismarck.",
+"layers": [
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/Building_Footprints/FeatureServer/0",
+"Building Footprints",
+42165,
+[
+"OBJECTID",
+"TAG",
+"FIRE_RISK",
+"RDA_CATEGORY",
+"NAME",
+"EDITCOMMENTS",
+"BldgHeight",
+"ThreeStory",
+"MobileHome",
+"TIER2",
+"GlobalID",
+"Year_Built",
+"Park",
+"Capacity",
+"Number_Tables",
+"DistanceToPlay",
+"DistanceToRestroom",
+"Type",
+"Shape__Area",
+"Shape__Length",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor"
+]
+]
+]
+},
+"5ffdcacae45940cd83bf824a361f9f8f": {
+"st": "nd",
+"title": "TierII",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/TierII/FeatureServer",
+"owner": "BismarckGIS",
+"mod": "2020-09",
+"ext": [
+[
+-100.9,
+46.69
+],
+[
+-100.62,
+46.93
+]
+],
+"snip": "Tier II facilities in the Bismarck area reported to the State of North Dakota",
+"layers": [
+[
+"https://services1.arcgis.com/XxHmL09eFqJWI0gE/arcgis/rest/services/TierII/FeatureServer/0",
+"Tier II Facilities",
+89,
+[
+"OBJECTID",
+"NAME",
+"SOURCEFEATUREID",
+"DATASOURCENAME",
+"LASTUPDATE",
+"LASTEDITOR",
+"EDITCOMMENTS",
+"ISVISIBLE",
+"BUILDINGCLASS",
+"RuleID",
+"RuleID_1",
+"TAG",
+"FIRE_RISK",
+"BLDG_HEIGHT",
+"RDA_CATEGORY",
+"THREE_STORY",
+"TopoRep",
+"Override_TopoRep",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"MOBILE_HOME",
+"TIER2",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"4c67faf1a0fb4b62a023efd1f3c95b3a": {
+"st": "nd",
+"title": "MREFPP Acquisitions Map Update _ March 2026_WFL1",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map_Update___March_2026_WFL1/FeatureServer",
+"owner": "AckermanArcGIS",
+"mod": "2026-03",
+"ext": [
+[
+-101.8,
+48.05
+],
+[
+-100.92,
+48.8
+]
+],
+"snip": "version4",
+"layers": [
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map_Update___March_2026_WFL1/FeatureServer/0",
+"Minot Parcels on NDDWR Master List (Received 03-20-2026)",
+609,
+[
+"OBJECTID",
+"PARCELID",
+"PIN",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"OBJECTID_1",
+"Parcel_ID",
+"PIN_1",
+"Priority",
+"Acquistion_Program__ACQ_Type_",
+"Grant__Fund_Type_",
+"Funding_Source__Fund_Source_",
+"Buyout_Area__ACQ_Site_",
+"Needed",
+"Acquired__Buy_Status_",
+"City_Acq__",
+"Salesforce__",
+"Time_Needed___Construction__ACQ_Time_",
+"Construction_Phase",
+"Address_1",
+"Owner_Name",
+"Partial___Full_Take",
+"Est_Acquisition",
+"Est_Relocation",
+"Est_Demolition",
+"Est_Project_Delivery",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map_Update___March_2026_WFL1/FeatureServer/2",
+"Partial Acquisition Not on DWR List",
+53,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map_Update___March_2026_WFL1/FeatureServer/3",
+"Partial Acquisition on DWR List",
+29,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map_Update___March_2026_WFL1/FeatureServer/4",
+"Full Acquisition Not on DWR List",
+47,
+[
+"OBJECTID",
+"Label",
+"PARCELID",
+"PIN",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"Description",
+"Comment",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map_Update___March_2026_WFL1/FeatureServer/5",
+"Full Acquisition on DWR List",
+596,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map_Update___March_2026_WFL1/FeatureServer/7",
+"Minot Owned Properties",
+978,
+[
+"OBJECTID",
+"PARCELID",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map_Update___March_2026_WFL1/FeatureServer/8",
+"Ward Owned Properties",
+100,
+[
+"OBJECTID",
+"PARCELID",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map_Update___March_2026_WFL1/FeatureServer/9",
+"SRJB Owned Properties",
+8,
+[
+"OBJECTID",
+"PARCELID",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map_Update___March_2026_WFL1/FeatureServer/10",
+"Project_Limits",
+5,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map_Update___March_2026_WFL1/FeatureServer/11",
+"Full Acquisitions",
+565,
+[
+"OBJECTID",
+"Label",
+"PARCELID",
+"PIN",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"Description",
+"Comment",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map_Update___March_2026_WFL1/FeatureServer/12",
+"Partial Acquisitions",
+82,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map_Update___March_2026_WFL1/FeatureServer/15",
+"Pump_Stations",
+28,
+[
+"OBJECTID",
+"Name",
+"Status",
+"Design_Status"
+]
+]
+]
+},
+"fc5eaae3320d4e28b7c0aafadc8efc47": {
+"st": "nd",
+"title": "Acquisitions Map _ April 2026_WFL1",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/Acquisitions_Map___April_2026_WFL1/FeatureServer",
+"owner": "AckermanArcGIS",
+"mod": "2026-04",
+"ext": [
+[
+-101.8,
+48.05
+],
+[
+-100.92,
+48.8
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/Acquisitions_Map___April_2026_WFL1/FeatureServer/0",
+"Minot Parcels on NDDWR Master List (Received 03-27-2026)",
+627,
+[
+"OBJECTID",
+"PARCELID",
+"PIN",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"OBJECTID_1",
+"PIN_1",
+"Priority",
+"Acquistion_Program__ACQ_Type_",
+"Grant__Fund_Type_",
+"Funding_Source__Fund_Source_",
+"Buyout_Area__ACQ_Site_",
+"Needed",
+"Acquired__Buy_Status_",
+"City_Acq__",
+"Salesforce__",
+"Time_Needed___Construction__ACQ_Time_",
+"Construction_Phase",
+"Parcel_ID",
+"Address_1",
+"Owner_Name",
+"Partial___Full_Take",
+"Est_Acquisition",
+"Est_Relocation",
+"Est_Demolition",
+"Est_Project_Delivery",
+"Sort",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/Acquisitions_Map___April_2026_WFL1/FeatureServer/2",
+"Partial Acquisition Not on DWR List",
+53,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/Acquisitions_Map___April_2026_WFL1/FeatureServer/3",
+"Partial Acquisition on DWR List",
+29,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/Acquisitions_Map___April_2026_WFL1/FeatureServer/4",
+"Full Acquisition Not on DWR List",
+31,
+[
+"OBJECTID",
+"Label",
+"PARCELID",
+"PIN",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"Description",
+"Comment",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/Acquisitions_Map___April_2026_WFL1/FeatureServer/5",
+"Full Acquisition on DWR List",
+619,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/Acquisitions_Map___April_2026_WFL1/FeatureServer/7",
+"Minot Owned Properties",
+978,
+[
+"OBJECTID",
+"PARCELID",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/Acquisitions_Map___April_2026_WFL1/FeatureServer/8",
+"Ward Owned Properties",
+100,
+[
+"OBJECTID",
+"PARCELID",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/Acquisitions_Map___April_2026_WFL1/FeatureServer/9",
+"SRJB Owned Properties",
+8,
+[
+"OBJECTID",
+"PARCELID",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/Acquisitions_Map___April_2026_WFL1/FeatureServer/10",
+"Full Acquisitions",
+572,
+[
+"OBJECTID",
+"Label",
+"PARCELID",
+"PIN",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"Description",
+"Comment",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"MOU",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/Acquisitions_Map___April_2026_WFL1/FeatureServer/11",
+"Other Acquisitions",
+82,
+[
+"OBJECTID",
+"Join_Count",
+"TARGET_FID",
+"PARCELID",
+"GISNUM",
+"DEEDHOLDER",
+"MOU",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/Acquisitions_Map___April_2026_WFL1/FeatureServer/14",
+"L010_Pump_Stations",
+2,
+[
+"OBJECTID",
+"Id"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/Acquisitions_Map___April_2026_WFL1/FeatureServer/15",
+"Gravel",
+2,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"8e402f9ad7f94ab4b73ac2d517ab97fe": {
+"st": "nd",
+"title": "MREFPP Acquisitions Map _ April 2026_WFL1",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map___April_2026_WFL1/FeatureServer",
+"owner": "AckermanArcGIS",
+"mod": "2026-04",
+"ext": [
+[
+-101.8,
+48.05
+],
+[
+-100.92,
+48.8
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map___April_2026_WFL1/FeatureServer/0",
+"Minot Parcels on NDDWR Master List (Received 03-27-2026)",
+627,
+[
+"OBJECTID",
+"PARCELID",
+"PIN",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"OBJECTID_1",
+"PIN_1",
+"Priority",
+"Acquistion_Program__ACQ_Type_",
+"Grant__Fund_Type_",
+"Funding_Source__Fund_Source_",
+"Buyout_Area__ACQ_Site_",
+"Needed",
+"Acquired__Buy_Status_",
+"City_Acq__",
+"Salesforce__",
+"Time_Needed___Construction__ACQ_Time_",
+"Construction_Phase",
+"Parcel_ID",
+"Address_1",
+"Owner_Name",
+"Partial___Full_Take",
+"Est_Acquisition",
+"Est_Relocation",
+"Est_Demolition",
+"Est_Project_Delivery",
+"Sort",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map___April_2026_WFL1/FeatureServer/2",
+"Partial Acquisition Not on DWR List",
+53,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map___April_2026_WFL1/FeatureServer/3",
+"Partial Acquisition on DWR List",
+29,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map___April_2026_WFL1/FeatureServer/4",
+"Full Acquisition Not on DWR List",
+31,
+[
+"OBJECTID",
+"Label",
+"PARCELID",
+"PIN",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"Description",
+"Comment",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map___April_2026_WFL1/FeatureServer/5",
+"Full Acquisition on DWR List",
+619,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map___April_2026_WFL1/FeatureServer/7",
+"Minot Owned Properties",
+978,
+[
+"OBJECTID",
+"PARCELID",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map___April_2026_WFL1/FeatureServer/8",
+"Ward Owned Properties",
+100,
+[
+"OBJECTID",
+"PARCELID",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map___April_2026_WFL1/FeatureServer/9",
+"SRJB Owned Properties",
+8,
+[
+"OBJECTID",
+"PARCELID",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map___April_2026_WFL1/FeatureServer/10",
+"Full Acquisitions",
+572,
+[
+"OBJECTID",
+"Label",
+"PARCELID",
+"PIN",
+"GISNUM",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"DEEDHOLDER",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"Description",
+"Comment",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"MOU",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map___April_2026_WFL1/FeatureServer/11",
+"Other Acquisitions",
+82,
+[
+"OBJECTID",
+"Join_Count",
+"TARGET_FID",
+"PARCELID",
+"GISNUM",
+"DEEDHOLDER",
+"MOU",
+"SITEADDRESS",
+"DBA",
+"HOUSENUM",
+"ADDRESS",
+"LEGAL",
+"CONTRACTTO",
+"MAILTO_CONTACT",
+"MAILTO_ADDRESS1",
+"MAILTO_ADDRESS2",
+"MAILTO_CITY",
+"MAILTO_STATE",
+"MAILTO_ZIP",
+"MAILTO_COUNTRY",
+"SQUAREFEET",
+"DEEDEDACRES",
+"ZONEDESC",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map___April_2026_WFL1/FeatureServer/14",
+"L010_Pump_Stations",
+2,
+[
+"OBJECTID",
+"Id"
+]
+],
+[
+"https://services2.arcgis.com/EKEW0RuY38WfzXbr/arcgis/rest/services/MREFPP_Acquisitions_Map___April_2026_WFL1/FeatureServer/15",
+"Gravel",
+2,
+[
+"OBJECTID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"1daf2b158c174a2a95d9f54e48006134": {
+"st": "nd",
+"title": "COWruralwater",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/cEct75q6PZi92VC0/arcgis/rest/services/COWruralwater/FeatureServer",
+"owner": "giswill",
+"mod": "2026-06",
+"ext": [
+[
+-104.05,
+48.03
+],
+[
+-103.04,
+48.72
+]
+],
+"snip": "City of Williston Rural Water Map",
+"layers": [
+[
+"https://services2.arcgis.com/cEct75q6PZi92VC0/arcgis/rest/services/COWruralwater/FeatureServer/0",
+"RW_CS",
+342,
+[
+"OBJECTID",
+"ID",
+"AUTOID",
+"STATUS",
+"FIELDSURVEY",
+"PRESSURE_ZONE",
+"VALVE_TYPE",
+"DIAMETER",
+"ELEVATION",
+"NOTE",
+"PHOTO",
+"DISTRICT"
+]
+],
+[
+"https://services2.arcgis.com/cEct75q6PZi92VC0/arcgis/rest/services/COWruralwater/FeatureServer/1",
+"RW_HYD",
+22,
+[
+"OBJECTID",
+"ID",
+"AUTOID",
+"STATUS",
+"FIELDSURVEY",
+"PRESSURE_ZONE",
+"MF_YEAR",
+"HYDRANT_TYPE",
+"MANUFACTURER",
+"MODEL",
+"COLOR_CODE",
+"ANGLE",
+"DIAMETER",
+"RIM",
+"NOTE",
+"PHOTO",
+"DISTRICT"
+]
+],
+[
+"https://services2.arcgis.com/cEct75q6PZi92VC0/arcgis/rest/services/COWruralwater/FeatureServer/2",
+"WRW_Valves",
+264,
+[
+"OBJECTID",
+"ID",
+"AUTOID",
+"STATUS",
+"FIELDSURVEY",
+"PRESSURE_ZONE",
+"VALVE_TYPE",
+"DIAMETER",
+"ELEVATION",
+"NOTE",
+"PHOTO",
+"DISTRICT",
+"CityLimits"
+]
+],
+[
+"https://services2.arcgis.com/cEct75q6PZi92VC0/arcgis/rest/services/COWruralwater/FeatureServer/3",
+"Rural Water Pipe",
+2896,
+[
+"OBJECTID",
+"ID",
+"AUTOID",
+"Material",
+"DIAMETER",
+"System",
+"Contractor",
+"ContrPhone",
+"Layer",
+"Data",
+"Pressure_C",
+"MONTH",
+"YEAR",
+"PRESSURE_ZONE",
+"NOTE",
+"LengthFeet",
+"LengthMile",
+"ADJ",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/cEct75q6PZi92VC0/arcgis/rest/services/COWruralwater/FeatureServer/4",
+"RW_SER",
+2343,
+[
+"OBJECTID",
+"ID",
+"AUTOID",
+"STATUS",
+"PRESSURE_ZONE",
+"MATERIAL",
+"DIAMETER",
+"SERVICE_TYPE",
+"DEPTH",
+"NOTE",
+"System",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/cEct75q6PZi92VC0/arcgis/rest/services/COWruralwater/FeatureServer/5",
+"Abandoned",
+192,
+[
+"OBJECTID",
+"DIAMETER",
+"Material",
+"Length",
+"Shape__Length"
+]
+]
+]
+},
+"c149a8209f374332999730ee9d905551": {
+"st": "nd",
+"title": "Intersect_of_Building_Footprint___500ft_buffer_and_Dickinson_Hub",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/c4GSfpVyXP8bSaIw/arcgis/rest/services/Intersect_of_Building_Footprint___500ft_buffer_and_Dickinson_Hub/FeatureServer",
+"owner": "kthapa_undeerc",
+"mod": "2024-07",
+"ext": [
+[
+-103.06,
+46.76
+],
+[
+-102.65,
+47.01
+]
+],
+"snip": "Feature layer generated from Overlay layers",
+"layers": [
+[
+"https://services.arcgis.com/c4GSfpVyXP8bSaIw/arcgis/rest/services/Intersect_of_Building_Footprint___500ft_buffer_and_Dickinson_Hub/FeatureServer/0",
+"OverlayedFeatures",
+1,
+[
+"OBJECTID",
+"FID_BLDBUFF_BLDBUFF",
+"Id",
+"FID_DICKINSONHUB_DICKINSONHUB",
+"Name",
+"AreaSqMile",
+"Shape__Area_1",
+"Shape__Length_1",
+"AnalysisArea"
+]
+]
+]
+},
+"fdd89ba2fe914150bf6b1cef4cc7f25b": {
+"st": "nd",
+"title": "MS4 Outfalls",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/wrXMuRbr2WUut1G0/arcgis/rest/services/MS4_Outfalls/FeatureServer",
+"owner": "MandanGIS",
+"mod": "2026-10",
+"ext": [
+[
+-100.98,
+46.78
+],
+[
+-100.81,
+46.88
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services7.arcgis.com/wrXMuRbr2WUut1G0/arcgis/rest/services/MS4_Outfalls/FeatureServer/1",
+"Outfalls",
+46,
+[
+"OBJECTID",
+"FACILITYID",
+"TYPE",
+"DESCRIPT",
+"MATERIAL",
+"FLARED",
+"FLOWCONT",
+"DIAMETER",
+"LENGTH",
+"WIDTH",
+"HEIGHT",
+"AVGDISCH",
+"MINDISCH",
+"MAXDISCH",
+"DISCHTREND",
+"FLOWWIDTH",
+"FLOWDEPTH",
+"FLOWVELOC",
+"FLOWHMEAS",
+"FLOWMEASCT",
+"CONDITION",
+"SIZECLASS",
+"OUTFALL",
+"WATERBODY",
+"ACCESS",
+"NOTABLE",
+"PRIORITY",
+"RISK",
+"IMPACT",
+"CONFLICT",
+"OPSTATUS",
+"LIFECYCLE",
+"SRVLIFE",
+"INSTYR",
+"INSTDATE",
+"ABDNYR",
+"ABDNDATE",
+"REMOVEYR",
+"REMOVEDATE",
+"MANUFACT",
+"MFRYR",
+"MODEL",
+"AGE",
+"OWNBY",
+"INSPECRESP"
+]
+]
+]
+},
+"0e4a19b1078845df8d645b030632dc9f": {
+"st": "nd",
+"title": "Eastern ND Bridges Summer 2025_WFL1",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/iLuvrUCFue0oTNwB/arcgis/rest/services/Eastern_ND_Bridges_Summer_2025_WFL1/FeatureServer",
+"owner": "erin.gillam_NDUS",
+"mod": "2025-05",
+"ext": [
+[
+-104.25,
+45.87
+],
+[
+-96.33,
+49.05
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services2.arcgis.com/iLuvrUCFue0oTNwB/arcgis/rest/services/Eastern_ND_Bridges_Summer_2025_WFL1/FeatureServer/26",
+"Sampling List WGS Projection",
+1696,
+[
+"OBJECTID_1",
+"CELL",
+"Type___Material",
+"Priority",
+"F__Bridges",
+"Sample_",
+"Uniqe_ID_for_Study",
+"BRKEY",
+"BRIDGE_ID",
+"LATITUDE",
+"LONGITUDE",
+"MATERIAL_1",
+"DESIGNMA_1",
+"FUNCLASSD",
+"OBJECTID_1__",
+"OBJECTID",
+"ADMINAREA",
+"ADMINAREAD",
+"FHWA_REGN",
+"FHWA_REGND",
+"DISTRICT",
+"DISTRICTDE",
+"COUNTY",
+"COUNTYDESC",
+"MPO",
+"MPODESC",
+"FACILITY",
+"LOCATION",
+"CUSTODIAN",
+"CUSTODIAND",
+"OWNER",
+"OWNERDESC",
+"YEARBUILT",
+"SERVTYPON",
+"SERVTYPOND",
+"SERVTYPUND",
+"SERVTYPU_1",
+"FEATURE_IN",
+"MAINSPANS",
+"APPROACHSP",
+"TOTAL_SPAN",
+"MATERIALMA",
+"MATERIAL_12",
+"DESIGNMAIN",
+"DESIGNMA_12"
+]
+],
+[
+"https://services2.arcgis.com/iLuvrUCFue0oTNwB/arcgis/rest/services/Eastern_ND_Bridges_Summer_2025_WFL1/FeatureServer/25",
+"Sampling List Summer 2025",
+1696,
+[
+"OBJECTID_1",
+"CELL",
+"Type___Material",
+"Priority",
+"F__Bridges",
+"Sample_",
+"Uniqe_ID_for_Study",
+"BRKEY",
+"BRIDGE_ID",
+"LATITUDE",
+"LONGITUDE",
+"MATERIAL_1",
+"DESIGNMA_1",
+"FUNCLASSD",
+"OBJECTID_1__",
+"OBJECTID",
+"ADMINAREA",
+"ADMINAREAD",
+"FHWA_REGN",
+"FHWA_REGND",
+"DISTRICT",
+"DISTRICTDE",
+"COUNTY",
+"COUNTYDESC",
+"MPO",
+"MPODESC",
+"FACILITY",
+"LOCATION",
+"CUSTODIAN",
+"CUSTODIAND",
+"OWNER",
+"OWNERDESC",
+"YEARBUILT",
+"SERVTYPON",
+"SERVTYPOND",
+"SERVTYPUND",
+"SERVTYPU_1",
+"FEATURE_IN",
+"MAINSPANS",
+"APPROACHSP",
+"TOTAL_SPAN",
+"MATERIALMA",
+"MATERIAL_12",
+"DESIGNMAIN",
+"DESIGNMA_12"
+]
+],
+[
+"https://services2.arcgis.com/iLuvrUCFue0oTNwB/arcgis/rest/services/Eastern_ND_Bridges_Summer_2025_WFL1/FeatureServer/0",
+"Eastern ND Bridges Only",
+2145,
+[
+"OBJECTID_1",
+"OBJECTID",
+"BRKEY",
+"BRIDGE_ID",
+"ADMINAREA",
+"ADMINAREAD",
+"FHWA_REGN",
+"FHWA_REGND",
+"DISTRICT",
+"DISTRICTDE",
+"COUNTY",
+"COUNTYDESC",
+"MPO",
+"MPODESC",
+"FACILITY",
+"LOCATION",
+"CUSTODIAN",
+"CUSTODIAND",
+"OWNER",
+"OWNERDESC",
+"YEARBUILT",
+"SERVTYPON",
+"SERVTYPOND",
+"SERVTYPUND",
+"SERVTYPU_1",
+"FEATURE_IN",
+"MAINSPANS",
+"APPROACHSP",
+"TOTAL_SPAN",
+"MATERIALMA",
+"MATERIAL_1",
+"DESIGNMAIN",
+"DESIGNMA_1",
+"MAXSPAN_EN",
+"LENGTH_ENG",
+"NBISLEN",
+"HISTSIGN",
+"HISTSIGNDE",
+"ORLOAD",
+"IRLOAD",
+"ORTYPE",
+"ORTYPEDESC",
+"RATINGDATE",
+"OPPOSTCL",
+"OPPOSTCLDE"
+]
+],
+[
+"https://services2.arcgis.com/iLuvrUCFue0oTNwB/arcgis/rest/services/Eastern_ND_Bridges_Summer_2025_WFL1/FeatureServer/23",
+"State_Parks",
+21,
+[
+"FID",
+"UNIT_NAME",
+"DESCRIPTIO",
+"ACRES",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/iLuvrUCFue0oTNwB/arcgis/rest/services/Eastern_ND_Bridges_Summer_2025_WFL1/FeatureServer/2",
+"10km x 10km Grid E of -98.5 Long",
+473,
+[
+"OBJECTID",
+"CONUS_10KM",
+"lat",
+"long",
+"GRTS_ID",
+"water_p",
+"outside_p",
+"state_n_1",
+"state_p_1",
+"state_n_2",
+"state_p_2",
+"state_n_3",
+"state_p_3",
+"state_n_4",
+"state_p_4",
+"cnty_n_1",
+"cnty_p_1",
+"cnty_n_2",
+"cnty_p_2",
+"cnty_n_3",
+"cnty_p_3",
+"cnty_n_4",
+"cnty_p_4",
+"cnty_n_5",
+"cnty_p_5",
+"own_BLM",
+"own_CITY",
+"own_CNTY",
+"own_DOD",
+"own_FWS",
+"own_JNT",
+"own_NGO",
+"own_NOAA",
+"own_NODATA",
+"own_NPS",
+"own_OTHF",
+"own_PVT",
+"own_REG",
+"own_STATE",
+"own_TRIB",
+"own_UNK",
+"own_USACE",
+"own_USBR",
+"own_USFS",
+"Shape__Area"
+]
+],
+[
+"https://services2.arcgis.com/iLuvrUCFue0oTNwB/arcgis/rest/services/Eastern_ND_Bridges_Summer_2025_WFL1/FeatureServer/3",
+"StateofNorthDakota",
+1,
+[
+"FID",
+"OBJECTID",
+"STATE_NAME",
+"STATE_FIPS",
+"SUB_REGION",
+"STATE_ABBR",
+"POP2000",
+"POP2001",
+"POP00_SQMI",
+"WHITE",
+"BLACK",
+"AMERI_ES",
+"ASIAN",
+"HAWN_PI",
+"OTHER",
+"MULT_RACE",
+"HISPANIC",
+"MALES",
+"FEMALES",
+"AGE_UNDER5",
+"AGE_5_17",
+"AGE_18_21",
+"AGE_22_29",
+"AGE_30_39",
+"AGE_40_49",
+"AGE_50_64",
+"AGE_65_UP",
+"MED_AGE",
+"MED_AGE_M",
+"MED_AGE_F",
+"HOUSEHOLDS",
+"AVE_HH_SZ",
+"HSEHLD_1_M",
+"HSEHLD_1_F",
+"MARHH_CHD",
+"MARHH_NO_C",
+"MHH_CHILD",
+"FHH_CHILD",
+"FAMILIES",
+"AVE_FAM_SZ",
+"HSE_UNITS",
+"VACANT",
+"OWNER_OCC",
+"RENTER_OCC",
+"NO_FARMS97"
+]
+],
+[
+"https://services2.arcgis.com/iLuvrUCFue0oTNwB/arcgis/rest/services/Eastern_ND_Bridges_Summer_2025_WFL1/FeatureServer/4",
+"Counties",
+53,
+[
+"FID",
+"OBJECTID",
+"NAME",
+"STATE_FIPS",
+"CNTY_FIPS",
+"FIPS",
+"POP2000",
+"POP2001",
+"POP00_SQMI",
+"NDACO_ID",
+"SQ_MILES",
+"ACRES",
+"POP2010",
+"POP10_SQMI",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services2.arcgis.com/iLuvrUCFue0oTNwB/arcgis/rest/services/Eastern_ND_Bridges_Summer_2025_WFL1/FeatureServer/6",
+"Cities (>1000 Residents)",
+50,
+[
+"FID",
+"OBJECTID",
+"NAME",
+"POP1990",
+"TYPE",
+"CNTY_SEAT",
+"POP2000",
+"POP2010"
+]
+]
+]
+},
+"edd6d1bdf63a44c6bcd186482e19065b": {
+"st": "nd",
+"title": "Fire Station 3 - Proposed Locations",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/wrXMuRbr2WUut1G0/arcgis/rest/services/Fire_Station_3_Proposed_Locations_20260702/FeatureServer",
+"owner": "MandanGIS",
+"mod": "2026-10",
+"ext": [
+[
+-101.06,
+46.77
+],
+[
+-100.72,
+46.91
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services7.arcgis.com/wrXMuRbr2WUut1G0/arcgis/rest/services/Fire_Station_3_Proposed_Locations_20260702/FeatureServer/1",
+"Proposed Locations",
+3,
+[
+"OBJECTID",
+"FACILITYID",
+"DESCRIPT",
+"STATUS",
+"RANK",
+"ADDRESS",
+"PARCELID",
+"ZONING",
+"ACCESS",
+"ACRES",
+"SQFT",
+"PERIMETER",
+"COST_LAND",
+"COST_INFR",
+"COST_DEMO",
+"COST_OTHER",
+"COST_TOTAL",
+"COMMENTS",
+"LABEL",
+"TAGS",
+"Y_CENTROID",
+"X_CENTROID",
+"LAT_CENTRD",
+"LON_CENTRD",
+"Y_CENTRAL",
+"X_CENTRAL",
+"LAT_CENTRL",
+"LON_CENTRL",
+"Y_MIN",
+"X_MIN",
+"LAT_MIN",
+"LON_MIN",
+"Y_MAX",
+"X_MAX",
+"LAT_MAX",
+"LON_MAX",
+"QAQCSTATUS",
+"URL",
+"CREATEDATE",
+"CREATEUSER",
+"EDITDATE",
+"EDITUSER",
+"GUID",
+"GlobalID",
+"Shape__Area"
+]
+]
+]
+},
+"a1dbd75639fc42e59e9347c8290e0dfb": {
+"st": "nd",
+"title": "Building_Footprints",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/SyUSN23vOoYdfLC8/arcgis/rest/services/Building_Footprints/FeatureServer",
+"owner": "ebony.alston_USDAARS",
+"mod": "2025-05",
+"ext": [
+[
+-100.92,
+46.77
+],
+[
+-100.9,
+46.81
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services1.arcgis.com/SyUSN23vOoYdfLC8/arcgis/rest/services/Building_Footprints/FeatureServer/0",
+"Building_Footprints",
+47,
+[
+"FID",
+"Id",
+"BLD_number",
+"BLD_Name",
+"Federal_ID",
+"Site_No"
+]
+]
+]
+}
+}

@@ -1,0 +1,8926 @@
+{
+"4ea1196a644c47e88d39d008223af305": {
+"st": "wy",
+"title": "Tree Utah Model _Draft__WFL1",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/2exN3kG1f2h7coIQ/arcgis/rest/services/Tree_Utah_Model__Draft__WFL1/FeatureServer",
+"owner": "TROBERTS_UUF22",
+"mod": "2024-07",
+"ext": [
+[
+-114.05,
+37.0
+],
+[
+-109.04,
+42.0
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services1.arcgis.com/2exN3kG1f2h7coIQ/arcgis/rest/services/Tree_Utah_Model__Draft__WFL1/FeatureServer/0",
+"Tree_Equity_Trees",
+232287,
+[
+"OBJECTID",
+"Id",
+"gridcode",
+"New_Shape__Area_Trees",
+"SLC_Trees",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/2exN3kG1f2h7coIQ/arcgis/rest/services/Tree_Utah_Model__Draft__WFL1/FeatureServer/1",
+"SLC_Tree_Equity",
+157,
+[
+"OBJECTID",
+"GEOID",
+"place",
+"state",
+"state_abbr",
+"county",
+"ua_name",
+"ua_pop",
+"congressio",
+"cbg_pop",
+"acs_pop",
+"land_area",
+"biome",
+"cnpysource",
+"tc_goal",
+"treecanopy",
+"tc_gap",
+"priority_i",
+"pctpoc",
+"pctpocnorm",
+"pctpov",
+"pctpovnorm",
+"unemplrate",
+"unemplnorm",
+"dep_ratio",
+"dep_perc",
+"depratnorm",
+"linguistic",
+"lingnorm",
+"health_nor",
+"temp_diff",
+"temp_norm",
+"tes",
+"tesctyscor",
+"holc_grade",
+"child_perc",
+"seniorperc",
+"New_Shape__Area",
+"SLC_Trees",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/2exN3kG1f2h7coIQ/arcgis/rest/services/Tree_Utah_Model__Draft__WFL1/FeatureServer/2",
+"Salt_Lake_City",
+1,
+[
+"OBJECTID_1",
+"OBJECTID",
+"COUNTYNBR",
+"NAME",
+"COUNTYSEAT",
+"SHORTDESC",
+"UPDATED",
+"FIPS",
+"ENTITYNBR",
+"SALESTAXID",
+"IMSCOLOR",
+"MINNAME",
+"POPLASTCEN",
+"POPLASTEST",
+"UGRCODE",
+"GNIS",
+"GlobalID",
+"SHAPE_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/2exN3kG1f2h7coIQ/arcgis/rest/services/Tree_Utah_Model__Draft__WFL1/FeatureServer/3",
+"CJEST SLC",
+54,
+[
+"FID",
+"GEOID10",
+"SF",
+"CF",
+"DF_PFS",
+"AF_PFS",
+"HDF_PFS",
+"DSF_PFS",
+"EBF_PFS",
+"EALR_PFS",
+"EBLR_PFS",
+"EPLR_PFS",
+"HBF_PFS",
+"LLEF_PFS",
+"LIF_PFS",
+"LMI_PFS",
+"PM25F_PFS",
+"HSEF",
+"P100_PFS",
+"P200_I_PFS",
+"AJDLI_ET",
+"LPF_PFS",
+"KP_PFS",
+"NPL_PFS",
+"RMP_PFS",
+"TSDF_PFS",
+"TPF",
+"TF_PFS",
+"UF_PFS",
+"WF_PFS",
+"UST_PFS",
+"N_WTR",
+"N_WKFC",
+"N_CLT",
+"N_ENY",
+"N_TRN",
+"N_HSG",
+"N_PLN",
+"N_HLTH",
+"SN_C",
+"SN_T",
+"DLI",
+"ALI",
+"PLHSE",
+"LMILHSE"
+]
+],
+[
+"https://services1.arcgis.com/2exN3kG1f2h7coIQ/arcgis/rest/services/Tree_Utah_Model__Draft__WFL1/FeatureServer/4",
+"West_SLC",
+1,
+[
+"OBJECTID",
+"Shape_Leng",
+"NAME",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/2exN3kG1f2h7coIQ/arcgis/rest/services/Tree_Utah_Model__Draft__WFL1/FeatureServer/5",
+"East_SLC",
+1,
+[
+"OBJECTID",
+"Shape_Leng",
+"NAME",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/2exN3kG1f2h7coIQ/arcgis/rest/services/Tree_Utah_Model__Draft__WFL1/FeatureServer/6",
+"SLC Census Blocks",
+2485,
+[
+"OBJECTID",
+"STATEFP20",
+"COUNTYFP20",
+"TRACTCE20",
+"BLOCKCE20",
+"GEOID20",
+"NAME20",
+"MTFCC20",
+"UR20",
+"UACE20",
+"UATYPE20",
+"FUNCSTAT20",
+"ALAND20",
+"AWATER20",
+"INTPTLAT20",
+"INTPTLON20",
+"LOGRECNO",
+"PP_TOTAL",
+"PP_SNRACE",
+"PP_WHTALN",
+"PP_BAAALN",
+"PP_NAMALN",
+"PP_ASNALN",
+"PP_HPIALN",
+"PP_OTHALN",
+"PP_MTRACE",
+"PP_HISPLAT",
+"PP_AGGTE18",
+"HU_TOTAL",
+"HU_OCC",
+"HU_VAC",
+"GQ_TOTAL",
+"GQ_TOTINS",
+"GQ_ADLTCOR",
+"GQ_JUVCOR",
+"GQ_NURS",
+"GQ_INSOTH",
+"GQ_TOTNIN",
+"GQ_STUDENT",
+"GQ_MILTARY",
+"GQ_NINOTH",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/2exN3kG1f2h7coIQ/arcgis/rest/services/Tree_Utah_Model__Draft__WFL1/FeatureServer/7",
+"SLC Trees",
+110291,
+[
+"FID",
+"SPP",
+"DBH",
+"STATEFP20",
+"COUNTYFP20",
+"TRACTCE20",
+"BLOCKCE20",
+"GEOID20",
+"NAME20",
+"MTFCC20",
+"UR20",
+"UACE20",
+"UATYPE20",
+"FUNCSTAT20",
+"ALAND20",
+"AWATER20",
+"INTPTLAT20",
+"INTPTLON20",
+"LOGRECNO",
+"PP_TOTAL",
+"PP_SNRACE",
+"PP_WHTALN",
+"PP_BAAALN",
+"PP_NAMALN",
+"PP_ASNALN",
+"PP_HPIALN",
+"PP_OTHALN",
+"PP_MTRACE",
+"PP_HISPLAT",
+"PP_AGGTE18",
+"HU_TOTAL",
+"HU_OCC",
+"HU_VAC",
+"GQ_TOTAL",
+"GQ_TOTINS",
+"GQ_ADLTCOR",
+"GQ_JUVCOR",
+"GQ_NURS",
+"GQ_INSOTH",
+"GQ_TOTNIN",
+"GQ_STUDENT",
+"GQ_MILTARY",
+"GQ_NINOTH",
+"Shape_Leng"
+]
+],
+[
+"https://services1.arcgis.com/2exN3kG1f2h7coIQ/arcgis/rest/services/Tree_Utah_Model__Draft__WFL1/FeatureServer/8",
+"CensusBlocks2020",
+71207,
+[
+"OBJECTID",
+"STATEFP20",
+"COUNTYFP20",
+"TRACTCE20",
+"BLOCKCE20",
+"GEOID20",
+"NAME20",
+"MTFCC20",
+"UR20",
+"UACE20",
+"UATYPE20",
+"FUNCSTAT20",
+"ALAND20",
+"AWATER20",
+"INTPTLAT20",
+"INTPTLON20",
+"LOGRECNO",
+"PP_TOTAL",
+"PP_SNRACE",
+"PP_WHTALN",
+"PP_BAAALN",
+"PP_NAMALN",
+"PP_ASNALN",
+"PP_HPIALN",
+"PP_OTHALN",
+"PP_MTRACE",
+"PP_HISPLAT",
+"PP_AGGTE18",
+"HU_TOTAL",
+"HU_OCC",
+"HU_VAC",
+"GQ_TOTAL",
+"GQ_TOTINS",
+"GQ_ADLTCOR",
+"GQ_JUVCOR",
+"GQ_NURS",
+"GQ_INSOTH",
+"GQ_TOTNIN",
+"GQ_STUDENT",
+"GQ_MILTARY",
+"GQ_NINOTH",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"18cfb847b6164ec59aa906a0a5a9c560": {
+"st": "wy",
+"title": "Buildings_View",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/BOyjo7Mr9GJrhrDr/arcgis/rest/services/Buildings_View/FeatureServer",
+"owner": "vanderson_NGF",
+"mod": "2021-09",
+"ext": [
+[
+-107.26,
+41.78
+],
+[
+-107.19,
+41.8
+]
+],
+"snip": "Feature Class View layer with the data and schema for the campus level, pulling from the feature class: BuildingsSchemaAndData. This is bein",
+"layers": [
+[
+"https://services6.arcgis.com/BOyjo7Mr9GJrhrDr/arcgis/rest/services/Buildings_View/FeatureServer/0",
+"BuildingsSchema",
+1076,
+[
+"OBJECTID",
+"BuildingName",
+"BuildingType",
+"BuildingUseType",
+"FacilityID",
+"FacilityConstructionType",
+"OpStatusCode",
+"Levels",
+"buildingidpk",
+"AreaSizeSQFT",
+"PerimeterSizeLinearFT",
+"CenterpointLatitude",
+"CenterpointLongitude",
+"FacilityGrossSqFT",
+"FacilityConditionIndex",
+"BuildingNumber",
+"RealPropertyUniqueID",
+"CampusID",
+"CampusName",
+"CountryCode",
+"BuildingHeight",
+"People1",
+"People2",
+"People3",
+"MorningOccupancy",
+"EveningOccupancy",
+"AfternoonOccupancy",
+"NightOccupancy",
+"MaxOccupancy",
+"RoofCondition",
+"InteriorCondition",
+"FoundationCondition",
+"PlumbingCondition",
+"ElectricalCondition",
+"HVACCondition",
+"RoofAge",
+"InteriorAge",
+"FoundationAge",
+"PlumbingAge",
+"ElectricalAge",
+"HVACAge",
+"FacilityAge",
+"LastRoofInspection",
+"LastInteriorInspection",
+"LastFoundationInspection"
+]
+]
+]
+},
+"7d4aaadf27fd4cda816cf57890a0b081": {
+"st": "wy",
+"title": "BuildingsSchemaAndData",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/BOyjo7Mr9GJrhrDr/arcgis/rest/services/BuildingsSchemaAndData/FeatureServer",
+"owner": "vanderson_NGF",
+"mod": "2022-07",
+"ext": [
+[
+-107.27,
+41.78
+],
+[
+-107.19,
+41.8
+]
+],
+"snip": "Feature class with the schema and data for the Fort Rawlins campus. ",
+"layers": [
+[
+"https://services6.arcgis.com/BOyjo7Mr9GJrhrDr/arcgis/rest/services/BuildingsSchemaAndData/FeatureServer/0",
+"BuildingsSchema",
+1076,
+[
+"OBJECTID",
+"BuildingName",
+"BuildingType",
+"BuildingUseType",
+"FacilityID",
+"FacilityConstructionType",
+"OpStatusCode",
+"Levels",
+"buildingidpk",
+"AreaSizeSQFT",
+"PerimeterSizeLinearFT",
+"CenterpointLatitude",
+"CenterpointLongitude",
+"FacilityGrossSqFT",
+"FacilityConditionIndex",
+"BuildingNumber",
+"RealPropertyUniqueID",
+"CampusID",
+"CampusName",
+"CountryCode",
+"BuildingHeight",
+"People1",
+"People2",
+"People3",
+"MorningOccupancy",
+"EveningOccupancy",
+"AfternoonOccupancy",
+"NightOccupancy",
+"MaxOccupancy",
+"RoofCondition",
+"InteriorCondition",
+"FoundationCondition",
+"PlumbingCondition",
+"ElectricalCondition",
+"HVACCondition",
+"RoofAge",
+"InteriorAge",
+"FoundationAge",
+"PlumbingAge",
+"ElectricalAge",
+"HVACAge",
+"FacilityAge",
+"LastRoofInspection",
+"LastInteriorInspection",
+"LastFoundationInspection"
+]
+]
+]
+},
+"517326aa554244baabee9e1083086278": {
+"st": "wy",
+"title": "Utah Summit County Parcels LIR",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/Parcels_Summit_LIR/FeatureServer",
+"owner": "UtahAGRC",
+"mod": "2026-12",
+"ext": [
+[
+-111.65,
+40.55
+],
+[
+-110.0,
+41.25
+]
+],
+"snip": "GIS mapping data representing parcel boundaries and county tax roll attributes.",
+"layers": [
+[
+"https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/Parcels_Summit_LIR/FeatureServer/0",
+"Parcels_Summit_LIR",
+37294,
+[
+"OBJECTID",
+"COUNTY_NAME",
+"COUNTY_ID",
+"ASSESSOR_SRC",
+"BOUNDARY_SRC",
+"DISCLAIMER",
+"CURRENT_ASOF",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CITY",
+"TAXEXEMPT_TYPE",
+"TAX_DISTRICT",
+"TOTAL_MKT_VALUE",
+"LAND_MKT_VALUE",
+"PARCEL_ACRES",
+"PROP_CLASS",
+"PRIMARY_RES",
+"HOUSE_CNT",
+"SUBDIV_NAME",
+"BLDG_SQFT",
+"BLDG_SQFT_INFO",
+"FLOORS_CNT",
+"FLOORS_INFO",
+"BUILT_YR",
+"EFFBUILT_YR",
+"CONST_MATERIAL",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"d4b01011ef674732a8787825a14c1a61": {
+"st": "wy",
+"title": "Utah Rich County Parcels LIR",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/Parcels_Rich_LIR/FeatureServer",
+"owner": "UtahAGRC",
+"mod": "2026-12",
+"ext": [
+[
+-111.51,
+41.14
+],
+[
+-111.05,
+42.0
+]
+],
+"snip": "GIS mapping data representing parcel boundaries and county tax roll attributes.",
+"layers": [
+[
+"https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/Parcels_Rich_LIR/FeatureServer/0",
+"Parcels_Rich_LIR",
+18027,
+[
+"OBJECTID",
+"COUNTY_NAME",
+"COUNTY_ID",
+"ASSESSOR_SRC",
+"BOUNDARY_SRC",
+"DISCLAIMER",
+"CURRENT_ASOF",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CITY",
+"TAXEXEMPT_TYPE",
+"TAX_DISTRICT",
+"TOTAL_MKT_VALUE",
+"LAND_MKT_VALUE",
+"PARCEL_ACRES",
+"PROP_CLASS",
+"PRIMARY_RES",
+"HOUSE_CNT",
+"SUBDIV_NAME",
+"BLDG_SQFT",
+"BLDG_SQFT_INFO",
+"FLOORS_CNT",
+"FLOORS_INFO",
+"BUILT_YR",
+"EFFBUILT_YR",
+"CONST_MATERIAL",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"a1e2f3dc1619413f9ba98283940413a9": {
+"st": "wy",
+"title": "Utah Daggett County Parcels LIR",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/Parcels_Daggett_LIR/FeatureServer",
+"owner": "UtahAGRC",
+"mod": "2026-12",
+"ext": [
+[
+-110.0,
+40.66
+],
+[
+-109.05,
+41.0
+]
+],
+"snip": "GIS mapping data representing parcel boundaries and county tax roll attributes.",
+"layers": [
+[
+"https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/Parcels_Daggett_LIR/FeatureServer/0",
+"Parcels_Daggett_LIR",
+5217,
+[
+"OBJECTID",
+"COUNTY_NAME",
+"COUNTY_ID",
+"ASSESSOR_SRC",
+"BOUNDARY_SRC",
+"DISCLAIMER",
+"CURRENT_ASOF",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CITY",
+"TAXEXEMPT_TYPE",
+"TAX_DISTRICT",
+"TOTAL_MKT_VALUE",
+"LAND_MKT_VALUE",
+"PARCEL_ACRES",
+"PROP_CLASS",
+"PRIMARY_RES",
+"HOUSE_CNT",
+"SUBDIV_NAME",
+"BLDG_SQFT",
+"BLDG_SQFT_INFO",
+"FLOORS_CNT",
+"FLOORS_INFO",
+"BUILT_YR",
+"EFFBUILT_YR",
+"CONST_MATERIAL",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"bcf9f04bf62f456381391a4d1c96bee2": {
+"st": "wy",
+"title": "Daggett County LIR Parcels",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/Parcels_Daggett_LIR/FeatureServer/0",
+"owner": "dougpierce_uipa",
+"mod": "2025-12",
+"ext": [
+[
+-110.0,
+40.66
+],
+[
+-109.05,
+41.0
+]
+],
+"snip": "Daggett County Parcels LIR (Land Information Record).  A mapping service from the UGRC.",
+"layers": [
+[
+"https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/Parcels_Daggett_LIR/FeatureServer/0",
+"Parcels_Daggett_LIR",
+5217,
+[
+"OBJECTID",
+"COUNTY_NAME",
+"COUNTY_ID",
+"ASSESSOR_SRC",
+"BOUNDARY_SRC",
+"DISCLAIMER",
+"CURRENT_ASOF",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CITY",
+"TAXEXEMPT_TYPE",
+"TAX_DISTRICT",
+"TOTAL_MKT_VALUE",
+"LAND_MKT_VALUE",
+"PARCEL_ACRES",
+"PROP_CLASS",
+"PRIMARY_RES",
+"HOUSE_CNT",
+"SUBDIV_NAME",
+"BLDG_SQFT",
+"BLDG_SQFT_INFO",
+"FLOORS_CNT",
+"FLOORS_INFO",
+"BUILT_YR",
+"EFFBUILT_YR",
+"CONST_MATERIAL",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"6351e074a2a04a26a3323f1db365519c": {
+"st": "wy",
+"title": "Summit County Parcels LIR",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/Parcels_Summit_LIR/FeatureServer/0",
+"owner": "SEI_SSAP",
+"mod": "2023-05",
+"ext": [
+[
+-111.65,
+40.55
+],
+[
+-110.0,
+41.25
+]
+],
+"snip": "Summit County Parcels LIR",
+"layers": [
+[
+"https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/Parcels_Summit_LIR/FeatureServer/0",
+"Parcels_Summit_LIR",
+37294,
+[
+"OBJECTID",
+"COUNTY_NAME",
+"COUNTY_ID",
+"ASSESSOR_SRC",
+"BOUNDARY_SRC",
+"DISCLAIMER",
+"CURRENT_ASOF",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CITY",
+"TAXEXEMPT_TYPE",
+"TAX_DISTRICT",
+"TOTAL_MKT_VALUE",
+"LAND_MKT_VALUE",
+"PARCEL_ACRES",
+"PROP_CLASS",
+"PRIMARY_RES",
+"HOUSE_CNT",
+"SUBDIV_NAME",
+"BLDG_SQFT",
+"BLDG_SQFT_INFO",
+"FLOORS_CNT",
+"FLOORS_INFO",
+"BUILT_YR",
+"EFFBUILT_YR",
+"CONST_MATERIAL",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"604aeb6dce9243d2a9b80b41050a6d26": {
+"st": "wy",
+"title": "Buildings_3D_Updated",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/BOyjo7Mr9GJrhrDr/arcgis/rest/services/Buildings_3D_Updated/FeatureServer",
+"owner": "mschueren_NGF",
+"mod": "2025-02",
+"ext": [
+[
+-107.24,
+41.79
+],
+[
+-107.19,
+41.83
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services6.arcgis.com/BOyjo7Mr9GJrhrDr/arcgis/rest/services/Buildings_3D_Updated/FeatureServer/0",
+"Buildings_3D_Updated",
+1268,
+[
+"OBJECTID",
+"BuildingName",
+"BuildingType",
+"BuildingUseType",
+"FacilityID",
+"FacilityConstructionType",
+"OpStatusCode",
+"Levels",
+"buildingidpk",
+"AreaSizeSQFT",
+"PerimeterSizeLinearFT",
+"CenterpointLatitude",
+"CenterpointLongitude",
+"FacilityGrossSqFT",
+"FacilityConditionIndex",
+"BuildingNumber",
+"RealPropertyUniqueID",
+"CampusID",
+"CampusName",
+"CountryCode",
+"BuildingHeight",
+"People1",
+"People2",
+"People3",
+"MorningOccupancy",
+"EveningOccupancy",
+"AfternoonOccupancy",
+"NightOccupancy",
+"MaxOccupancy",
+"RoofCondition",
+"InteriorCondition",
+"FoundationCondition",
+"PlumbingCondition",
+"ElectricalCondition",
+"HVACCondition",
+"RoofAge",
+"InteriorAge",
+"FoundationAge",
+"PlumbingAge",
+"ElectricalAge",
+"HVACAge",
+"FacilityAge",
+"LastRoofInspection",
+"LastInteriorInspection",
+"LastFoundationInspection"
+]
+]
+]
+},
+"1f1a364d950a47a2a5ee504e446b9027": {
+"st": "wy",
+"title": "DFCM Facilities",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/DFCM_Facilities/FeatureServer",
+"owner": "dnrwres",
+"mod": "2026-12",
+"ext": [
+[
+-113.86,
+37.08
+],
+[
+-109.37,
+41.77
+]
+],
+"snip": "These layers represent DFCM-managed facilities and associated grounds, greenspace, and usage information for the State of Utah.",
+"layers": [
+[
+"https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/DFCM_Facilities/FeatureServer/0",
+"DFCM Facilities",
+151,
+[
+"OBJECTID",
+"Building",
+"Street",
+"City",
+"UGRC_Changes",
+"Longitude",
+"Latitude",
+"Score",
+"Match_Address",
+"ZipCode",
+"County",
+"RiskID",
+"Name",
+"AssocID",
+"AssocName",
+"Complex",
+"TurfArea",
+"NonTurfIrr",
+"SpecialUse",
+"FY20_Usage",
+"FY21_Usage",
+"FY22_Usage",
+"FY23_Usage",
+"FY24_Usage",
+"Picture_URL",
+"Management",
+"Disclaimers",
+"MeterDate",
+"FY25_Usage"
+]
+],
+[
+"https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/DFCM_Facilities/FeatureServer/1",
+"DFCM_Grounds_GreenSpace",
+146,
+[
+"OBJECTID",
+"GREENSPACE_ACRES",
+"GREENSPACE_SQFT",
+"GROUND_ACRES",
+"GROUNDS_SQFT",
+"Campus",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/DFCM_Facilities/FeatureServer/2",
+"DFCM_Grounds",
+147,
+[
+"OBJECTID",
+"GROUND_ACRES",
+"GROUNDS_SQFT",
+"FY20_Usage",
+"FY21_Usage",
+"FY22_Usage",
+"FY23_Usage",
+"FY24_Usage",
+"SPECIAL_USE",
+"Campus",
+"COUNTY",
+"NONIRRIGATED_AREA",
+"GREENSPACE_ACRES",
+"GREENSPACE_SQFT",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"f38ffb4e59c14de09c5830af1520bc30": {
+"st": "wy",
+"title": "Buildings in 2D for Space Occupancy",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/BOyjo7Mr9GJrhrDr/arcgis/rest/services/Buildings_in_2D_for_Space_Occupancy/FeatureServer",
+"owner": "mschueren_NGF",
+"mod": "2025-02",
+"ext": [
+[
+-107.24,
+41.79
+],
+[
+-107.19,
+41.83
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services6.arcgis.com/BOyjo7Mr9GJrhrDr/arcgis/rest/services/Buildings_in_2D_for_Space_Occupancy/FeatureServer/0",
+"Buildings_2D_ParcelsAp_Merge",
+1268,
+[
+"OBJECTID",
+"FID_DemoData",
+"OBJECTID_1",
+"FID_DemoData_1",
+"BuildingName_1",
+"BuildingType_1",
+"BuildingUseType_1",
+"FacilityNumber_1",
+"FacilityConstructionType_1",
+"OpStatusCode_1",
+"NumberFloors_1",
+"areasize_1",
+"facilitygrosssqft_1",
+"missiondependencyindex_1",
+"dodcategorycode_1",
+"buildingconditionindex_1",
+"installationname_1",
+"buildingheight_1",
+"SpaceUtilization_1",
+"FacilityType_1",
+"Officers_1",
+"Civilians_1",
+"Contractors_1",
+"MorningOccupancy_1",
+"EveningOccupancy_1",
+"AfternoonOccupancy_1",
+"NightOccupancy_1",
+"MaxOccupancy_1",
+"RoofCondition_1",
+"RoofAge_1",
+"LastRoofInspection_1",
+"RoofInspectionCondition_1",
+"RoofWarranty_1",
+"RemainingRoofWarranty_1",
+"RoofReplacementCost_1",
+"EstimatedRoofRemaining_1",
+"InteriorCondition_1",
+"InteriorAge_1",
+"LastInteriorInspection_1",
+"InteriorInspectionCondition_1",
+"FoundationCondition_1",
+"FoundationAge_1",
+"LastFoundationInspection_1",
+"FoundationInspectionCondition_1",
+"PlumbingCondition_1"
+]
+]
+]
+},
+"14039b9d9bc247f0840f069bd4ebbc98": {
+"st": "wy",
+"title": "Proposed_Buildings Updated",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/BOyjo7Mr9GJrhrDr/arcgis/rest/services/Proposed_Buildings_Updated/FeatureServer",
+"owner": "mschueren_NGF",
+"mod": "2025-02",
+"ext": [
+[
+-107.22,
+41.81
+],
+[
+-107.21,
+41.82
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services6.arcgis.com/BOyjo7Mr9GJrhrDr/arcgis/rest/services/Proposed_Buildings_Updated/FeatureServer/0",
+"Proposed_Buildings",
+260,
+[
+"OBJECTID",
+"BuildingName",
+"BuildingType",
+"BuildingUseType",
+"FacilityID",
+"FacilityConstructionType",
+"OpStatusCode",
+"Levels",
+"buildingidpk",
+"AreaSizeSQFT",
+"PerimeterSizeLinearFT",
+"CenterpointLatitude",
+"CenterpointLongitude",
+"FacilityGrossSqFT",
+"FacilityConditionIndex",
+"BuildingNumber",
+"RealPropertyUniqueID",
+"CampusID",
+"CampusName",
+"CountryCode",
+"BuildingHeight",
+"People1",
+"People2",
+"People3",
+"MorningOccupancy",
+"EveningOccupancy",
+"AfternoonOccupancy",
+"NightOccupancy",
+"MaxOccupancy",
+"RoofCondition",
+"InteriorCondition",
+"FoundationCondition",
+"PlumbingCondition",
+"ElectricalCondition",
+"HVACCondition",
+"RoofAge",
+"InteriorAge",
+"FoundationAge",
+"PlumbingAge",
+"ElectricalAge",
+"HVACAge",
+"FacilityAge",
+"LastRoofInspection",
+"LastInteriorInspection",
+"LastFoundationInspection"
+]
+]
+]
+},
+"b79cc0e3dbbb43e195e00b601afdf350": {
+"st": "wy",
+"title": "WCDA_mk1_WFL1",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/YLj5W0go2sgHMDgt/arcgis/rest/services/WCDA_mk1_WFL1/FeatureServer",
+"owner": "dustinbracecpa",
+"mod": "2023-04",
+"ext": [
+[
+-111.06,
+40.99
+],
+[
+-104.05,
+45.01
+]
+],
+"snip": "",
+"layers": []
+},
+"62613efe21564a89b9ce7fc446ac7831": {
+"st": "wy",
+"title": "Panhandle Region w/ Housing Data",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/C67seRWrYg3ApFOh/arcgis/rest/services/Panhandle_Housing_Analysis_Data/FeatureServer",
+"owner": "JEO_PADD",
+"mod": "2026-01",
+"ext": [
+[
+-104.18,
+40.95
+],
+[
+-101.4,
+43.06
+]
+],
+"snip": "Housing and workforce characteristics ACS and Esri data",
+"layers": [
+[
+"https://services7.arcgis.com/C67seRWrYg3ApFOh/arcgis/rest/services/Panhandle_Housing_Analysis_Data/FeatureServer/0",
+"PanhandlePopHousingWorkforceData",
+1,
+[
+"OBJECTID",
+"CountyNAME",
+"STATE_ABBR",
+"LocationType",
+"CommName",
+"RegionName",
+"populationtotals_TOTPOP20",
+"populationtotals_TOTPOP_CY_1",
+"populationtotals_HHPOP_CY_1",
+"populationtotals_POPDENS_CY_1",
+"populationtotals_POPGRW20CY_1",
+"populationtotals_TOTPOP_FY_1",
+"populationtotals_HHPOP_FY_1",
+"populationtotals_POPDENS_FY_1",
+"populationtotals_POPGRWCYFY_1",
+"F5yearincrements_MALE0_CY",
+"F5yearincrements_MALE85_CY",
+"F5yearincrements_MALE80_CY",
+"F5yearincrements_MALE5_CY",
+"F5yearincrements_MALE10_CY",
+"F5yearincrements_MALE15_CY",
+"F5yearincrements_MALE20_CY",
+"F5yearincrements_MALE25_CY",
+"F5yearincrements_MALE30_CY",
+"F5yearincrements_MALE35_CY",
+"F5yearincrements_MALE40_CY",
+"F5yearincrements_MALE45_CY",
+"F5yearincrements_MALE50_CY",
+"F5yearincrements_MALE55_CY",
+"F5yearincrements_MALE60_CY",
+"F5yearincrements_MALE65_CY",
+"F5yearincrements_MALE70_CY",
+"F5yearincrements_MALE75_CY",
+"F5yearincrements_FEM0_CY",
+"F5yearincrements_FEM85_CY",
+"F5yearincrements_FEM80_CY",
+"F5yearincrements_FEM5_CY",
+"F5yearincrements_FEM10_CY",
+"F5yearincrements_FEM15_CY",
+"F5yearincrements_FEM20_CY",
+"F5yearincrements_FEM25_CY",
+"F5yearincrements_FEM30_CY",
+"F5yearincrements_FEM35_CY",
+"F5yearincrements_FEM40_CY",
+"F5yearincrements_FEM45_CY"
+]
+]
+]
+},
+"75ca4e6ca6474e919ff0942d32e29e37": {
+"st": "wy",
+"title": "ChildCareDeserts",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/2xoV6w32MCqBwxNd/arcgis/rest/services/ChildCareDeserts/FeatureServer",
+"owner": "atander01",
+"mod": "2020-01",
+"ext": [
+[
+-109.06,
+36.99
+],
+[
+-102.04,
+41.0
+]
+],
+"snip": "Child Care Deserts in Adams, Arapahoe, Douglas Counties. ",
+"layers": []
+},
+"67b2e5bb5f8f4ad493089ce6176ceab5": {
+"st": "wy",
+"title": "Vacant Housing Units used for Seasonal or Rec Use",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/2KO47UwWItW2n9uz/arcgis/rest/services/Vacant_Housing_Units_used_for_Seasonal_or_Rec_Use/FeatureServer",
+"owner": "gselingerCRHC",
+"mod": "2026-03",
+"ext": [
+[
+-109.06,
+36.99
+],
+[
+-102.04,
+41.0
+]
+],
+"snip": "Percentage of vacant housing units used for seasonal or recreational use, or otherwise unavailable to buy or rent",
+"layers": [
+[
+"https://services5.arcgis.com/2KO47UwWItW2n9uz/arcgis/rest/services/Vacant_Housing_Units_used_for_Seasonal_or_Rec_Use/FeatureServer/0",
+"Housing",
+64,
+[
+"OBJECTID",
+"County",
+"vac_pct"
+]
+]
+]
+},
+"9afc49dd28f14896b28d82bb2f8e6e3d": {
+"st": "wy",
+"title": "Adults Per Housing Unit in Utah_WFL1",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/qTQ6qYkHpxlu0G82/arcgis/rest/services/Adults_Per_Housing_Unit_in_Utah_WFL1/FeatureServer",
+"owner": "jmbard_UofMD",
+"mod": "2021-11",
+"ext": [
+[
+-114.05,
+37.0
+],
+[
+-110.86,
+42.0
+]
+],
+"snip": "Adults per housing unit in Utah's 7 most populous counties. ",
+"layers": [
+[
+"https://services1.arcgis.com/qTQ6qYkHpxlu0G82/arcgis/rest/services/Adults_Per_Housing_Unit_in_Utah_WFL1/FeatureServer/0",
+"AdultsPerHousingUnit2",
+7,
+[
+"OBJECTID",
+"NAME",
+"STATE_NAME",
+"STATE_FIPS",
+"CNTY_FIPS",
+"FIPS",
+"POPULATION",
+"POP_SQMI",
+"POP2010",
+"POP10_SQMI",
+"WHITE",
+"BLACK",
+"AMERI_ES",
+"ASIAN",
+"HAWN_PI",
+"HISPANIC",
+"OTHER",
+"MULT_RACE",
+"MALES",
+"FEMALES",
+"AGE_UNDER5",
+"AGE_5_9",
+"AGE_10_14",
+"AGE_15_19",
+"AGE_20_24",
+"AGE_25_34",
+"AGE_35_44",
+"AGE_45_54",
+"AGE_55_64",
+"AGE_65_74",
+"AGE_75_84",
+"AGE_85_UP",
+"MED_AGE",
+"MED_AGE_M",
+"MED_AGE_F",
+"HOUSEHOLDS",
+"AVE_HH_SZ",
+"HSEHLD_1_M",
+"HSEHLD_1_F",
+"MARHH_CHD",
+"MARHH_NO_C",
+"MHH_CHILD",
+"FHH_CHILD",
+"FAMILIES",
+"AVE_FAM_SZ"
+]
+]
+]
+},
+"ccd720e0059446ff8609c987df1199e2": {
+"st": "wy",
+"title": "Commercial_Vacant_Land",
+"type": "Map Service",
+"url": "http://10.130.99.51:6080/arcgis/rest/services/Outside_Sources/Commercial_Vacant_Land/MapServer",
+"owner": "jescott@casperwy.gov_CityofCasper",
+"mod": "2017-08",
+"ext": [
+[
+-107.35,
+42.56
+],
+[
+-106.14,
+43.43
+]
+],
+"snip": "Natrona County Assessor data on commercial vacant land",
+"layers": []
+},
+"acfc5560d2eb4687be8e3b0ae872c951": {
+"st": "wy",
+"title": "Potential Rental Properties_WFL1",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/OZXOaoaD8hmdOtqR/arcgis/rest/services/Potential_Rental_Properties_WFL1/FeatureServer",
+"owner": "ecarroll_EMC",
+"mod": "2024-01",
+"ext": [
+[
+-114.04,
+37.0
+],
+[
+-109.31,
+42.0
+]
+],
+"snip": "The following map contains parcels derived from Utah's public tax parcel dataset likely to be rentals based on provided data. The following ",
+"layers": [
+[
+"https://services1.arcgis.com/OZXOaoaD8hmdOtqR/arcgis/rest/services/Potential_Rental_Properties_WFL1/FeatureServer/0",
+"Potential Rentals 2023",
+967,
+[
+"OBJECTID",
+"PARCELID",
+"PARCEL_NO",
+"PARCELID_L",
+"CREATE_DAT",
+"BUILDING",
+"UNIT",
+"PROP_LEVEL",
+"PRPRTYDSCR",
+"ACREAGE",
+"CNVYNAME",
+"SITE_FULLA",
+"SITE_HOUSE",
+"SITE_PREDI",
+"SITE_STREE",
+"SITE_STR_1",
+"SITE_CITY",
+"SITE_STATE",
+"SITE_ZIP5",
+"OWN_STREET",
+"OWNERNAME",
+"CARE_NAME",
+"OWN_FULLAD",
+"OWN_CITY",
+"OWN_STATE",
+"OWN_ZIP5",
+"CVTTXCD",
+"CVTTXDSCRP",
+"SCHLDSCRP",
+"ASMT_YEAR",
+"USECODE",
+"USEDSCRP",
+"NGHBRHDCD",
+"NGHBRHDGRO",
+"CLASSCD",
+"CLASSDSCRP",
+"TXACCTTYPE",
+"RESFLRAREA",
+"RESYRBLT",
+"RESSTRTYP",
+"RESSTRTYPD",
+"STRCLASS",
+"CLASSMOD",
+"IMP_RCNLD",
+"PROP_TYPEC"
+]
+],
+[
+"https://services1.arcgis.com/OZXOaoaD8hmdOtqR/arcgis/rest/services/Potential_Rental_Properties_WFL1/FeatureServer/1",
+"October Potential Rentals 2021",
+623,
+[
+"OBJECTID",
+"F02_24_2021_EMCParcel_PARCELID",
+"F02_24_2021_EMCParcel_PARCEL_NO",
+"F02_24_2021_EMCParcel_PARCELID_",
+"F02_24_2021_EMCParcel_CREATE_DA",
+"F02_24_2021_EMCParcel_BUILDING",
+"F02_24_2021_EMCParcel_UNIT",
+"F02_24_2021_EMCParcel_PROP_LEVE",
+"F02_24_2021_EMCParcel_PRPRTYDSC",
+"F02_24_2021_EMCParcel_ACREAGE",
+"F02_24_2021_EMCParcel_CNVYNAME",
+"F02_24_2021_EMCParcel_SITE_FULL",
+"F02_24_2021_EMCParcel_SITE_HOUS",
+"F02_24_2021_EMCParcel_SITE_PRED",
+"F02_24_2021_EMCParcel_SITE_STRE",
+"F02_24_2021_EMCParcel_SITE_STR_",
+"F02_24_2021_EMCParcel_SITE_CITY",
+"F02_24_2021_EMCParcel_SITE_STAT",
+"F02_24_2021_EMCParcel_SITE_ZIP5",
+"F02_24_2021_EMCParcel_OWNERNAME",
+"F02_24_2021_EMCParcel_CARE_NAME",
+"F02_24_2021_EMCParcel_OWN_FULLA",
+"F02_24_2021_EMCParcel_OWN_STREE",
+"F02_24_2021_EMCParcel_OWN_CITY",
+"F02_24_2021_EMCParcel_OWN_STATE",
+"F02_24_2021_EMCParcel_OWN_ZIP5",
+"F02_24_2021_EMCParcel_CVTTXCD",
+"F02_24_2021_EMCParcel_CVTTXDSCR",
+"F02_24_2021_EMCParcel_SCHLDSCRP",
+"F02_24_2021_EMCParcel_ASMT_YEAR",
+"F02_24_2021_EMCParcel_USECODE",
+"F02_24_2021_EMCParcel_USEDSCRP",
+"F02_24_2021_EMCParcel_NGHBRHDCD",
+"F02_24_2021_EMCParcel_NGHBRHDGR",
+"F02_24_2021_EMCParcel_CLASSCD",
+"F02_24_2021_EMCParcel_CLASSDSCR",
+"F02_24_2021_EMCParcel_TXACCTTYP",
+"F02_24_2021_EMCParcel_RESFLRARE",
+"F02_24_2021_EMCParcel_RESYRBLT",
+"F02_24_2021_EMCParcel_RESSTRTYP",
+"F02_24_2021_EMCParcel_RESSTRT_1",
+"F02_24_2021_EMCParcel_STRCLASS",
+"F02_24_2021_EMCParcel_CLASSMOD",
+"F02_24_2021_EMCParcel_IMP_RCNLD",
+"F02_24_2021_EMCParcel_PROP_TYPE"
+]
+],
+[
+"https://services1.arcgis.com/OZXOaoaD8hmdOtqR/arcgis/rest/services/Potential_Rental_Properties_WFL1/FeatureServer/2",
+"Municipal Boundary",
+1,
+[
+"OBJECTID",
+"COUNTYNBR",
+"NAME",
+"COUNTYSEAT",
+"SHORTDESC",
+"UPDATED",
+"FIPS",
+"ENTITYNBR",
+"SALESTAXID",
+"IMSCOLOR",
+"MINNAME",
+"POPLASTCENSUS",
+"POPLASTESTIMATE",
+"UGRCODE",
+"GNIS",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"95a74e6d61be4dc4921325bcb97a959a": {
+"st": "wy",
+"title": "USGS CO Topo Mine Points",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/hRUr1F8lE8Jq2uJo/arcgis/rest/services/USGS_CO_Topo_Mine_Points/FeatureServer",
+"owner": "vict9729@esri.com_esrifederal",
+"mod": "2025-12",
+"ext": [
+[
+-109.06,
+37.0
+],
+[
+-102.05,
+41.0
+]
+],
+"snip": "These data are a digital version of mine symbols found on USGS 7.5- and 15-minute series topographic maps. These data are suitable for use i",
+"layers": [
+[
+"https://services.arcgis.com/hRUr1F8lE8Jq2uJo/arcgis/rest/services/USGS_CO_Topo_Mine_Points/FeatureServer/0",
+"USGS CO Topo Mine Points",
+43298,
+[
+"OBJECTID",
+"State",
+"County",
+"Ftr_Type",
+"Ftr_Name",
+"Ftr_Azimuth",
+"Topo_Name",
+"Topo_Date",
+"Topo_Scale",
+"CompiledBy",
+"Remarks",
+"GDA_ID",
+"ScanID"
+]
+]
+]
+},
+"a2d491a1f53f449281e48e171c28ffaf": {
+"st": "wy",
+"title": "Mines and Prospects of Idaho",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/Mines_and_Prospects_of_Idaho/FeatureServer",
+"owner": "idgeosurvey_ui_uidaho",
+"mod": "2026-10",
+"ext": [
+[
+-117.21,
+42.01
+],
+[
+-111.05,
+48.99
+]
+],
+"snip": "This feature class and ArcGIS Online web service are extensions of the Idaho Geological Survey (IGS) publication DD-1: \"Database of the Mine",
+"layers": [
+[
+"https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/Mines_and_Prospects_of_Idaho/FeatureServer/0",
+"Mines",
+9426,
+[
+"OBJECTID",
+"ID",
+"IGSID",
+"NameList",
+"CommodityList",
+"CompanyList",
+"ProductionList",
+"NAD27lon",
+"NAD27lat",
+"DMSlon",
+"DMSlat",
+"WGS84lon",
+"WGS84lat",
+"q24k",
+"q100k",
+"q250k",
+"plss",
+"plssTOWNSHIP",
+"plssRANGE",
+"plssSECTION",
+"plssQQSECTION",
+"plssQSECTION",
+"CountyName",
+"SurfaceManagementAgency",
+"FSAgencyName",
+"OrangeNumber",
+"ZIP",
+"MiningDistrict",
+"Placer",
+"Underground",
+"Surface",
+"Drilled",
+"Producer",
+"Processing",
+"LocationType",
+"CritMin",
+"NameWeb",
+"CommodityWeb",
+"CompanyWeb",
+"ProductionWeb",
+"WebMercLon",
+"WebMercLat"
+]
+]
+]
+},
+"b3d36483f2024edabacee0885b6ff2d2": {
+"st": "wy",
+"title": "Abandoned or Removed Waste",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/0Va1ID99NSrNyyPX/arcgis/rest/services/AWPublicData_Hosted/FeatureServer/26",
+"owner": "rwitsell_CoA",
+"mod": "2023-04",
+"ext": [
+[
+-104.89,
+39.27
+],
+[
+-97.04,
+41.76
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services3.arcgis.com/0Va1ID99NSrNyyPX/arcgis/rest/services/AWPublicData_Hosted/FeatureServer/26",
+"Abandoned or Removed Waste Manholes",
+663,
+[
+"OBJECTID",
+"UNITID",
+"UNITTYPE",
+"COMPKEY",
+"ACTIVESTATE",
+"OWNER",
+"MAINTENANCE",
+"MATERIAL",
+"UNIT_SHAPE",
+"DIAMETER",
+"WIDTH",
+"LENGTH",
+"DEPTH",
+"RIM_ELEV",
+"INVERT_IN",
+"INVERT_OUT",
+"INVERT_IN2",
+"INVERT_IN3",
+"INVERT_OUT2",
+"INVERT_OUT3",
+"INVERT_SOURCE",
+"VERTICAL_DATUM",
+"SERVICE_LINE_CONNECT",
+"LINING",
+"LINING_MATERIAL",
+"LINING_DATE",
+"LINING_PERMIT_NUM",
+"INSTALL_DATE",
+"CIVIL_NUM",
+"PERMIT_NUM",
+"PLAN_LINK",
+"INACTIVE_DATE",
+"ABAND_CIVIL_NUM",
+"ABAND_PERMIT_NUM",
+"ABAND_PLAN_LINK",
+"PERMISSIONS",
+"MAP_PAGE",
+"WARD",
+"BASIN",
+"SUPERVISOR_REGION",
+"MODELID",
+"COMPTYPE",
+"OLD_UNITID",
+"LAST_MAINT",
+"ASSET_DESCRIPTION"
+]
+]
+]
+},
+"e73f03f9770545f182dea401a31ee767": {
+"st": "wy",
+"title": "Colorado_Hole_Mines",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/HVjI8GKrRtjcQ4Ry/arcgis/rest/services/Colorado_Hole_Mines/FeatureServer",
+"owner": "jdunca16_UWyo",
+"mod": "2022-10",
+"ext": [
+[
+-108.81,
+37.04
+],
+[
+-102.54,
+40.99
+]
+],
+"snip": "Feature layer generated from Find Existing Locations",
+"layers": [
+[
+"https://services3.arcgis.com/HVjI8GKrRtjcQ4Ry/arcgis/rest/services/Colorado_Hole_Mines/FeatureServer/0",
+"FindExistingLocationsOutput",
+11502,
+[
+"OBJECTID",
+"REGION",
+"STATE",
+"FOREST",
+"RGR_DIST",
+"UTM_ZONE",
+"XUTM",
+"YUTM",
+"AREAID",
+"HID",
+"HEIGHT",
+"WIDTH",
+"DEPTH",
+"DEPTH_MOD",
+"RADS",
+"ROLL",
+"FRAME",
+"SAMPLED",
+"COMMENTS",
+"HTYPE",
+"DRAINAGE",
+"DETER_T",
+"DETER_C",
+"ENV_RATING",
+"HAZ_RATING",
+"CONDITION",
+"Unique_ID"
+]
+]
+]
+},
+"36f7810193a04fa3b113edcb8cc3fe7e": {
+"st": "wy",
+"title": "viewAGRC_PAWellsLAWells",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/viewAGRC_PAWellsLAWells/FeatureServer",
+"owner": "OGMGIS_utahDNR",
+"mod": "2025-06",
+"ext": [
+[
+-112.89,
+37.15
+],
+[
+-109.1,
+41.97
+]
+],
+"snip": "Filtered abandoned oil and gas wells.",
+"layers": [
+[
+"https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/viewAGRC_PAWellsLAWells/FeatureServer/0",
+"viewAGRC_PAWellsLAWells",
+215,
+[
+"OBJECTID",
+"WellKey",
+"API10",
+"WellType",
+"WellStatus",
+"Latitude",
+"Longitude",
+"X",
+"Y",
+"FORKLIFT_HASH",
+"GlobalID",
+"AbandonDate"
+]
+]
+]
+},
+"44eb876e4e904fe795dfa9bce998760d": {
+"st": "wy",
+"title": "PointsOfDiversion",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/NhRCDiozXxukD769/arcgis/rest/services/PointsOfDiversion/FeatureServer",
+"owner": "mbrown@BA2",
+"mod": "2024-09",
+"ext": [
+[
+-114.28,
+36.91
+],
+[
+-108.9,
+42.12
+]
+],
+"snip": "The WRPOD shapefile is a complete record of point of diversion locations taken from the Division's day to day operating database. The databa",
+"layers": [
+[
+"https://services5.arcgis.com/NhRCDiozXxukD769/arcgis/rest/services/PointsOfDiversion/FeatureServer/0",
+"PointsOfDiversion",
+392572,
+[
+"FID",
+"WRNUM",
+"CHEXNUM",
+"TYPE",
+"SUMMARY_ST",
+"STATUS",
+"PRIORITY",
+"USES",
+"CFS",
+"ACFT",
+"LOCATION",
+"WIN",
+"OWNER",
+"SOURCE",
+"WebLink"
+]
+]
+]
+},
+"3854db299a854fc58a068a06535c28cc": {
+"st": "wy",
+"title": "MIDVALE_CANALS",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/rlGvD2ZEQWYJHMZp/arcgis/rest/services/MIDVALE_CANALS/FeatureServer",
+"owner": "chip1951",
+"mod": "2026-05",
+"ext": [
+[
+-111.82,
+41.05
+],
+[
+-105.57,
+44.33
+]
+],
+"snip": "Anderson Consulting Engineers, Inc., produced an inventory of all Midvale Irrigation BRIDGES for a Level II feasibility study completed in 2",
+"layers": [
+[
+"https://services8.arcgis.com/rlGvD2ZEQWYJHMZp/arcgis/rest/services/MIDVALE_CANALS/FeatureServer/61",
+"Midvale_Canal_Lateral",
+1018,
+[
+"OBJECTID",
+"CANAL",
+"LAT_NO",
+"CAP_CFS",
+"LENGTH_FT",
+"CHANNEL",
+"RIDE",
+"Material",
+"Ownership",
+"CAP_DATE",
+"Shape__Length"
+]
+]
+]
+},
+"ef55e4523264404ca7b567547dfb6bf7": {
+"st": "wy",
+"title": "Mines20220429",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/Mines20220429/FeatureServer",
+"owner": "idgeosurvey_ui_uidaho",
+"mod": "2025-04",
+"ext": [
+[
+-117.21,
+42.01
+],
+[
+-111.05,
+48.99
+]
+],
+"snip": "Idaho Geological Survey's layer file for our interactive Mines web map.",
+"layers": [
+[
+"https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/Mines20220429/FeatureServer/0",
+"Mines_WebMerc",
+9421,
+[
+"OBJECTID",
+"ID",
+"IGSID",
+"NAD27lon",
+"NAD27lat",
+"DMSlon",
+"DMSlat",
+"WGS84lon",
+"WGS84lat",
+"q24k",
+"q100k",
+"q250k",
+"plss",
+"plssTOWNSHIP",
+"plssRANGE",
+"plssSECTION",
+"plssQQSECTION",
+"plssQSECTION",
+"CountyName",
+"SurfaceManagementAgency",
+"FSAgencyName",
+"OrangeNumber",
+"ZIP",
+"MiningDistrict",
+"Placer",
+"Underground",
+"Surface",
+"Drilled",
+"Producer",
+"Processing",
+"LocationType",
+"CritMin",
+"WebMercLon",
+"WebMercLat"
+]
+],
+[
+"https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/Mines20220429/FeatureServer/1",
+"Mines_WebMerc",
+9421,
+[
+"OBJECTID",
+"ID",
+"IGSID",
+"NAD27lon",
+"NAD27lat",
+"DMSlon",
+"DMSlat",
+"WGS84lon",
+"WGS84lat",
+"q24k",
+"q100k",
+"q250k",
+"plss",
+"plssTOWNSHIP",
+"plssRANGE",
+"plssSECTION",
+"plssQQSECTION",
+"plssQSECTION",
+"CountyName",
+"SurfaceManagementAgency",
+"FSAgencyName",
+"OrangeNumber",
+"ZIP",
+"MiningDistrict",
+"Placer",
+"Underground",
+"Surface",
+"Drilled",
+"Producer",
+"Processing",
+"LocationType",
+"CritMin",
+"WebMercLon",
+"WebMercLat"
+]
+]
+]
+},
+"495b7ae7c70d4ddc976d99f13906f06d": {
+"st": "wy",
+"title": "Abandoned Coal Mines",
+"type": "Feature Service",
+"url": "http://maps.geology.utah.gov/arcgis/rest/services/Marshall/EnergyMineral_AbandonedCoalMines/MapServer/0",
+"owner": "marshallrobinson",
+"mod": "2014-06",
+"ext": [
+[
+-113.54,
+37.06
+],
+[
+-108.96,
+41.17
+]
+],
+"snip": "",
+"layers": []
+},
+"98287dfd995b433cb229ae474e521e6e": {
+"st": "wy",
+"title": "Abandoned_Lines",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/TsVLs9I3Mz0rNgK9/arcgis/rest/services/Abandoned_Lines/FeatureServer",
+"owner": "HermanR",
+"mod": "2025-11",
+"ext": [
+[
+-110.99,
+41.2
+],
+[
+-110.9,
+41.27
+]
+],
+"snip": "abandoned lines for Evanston",
+"layers": [
+[
+"https://services7.arcgis.com/TsVLs9I3Mz0rNgK9/arcgis/rest/services/Abandoned_Lines/FeatureServer/0",
+"Abandoned_Lines",
+48,
+[
+"OBJECTID_1",
+"OBJECTID",
+"DIAMETER",
+"SHAPE_Leng",
+"MATERIAL",
+"DESCRIPTIO",
+"INSTALLED",
+"NOTES",
+"DATE",
+"TIME",
+"Shape__Length",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"Shape__Length_2",
+"Shape__Length_3"
+]
+]
+]
+},
+"de67c3f44046489ba3cb8cdc54ac0c4a": {
+"st": "wy",
+"title": "Abandoned_Lines_1",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/TsVLs9I3Mz0rNgK9/arcgis/rest/services/Abandoned_Lines_1/FeatureServer",
+"owner": "HermanR",
+"mod": "2021-05",
+"ext": [
+[
+-110.99,
+41.15
+],
+[
+-110.87,
+41.27
+]
+],
+"snip": "abandoned lines for Evanston",
+"layers": [
+[
+"https://services7.arcgis.com/TsVLs9I3Mz0rNgK9/arcgis/rest/services/Abandoned_Lines_1/FeatureServer/0",
+"Abandoned_Lines",
+48,
+[
+"OBJECTID_1",
+"OBJECTID",
+"DIAMETER",
+"SHAPE_Leng",
+"MATERIAL",
+"DESCRIPTIO",
+"INSTALLED",
+"NOTES",
+"DATE",
+"TIME",
+"Shape__Length",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"Shape__Length_2",
+"Shape__Length_3"
+]
+]
+]
+},
+"db534d63a58e4c83b84249cf2787a1eb": {
+"st": "wy",
+"title": "Railroads in Utah",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/1wGe9OtOPvKepFKv/arcgis/rest/services/Railroad_Infrastructure_in_Utah/FeatureServer",
+"owner": "UIPADataEditor",
+"mod": "2024-09",
+"ext": [
+[
+-114.21,
+37.6
+],
+[
+-108.95,
+42.0
+]
+],
+"snip": "Updated layer of Utah's proposed, existing, disused, and abandoned railroad infrastructure. Includes a full description of railroad mainline",
+"layers": [
+[
+"https://services6.arcgis.com/1wGe9OtOPvKepFKv/arcgis/rest/services/Railroad_Infrastructure_in_Utah/FeatureServer/0",
+"Master_Railroad_Layer_2024",
+6381,
+[
+"RAILROAD_1",
+"OPERATOR_1",
+"REPORTING_MARK",
+"OLD_OP",
+"DIVISION_1",
+"TRACKTYPE",
+"PASSENGER_",
+"TRACKRIGHT",
+"TRACKRIG_1",
+"TRACKRIG_2",
+"TRACKRIG_3",
+"DISUSED",
+"ABANDONED_",
+"MILITARY_1",
+"COUNTY",
+"TRAXLINE",
+"TRAXLINE2",
+"TRAXLINE3",
+"OBJECTID",
+"Shape__Length"
+]
+]
+]
+},
+"7d0f31a8c39c422e84f5446fa5db26a7": {
+"st": "wy",
+"title": "Mines and Prospects of Idaho",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/Mines_and_Prospects_of_Idaho/FeatureServer",
+"owner": "melodybwroper",
+"mod": "2026-05",
+"ext": [
+[
+-117.21,
+42.01
+],
+[
+-111.05,
+48.99
+]
+],
+"snip": "This feature class and ArcGIS Online web service are extensions of the Idaho Geological Survey (IGS) publication DD-1: \"Database of the Mine",
+"layers": [
+[
+"https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/Mines_and_Prospects_of_Idaho/FeatureServer/0",
+"Mines",
+9426,
+[
+"OBJECTID",
+"ID",
+"IGSID",
+"NameList",
+"CommodityList",
+"CompanyList",
+"ProductionList",
+"NAD27lon",
+"NAD27lat",
+"DMSlon",
+"DMSlat",
+"WGS84lon",
+"WGS84lat",
+"q24k",
+"q100k",
+"q250k",
+"plss",
+"plssTOWNSHIP",
+"plssRANGE",
+"plssSECTION",
+"plssQQSECTION",
+"plssQSECTION",
+"CountyName",
+"SurfaceManagementAgency",
+"FSAgencyName",
+"OrangeNumber",
+"ZIP",
+"MiningDistrict",
+"Placer",
+"Underground",
+"Surface",
+"Drilled",
+"Producer",
+"Processing",
+"LocationType",
+"CritMin",
+"NameWeb",
+"CommodityWeb",
+"CompanyWeb",
+"ProductionWeb",
+"WebMercLon",
+"WebMercLat"
+]
+]
+]
+},
+"c3c2d5ccdd7b44ff9e94a4ae3528215e": {
+"st": "wy",
+"title": "Abandoned_Lines 2 view",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/TsVLs9I3Mz0rNgK9/arcgis/rest/services/Abandoned_Lines_2_view/FeatureServer",
+"owner": "HermanR",
+"mod": "2026-03",
+"ext": [
+[
+-111.0,
+41.15
+],
+[
+-110.87,
+41.29
+]
+],
+"snip": "abandoned lines for Evanston",
+"layers": [
+[
+"https://services7.arcgis.com/TsVLs9I3Mz0rNgK9/arcgis/rest/services/Abandoned_Lines_2_view/FeatureServer/0",
+"Abandoned_Lines",
+48,
+[
+"OBJECTID_1",
+"OBJECTID",
+"DIAMETER",
+"SHAPE_Leng",
+"MATERIAL",
+"DESCRIPTIO",
+"INSTALLED",
+"NOTES",
+"DATE",
+"TIME",
+"Shape__Length",
+"GlobalID",
+"CreationDate",
+"Creator",
+"EditDate",
+"Editor",
+"Shape__Length_2",
+"Shape__Length_3"
+]
+]
+]
+},
+"6abf5034f22544b58f1939434008e42e": {
+"st": "wy",
+"title": "VECityTreeFieldCollectionFS",
+"type": "Map Service",
+"url": "https://gisportal.gillettewy.gov/arcgisserver/rest/services/VECityTreeFieldCollectionFS/MapServer",
+"owner": "gillettegis",
+"mod": "2024-06",
+"ext": [
+[
+-105.6,
+44.21
+],
+[
+-105.39,
+44.32
+]
+],
+"snip": "This is a feature service to allow Forestry to field collect City trees within the City of Gillette.",
+"layers": [
+[
+"https://gisportal.gillettewy.gov/arcgisserver/rest/services/VECityTreeFieldCollectionFS/MapServer/0",
+"City Tree",
+6792,
+[
+"SubtypeCD",
+"SPECIES",
+"HEIGHT",
+"DIAMETER",
+"CANOPY",
+"TRUNKS",
+"CONDITION",
+"RISK",
+"LOCATIONNAME",
+"GROWSPACE",
+"IRRIGATION",
+"OCCASION",
+"LASTEDITOR",
+"PLANTED",
+"SOURCEDATE",
+"LASTUPDATE",
+"COMMENT",
+"LIFECYCLE",
+"GlobalID",
+"ADDRESS",
+"SHAPE",
+"SITEID",
+"REMOVED",
+"APPRAISE",
+"LOCAITONVALUE",
+"LANDUSE",
+"ROTATION",
+"COGID",
+"ADMIN",
+"CADblock",
+"CADlayer",
+"SOURCETYPE",
+"SOURCEENTITY",
+"OBJECTID",
+"CartoGroup"
+]
+]
+]
+},
+"e88d65277ec7477e8528ea072cfc15b3": {
+"st": "wy",
+"title": "2010 and 2020 CEJST Census Tracts_WFL1",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/mMBpeYj0vPFotzbe/arcgis/rest/services/2010_and_2020_CEJST_Census_Tracts_WFL1/FeatureServer",
+"owner": "monica.omalley_slcgov",
+"mod": "2023-09",
+"ext": [
+[
+-114.05,
+37.0
+],
+[
+-109.04,
+42.0
+]
+],
+"snip": "2020 census tracts that overlay 2010 CEJST-identified disadvantaged census tracts.",
+"layers": [
+[
+"https://services.arcgis.com/mMBpeYj0vPFotzbe/arcgis/rest/services/2010_and_2020_CEJST_Census_Tracts_WFL1/FeatureServer/8",
+"2020 Census Tracts",
+105,
+[
+"OBJECTID",
+"GEOID20",
+"NAME20",
+"POP100",
+"HU100",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/mMBpeYj0vPFotzbe/arcgis/rest/services/2010_and_2020_CEJST_Census_Tracts_WFL1/FeatureServer/0",
+"CEJST 2010 Census Tracts",
+90,
+[
+"OBJECTID",
+"GEOID10",
+"SF",
+"CF",
+"DF_PFS",
+"AF_PFS",
+"HDF_PFS",
+"DSF_PFS",
+"EBF_PFS",
+"EALR_PFS",
+"EBLR_PFS",
+"EPLR_PFS",
+"HBF_PFS",
+"LLEF_PFS",
+"LIF_PFS",
+"LMI_PFS",
+"PM25F_PFS",
+"HSEF",
+"P100_PFS",
+"P200_I_PFS",
+"AJDLI_ET",
+"LPF_PFS",
+"KP_PFS",
+"NPL_PFS",
+"RMP_PFS",
+"TSDF_PFS",
+"TPF",
+"TF_PFS",
+"UF_PFS",
+"WF_PFS",
+"UST_PFS",
+"N_WTR",
+"N_WKFC",
+"N_CLT",
+"N_ENY",
+"N_TRN",
+"N_HSG",
+"N_PLN",
+"N_HLTH",
+"SN_C",
+"SN_T",
+"DLI",
+"ALI",
+"PLHSE",
+"LMILHSE"
+]
+],
+[
+"https://services.arcgis.com/mMBpeYj0vPFotzbe/arcgis/rest/services/2010_and_2020_CEJST_Census_Tracts_WFL1/FeatureServer/9",
+"Utah State Boundary",
+1,
+[
+"FID",
+"OBJECTID",
+"STATE",
+"GlobalID",
+"SHAPE_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"bfe87421583f4d50bf6d35f10cc8b4a2": {
+"st": "wy",
+"title": "Bloomberg_Original_City_Blight",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/e5t4ywWgRBNUuDeU/arcgis/rest/services/Bloomberg_Original_City_Blight/FeatureServer",
+"owner": "jennifercorso",
+"mod": "2017-09",
+"ext": [
+[
+-104.84,
+41.12
+],
+[
+-104.81,
+41.15
+]
+],
+"snip": "Bloomberg Original City Blight",
+"layers": [
+[
+"https://services1.arcgis.com/e5t4ywWgRBNUuDeU/arcgis/rest/services/Bloomberg_Original_City_Blight/FeatureServer/0",
+"Bloomberg Original City Blight",
+1,
+[
+"OBJECTID",
+"Id",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"ae0ca2353c614a769a1c5d14c4701ee6": {
+"st": "wy",
+"title": "URA_Plans_and_Blight2_WFL1",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/e5t4ywWgRBNUuDeU/arcgis/rest/services/URA_Plans_and_Blight2_WFL1/FeatureServer",
+"owner": "jfisher773",
+"mod": "2024-03",
+"ext": [
+[
+-104.84,
+41.12
+],
+[
+-104.73,
+41.18
+]
+],
+"snip": "URA_Plans_and_Blight",
+"layers": [
+[
+"https://services1.arcgis.com/e5t4ywWgRBNUuDeU/arcgis/rest/services/URA_Plans_and_Blight2_WFL1/FeatureServer/0",
+"URA_Plans_Projects",
+4,
+[
+"FID",
+"Id",
+"Name",
+"Approval",
+"Term",
+"Link",
+"Shape__Are",
+"Shape__Len",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/e5t4ywWgRBNUuDeU/arcgis/rest/services/URA_Plans_and_Blight2_WFL1/FeatureServer/1",
+"URA_Areas_Designated_Blight",
+7,
+[
+"FID",
+"Id",
+"Name",
+"Approval",
+"Shape__Are",
+"Shape__Len",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"6ee7d3557be847d4aaf1355a91b1c58e": {
+"st": "wy",
+"title": "URA_Areas_Designated_Blight",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/e5t4ywWgRBNUuDeU/arcgis/rest/services/URA_Areas_Designated_Blight/FeatureServer",
+"owner": "jfisher773",
+"mod": "2025-04",
+"ext": [
+[
+-104.84,
+41.12
+],
+[
+-104.73,
+41.18
+]
+],
+"snip": "URA_Areas_Designated_Blight",
+"layers": [
+[
+"https://services1.arcgis.com/e5t4ywWgRBNUuDeU/arcgis/rest/services/URA_Areas_Designated_Blight/FeatureServer/97",
+"URA_Areas_Designated_Blight",
+7,
+[
+"FID",
+"Id",
+"Name",
+"Approval",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"bde11808f02d4854aa36c8e6d05283e4": {
+"st": "wy",
+"title": "Fish_Passage_Focus_Watersheds",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/Fish_Passage_Focus_Watersheds/FeatureServer",
+"owner": "WyomingGameAndFish@wgfd",
+"mod": "2021-11",
+"ext": [
+[
+-111.28,
+40.95
+],
+[
+-104.69,
+45.0
+]
+],
+"snip": "A dataset of fish passage focus watersheds created for the \"Collaborative Fish Passage Restoration\" initiative in Governor Mead's 2015 Water",
+"layers": [
+[
+"https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/Fish_Passage_Focus_Watersheds/FeatureServer/0",
+"FishPassageFocusWatersheds",
+21,
+[
+"OBJECTID",
+"Key_",
+"Region",
+"HUC",
+"PriorityHUCname",
+"ProjectComments",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"34e950af68c74c8d809fdc5506898775": {
+"st": "wy",
+"title": "Mines",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/3xOwF6p0r7IHIjfn/arcgis/rest/services/Mines/FeatureServer",
+"owner": "rill0000_uok",
+"mod": "2021-09",
+"ext": [
+[
+-109.06,
+37.0
+],
+[
+-102.04,
+41.0
+]
+],
+"snip": "This digest of the complex mineral resources database is intended\nfor use as reference material supporting mineral resource and\nenvironmenta",
+"layers": [
+[
+"https://services.arcgis.com/3xOwF6p0r7IHIjfn/arcgis/rest/services/Mines/FeatureServer/0",
+"Mines",
+17661,
+[
+"FID",
+"dep_id",
+"url",
+"mrds_id",
+"mas_id",
+"site_name",
+"latitude",
+"longitude",
+"region",
+"country",
+"state",
+"county",
+"com_type",
+"commod1",
+"commod2",
+"commod3",
+"oper_type",
+"dep_type",
+"prod_size",
+"dev_stat",
+"ore",
+"gangue",
+"other_matl",
+"orebody_fm",
+"work_type",
+"model",
+"alteration",
+"conc_proc",
+"names",
+"ore_ctrl",
+"reporter",
+"hrock_unit",
+"hrock_type",
+"arock_unit",
+"arock_type",
+"structure",
+"tectonic",
+"ref",
+"yfp_ba",
+"yr_fst_prd",
+"ylp_ba",
+"yr_lst_prd",
+"dy_ba",
+"disc_yr",
+"prod_yrs"
+]
+]
+]
+},
+"b467076d49b04cf885316a23a1c0cc99": {
+"st": "wy",
+"title": "CECodeViolationsMS",
+"type": "Map Service",
+"url": "https://gisportal.gillettewy.gov/arcgisserver/rest/services/CECodeViolationsMS/MapServer",
+"owner": "gillettegis",
+"mod": "2024-06",
+"ext": [
+[
+-105.57,
+44.21
+],
+[
+-105.43,
+44.32
+]
+],
+"snip": "This map service shows all types of violations pertaining to Chapter13 and zoning since the year 2015. ",
+"layers": [
+[
+"https://gisportal.gillettewy.gov/arcgisserver/rest/services/CECodeViolationsMS/MapServer/0",
+"Code Violations",
+12057,
+[
+"UniqueID",
+"a_violation_no",
+"a_violation_shdesc",
+"a_violation_desc",
+"a_v_comment",
+"cv_complain_date",
+"a_parcel",
+"v_code_seq",
+"Shape",
+"Year",
+"ESRI_OID"
+]
+]
+]
+},
+"cc5bc82e25234e0d9fc5e4d96adba338": {
+"st": "wy",
+"title": "Hastings AMI and code violations_WFL1",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/TYPEVuuXULssEXx8/arcgis/rest/services/Hastings_AMI_and_code_violations_WFL1/FeatureServer",
+"owner": "ebatelaan@cityofhastings.org_HastingsNE",
+"mod": "2024-02",
+"ext": [
+[
+-104.05,
+40.0
+],
+[
+-95.31,
+43.0
+]
+],
+"snip": "locations of households below 80% ami in relation to code violations",
+"layers": [
+[
+"https://services1.arcgis.com/TYPEVuuXULssEXx8/arcgis/rest/services/Hastings_AMI_and_code_violations_WFL1/FeatureServer/0",
+"housing conditions",
+12556,
+[
+"FID",
+"parcelswit",
+"parcelsw_1",
+"parcelsw_2",
+"parcelsw_3",
+"parcelsw_4",
+"parcelsw_5",
+"u59680__F1",
+"u59680__F2",
+"u59680__F3",
+"u59680__Ca",
+"u59680__F5",
+"u59680__F6",
+"u59680__Ob",
+"T_Sheet_1_",
+"T_Sheet_11",
+"T_Sheet_12",
+"T_Sheet_13",
+"T_Sheet_14",
+"T_Sheet_15",
+"T_Sheet_16",
+"T_Sheet_17",
+"T_Sheet_18",
+"T_Sheet_19",
+"T_Sheet_20",
+"T_Sheet_21",
+"T_Sheet_22",
+"T_Sheet_23",
+"T_Sheet_24",
+"T_Sheet_25",
+"T_Sheet_26",
+"T_Sheet_27",
+"ORIG_FID"
+]
+],
+[
+"https://services1.arcgis.com/TYPEVuuXULssEXx8/arcgis/rest/services/Hastings_AMI_and_code_violations_WFL1/FeatureServer/1",
+"code violation",
+187,
+[
+"FID",
+"parcelswit",
+"parcelsw_1",
+"parcelsw_2",
+"parcelsw_3",
+"parcelsw_4",
+"parcelsw_5",
+"u59680__F1",
+"u59680__F2",
+"u59680__F3",
+"u59680__Ca",
+"u59680__F5",
+"u59680__F6",
+"u59680__Ob",
+"ORIG_FID"
+]
+],
+[
+"https://services1.arcgis.com/TYPEVuuXULssEXx8/arcgis/rest/services/Hastings_AMI_and_code_violations_WFL1/FeatureServer/2",
+"nebraska census tracts",
+553,
+[
+"FID",
+"STATEFP",
+"COUNTYFP",
+"TRACTCE",
+"GEOID",
+"NAME",
+"NAMELSAD",
+"MTFCC",
+"FUNCSTAT",
+"ALAND",
+"AWATER",
+"INTPTLAT",
+"INTPTLON",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/TYPEVuuXULssEXx8/arcgis/rest/services/Hastings_AMI_and_code_violations_WFL1/FeatureServer/3",
+"nebraska block groups",
+1648,
+[
+"FID",
+"STATEFP",
+"COUNTYFP",
+"TRACTCE",
+"BLKGRPCE",
+"GEOID",
+"NAMELSAD",
+"MTFCC",
+"FUNCSTAT",
+"ALAND",
+"AWATER",
+"INTPTLAT",
+"INTPTLON",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/TYPEVuuXULssEXx8/arcgis/rest/services/Hastings_AMI_and_code_violations_WFL1/FeatureServer/4",
+"parcelswithinH_FeatureToPoin",
+1135,
+[
+"OBJECTID",
+"PID",
+"Property_Address",
+"Mailing_Address",
+"Residential_Description",
+"ORIG_FID",
+"Owner_Renter"
+]
+],
+[
+"https://services1.arcgis.com/TYPEVuuXULssEXx8/arcgis/rest/services/Hastings_AMI_and_code_violations_WFL1/FeatureServer/5",
+"parcelswithincitylimits",
+12556,
+[
+"OBJECTID",
+"PID",
+"Property_Address",
+"Mailing_Address",
+"Residential_Description",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/TYPEVuuXULssEXx8/arcgis/rest/services/Hastings_AMI_and_code_violations_WFL1/FeatureServer/6",
+"Limits",
+10,
+[
+"OBJECTID",
+"NAME",
+"AREA",
+"FIPS",
+"acres",
+"area3",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/TYPEVuuXULssEXx8/arcgis/rest/services/Hastings_AMI_and_code_violations_WFL1/FeatureServer/7",
+"hastingscensustractswithami",
+7,
+[
+"FID",
+"STATEFP",
+"COUNTYFP",
+"TRACTCE",
+"GEOID",
+"NAME",
+"NAMELSAD",
+"CensusTrac",
+"MTFCC",
+"FUNCSTAT",
+"ALAND",
+"AWATER",
+"INTPTLAT",
+"INTPTLON",
+"Census_Tra",
+"Avg_Owner_",
+"Rounded_Av",
+"HUD_AMI_80",
+"Household_",
+"Household1",
+"F__Below_8",
+"F__of_Hous",
+"F__of_Ho_1",
+"F__of_ho_2",
+"F__of_Ho_3",
+"F__of_Ho_4",
+"F__of_Ho_5",
+"F__of_Ho_6",
+"F__of_Ho_7",
+"F__of_Ho_8",
+"F__of_Ho_9",
+"F__of_H_10",
+"Total_Owne",
+"F__househo",
+"ObjectID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/TYPEVuuXULssEXx8/arcgis/rest/services/Hastings_AMI_and_code_violations_WFL1/FeatureServer/9",
+"PARCELS",
+18389,
+[
+"OBJECTID",
+"SHAPE_Leng",
+"PID",
+"acres",
+"TREASID",
+"PartyName",
+"Property_Address",
+"PDF_Number",
+"Attention",
+"Mailing_address_line1",
+"Mailing_address_line2",
+"Mailing_address_City",
+"Mailing_address_State",
+"Mailing_address_postal_code",
+"City",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/TYPEVuuXULssEXx8/arcgis/rest/services/Hastings_AMI_and_code_violations_WFL1/FeatureServer/10",
+"Buildings",
+29188,
+[
+"OBJECTID",
+"Bldg_Name",
+"Owner",
+"Bldg_Type",
+"NEW2013",
+"BaseMap",
+"Bldg_SubType",
+"FiberBldg",
+"NEW2016",
+"NEW2019",
+"NEW2022",
+"Checked",
+"sqfeet",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"360c80e580294e9fae2e41de598aa55f": {
+"st": "wy",
+"title": "Code Enforcement Area view",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/V4b98G4pSkzvUam9/arcgis/rest/services/Code_Enforcement_Area_view/FeatureServer",
+"owner": "rimmell",
+"mod": "2026-03",
+"ext": [
+[
+-107.31,
+44.56
+],
+[
+-106.87,
+44.95
+]
+],
+"snip": "Geographic boundaries defining the code enforcement areas and jurisdictions within unincorporated Sheridan County, Wyoming.",
+"layers": [
+[
+"https://services5.arcgis.com/V4b98G4pSkzvUam9/arcgis/rest/services/Code_Enforcement_Area_view/FeatureServer/0",
+"Code Enforcement Area",
+76,
+[
+"OBJECTID_1",
+"Creator",
+"CreateDate",
+"Editor",
+"EditDate",
+"OBJECTID",
+"SubNameReq",
+"SepticRequirements",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"7dfda2e434d144ee8465deb704817cf0": {
+"st": "wy",
+"title": "Wildfire Resiliency Code",
+"type": "Map Service",
+"url": "https://tiles.arcgis.com/tiles/DgjqnJA1rgO92Soi/arcgis/rest/services/WildfireResiliencyCode_WTL1/MapServer",
+"owner": "oit_gis_COOIT",
+"mod": "2026-11",
+"ext": [
+[
+-109.28,
+36.93
+],
+[
+-101.87,
+41.07
+]
+],
+"snip": "The Wildfire Resiliency Code - Fire Intensity Classification draft layer for the Colorado Wildire Resiliency State Code Map was developed by",
+"layers": [
+[
+"https://tiles.arcgis.com/tiles/DgjqnJA1rgO92Soi/arcgis/rest/services/WildfireResiliencyCode_WTL1/MapServer/0",
+"WildfireResiliencyCode_FireIntensityClassification_CO_State",
+null,
+[
+"FID",
+"Shape",
+"FID_H3_Hex",
+"GRID_ID",
+"OBJECTID_1",
+"FID_",
+"MAJORITY",
+"FID_COMaP_",
+"Majority_O",
+"Shape_Leng",
+"Shape_Area"
+]
+]
+]
+},
+"ecc319fc1c01454a88464c4c9736dc5a": {
+"st": "wy",
+"title": "Wildfire Resiliency Code - Fire Intensity Classification",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/unh8qj8OkZd7wlfi/arcgis/rest/services/H3_Hexagons_L9_CO_UTM13N_halfmile_mf_union_hydro/FeatureServer/0",
+"owner": "mkinseth@fcgov.com_fcgov",
+"mod": "2026-09",
+"ext": [
+[
+-109.3,
+36.92
+],
+[
+-101.86,
+41.08
+]
+],
+"snip": "Fire Intensity Classification - The\u00a0Wildfire Resiliency Code - Fire Intensity Classification\u00a0draft layer for the Colorado Wildfire Resilienc",
+"layers": [
+[
+"https://services3.arcgis.com/unh8qj8OkZd7wlfi/arcgis/rest/services/H3_Hexagons_L9_CO_UTM13N_halfmile_mf_union_hydro/FeatureServer/0",
+"Wildfire Resiliency Code - Fire Intensity Classification",
+2674793,
+[
+"OBJECTID_1",
+"FID_H3_Hexagons_L9_CO_UTM13N_ha",
+"GRID_ID",
+"OBJECTID",
+"FID",
+"MAJORITY",
+"FID_COMaP_Owner_dis_Dissolve",
+"Majority_Owner",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"4c60db19b28145daa5c6afd26dece99e": {
+"st": "wy",
+"title": "US 40 EA Corridor Study - Existing Conditions Environmental Layers",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/ExistingConditions_Enviornmental/FeatureServer",
+"owner": "kimvoros@altago.com_uplan",
+"mod": "2026-10",
+"ext": [
+[
+-114.05,
+37.0
+],
+[
+-109.05,
+42.0
+]
+],
+"snip": "This hosted feature layer contains environmental data for the US-40 Emerging Area Corridor Study in UDOT Regions 2 and 3. It includes farmla",
+"layers": [
+[
+"https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/ExistingConditions_Enviornmental/FeatureServer/22",
+"Potential Waters of the US",
+66,
+[
+"OBJECTID",
+"Id",
+"Area_Acre",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/ExistingConditions_Enviornmental/FeatureServer/20",
+"Regulatory Floodways",
+12833,
+[
+"OBJECTID",
+"dfirm_id",
+"fld_ar_id",
+"study_typ",
+"fld_zone",
+"zone_subty",
+"sfha_tf",
+"static_bfe",
+"v_datum",
+"depth",
+"len_unit",
+"velocity",
+"vel_unit",
+"ar_revert",
+"ar_subtrv",
+"bfe_revert",
+"dep_revert",
+"dual_zone",
+"source_cit",
+"gfid",
+"global_id",
+"label",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/ExistingConditions_Enviornmental/FeatureServer/1",
+"Historic Cultural Site",
+1,
+[
+"OBJECTID",
+"Name",
+"FolderPath",
+"SymbolID",
+"AltMode",
+"Base",
+"Clamped",
+"Extruded",
+"Snippet",
+"PopupInfo",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/ExistingConditions_Enviornmental/FeatureServer/2",
+"Linear Cultural Site (Historic Roads/ Railroads)",
+3,
+[
+"OBJECTID",
+"Name",
+"FolderPath",
+"SymbolID",
+"AltMode",
+"Base",
+"Clamped",
+"Extruded",
+"Snippet",
+"PopupInfo",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/ExistingConditions_Enviornmental/FeatureServer/19",
+"Farmland",
+24,
+[
+"OBJECTID",
+"AREASYMBOL",
+"SPATIALVER",
+"MUSYM",
+"MUKEY",
+"Farmland",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/ExistingConditions_Enviornmental/FeatureServer/17",
+"Urbanized Census Area",
+1,
+[
+"OBJECTID",
+"name",
+"population",
+"housing_units",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/ExistingConditions_Enviornmental/FeatureServer/3",
+"Hazardous Waste and Used Oil Facilities",
+2,
+[
+"OBJECTID",
+"FACILITY_NAME",
+"FACILITY_NUMBER",
+"STREET_ADDRESS",
+"CITY_NAME",
+"LATITUDE",
+"LONGITUDE",
+"CITY_ID"
+]
+],
+[
+"https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/ExistingConditions_Enviornmental/FeatureServer/7",
+"Environmental Incidents",
+6,
+[
+"OBJECTID",
+"Id",
+"Northing",
+"Easting",
+"Title_EventName",
+"Nearest_City",
+"Responsible_Party",
+"County",
+"DERRID",
+"Date_Discovered_For_Filter",
+"Incident_summary",
+"SITEDESC",
+"Date_Discovered",
+"Map_Label",
+"Salesforce_Id",
+"ReportLink",
+"Address_Location"
+]
+],
+[
+"https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/ExistingConditions_Enviornmental/FeatureServer/4",
+"Enforceable Written Assurance Sites",
+3,
+[
+"OBJECTID",
+"ST_KEY",
+"DERRID",
+"CIMID",
+"MAPLABEL",
+"SITEDESC",
+"SITENAME",
+"SITEADDRES",
+"SITECITY",
+"SITECNTY",
+"STATE",
+"ZIPCODE",
+"ZIP4",
+"PROJDESC",
+"CURRPROJMA",
+"CONPHONE",
+"NORTHING",
+"EASTING",
+"POSTTONET"
+]
+],
+[
+"https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/ExistingConditions_Enviornmental/FeatureServer/5",
+"Underground Storage Tanks/ Leaking Underground Storage Tanks",
+8,
+[
+"OBJECTID",
+"DERRID",
+"LOCNAME",
+"LOCSTR",
+"LOCCITY",
+"LOCCOUNTY",
+"LOCSTATE",
+"LOCZIP",
+"FACILITYDE",
+"NORTHING",
+"EASTING",
+"UTMDESC",
+"HEALTHDIST",
+"OWNERNAME",
+"OWNERADDRESS",
+"OWNERCITY",
+"OWNERCOUNTY",
+"OWNERSTATE",
+"OWNERZIP",
+"MAPLABEL",
+"RELEASE",
+"TANK",
+"OPENRELEASE",
+"SITEDESC",
+"OPENREGAST",
+"REGAST",
+"OPENTANK",
+"FACTSHEET",
+"HYPERLINK",
+"FacilityID",
+"FORKLIFT_HASH"
+]
+],
+[
+"https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/ExistingConditions_Enviornmental/FeatureServer/8",
+"Half Mile Buffer",
+1,
+[
+"OBJECTID",
+"Half_Mile",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/ExistingConditions_Enviornmental/FeatureServer/9",
+"Mile Buffer",
+1,
+[
+"OBJECTID",
+"OneMileBuffer",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"285461ff71e049b4bf19246001e3f2ad": {
+"st": "wy",
+"title": "Income Level 80perc AMI",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/4YTbHiZJo1K5fLIy/arcgis/rest/services/Income_Level_80perc_AMI/FeatureServer",
+"owner": "BrendleGIS",
+"mod": "2026-08",
+"ext": [
+[
+-109.05,
+36.99
+],
+[
+-102.04,
+41.0
+]
+],
+"snip": "This service identifies U.S. Census Tracts in which 51% or more of the households earn less than 80 percent of the Area Median Income (AMI).",
+"layers": [
+[
+"https://services3.arcgis.com/4YTbHiZJo1K5fLIy/arcgis/rest/services/Income_Level_80perc_AMI/FeatureServer/0",
+"Income Level",
+416,
+[
+"OBJECTID",
+"GEOID",
+"STATE",
+"COUNTY",
+"TRACT",
+"LOWMOD",
+"LOWMODUNIV",
+"LOWMODPCT",
+"UCLMOD",
+"UCLMODU",
+"UCLMODPCT",
+"AMI_weight",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"5f801b03df2644dd99dcbaa5840bf12d": {
+"st": "wy",
+"title": "Utah PLSS Townships GCDB",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/PLSSTownships_GCDB/FeatureServer",
+"owner": "UtahAGRC",
+"mod": "2026-12",
+"ext": [
+[
+-114.05,
+37.0
+],
+[
+-109.04,
+42.0
+]
+],
+"snip": "The CADNSDI or the Cadastral Publication Data Standard is the cadastral data component of the NSDI.  This is the publication guideline for c",
+"layers": [
+[
+"https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/PLSSTownships_GCDB/FeatureServer/0",
+"PLSSTownships_GCDB",
+2566,
+[
+"OBJECTID",
+"PLSSID",
+"TOWNSHIP",
+"RANGE",
+"BASEMERIDIAN",
+"LABEL",
+"STATEABBR",
+"PRINMERCD",
+"PRINMER",
+"TWNSHPNO",
+"TWNSHPFRAC",
+"TWNSHPDIR",
+"RANGENO",
+"RANGEFRAC",
+"RANGEDIR",
+"TWNSHPDPCD",
+"STEWARD",
+"TWNSHPLAB",
+"SRVNAME",
+"SECSRVNAME",
+"SURVTYP",
+"SURVTYPTXT",
+"TNUM",
+"RNUM",
+"QNUM",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"471c7281c52849b2860d36135e751c83": {
+"st": "wy",
+"title": "Utah PLSS Sections GCDB",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/PLSSSections_GCDB/FeatureServer",
+"owner": "UtahAGRC",
+"mod": "2026-12",
+"ext": [
+[
+-114.05,
+37.0
+],
+[
+-109.04,
+42.0
+]
+],
+"snip": "The CADNSDI or the Cadastral Publication Data Standard is the cadastral data component of the NSDI.  This is the publication guideline for c",
+"layers": [
+[
+"https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/PLSSSections_GCDB/FeatureServer/0",
+"PLSSSections_GCDB",
+84756,
+[
+"OBJECTID",
+"FRSTDIVID",
+"TOWNSHIP",
+"RANGE",
+"SECTION",
+"BASEMERIDIAN",
+"LABEL",
+"FRSTDIVNO",
+"FRSTDIVDUP",
+"FRSTDIVTYP",
+"FRSTDIVTXT",
+"PLSSID",
+"FRSTDIVLAB",
+"SURVTYP",
+"SURVTYPTXT",
+"TNUM",
+"RNUM",
+"SNUM",
+"QNUM",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"5af66de947bb43bc9b45fb5dce7250d8": {
+"st": "wy",
+"title": "WY Teton County Parcels",
+"type": "Feature Service",
+"url": "https://maps.terragis.net/koop/geojson/rest/services/teton_parcels/FeatureServer/0",
+"owner": "Rich_Ochs",
+"mod": "2026-12",
+"ext": [
+[
+-111.06,
+43.23
+],
+[
+-110.05,
+44.14
+]
+],
+"snip": "Tax parcel boundaries for Teton County, Wyoming, supporting property identification, emergency management, public safety, land use planning,",
+"layers": [
+[
+"https://maps.terragis.net/koop/geojson/rest/services/teton_parcels/FeatureServer/0",
+"Teton County Parcels",
+15441,
+[
+"pk",
+"account_no",
+"account_type",
+"acres_calc",
+"acres_taxed",
+"latitude",
+"legal_description",
+"longitude",
+"lot",
+"owner_address",
+"owner_address_2",
+"owner_city",
+"owner_display",
+"owner_display_name",
+"owner_state",
+"owner_zip",
+"parcel_number",
+"situs_city",
+"situs_line_1",
+"situs_state",
+"situs_zip",
+"tax_id"
+]
+]
+]
+},
+"49e61dc80b2443beadd5451c933c85bc": {
+"st": "wy",
+"title": "Parcels for Affordable Housing Unweighted",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/gyfpgFh2Wj2gglYD/arcgis/rest/services/Parcels_for_Affordable_Housing/FeatureServer",
+"owner": "jmward",
+"mod": "2025-12",
+"ext": [
+[
+-111.65,
+40.54
+],
+[
+-109.99,
+41.25
+]
+],
+"snip": "This layer was intended for planning level use only, it was never intended to be used as a survey accurate layer. The property lines shown d",
+"layers": [
+[
+"https://services2.arcgis.com/gyfpgFh2Wj2gglYD/arcgis/rest/services/Parcels_for_Affordable_Housing/FeatureServer/23",
+"Unweighted_Parcels",
+37997,
+[
+"OBJECTID",
+"Lotnum",
+"Serial",
+"GISID",
+"Owner",
+"OwnerType",
+"SITUS",
+"Location",
+"Acres",
+"ZONING",
+"GROCERY_WALK",
+"GROCERY_WALKSCORE",
+"GROCERY_BIKE",
+"GROCERY_BIKESCORE",
+"GROCERY_DRIVE",
+"GROCERY_DRIVESCORE",
+"GROCERY_SCORE",
+"GROCERY_WEIGHT",
+"SCHOOLDIST",
+"SCHOOL_WALK",
+"SCHOOL_WALKSCORE",
+"SCHOOL_BIKE",
+"SCHOOL_BIKESCORE",
+"SCHOOL_DRIVE",
+"SCHOOL_DRIVESCORE",
+"SCHOOL_SCORE",
+"SCHOOL_WEIGHT",
+"LIBRARY_WALK",
+"LIBRARY_WALKSCORE",
+"LIBRARY_BIKE",
+"LIBRARY_BIKESCORE",
+"LIBRARY_DRIVE",
+"LIBRARY_DRIVESCORE",
+"LIBRARY_SCORE",
+"LIBRARY_WEIGHT",
+"HEALTH_WALK",
+"HEALTH_WALKSCORE",
+"HEALTH_BIKE",
+"HEALTH_BIKESCORE",
+"HEALTH_DRIVE",
+"HEALTH_DRIVESCORE",
+"HEALTH_SCORE",
+"HEALTH_WEIGHT",
+"CULTURE_SITE",
+"CULTURE_WALK"
+]
+]
+]
+},
+"89960a1b501744d6a5d40f87741a4175": {
+"st": "wy",
+"title": "Parcels for Affordable Housing Weighted",
+"type": "Feature Service",
+"url": "https://services2.arcgis.com/gyfpgFh2Wj2gglYD/arcgis/rest/services/Parcels_for_Affordable_Housing_Weighted/FeatureServer",
+"owner": "jmward",
+"mod": "2025-12",
+"ext": [
+[
+-111.65,
+40.54
+],
+[
+-109.99,
+41.25
+]
+],
+"snip": "This layer was intended for planning level use only, it was never intended to be used as a survey accurate layer. The property lines shown d",
+"layers": [
+[
+"https://services2.arcgis.com/gyfpgFh2Wj2gglYD/arcgis/rest/services/Parcels_for_Affordable_Housing_Weighted/FeatureServer/0",
+"Weighted_Parcels",
+37997,
+[
+"OBJECTID",
+"Lotnum",
+"Serial",
+"GISID",
+"Owner",
+"OwnerType",
+"SITUS",
+"Location",
+"Acres",
+"ZONING",
+"GROCERY_WALK",
+"GROCERY_WALKSCORE",
+"GROCERY_BIKE",
+"GROCERY_BIKESCORE",
+"GROCERY_DRIVE",
+"GROCERY_DRIVESCORE",
+"GROCERY_SCORE",
+"GROCERY_WEIGHT",
+"SCHOOLDIST",
+"SCHOOL_WALK",
+"SCHOOL_WALKSCORE",
+"SCHOOL_BIKE",
+"SCHOOL_BIKESCORE",
+"SCHOOL_DRIVE",
+"SCHOOL_DRIVESCORE",
+"SCHOOL_SCORE",
+"SCHOOL_WEIGHT",
+"LIBRARY_WALK",
+"LIBRARY_WALKSCORE",
+"LIBRARY_BIKE",
+"LIBRARY_BIKESCORE",
+"LIBRARY_DRIVE",
+"LIBRARY_DRIVESCORE",
+"LIBRARY_SCORE",
+"LIBRARY_WEIGHT",
+"HEALTH_WALK",
+"HEALTH_WALKSCORE",
+"HEALTH_BIKE",
+"HEALTH_BIKESCORE",
+"HEALTH_DRIVE",
+"HEALTH_DRIVESCORE",
+"HEALTH_SCORE",
+"HEALTH_WEIGHT",
+"CULTURE_SITE",
+"CULTURE_WALK"
+]
+]
+]
+},
+"1022856db8da4ef998e7260d94db3a34": {
+"st": "wy",
+"title": "UDOT Right of Way Surplus Parcels",
+"type": "Map Service",
+"url": "https://central.udot.utah.gov/row/rest/services/ROW/UDOT_Right_of_Way_Surplus_Parcels/MapServer",
+"owner": "UDOT_Admin",
+"mod": "2026-11",
+"ext": [
+[
+-114.04,
+37.0
+],
+[
+-109.1,
+42.0
+]
+],
+"snip": "Surplus property no longer owned by UDOT.",
+"layers": [
+[
+"https://central.udot.utah.gov/row/rest/services/ROW/UDOT_Right_of_Way_Surplus_Parcels/MapServer/0",
+"Surplus Parcels",
+582,
+[
+"OBJECTID",
+"PARCEL_NUMBER",
+"PARCEL_ID",
+"ACREAGE_GEOM",
+"REGION",
+"SCAN_YEAR",
+"SCAN_SHEET",
+"POTENTIAL_SURPLUS",
+"UNIQUE_ID",
+"QUALITY",
+"SE_ANNO_CAD_DATA",
+"SHAPE_AREA",
+"SHAPE_LEN",
+"SUMMARY_NUMBER",
+"ACQ_BOOK",
+"ACQ_PAGE",
+"ACQ_ENTRY_NUMBER",
+"SELL_BOOK",
+"SELL_PAGE",
+"SELL_ENTRY_NUMBER",
+"REGION_EXCESS_APPROVED",
+"PRICE_PER_UNIT",
+"PRICE_FACTOR",
+"EASEMENT_DESCRIPTION",
+"LATITUDE",
+"LONGITUDE",
+"GIS_LOCATION_DATE",
+"VOID_DATE",
+"VOID_TYPE",
+"CREATED_DATE",
+"CREATED_BY",
+"UPDATED_DATE",
+"UPDATED_BY",
+"INSTRUMENT_TYPE",
+"RIGHT_OF_REFUSAL",
+"OWN_TAX_ID",
+"CLEARED_DATE",
+"TOWNSHIP",
+"RANGE",
+"SECTION",
+"RECORDED_DATE",
+"TITLE_INS_COMPANY",
+"LEASE_TYPE",
+"LEASE_MANAGER",
+"LEASE_EXPIRATION"
+]
+]
+]
+},
+"d707084e55f9403ab02a4fa5a9575f70": {
+"st": "wy",
+"title": "BLM ID CADNSDI PLSS Conflicted Areas",
+"type": "Feature Service",
+"url": "https://gis.blm.gov/idarcgis/rest/services/cadastral/BLM_ID_CADNSDI_PLSS_Conflicted_Areas/FeatureServer",
+"owner": "blm_arcgis_hub_id",
+"mod": "2026-03",
+"ext": [
+[
+-117.23,
+42.54
+],
+[
+-111.02,
+48.59
+]
+],
+"snip": "The purpose of this feature class is to inform PLSS CadNSDI users on existing conflicted areas, and give the data stewards a cartographic ba",
+"layers": [
+[
+"https://gis.blm.gov/idarcgis/rest/services/cadastral/BLM_ID_CADNSDI_PLSS_Conflicted_Areas/FeatureServer/0",
+"BLM ID CADNSDI PLSS Conflicted Areas",
+6783,
+[
+"OBJECTID",
+"COMMENT",
+"STEWARD1",
+"STEWARD2",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"8a730317b98d4e42a71c9d07e24456f0": {
+"st": "wy",
+"title": "OGScopingSaleParcels2025_06",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/754BERmVIq3RqSf8/arcgis/rest/services/OGScopingSaleParcels2025_06/FeatureServer",
+"owner": "bryce.larson",
+"mod": "2024-09",
+"ext": [
+[
+-108.49,
+41.0
+],
+[
+-104.45,
+44.22
+]
+],
+"snip": "This dataset contains polygons showing the locations of the oil and gas preliminary scoping sale parcels for the June 2025 sale.",
+"layers": [
+[
+"https://services1.arcgis.com/754BERmVIq3RqSf8/arcgis/rest/services/OGScopingSaleParcels2025_06/FeatureServer/29",
+"OGScopingSaleParcels2025_06",
+29,
+[
+"FID",
+"ParcelID",
+"ST",
+"County",
+"Field_Offi",
+"Acres",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"d8a270a3322e4a0d96b3b3b4909cec2e": {
+"st": "wy",
+"title": "PLSS",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/NhRCDiozXxukD769/arcgis/rest/services/PLSS/FeatureServer",
+"owner": "mbrown@BA2",
+"mod": "2026-08",
+"ext": [
+[
+-114.05,
+37.0
+],
+[
+-109.04,
+42.0
+]
+],
+"snip": "The CADNSDI or the Cadastral Publication Data Standard is the cadastral data component of the NSDI.  This is the publication guideline for c",
+"layers": [
+[
+"https://services5.arcgis.com/NhRCDiozXxukD769/arcgis/rest/services/PLSS/FeatureServer/0",
+"PLSS",
+84756,
+[
+"FID",
+"FRSTDIVID",
+"TOWNSHIP",
+"RANGE",
+"SECTION",
+"BASEMERIDI",
+"LABEL",
+"FRSTDIVNO",
+"FRSTDIVDUP",
+"FRSTDIVTYP",
+"FRSTDIVTXT",
+"PLSSID",
+"FRSTDIVLAB",
+"SURVTYP",
+"SURVTYPTXT",
+"TNUM",
+"RNUM",
+"SNUM",
+"QNUM",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"c67ea4a1a74f44eda2f893e68736c4ea": {
+"st": "wy",
+"title": "BLM WY 2026Q3 Oil and Gas Lease Sale",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/doW1zMBdj2GVxvrs/arcgis/rest/services/BLM_WY_2026Q3_Oil_and_Gas_Lease_Sale/FeatureServer",
+"owner": "BrandenWWP",
+"mod": "2026-02",
+"ext": [
+[
+-110.38,
+40.58
+],
+[
+-104.0,
+45.01
+]
+],
+"snip": "From BLM: This dataset contains polygons showing the locations of the oil and gas preliminary scoping sale parcels for the September 2026 sa",
+"layers": [
+[
+"https://services6.arcgis.com/doW1zMBdj2GVxvrs/arcgis/rest/services/BLM_WY_2026Q3_Oil_and_Gas_Lease_Sale/FeatureServer/0",
+"WY_OGScopingSaleParcels2026_09",
+271,
+[
+"FID",
+"ParcelID",
+"Acreage",
+"State",
+"FieldDistO",
+"County",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"8ad7aecea9aa44da831e50a788a83e70": {
+"st": "wy",
+"title": "OGScopingSaleParcels2025_09",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/754BERmVIq3RqSf8/arcgis/rest/services/OGScopingSaleParcels2025_09/FeatureServer",
+"owner": "bryce.larson",
+"mod": "2025-02",
+"ext": [
+[
+-108.68,
+40.83
+],
+[
+-104.33,
+44.83
+]
+],
+"snip": "This dataset contains polygons showing the locations of the oil and gas preliminary scoping sale parcels for the September 2025 sale. This d",
+"layers": [
+[
+"https://services1.arcgis.com/754BERmVIq3RqSf8/arcgis/rest/services/OGScopingSaleParcels2025_09/FeatureServer/24",
+"OGScopingSaleParcels2025_09",
+38,
+[
+"FID",
+"Shape_Leng",
+"ParcelID",
+"State",
+"FieldDistO",
+"County",
+"Acreage",
+"Nomination",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"3e11e2f6aa094609ac847dced4209d9a": {
+"st": "wy",
+"title": "OGScopingSaleParcels_2025_12",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/754BERmVIq3RqSf8/arcgis/rest/services/OGScopingSaleParcels_2025_12/FeatureServer",
+"owner": "bryce.larson",
+"mod": "2025-04",
+"ext": [
+[
+-109.54,
+40.7
+],
+[
+-103.76,
+45.27
+]
+],
+"snip": "This dataset contains polygons showing the locations of the oil and gas preliminary scoping sale parcels for the September 2025 sale. This d",
+"layers": [
+[
+"https://services1.arcgis.com/754BERmVIq3RqSf8/arcgis/rest/services/OGScopingSaleParcels_2025_12/FeatureServer/37",
+"OGScopingSaleParcels_2025_12",
+99,
+[
+"FID",
+"ParcelID",
+"State",
+"FieldDistO",
+"County",
+"Acreage",
+"Nomination",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"da82e1f7f43b47a18ad8f0fd60913cf4": {
+"st": "wy",
+"title": "OGScopingSaleParcels2026_03",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/754BERmVIq3RqSf8/arcgis/rest/services/OGScopingSaleParcels2026_03/FeatureServer",
+"owner": "bryce.larson",
+"mod": "2025-07",
+"ext": [
+[
+-109.25,
+40.67
+],
+[
+-103.47,
+45.21
+]
+],
+"snip": "This dataset contains polygons showing the locations of the oil and gas preliminary scoping sale parcels for the September 2025 sale. This d",
+"layers": [
+[
+"https://services1.arcgis.com/754BERmVIq3RqSf8/arcgis/rest/services/OGScopingSaleParcels2026_03/FeatureServer/57",
+"OGScopingSaleParcels2026_03",
+68,
+[
+"FID",
+"ParcelID",
+"State",
+"FieldDistO",
+"County",
+"Acreage",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"e6cc4b285bbd40d2bd7b271156a12a74": {
+"st": "wy",
+"title": "BLM CO PLSS Special Survey",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/KbxwQRRfWyEYLgp4/arcgis/rest/services/BLM_Colorado_PLSS_Special_Survey/FeatureServer",
+"owner": "blm_arcgis_hub_co",
+"mod": "2025-02",
+"ext": [
+[
+-109.26,
+36.93
+],
+[
+-101.87,
+41.06
+]
+],
+"snip": "These are the graphic representations of non-rectangular components of the Pubic Land Survey System (PLSS) such as Tracts and Mineral Survey",
+"layers": [
+[
+"https://services1.arcgis.com/KbxwQRRfWyEYLgp4/arcgis/rest/services/BLM_Colorado_PLSS_Special_Survey/FeatureServer/5",
+"BLM Colorado PLSS Special Survey",
+34386,
+[
+"OBJECTID",
+"SURVID",
+"SURVTYP",
+"SURVTYPTXT",
+"SURVNO",
+"SURVSUF",
+"SURVNOTE",
+"SURVDIV",
+"SURVLAB",
+"RECRDAREATX",
+"RECRDAREANO",
+"GISACRE",
+"SOURCEREF",
+"SOURCEDATE",
+"created_date",
+"last_edited_date",
+"created_user",
+"last_edited_user",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"dfdd3628e2ec4a2182b43444727842a4": {
+"st": "wy",
+"title": "Existing Land Use",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/k6rZTDGNZ7Srk5IB/arcgis/rest/services/Existing_Land_Use/FeatureServer",
+"owner": "GDA_GIS",
+"mod": "2024-02",
+"ext": [
+[
+-111.82,
+44.46
+],
+[
+-110.74,
+46.2
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services5.arcgis.com/k6rZTDGNZ7Srk5IB/arcgis/rest/services/Existing_Land_Use/FeatureServer/0",
+"Existing Land Use",
+65050,
+[
+"FID",
+"FID_ELUM_F",
+"PARCELID",
+"Geocode",
+"PrimaryOwn",
+"PropertyAd",
+"PropertyTy",
+"StuctureTy",
+"YearBuilt",
+"OBJECTID_1",
+"OBJECTID",
+"PARCELID_1",
+"PropertyID",
+"PropType",
+"TotalValue",
+"OwnerName",
+"OwnerAddre",
+"ELUM",
+"ELUM2",
+"GeoCode_2",
+"ResType",
+"Style_Desc",
+"Geocode_1",
+"MERGE_SRC",
+"ELUM_F",
+"GIS_Acres",
+"ELUM_F2",
+"FID_L0Gall",
+"Name",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"1685b17a64e441848da44759b5e05d67": {
+"st": "wy",
+"title": "Intersecting Landowners",
+"type": "Feature Service",
+"url": "https://services8.arcgis.com/fhV7YmN3ZH8F4stQ/arcgis/rest/services/Intersecting_Landowners/FeatureServer",
+"owner": "hnishek_gwe",
+"mod": "2024-11",
+"ext": [
+[
+-111.06,
+44.99
+],
+[
+-108.92,
+46.19
+]
+],
+"snip": "Land ownership information that is tied to the Montana Department of Revenue's ORION database and available for a variety of mapping and que",
+"layers": [
+[
+"https://services8.arcgis.com/fhV7YmN3ZH8F4stQ/arcgis/rest/services/Intersecting_Landowners/FeatureServer/0",
+"Intersecting_Landowners",
+1388,
+[
+"OBJECTID",
+"PARCELID",
+"COUNTYCD",
+"CountyName",
+"CountyAbbr",
+"GISAcres",
+"TaxYear",
+"PropertyID",
+"AssessmentCode",
+"Township",
+"Range",
+"Section",
+"LegalDescriptionShort",
+"Subdivision",
+"CertificateOfSurvey",
+"AddressLine1",
+"AddressLine2",
+"CityStateZip",
+"PropAccess",
+"LevyDistrict",
+"PropType",
+"ContinuousCropAcres",
+"FallowAcres",
+"FarmsiteAcres",
+"ForestAcres",
+"GrazingAcres",
+"WildHayAcres",
+"IrrigatedAcres",
+"NonQualAcres",
+"TotalAcres",
+"TotalBuildingValue",
+"TotalLandValue",
+"TotalValue",
+"OwnerName",
+"OwnerAddress1",
+"OwnerAddress2",
+"OwnerAddress3",
+"OwnerCity",
+"OwnerState",
+"OwnerZipCode",
+"DbaName",
+"CareOfTaxpayer",
+"Shape__Area",
+"Shape__Length",
+"GlobalID"
+]
+]
+]
+},
+"0d4d35606779456cb7fc0c2c0b18b9cd": {
+"st": "wy",
+"title": "CO BLM 2022 Q1offered",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/754BERmVIq3RqSf8/arcgis/rest/services/CO_BLM_2022_Q1offered/FeatureServer",
+"owner": "mmayfield_tu",
+"mod": "2021-11",
+"ext": [
+[
+-109.11,
+37.02
+],
+[
+-103.1,
+41.06
+]
+],
+"snip": "NOTE: The source dataset is subject to update daily and the published version may be out of date.. Process Steps and Publication Dates are n",
+"layers": [
+[
+"https://services1.arcgis.com/754BERmVIq3RqSf8/arcgis/rest/services/CO_BLM_2022_Q1offered/FeatureServer/0",
+"CO_BLM_2022_Q1offered",
+119,
+[
+"FID",
+"OBJECTID",
+"Sale_ID",
+"acres",
+"county_des",
+"eoi_id",
+"PARCEL_ID",
+"ser_num",
+"Sale_Month",
+"Sale_Year",
+"Status",
+"R_Closed",
+"R_Deferal",
+"Comments",
+"R_Removed",
+"ADM_UNIT_C",
+"SHAPE_area",
+"SHAPE_len",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"2a0623264e5e4f2894f1ecc2e12229f8": {
+"st": "wy",
+"title": "CO BLM 2022 Q1 Alternative 1",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/754BERmVIq3RqSf8/arcgis/rest/services/CO_BLM_2022_Q1_Alternative_1/FeatureServer",
+"owner": "mmayfield_tu",
+"mod": "2021-11",
+"ext": [
+[
+-109.11,
+37.02
+],
+[
+-103.1,
+41.06
+]
+],
+"snip": "NOTE: The source dataset is subject to update daily and the published version may be out of date.. Process Steps and Publication Dates are n",
+"layers": [
+[
+"https://services1.arcgis.com/754BERmVIq3RqSf8/arcgis/rest/services/CO_BLM_2022_Q1_Alternative_1/FeatureServer/0",
+"CO_BLM_2022_Q1_Alternative_1",
+119,
+[
+"FID",
+"OBJECTID",
+"Sale_ID",
+"acres",
+"county_des",
+"eoi_id",
+"PARCEL_ID",
+"ser_num",
+"Sale_Month",
+"Sale_Year",
+"Status",
+"R_Closed",
+"R_Deferal",
+"Comments",
+"R_Removed",
+"ADM_UNIT_C",
+"SHAPE_area",
+"SHAPE_len",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"b840192c688f4ebe8c9b9aeb548952d0": {
+"st": "wy",
+"title": "PenningtonParcels",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/AhXvNWFdL7hH4TjJ/arcgis/rest/services/PenningtonParcels/FeatureServer",
+"owner": "jdcarson_CSMGIS",
+"mod": "2021-11",
+"ext": [
+[
+-104.09,
+43.64
+],
+[
+-101.98,
+44.51
+]
+],
+"snip": "This data set was developed to provide a current map of the tax parcels for general use within the Pennington County - Rapid City GIS.  This",
+"layers": [
+[
+"https://services1.arcgis.com/AhXvNWFdL7hH4TjJ/arcgis/rest/services/PenningtonParcels/FeatureServer/0",
+"PenningtonParcels",
+52547,
+[
+"FID",
+"PIN",
+"TaxID",
+"LotNumber",
+"LotHalfNum",
+"LotStreetD",
+"LotStreetN",
+"LegalDescr",
+"Block",
+"Subdivisio",
+"Subdivis_1",
+"TownshipNu",
+"TownshipDi",
+"RangeNumbe",
+"RangeDir",
+"Section",
+"Acres",
+"GranteeLas",
+"Grantee1st",
+"Grantee1_1",
+"Grantee2nd",
+"Grantee2_1",
+"GranteeFul",
+"GranteeStr",
+"GranteeS_1",
+"GranteeS_2",
+"GranteeS_3",
+"GranteeS_4",
+"GranteeCit",
+"GranteeSta",
+"GranteeZip",
+"GrantorLas",
+"Grantor1st",
+"Grantor1_1",
+"Grantor2nd",
+"Grantor2_1",
+"GrantorStr",
+"GrantorS_1",
+"GrantorS_2",
+"GrantorS_3",
+"GrantorCit",
+"GrantorSta",
+"GrantorZip",
+"Ambulance",
+"Fire"
+]
+]
+]
+},
+"df35a3ea1a524876b817f183cedbc655": {
+"st": "wy",
+"title": "Shapefiles_Dec2020_Comment",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/754BERmVIq3RqSf8/arcgis/rest/services/Shapefiles_Dec2020_Comment/FeatureServer",
+"owner": "mmayfield_tu",
+"mod": "2020-08",
+"ext": [
+[
+-108.83,
+36.95
+],
+[
+-103.32,
+41.06
+]
+],
+"snip": "NOTE: The source dataset is subject to update daily and the published version may be out of date.. Process Steps and Publication Dates are n",
+"layers": [
+[
+"https://services1.arcgis.com/754BERmVIq3RqSf8/arcgis/rest/services/Shapefiles_Dec2020_Comment/FeatureServer/0",
+"Shapefiles_Dec2020_Comment",
+43,
+[
+"FID",
+"OBJECTID",
+"Sale_ID",
+"acres",
+"county_des",
+"eoi_id",
+"PARCEL_ID",
+"ser_num",
+"Sale_Month",
+"Sale_Year",
+"Status",
+"R_Closed",
+"R_Deferal",
+"Comments",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"R_Removed",
+"ADM_UNIT_C",
+"SHAPE_area",
+"SHAPE_len",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"c5f03f858f494cca9ec30057d2cfb43e": {
+"st": "wy",
+"title": "Shapefiles_Dec2020_Protest",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/754BERmVIq3RqSf8/arcgis/rest/services/Shapefiles_Dec2020_Protest/FeatureServer",
+"owner": "mmayfield_tu",
+"mod": "2020-10",
+"ext": [
+[
+-108.83,
+36.95
+],
+[
+-103.32,
+41.06
+]
+],
+"snip": "NOTE: The source dataset is subject to update daily and the published version may be out of date.. Process Steps and Publication Dates are n",
+"layers": [
+[
+"https://services1.arcgis.com/754BERmVIq3RqSf8/arcgis/rest/services/Shapefiles_Dec2020_Protest/FeatureServer/0",
+"Shapefiles_Dec2020_Protest",
+43,
+[
+"FID",
+"OBJECTID",
+"Sale_ID",
+"acres",
+"county_des",
+"eoi_id",
+"PARCEL_ID",
+"ser_num",
+"Sale_Month",
+"Sale_Year",
+"Status",
+"R_Closed",
+"R_Deferal",
+"Comments",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"R_Removed",
+"ADM_UNIT_C",
+"SHAPE_area",
+"SHAPE_len",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"ce5963d287174100ad12495228b0f9eb": {
+"st": "wy",
+"title": "IndividualAssistance_report",
+"type": "Feature Service",
+"url": "https://services9.arcgis.com/6ukHJ1QHS9lvQoRO/arcgis/rest/services/IndividualAssistance_report_7786b7ba9139452293eb8876758cf216/FeatureServer",
+"owner": "Rich_Ochs",
+"mod": "2023-10",
+"ext": [
+[
+-111.2,
+43.14
+],
+[
+-109.99,
+44.63
+]
+],
+"snip": "A layer view used to collect damage report from a windshield assessment or the general public.",
+"layers": [
+[
+"https://services9.arcgis.com/6ukHJ1QHS9lvQoRO/arcgis/rest/services/IndividualAssistance_report_7786b7ba9139452293eb8876758cf216/FeatureServer/0",
+"Damage Reports",
+3,
+[
+"objectid",
+"globalid",
+"incident_id",
+"incident_datetime",
+"horaccuracy",
+"lat",
+"lon",
+"unit_suite",
+"city",
+"state_territory",
+"county",
+"county_label",
+"tribeconfirm",
+"tribe",
+"zip",
+"incident_type",
+"other_incident",
+"immediate_needs",
+"immediateneeds_desc",
+"owner_renter",
+"insurance_yesno",
+"assessment_level",
+"inaccessible_des",
+"inaccesible_homes_count",
+"dwelling_type",
+"impacted_units",
+"primary_residence",
+"functional_utilities",
+"email",
+"user_type",
+"assessment",
+"review_reason",
+"review_flag",
+"status_survey",
+"water_depth",
+"water_location",
+"narrative",
+"survey_version",
+"survey_type",
+"assessment_datetime",
+"uri_deviceid_calculate",
+"created_user_prior",
+"created_date_prior",
+"last_edited_user_prior",
+"last_edited_date_prior"
+]
+]
+]
+},
+"44bf3a15f9b1491c923dd357d20965f2": {
+"st": "wy",
+"title": "EPA Brownfields Assessment Grants in Utah",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/EPA_Brownfields_Assessment_Grants_in_Utah/FeatureServer",
+"owner": "tlanzano_EPA",
+"mod": "2023-02",
+"ext": [
+[
+-113.6,
+37.12
+],
+[
+-109.32,
+41.98
+]
+],
+"snip": "This is the feature layer that displays names and locations of brownfields assessments that have been completed in Utah.",
+"layers": [
+[
+"https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/EPA_Brownfields_Assessment_Grants_in_Utah/FeatureServer/0",
+"Assessments Completed",
+199,
+[
+"Fiscal_Year",
+"Grant_Recipient",
+"Property_Name",
+"Property_Address",
+"Property_City",
+"Property_State",
+"Assessment_Completion_Date",
+"Latitude",
+"Longitude",
+"column9",
+"column10",
+"column11",
+"column12",
+"column13",
+"column14",
+"column15",
+"column16",
+"column17",
+"column18",
+"column19",
+"column20",
+"column21",
+"column22",
+"FID"
+]
+]
+]
+},
+"411e69c505ce4221b3d167eb959f74b5": {
+"st": "wy",
+"title": "EPA TBAs in Utah",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/EPA_TBAs_in_Utah/FeatureServer",
+"owner": "tlanzano_EPA",
+"mod": "2023-02",
+"ext": [
+[
+-113.08,
+37.46
+],
+[
+-109.46,
+41.51
+]
+],
+"snip": "This feature layer shows the locations of EPA Targeted Brownfields Assessments conducted in Utah.",
+"layers": [
+[
+"https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/EPA_TBAs_in_Utah/FeatureServer/0",
+"TBAs_12-9-22",
+52,
+[
+"Fiscal_Year",
+"Property_Name",
+"Property_Address",
+"Property_City",
+"Property_State",
+"Property_County",
+"Assessment_Completion_Date",
+"Latitude",
+"Longitude",
+"FID"
+]
+]
+]
+},
+"630351c0db444fe7933a08eab40e573e": {
+"st": "wy",
+"title": "Utah DEQ Brownfields Targeted",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/BFTARGETED/FeatureServer",
+"owner": "UtahAGRC",
+"mod": "2026-12",
+"ext": [
+[
+-112.15,
+38.68
+],
+[
+-109.72,
+41.64
+]
+],
+"snip": "Brownfields targeted for cleanup.",
+"layers": [
+[
+"https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/BFTARGETED/FeatureServer/0",
+"BFTARGETED",
+18,
+[
+"OBJECTID",
+"ST_KEY",
+"DERRID",
+"CIMID",
+"MAPLABEL",
+"SITEDESC",
+"SITENAME",
+"SITEADDRES",
+"SITECITY",
+"SITECNTY",
+"STATE",
+"ZIPCODE",
+"ZIP4",
+"PROJDESC",
+"CURRPROJMA",
+"CONPHONE",
+"NORTHING",
+"EASTING",
+"DATEBROWNF",
+"POSTTONET"
+]
+]
+]
+},
+"04b4336de71d43238456ee58d8daf17c": {
+"st": "wy",
+"title": "EJScreen US Tract CO",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/EJScreen_US_Tract_CO/FeatureServer",
+"owner": "221762_geospatialDenver",
+"mod": "2026-07",
+"ext": [
+[
+-109.25,
+36.94
+],
+[
+-101.84,
+41.05
+]
+],
+"snip": "Produced by EPA Compiled by DDPHE/SSBO on behalf of EQM Data Steward: David Wilmonth (Dave.Wilmoth@denvergov.org)",
+"layers": [
+[
+"https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/EJScreen_US_Tract_CO/FeatureServer/0",
+"ENV_EJScreen_US_Tract_CO_A",
+1447,
+[
+"OBJECTID",
+"ID",
+"STATE_NAME",
+"ST_ABBREV",
+"CNTY_NAME",
+"REGION",
+"ACSTOTPOP",
+"ACSIPOVBAS",
+"ACSEDUCBAS",
+"ACSTOTHH",
+"ACSTOTHU",
+"ACSUNEMPBAS",
+"ACSDISABBAS",
+"DEMOGIDX_2",
+"DEMOGIDX_5",
+"PEOPCOLOR",
+"PEOPCOLORPCT",
+"LOWINCOME",
+"LOWINCPCT",
+"UNEMPLOYED",
+"UNEMPPCT",
+"DISABILITY",
+"DISABILITYPCT",
+"LINGISO",
+"LINGISOPCT",
+"LESSHS",
+"LESSHSPCT",
+"UNDER5",
+"UNDER5PCT",
+"OVER64",
+"OVER64PCT",
+"LIFEEXPPCT",
+"PM25",
+"OZONE",
+"DSLPM",
+"RSEI_AIR",
+"PTRAF",
+"PRE1960",
+"PRE1960PCT",
+"PNPL",
+"PRMP",
+"PTSDF",
+"UST",
+"PWDIS",
+"NO2"
+]
+]
+]
+},
+"4bb3c0bb4e564580bb3370be0b9cde1a": {
+"st": "wy",
+"title": "EJScreen State Tract CO",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/EJScreen_State_Tract_CO/FeatureServer",
+"owner": "221762_geospatialDenver",
+"mod": "2026-07",
+"ext": [
+[
+-109.06,
+36.99
+],
+[
+-102.04,
+41.0
+]
+],
+"snip": "Produced by EPA Compiled by DDPHE/SSBO on behalf of EQM Data Steward: David Wilmonth (Dave.Wilmoth@denvergov.org)",
+"layers": [
+[
+"https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/EJScreen_State_Tract_CO/FeatureServer/0",
+"ENV_EJScreen_State_Tract_CO_A",
+1447,
+[
+"OBJECTID",
+"ID",
+"STATE_NAME",
+"ST_ABBREV",
+"CNTY_NAME",
+"REGION",
+"ACSTOTPOP",
+"ACSIPOVBAS",
+"ACSEDUCBAS",
+"ACSTOTHH",
+"ACSTOTHU",
+"ACSUNEMPBAS",
+"ACSDISABBAS",
+"DEMOGIDX_2",
+"DEMOGIDX_5",
+"PEOPCOLOR",
+"PEOPCOLORPCT",
+"LOWINCOME",
+"LOWINCPCT",
+"UNEMPLOYED",
+"UNEMPPCT",
+"DISABILITY",
+"DISABILITYPCT",
+"LINGISO",
+"LINGISOPCT",
+"LESSHS",
+"LESSHSPCT",
+"UNDER5",
+"UNDER5PCT",
+"OVER64",
+"OVER64PCT",
+"LIFEEXPPCT",
+"PM25",
+"OZONE",
+"DSLPM",
+"RSEI_AIR",
+"PTRAF",
+"PRE1960",
+"PRE1960PCT",
+"PNPL",
+"PRMP",
+"PTSDF",
+"UST",
+"PWDIS",
+"NO2"
+]
+]
+]
+},
+"3b2b307b5da74e64abd5e0b76cf9cf1e": {
+"st": "wy",
+"title": "Site Design",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Site_Design/FeatureServer",
+"owner": "tlanzano_EPA",
+"mod": "2022-06",
+"ext": [
+[
+-112.54,
+39.55
+],
+[
+-105.04,
+46.01
+]
+],
+"snip": "This layer shows locations of EPA Land Revitalization Technical Assistance that feature site design as the primary service offered.",
+"layers": [
+[
+"https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Site_Design/FeatureServer/0",
+"Site_Design",
+6,
+[
+"Description",
+"Year",
+"City",
+"State",
+"LR_Technical_Assistance_Type",
+"Latitude",
+"Longitude",
+"ObjectId"
+]
+]
+]
+},
+"5c25e67d0b654c238e37abc40752d09e": {
+"st": "wy",
+"title": "Board of Water Resources River Districts",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/RiverDistricts_BoardMembers/FeatureServer",
+"owner": "dnrwres",
+"mod": "2026-12",
+"ext": [
+[
+-114.05,
+36.96
+],
+[
+-108.9,
+42.02
+]
+],
+"snip": "Utah Board of Water Resources River Districts and Board Members with links to Board Info",
+"layers": [
+[
+"https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/RiverDistricts_BoardMembers/FeatureServer/0",
+"River_Districts",
+8,
+[
+"FID",
+"Dist_Name",
+"COUNTIES",
+"Board_Mem",
+"Web_Link",
+"MemberLink",
+"MeetLink",
+"FoldLink",
+"AppLink",
+"Resol_link",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"9863329f9284418e9008e0b1dc6ff280": {
+"st": "wy",
+"title": "Board_Projects",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/Board_Projects/FeatureServer",
+"owner": "dnrwres",
+"mod": "2026-12",
+"ext": [
+[
+-114.17,
+36.98
+],
+[
+-109.12,
+42.17
+]
+],
+"snip": "Display the general locations of past and current water projects funded by the Board of Water Resources. (Updated Jan 2025)",
+"layers": [
+[
+"https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/Board_Projects/FeatureServer/0",
+"Board Projects",
+1786,
+[
+"OBJECTID",
+"PROJ_NUM",
+"LABEL",
+"SPONSOR",
+"CONT_DATE",
+"DESCRIPT",
+"COMMENTS",
+"PROJ_TYPE",
+"LOCATION",
+"COUNTY",
+"BASIN",
+"DIST_NAME",
+"TOWNSHIP",
+"RANGE",
+"SECTION",
+"BASE_MERI",
+"PHOTOSLINK",
+"EDIT_DATE",
+"BOARDFUNDS",
+"TOTALFUNDS",
+"LATITUDE",
+"LONGITUDE",
+"MARCOMM",
+"FUNDTYPE",
+"EMBED_LINK"
+]
+]
+]
+},
+"77bc59d11ab2419ba6bcadea3da97e63": {
+"st": "wy",
+"title": "Board of Regents 2021",
+"type": "Feature Service",
+"url": "https://gis.ne.gov/Enterprise/rest/services/PoliticalBoundaries_2021/FeatureServer/5",
+"owner": "Builtin_User",
+"mod": "2025-05",
+"ext": [
+[
+-104.05,
+40.0
+],
+[
+-95.31,
+43.0
+]
+],
+"snip": "This dataset was created in 2021 by the Legislative Research Office with input from the Nebraska Legislature Redistricting Committee as stat",
+"layers": [
+[
+"https://gis.ne.gov/Enterprise/rest/services/PoliticalBoundaries_2021/FeatureServer/5",
+"BoardofRegents_2021",
+8,
+[
+"OBJECTID",
+"ID",
+"BOUND_AREA",
+"DISTRICT",
+"POPULATION",
+"Shape__Area",
+"Shape__Length",
+"District_N"
+]
+]
+]
+},
+"770d792f701d4a68bfb558be222e4082": {
+"st": "wy",
+"title": "Board District Boundary Map",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/EvNJ2AEi9sOEIFpL/arcgis/rest/services/Board_District_Boundary_Map/FeatureServer",
+"owner": "High_Plains_Power",
+"mod": "2026-09",
+"ext": [
+[
+-110.12,
+41.82
+],
+[
+-106.01,
+44.26
+]
+],
+"snip": "This map displays High Plains Power board district boundaries and is intended for public reference and informational purposes.",
+"layers": [
+[
+"https://services1.arcgis.com/EvNJ2AEi9sOEIFpL/arcgis/rest/services/Board_District_Boundary_Map/FeatureServer/3",
+"gs54027_Board_Districts",
+11,
+[
+"OBJECTID",
+"District_Number",
+"gs_guid",
+"gs_vc_revision",
+"gs_vc_modified_sw",
+"gs_date_created",
+"gs_date_modified",
+"Director",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"333206ff129346e3b8660e8f6f48540e": {
+"st": "wy",
+"title": "Utah Schools PreK to 12",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/Schools_PreKto12/FeatureServer",
+"owner": "UtahAGRC",
+"mod": "2026-12",
+"ext": [
+[
+-114.04,
+37.0
+],
+[
+-109.25,
+41.97
+]
+],
+"snip": "This dataset contains point locations for preschool and K-12 schools in the state of Utah -- updated for the 2019-2020 school year. Higher e",
+"layers": [
+[
+"https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/Schools_PreKto12/FeatureServer/0",
+"Schools_PreKto12",
+1496,
+[
+"OBJECTID",
+"LEAName",
+"SchoolName",
+"LEANumber",
+"LEAID",
+"SchoolID",
+"SchoolNumber",
+"CharterSchool",
+"PrivateSchool",
+"OnlineSchool",
+"NESS",
+"GradeLow",
+"GradeHigh",
+"SchoolLevel",
+"SchoolType",
+"Address",
+"City",
+"State",
+"ZipCode",
+"FederalLocaleCode",
+"PhoneNumber",
+"Website",
+"DateOpened",
+"DateClosed",
+"SchoolYear",
+"LEATYPE",
+"TotalK12",
+"K",
+"Grade1",
+"Grade2",
+"Grade3",
+"Grade4",
+"Grade5",
+"Grade6",
+"Grade7",
+"Grade8",
+"Grade9",
+"Grade10",
+"Grade11",
+"Grade12",
+"Female",
+"Male",
+"AmericanIndian",
+"Black",
+"Asian"
+]
+]
+]
+},
+"ebb7b8e8a0104b448d3bbf3ee82a5580": {
+"st": "wy",
+"title": "Utah School Board Districts 2022 to 2032",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/UtahSchoolBoardDistricts2022to2032/FeatureServer",
+"owner": "UtahAGRC",
+"mod": "2026-12",
+"ext": [
+[
+-114.05,
+37.0
+],
+[
+-109.04,
+42.0
+]
+],
+"snip": "This feature class represents the Utah School Board, which is comprised of 15 men and women elected to four-year terms.  This data shows the",
+"layers": [
+[
+"https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/UtahSchoolBoardDistricts2022to2032/FeatureServer/0",
+"UtahSchoolBoardDistricts2022to2032",
+15,
+[
+"OBJECTID",
+"DIST",
+"COLOR4",
+"BOARD",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"28d7ff1b24744ea79630a70a017b4aaa": {
+"st": "wy",
+"title": "Minimum Stream Flow",
+"type": "Map Service",
+"url": "https://gis.idwr.idaho.gov/hosting/rest/services/Regulatory/MinimumStreamFlow/MapServer",
+"owner": "IdahoDeptWaterResources",
+"mod": "2026-06",
+"ext": [
+[
+-117.18,
+41.96
+],
+[
+-110.92,
+48.84
+]
+],
+"snip": "Portion of reaches that are protected by the State of Idaho & are longer than 1 mile in length.  Shorter segments are represented as points.",
+"layers": [
+[
+"https://gis.idwr.idaho.gov/hosting/rest/services/Regulatory/MinimumStreamFlow/MapServer/0",
+"MinimumStreamFlow",
+62,
+[
+"FID",
+"Shape",
+"PRIORITY_D",
+"FILE_NO_",
+"FLOW_CFS",
+"MILES",
+"Label",
+"OWNER",
+"Status_1",
+"SOURCE_1",
+"REQUESTED",
+"MILES_1",
+"REMARKS"
+]
+]
+]
+},
+"067d8bd6a94b4386a453e4df280f5d32": {
+"st": "wy",
+"title": "Minimum Lake Level",
+"type": "Map Service",
+"url": "https://gis.idwr.idaho.gov/hosting/rest/services/Regulatory/MinimumLakeLevel/MapServer",
+"owner": "IdahoDeptWaterResources",
+"mod": "2026-06",
+"ext": [
+[
+-116.64,
+42.0
+],
+[
+-110.94,
+48.25
+]
+],
+"snip": "This dataset represents lakes in Idaho's Minimum Stream Flow Program.  The complete GIS representation of state-protected water levels inclu",
+"layers": [
+[
+"https://gis.idwr.idaho.gov/hosting/rest/services/Regulatory/MinimumLakeLevel/MapServer/0",
+"MinimumLakeLevel",
+3,
+[
+"FID",
+"Shape",
+"APP_NO_",
+"FILE_NO_",
+"SOURCE",
+"REQUESTOR",
+"PRIORITY_D",
+"FLOW_CFS",
+"HEAR_DATE",
+"DIR_APPRV",
+"REMARKS",
+"OWNER"
+]
+]
+]
+},
+"855c45da6d2e4386b06cfa27229f9685": {
+"st": "wy",
+"title": "Utah School Board Districts 2012 to 2022",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/UtahSchoolBoardDistricts2015/FeatureServer",
+"owner": "UtahAGRC",
+"mod": "2026-12",
+"ext": [
+[
+-114.05,
+37.0
+],
+[
+-109.04,
+42.0
+]
+],
+"snip": "This feature class represented the Utah School Board , which is comprised of 15 men and women elected to four-year terms.  This data shows t",
+"layers": [
+[
+"https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/UtahSchoolBoardDistricts2015/FeatureServer/0",
+"UtahSchoolBoardDistricts2015",
+15,
+[
+"OBJECTID",
+"DIST",
+"COLOR4",
+"BOARD",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"8367eeb838004631a54929b26c7194b2": {
+"st": "wy",
+"title": "Transit Boarding 2023",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/e5t4ywWgRBNUuDeU/arcgis/rest/services/Transit_Boarding_2023/FeatureServer",
+"owner": "jennifercorso",
+"mod": "2023-08",
+"ext": [
+[
+-104.83,
+41.11
+],
+[
+-104.75,
+41.16
+]
+],
+"snip": "Transit Boarding 2023",
+"layers": [
+[
+"https://services1.arcgis.com/e5t4ywWgRBNUuDeU/arcgis/rest/services/Transit_Boarding_2023/FeatureServer/0",
+"Transit Boarding 2023",
+71,
+[
+"FID",
+"map_id",
+"map_name",
+"stop_id",
+"stop_name",
+"lines"
+]
+]
+]
+},
+"c4faa607ac0049a59bdc0fba160b11e5": {
+"st": "wy",
+"title": "Colorado Grant Awards",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/DgjqnJA1rgO92Soi/arcgis/rest/services/Colorado_Grant_Awards/FeatureServer",
+"owner": "oit_broadband_COOIT",
+"mod": "2026-11",
+"ext": [
+[
+-109.05,
+37.0
+],
+[
+-102.05,
+41.0
+]
+],
+"snip": "Broadband grant awards from state administered broadband grant programs. Includes multipoint feature and polygon feature (buffer of points).",
+"layers": [
+[
+"https://services3.arcgis.com/DgjqnJA1rgO92Soi/arcgis/rest/services/Colorado_Grant_Awards/FeatureServer/5",
+"Applications_and_Awards_Points",
+135,
+[
+"OBJECTID",
+"ApplicantName",
+"AppYear",
+"AppNumber",
+"ProjectTItle",
+"Label",
+"COUNT_AppNumber",
+"Award_Application"
+]
+],
+[
+"https://services3.arcgis.com/DgjqnJA1rgO92Soi/arcgis/rest/services/Colorado_Grant_Awards/FeatureServer/6",
+"Applications_And_Awards_Buffer",
+134,
+[
+"OBJECTID",
+"AppNumber",
+"ApplicantName",
+"AppYear",
+"COUNT_AppNumber",
+"Label",
+"ProjectTItle",
+"Application_Totals",
+"date_signed",
+"fund",
+"grantee",
+"status",
+"grant_funds_awarded",
+"match",
+"total_project_cost",
+"Award_Application",
+"completion_date"
+]
+]
+]
+},
+"eeda65f5e699471c8567342025f2b87c": {
+"st": "wy",
+"title": "UTAH_SCHOOLBOARD_DISTRICTS",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/0E4njVXbuDRKPlUN/arcgis/rest/services/UTAH_SCHOOLBOARD_DISTRICTS/FeatureServer",
+"owner": "jmurphy_GC",
+"mod": "2021-11",
+"ext": [
+[
+-114.28,
+36.96
+],
+[
+-108.9,
+42.03
+]
+],
+"snip": "This layer represents the Utah State House Districts as per Census Block Assignment file enrolled with SB2005.  Utah State School Board Dist",
+"layers": [
+[
+"https://services.arcgis.com/0E4njVXbuDRKPlUN/arcgis/rest/services/UTAH_SCHOOLBOARD_DISTRICTS/FeatureServer/0",
+"UTAH_SCHOOLBOARD_DISTRICTS",
+15,
+[
+"FID",
+"OBJECTID",
+"DIST",
+"COLOR4",
+"BOARD",
+"SHAPE_Leng",
+"SHAPE_Area",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"8b662dd780454f3e938f1af24e4ab70a": {
+"st": "wy",
+"title": "Board of Educational Lands and Funds",
+"type": "Feature Service",
+"url": "https://gis.ne.gov/Enterprise/rest/services/Board_of_Educational_Lands_and_Funds/FeatureServer",
+"owner": "Builtin_User",
+"mod": "2024-03",
+"ext": [
+[
+-104.18,
+39.92
+],
+[
+-95.5,
+43.04
+]
+],
+"snip": "This data set shows Nebraska lands that are managed by the Board of Education Lands and Funds\n",
+"layers": [
+[
+"https://gis.ne.gov/Enterprise/rest/services/Board_of_Educational_Lands_and_Funds/FeatureServer/0",
+"Board of Educational Lands and Funds",
+423097,
+[
+"OBJECTID",
+"STR",
+"Plat_ID",
+"FieldRep",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"052ea795fe8b46adb4fc81058d58bc3c": {
+"st": "wy",
+"title": "UtahSchoolBoardDistricts2022to2032",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/UtahSchoolBoardDistricts2022to2032/FeatureServer",
+"owner": "andreabe_utco",
+"mod": "2021-11",
+"ext": [
+[
+-114.28,
+36.96
+],
+[
+-108.9,
+42.03
+]
+],
+"snip": "This layer represents the Utah State House Districts as per Census Block Assignment file enrolled with SB2005.  Utah State School Board Dist",
+"layers": [
+[
+"https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/UtahSchoolBoardDistricts2022to2032/FeatureServer/0",
+"UtahSchoolBoardDistricts2022to2032",
+15,
+[
+"OBJECTID",
+"DIST",
+"COLOR4",
+"BOARD",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"9ee2a066e392479fb57841718c320a5c": {
+"st": "wy",
+"title": "Board of Education 2021",
+"type": "Feature Service",
+"url": "https://gis.ne.gov/Enterprise/rest/services/PoliticalBoundaries_2021/FeatureServer/6",
+"owner": "Builtin_User",
+"mod": "2025-05",
+"ext": [
+[
+-104.05,
+40.0
+],
+[
+-95.31,
+43.0
+]
+],
+"snip": "This dataset was created in 2021 by the Legislative Research Office with input from the Nebraska Legislature Redistricting Committee as stat",
+"layers": [
+[
+"https://gis.ne.gov/Enterprise/rest/services/PoliticalBoundaries_2021/FeatureServer/6",
+"BoardofEducation_2021",
+8,
+[
+"OBJECTID",
+"ID",
+"BOUND_AREA",
+"DISTRICT",
+"District_N",
+"POPULATION",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"62ad0a04d5a4416eadea00c8a82ba46c": {
+"st": "wy",
+"title": "Taxable Sales",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/Taxable_Sales/FeatureServer",
+"owner": "analytics_wfrc",
+"mod": "2026-07",
+"ext": [
+[
+-113.65,
+37.0
+],
+[
+-109.31,
+41.8
+]
+],
+"snip": "Taxable Sales data by city for the State of Utah. ",
+"layers": [
+[
+"https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/Taxable_Sales/FeatureServer/0",
+"Taxable_Sales",
+34320,
+[
+"OBJECTID",
+"City",
+"Time_Frame",
+"Start_Year",
+"End_Year",
+"Start_Value",
+"End_Value",
+"Difference",
+"Percent_Difference",
+"Sector",
+"Supersector",
+"POPLASTCEN",
+"POPLASTEST",
+"ACRES",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"6d14bcfa7dbe4222801ee346477e8420": {
+"st": "wy",
+"title": "2024 Albany County_ WY Tax Sale Web Map_WFL1",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/EmwrhKkmuQhTATzU/arcgis/rest/services/2024_Albany_County__WY_Tax_Sale_Web_Map_WFL1/FeatureServer",
+"owner": "kbowman_AlbanyGIS",
+"mod": "2024-07",
+"ext": [
+[
+-106.35,
+40.99
+],
+[
+-105.17,
+42.44
+]
+],
+"snip": "2024 Albany County, WY Tax Sale Web Map",
+"layers": [
+[
+"https://services1.arcgis.com/EmwrhKkmuQhTATzU/arcgis/rest/services/2024_Albany_County__WY_Tax_Sale_Web_Map_WFL1/FeatureServer/0",
+"Albany County Boundary",
+3,
+[
+"FID",
+"ID",
+"FROMNODE",
+"TONODE",
+"LEFTPOLYG",
+"RIGHTPOLY",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/EmwrhKkmuQhTATzU/arcgis/rest/services/2024_Albany_County__WY_Tax_Sale_Web_Map_WFL1/FeatureServer/1",
+"Roads",
+6803,
+[
+"FID",
+"OBJECTID_1",
+"OBJECTID",
+"WIDTH",
+"LLADD",
+"ULADD",
+"ROADTYPE",
+"SURFTYPE",
+"LRADD",
+"URADD",
+"PRIMARY_NA",
+"RD_NUMBER",
+"ALIAS",
+"ACCESS",
+"ROAD_SUFX",
+"Name",
+"ROAD_PREFX",
+"ONEWAY",
+"ROADCLASS",
+"COST",
+"Shape_STLe",
+"RDTYPE2",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/EmwrhKkmuQhTATzU/arcgis/rest/services/2024_Albany_County__WY_Tax_Sale_Web_Map_WFL1/FeatureServer/2",
+"ROCK_RIVER_BDY",
+3,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/EmwrhKkmuQhTATzU/arcgis/rest/services/2024_Albany_County__WY_Tax_Sale_Web_Map_WFL1/FeatureServer/3",
+"2024 TAX SALE PROPERTY",
+124,
+[
+"FID",
+"pk",
+"pidn",
+"lablepidn",
+"accountno",
+"name1",
+"name2",
+"address1",
+"address2",
+"city",
+"state",
+"zip",
+"st_address",
+"descript",
+"grossacres",
+"grosssf",
+"totalval",
+"landval",
+"accttype",
+"taxyear",
+"taxdist",
+"bldgs",
+"lea",
+"nbhd",
+"TaxSaleNB",
+"Parcel__",
+"OwnerName",
+"Amount",
+"LegalDescr",
+"GeoPinTREA",
+"F7",
+"GeoPin",
+"ObjectID",
+"Shape__Area",
+"Shape__Length",
+"TaxAmount"
+]
+],
+[
+"https://services1.arcgis.com/EmwrhKkmuQhTATzU/arcgis/rest/services/2024_Albany_County__WY_Tax_Sale_Web_Map_WFL1/FeatureServer/5",
+"Ownership 6_26_2024",
+18047,
+[
+"FID",
+"pk",
+"pidn",
+"lablepidn",
+"accountno",
+"name1",
+"name2",
+"address1",
+"address2",
+"city",
+"state",
+"zip",
+"st_address",
+"descript",
+"grossacres",
+"grosssf",
+"totalval",
+"landval",
+"accttype",
+"taxyear",
+"taxdist",
+"bldgs",
+"lea",
+"nbhd",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/EmwrhKkmuQhTATzU/arcgis/rest/services/2024_Albany_County__WY_Tax_Sale_Web_Map_WFL1/FeatureServer/6",
+"Laramie City Boundary",
+3,
+[
+"FID",
+"OBJECTID",
+"EditDate",
+"Shape_STAr",
+"Shape_STLe",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/EmwrhKkmuQhTATzU/arcgis/rest/services/2024_Albany_County__WY_Tax_Sale_Web_Map_WFL1/FeatureServer/7",
+"Township & Range",
+146,
+[
+"OBJECTID",
+"STATEABBR",
+"PRINMERCD",
+"PRINMER",
+"TWNSHPNO",
+"TWNSHPFRAC",
+"TWNSHPDIR",
+"RANGENO",
+"RANGEFRAC",
+"RANGEDIR",
+"TWNSHPDPCD",
+"PLSSID",
+"TWNSHPLAB",
+"SRVNAME",
+"SURVTYP",
+"SURVTYPTXT",
+"SOURCEDATE",
+"SOURCEREF",
+"STEWARD",
+"REVISEDDATE",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"0fc4587b8bd84af8a4103870117eb170": {
+"st": "wy",
+"title": "2022 Tax Sale Property",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/EmwrhKkmuQhTATzU/arcgis/rest/services/2022_Tax_Sale_Property/FeatureServer",
+"owner": "kbowman_AlbanyGIS",
+"mod": "2022-08",
+"ext": [
+[
+-106.31,
+41.0
+],
+[
+-105.31,
+42.36
+]
+],
+"snip": "Shapefile of the first 2022 Tax Sale Properties in Albany County, WY.",
+"layers": [
+[
+"https://services1.arcgis.com/EmwrhKkmuQhTATzU/arcgis/rest/services/2022_Tax_Sale_Property/FeatureServer/0",
+"2022_Tax_Sale_Property",
+253,
+[
+"FID",
+"pk",
+"pidn",
+"lablepidn",
+"accountno",
+"name1",
+"name2",
+"address1",
+"address2",
+"city",
+"state",
+"zip",
+"st_address",
+"descript",
+"grossacres",
+"grosssf",
+"totalval",
+"landval",
+"accttype",
+"taxyear",
+"taxdist",
+"bldgs",
+"lea",
+"nbhd",
+"TaxSaleNB",
+"TaxAcct",
+"GeoPin",
+"F4",
+"OwnerName",
+"Legal",
+"Amount",
+"F8",
+"pidn_1",
+"ObjectID",
+"Shape_Leng",
+"Shape_Area",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"852bc8eeaa534cc586b8936e1b451f54": {
+"st": "wy",
+"title": "Utah Sales Tax Zones",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/SalesTaxAreas/FeatureServer",
+"owner": "UtahAGRC",
+"mod": "2026-12",
+"ext": [
+[
+-114.05,
+37.0
+],
+[
+-109.04,
+42.0
+]
+],
+"snip": "Represent Sales Tax collection areas for the State of Utah",
+"layers": [
+[
+"https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/SalesTaxAreas/FeatureServer/0",
+"SalesTaxAreas",
+391,
+[
+"OBJECTID",
+"TAXDIST",
+"FIPS",
+"SHORTDESC",
+"METRONAME",
+"SPECIAL",
+"CURRRATE",
+"RATEDATE",
+"SST_POD",
+"COUNTYNBR",
+"CONAME",
+"FIPSCONUM",
+"SDEKEY",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"9fba0b54678d43dd82c31e80d8ee27b3": {
+"st": "wy",
+"title": "2022_ALBANY_CNTY_TAX_SALE_PROPERTY",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/EmwrhKkmuQhTATzU/arcgis/rest/services/2022_ALBANY_CNTY_TAX_SALE_PROPERTY/FeatureServer",
+"owner": "kbowman_AlbanyGIS",
+"mod": "2022-08",
+"ext": [
+[
+-106.25,
+41.0
+],
+[
+-105.31,
+42.13
+]
+],
+"snip": "2022 TAX SALE PROPERTIES MAP",
+"layers": [
+[
+"https://services1.arcgis.com/EmwrhKkmuQhTATzU/arcgis/rest/services/2022_ALBANY_CNTY_TAX_SALE_PROPERTY/FeatureServer/0",
+"2022_Tax_Sale_Property_2nd",
+165,
+[
+"pk",
+"pidn",
+"lablepidn",
+"accountno",
+"name1",
+"name2",
+"address1",
+"address2",
+"city",
+"state",
+"zip",
+"st_address",
+"descript",
+"grossacres",
+"grosssf",
+"totalval",
+"landval",
+"accttype",
+"taxyear",
+"taxdist",
+"bldgs",
+"lea",
+"nbhd",
+"TaxSaleNB",
+"TaxAcct",
+"GeoPin",
+"F4",
+"OwnerName",
+"Legal",
+"Amount",
+"F8",
+"pidn_1",
+"ObjectID",
+"Shape_Leng",
+"OBJECTID_1",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"729ca88c7b0945cd8dbe8870704660b3": {
+"st": "wy",
+"title": "UDOT Surplus Review Candidates",
+"type": "Feature Service",
+"url": "https://services5.arcgis.com/68f18PuBXUNoTrSW/arcgis/rest/services/UDOT_Surplus_Layers/FeatureServer",
+"owner": "awelsh_avenuecon",
+"mod": "2026-09",
+"ext": [
+[
+-114.1,
+39.9
+],
+[
+-110.0,
+42.0
+]
+],
+"snip": "This service supports Utah Department of Transportation surplus property review workflows with candidate records and county-level summary in",
+"layers": [
+[
+"https://services5.arcgis.com/68f18PuBXUNoTrSW/arcgis/rest/services/UDOT_Surplus_Layers/FeatureServer/3",
+"UDOT Surplus Review Candidates",
+19647,
+[
+"OBJECTID",
+"County",
+"SourceFC",
+"SourceOID",
+"ParcelID",
+"OwnerName",
+"OwnerNorm",
+"OwnerScore",
+"OwnerClass",
+"ReviewFlag",
+"MaintDistFt",
+"MaintBand",
+"MaintScore",
+"PropHint",
+"PropTypeBest",
+"FinalScore",
+"FinalClass",
+"InvPct",
+"InvPctBuf",
+"InvDistFt",
+"InvStatus",
+"InvReview",
+"Candidate",
+"NullBand",
+"SurplusCat",
+"ProcessPhase",
+"Tier",
+"TierReason",
+"RichOwnTyp",
+"Notes",
+"Acres",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services5.arcgis.com/68f18PuBXUNoTrSW/arcgis/rest/services/UDOT_Surplus_Layers/FeatureServer/0",
+"UDOT Surplus County Candidate Summary",
+9,
+[
+"OBJECTID",
+"COUNTYNBR",
+"ENTITYNBR",
+"ENTITYYR",
+"NAME",
+"FIPS",
+"STATEPLANE",
+"POP_LASTCENSUS",
+"POP_CURRESTIMATE",
+"GlobalID",
+"FIPS_STR",
+"COLOR4",
+"CLASS",
+"OBJECTID_1",
+"County",
+"Status",
+"Total",
+"Ownership_100_score",
+"Ownership_90_score",
+"Ownership_Null",
+"Ownership_State_Other",
+"Ownership_City_County",
+"Ownership_Federal",
+"Ownership_Infrastructure",
+"Ownership_UTA",
+"Ownership_No_Match",
+"Final_Score_90_Plus",
+"Final_Score_75_89",
+"Final_Score_45_74",
+"Final_Score_1_44",
+"Final_Score_0",
+"Near_UDOT_Road_50_feet",
+"Near_UDOT_Road_100_feet",
+"Near_UDOT_Road_200_feet",
+"Near_UDOT_Road_400_feet",
+"Null_Ownership_Near_UDOT_Road_200_feet",
+"Truncated",
+"UDOT_Inventory_Covered",
+"UDOT_Inventory_Partial_Covered",
+"UDOT_Inventory_Near_Edge",
+"UDOT_inventory_Not_Covered",
+"UDOT_inventory_No_Intersection",
+"UDOT_Inventory_Gap_Candidates",
+"Error",
+"Name_1"
+]
+]
+]
+},
+"025f959db84741fe82959c49356feb8f": {
+"st": "wy",
+"title": "UDOT Right of Way Parcels for Review",
+"type": "Map Service",
+"url": "https://central.udot.utah.gov/row/rest/services/ROW/UDOT_Right_of_Way_Parcels_for_Review/MapServer",
+"owner": "UDOT_Admin",
+"mod": "2026-11",
+"ext": [
+[
+-114.25,
+36.96
+],
+[
+-108.92,
+42.0
+]
+],
+"snip": "UDOT owned parcels currently under surplus review.",
+"layers": [
+[
+"https://central.udot.utah.gov/row/rest/services/ROW/UDOT_Right_of_Way_Parcels_for_Review/MapServer/0",
+"Parcels for Review",
+208,
+[
+"OBJECTID",
+"PARCEL_NUMBER",
+"TAX_ID",
+"PROJECT_PIN",
+"MASTER_PIN",
+"PIN_DESCRIPTION",
+"PROJECT_NUMBER",
+"PROJECT_TYPE",
+"PROJECT_LOCATION",
+"PARCEL_ID",
+"VOID_DATE",
+"VOID_TYPE",
+"SUMMARY_NUMBER",
+"TOWNSHIP",
+"RANGE",
+"SECTION",
+"LATITUDE",
+"LONGITUDE",
+"GIS_LOCATION_DATE",
+"ACREAGE_EPM",
+"ACREAGE_GEOM",
+"ACQ_DATE",
+"ACQ_BOOK",
+"ACQ_PAGE",
+"ACQ_ENTRY_NUMBER",
+"SELL_BOOK",
+"SELL_PAGE",
+"SELL_ENTRY_NUMBER",
+"RECORDED_DATE",
+"PRICE_PER_UNIT",
+"PRICE_FACTOR",
+"REGION",
+"COUNTY",
+"ZIP",
+"CITY",
+"SITUS_ADDRESS",
+"ORIGINAL_OWNER",
+"PROPERTY_TYPE",
+"PROPERTY_STATUS",
+"CLEARED_DATE",
+"INSTRUMENT_TYPE",
+"EASEMENT_DESCRIPTION",
+"CORRIDOR_PRESERVATION",
+"FUND_FULLY_REIMBURSED",
+"LEASE_TYPE"
+]
+]
+]
+},
+"5b1b04136e6847d49faefb4775cb1311": {
+"st": "wy",
+"title": "UDOT ROW - Tier Parcels Greater 1Acre",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/Tier2thru4_Parcels_Greater_1Acre/FeatureServer",
+"owner": "sdperez@utah.gov_uplan",
+"mod": "2026-10",
+"ext": [
+[
+-114.25,
+36.96
+],
+[
+-108.92,
+42.0
+]
+],
+"snip": "This service contains the polygon layer for a small scale view of Tier evaluation data for the Statewide ROW parcels from UDOT's ROW parcel ",
+"layers": [
+[
+"https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/Tier2thru4_Parcels_Greater_1Acre/FeatureServer/4",
+"Tier_Evaluation_Surplus_Review",
+180,
+[
+"GIS_Calc_Acreage",
+"Tier",
+"OBJECTID",
+"PARCEL_NUMBER",
+"PROJECT_PIN",
+"Q_SUMMARY_NUMBER",
+"Q_PARCEL_NUMBER",
+"TRANSACTION_METHOD",
+"REGION",
+"PARCEL_ID",
+"DuplicateEntry",
+"EDITOR_CREATED_DATE",
+"PROJECT_NUMBER",
+"ACREAGE_GEOM",
+"TESTGISACRECALC",
+"LAST_EDITED_USER",
+"LAST_EDITED_DATE",
+"Q_RECORDED_DATE",
+"Q_PARCEL_ID",
+"PROPERTY_TYPE",
+"PROPERTY_STATUS",
+"TAX_ID",
+"GIS_CALC_ACRE",
+"MASTER_PIN",
+"PIN_DESCRIPTION",
+"PROJECT_TYPE",
+"PROJECT_LOCATION",
+"VOID_DATE",
+"VOID_TYPE",
+"SUMMARY_NUMBER",
+"TOWNSHIP",
+"RANGE",
+"SECTION",
+"LATITUDE",
+"LONGITUDE",
+"GIS_LOCATION_DATE",
+"ACREAGE_EPM",
+"ACQ_DATE",
+"ACQ_BOOK",
+"ACQ_PAGE",
+"ACQ_ENTRY_NUMBER",
+"SELL_BOOK",
+"SELL_PAGE",
+"SELL_ENTRY_NUMBER",
+"RECORDED_DATE"
+]
+]
+]
+},
+"d7ab9ec1b7ed4b47b4312eb7212dc6f0": {
+"st": "wy",
+"title": "Corridor Property Use Rawlins_WFL1",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/wDLeIqfs18hKdUWd/arcgis/rest/services/Corridor_Property_Use_Rawlins_WFL1/FeatureServer",
+"owner": "randalln_AyresAGO",
+"mod": "2025-10",
+"ext": [
+[
+-107.54,
+41.51
+],
+[
+-106.9,
+42.05
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services7.arcgis.com/wDLeIqfs18hKdUWd/arcgis/rest/services/Corridor_Property_Use_Rawlins_WFL1/FeatureServer/0",
+"Fade Boundary",
+1,
+[
+"OBJECTID",
+"FID_Fade",
+"FID_RawlisnBoundV2",
+"SITE_DESC",
+"SITE_NAME",
+"Shape__Are",
+"Shape__Len",
+"CreationDa",
+"Creator",
+"EditDate",
+"Editor",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services7.arcgis.com/wDLeIqfs18hKdUWd/arcgis/rest/services/Corridor_Property_Use_Rawlins_WFL1/FeatureServer/1",
+"Residential",
+789,
+[
+"OBJECTID",
+"OBJECTID_1",
+"PIN",
+"ACCOUNTNO",
+"LOCALNO",
+"ACCTTYPE",
+"STREETNO",
+"STREETDIR",
+"STREETNAME",
+"STREETSUF",
+"NAME1",
+"NAME2",
+"ADDRESS1",
+"CITY",
+"STATE",
+"ZIPCODE",
+"LEGAL",
+"NETSF",
+"NETACRES",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services7.arcgis.com/wDLeIqfs18hKdUWd/arcgis/rest/services/Corridor_Property_Use_Rawlins_WFL1/FeatureServer/2",
+"Residential Vacant",
+30,
+[
+"OBJECTID",
+"OBJECTID_1",
+"PIN",
+"ACCOUNTNO",
+"LOCALNO",
+"ACCTTYPE",
+"STREETNO",
+"STREETDIR",
+"STREETNAME",
+"STREETSUF",
+"NAME1",
+"NAME2",
+"ADDRESS1",
+"CITY",
+"STATE",
+"ZIPCODE",
+"LEGAL",
+"NETSF",
+"NETACRES",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services7.arcgis.com/wDLeIqfs18hKdUWd/arcgis/rest/services/Corridor_Property_Use_Rawlins_WFL1/FeatureServer/3",
+"Exempt",
+97,
+[
+"OBJECTID",
+"OBJECTID_1",
+"PIN",
+"ACCOUNTNO",
+"LOCALNO",
+"ACCTTYPE",
+"STREETNO",
+"STREETDIR",
+"STREETNAME",
+"STREETSUF",
+"NAME1",
+"NAME2",
+"ADDRESS1",
+"CITY",
+"STATE",
+"ZIPCODE",
+"LEGAL",
+"NETSF",
+"NETACRES",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services7.arcgis.com/wDLeIqfs18hKdUWd/arcgis/rest/services/Corridor_Property_Use_Rawlins_WFL1/FeatureServer/4",
+"Commercial",
+366,
+[
+"OBJECTID",
+"OBJECTID_1",
+"PIN",
+"ACCOUNTNO",
+"LOCALNO",
+"ACCTTYPE",
+"STREETNO",
+"STREETDIR",
+"STREETNAME",
+"STREETSUF",
+"NAME1",
+"NAME2",
+"ADDRESS1",
+"CITY",
+"STATE",
+"ZIPCODE",
+"LEGAL",
+"NETSF",
+"NETACRES",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services7.arcgis.com/wDLeIqfs18hKdUWd/arcgis/rest/services/Corridor_Property_Use_Rawlins_WFL1/FeatureServer/5",
+"Commercial Vacant",
+36,
+[
+"OBJECTID",
+"OBJECTID_1",
+"PIN",
+"ACCOUNTNO",
+"LOCALNO",
+"ACCTTYPE",
+"STREETNO",
+"STREETDIR",
+"STREETNAME",
+"STREETSUF",
+"NAME1",
+"NAME2",
+"ADDRESS1",
+"CITY",
+"STATE",
+"ZIPCODE",
+"LEGAL",
+"NETSF",
+"NETACRES",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services7.arcgis.com/wDLeIqfs18hKdUWd/arcgis/rest/services/Corridor_Property_Use_Rawlins_WFL1/FeatureServer/6",
+"CorridorParcelB2",
+1318,
+[
+"OBJECTID",
+"OBJECTID_1",
+"PIN",
+"ACCOUNTNO",
+"LOCALNO",
+"ACCTTYPE",
+"STREETNO",
+"STREETDIR",
+"STREETNAME",
+"STREETSUF",
+"NAME1",
+"NAME2",
+"ADDRESS1",
+"CITY",
+"STATE",
+"ZIPCODE",
+"LEGAL",
+"NETSF",
+"NETACRES",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services7.arcgis.com/wDLeIqfs18hKdUWd/arcgis/rest/services/Corridor_Property_Use_Rawlins_WFL1/FeatureServer/7",
+"CorridorParcelsB1",
+797,
+[
+"OBJECTID",
+"OBJECTID_1",
+"PIN",
+"ACCOUNTNO",
+"LOCALNO",
+"ACCTTYPE",
+"STREETNO",
+"STREETDIR",
+"STREETNAME",
+"STREETSUF",
+"NAME1",
+"NAME2",
+"ADDRESS1",
+"CITY",
+"STATE",
+"ZIPCODE",
+"LEGAL",
+"NETSF",
+"NETACRES",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services7.arcgis.com/wDLeIqfs18hKdUWd/arcgis/rest/services/Corridor_Property_Use_Rawlins_WFL1/FeatureServer/8",
+"RawlinsParcel",
+7491,
+[
+"OBJECTID_1",
+"OBJECTID",
+"PIN",
+"ACCOUNTNO",
+"LOCALNO",
+"ACCTTYPE",
+"STREETNO",
+"STREETDIR",
+"STREETNAME",
+"STREETSUF",
+"NAME1",
+"NAME2",
+"ADDRESS1",
+"CITY",
+"STATE",
+"ZIPCODE",
+"LEGAL",
+"NETSF",
+"NETACRES",
+"Shape_Leng",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"14a21c35e98947728bc9775c8f37d06c": {
+"st": "wy",
+"title": "Lower Income_WFL1",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/jZsUvKlJVFEJWsCV/arcgis/rest/services/Lower_Income_WFL1/FeatureServer",
+"owner": "10966492",
+"mod": "2023-12",
+"ext": [
+[
+-114.09,
+37.0
+],
+[
+-109.05,
+42.03
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services3.arcgis.com/jZsUvKlJVFEJWsCV/arcgis/rest/services/Lower_Income_WFL1/FeatureServer/0",
+"Parcels_Tooele_LIR",
+19373,
+[
+"OBJECTID",
+"COUNTY_NAME",
+"COUNTY_ID",
+"ASSESSOR_SRC",
+"BOUNDARY_SRC",
+"DISCLAIMER",
+"CURRENT_ASOF",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CITY",
+"TAXEXEMPT_TYPE",
+"TAX_DISTRICT",
+"TOTAL_MKT_VALUE",
+"LAND_MKT_VALUE",
+"PARCEL_ACRES",
+"PROP_CLASS",
+"PRIMARY_RES",
+"HOUSE_CNT",
+"SUBDIV_NAME",
+"BLDG_SQFT",
+"BLDG_SQFT_INFO",
+"FLOORS_CNT",
+"FLOORS_INFO",
+"BUILT_YR",
+"EFFBUILT_YR",
+"CONST_MATERIAL",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/jZsUvKlJVFEJWsCV/arcgis/rest/services/Lower_Income_WFL1/FeatureServer/1",
+"Parcels_Sanpete_LIR",
+1956,
+[
+"OBJECTID",
+"COUNTY_NAME",
+"COUNTY_ID",
+"ASSESSOR_SRC",
+"BOUNDARY_SRC",
+"DISCLAIMER",
+"CURRENT_ASOF",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CITY",
+"TAXEXEMPT_TYPE",
+"TAX_DISTRICT",
+"TOTAL_MKT_VALUE",
+"LAND_MKT_VALUE",
+"PARCEL_ACRES",
+"PROP_CLASS",
+"PRIMARY_RES",
+"HOUSE_CNT",
+"SUBDIV_NAME",
+"BLDG_SQFT",
+"BLDG_SQFT_INFO",
+"FLOORS_CNT",
+"FLOORS_INFO",
+"BUILT_YR",
+"EFFBUILT_YR",
+"CONST_MATERIAL",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/jZsUvKlJVFEJWsCV/arcgis/rest/services/Lower_Income_WFL1/FeatureServer/2",
+"Parcels_Wayne_LIR",
+725,
+[
+"OBJECTID",
+"COUNTY_NAME",
+"COUNTY_ID",
+"ASSESSOR_SRC",
+"BOUNDARY_SRC",
+"DISCLAIMER",
+"CURRENT_ASOF",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CITY",
+"TAXEXEMPT_TYPE",
+"TAX_DISTRICT",
+"TOTAL_MKT_VALUE",
+"LAND_MKT_VALUE",
+"PARCEL_ACRES",
+"PROP_CLASS",
+"PRIMARY_RES",
+"HOUSE_CNT",
+"SUBDIV_NAME",
+"BLDG_SQFT",
+"BLDG_SQFT_INFO",
+"FLOORS_CNT",
+"FLOORS_INFO",
+"BUILT_YR",
+"EFFBUILT_YR",
+"CONST_MATERIAL",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/jZsUvKlJVFEJWsCV/arcgis/rest/services/Lower_Income_WFL1/FeatureServer/3",
+"Parcels_Sevier_LIR",
+442,
+[
+"OBJECTID",
+"COUNTY_NAME",
+"COUNTY_ID",
+"ASSESSOR_SRC",
+"BOUNDARY_SRC",
+"DISCLAIMER",
+"CURRENT_ASOF",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CITY",
+"TAXEXEMPT_TYPE",
+"TAX_DISTRICT",
+"TOTAL_MKT_VALUE",
+"LAND_MKT_VALUE",
+"PARCEL_ACRES",
+"PROP_CLASS",
+"PRIMARY_RES",
+"HOUSE_CNT",
+"SUBDIV_NAME",
+"BLDG_SQFT",
+"BLDG_SQFT_INFO",
+"FLOORS_CNT",
+"FLOORS_INFO",
+"BUILT_YR",
+"EFFBUILT_YR",
+"CONST_MATERIAL",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/jZsUvKlJVFEJWsCV/arcgis/rest/services/Lower_Income_WFL1/FeatureServer/4",
+"Parcels_Rich_LIR",
+111,
+[
+"OBJECTID",
+"COUNTY_NAME",
+"COUNTY_ID",
+"ASSESSOR_SRC",
+"BOUNDARY_SRC",
+"DISCLAIMER",
+"CURRENT_ASOF",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CITY",
+"TAXEXEMPT_TYPE",
+"TAX_DISTRICT",
+"TOTAL_MKT_VALUE",
+"LAND_MKT_VALUE",
+"PARCEL_ACRES",
+"PROP_CLASS",
+"PRIMARY_RES",
+"HOUSE_CNT",
+"SUBDIV_NAME",
+"BLDG_SQFT",
+"BLDG_SQFT_INFO",
+"FLOORS_CNT",
+"FLOORS_INFO",
+"BUILT_YR",
+"EFFBUILT_YR",
+"CONST_MATERIAL",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/jZsUvKlJVFEJWsCV/arcgis/rest/services/Lower_Income_WFL1/FeatureServer/5",
+"Parcels_Juab_LIR",
+3242,
+[
+"OBJECTID",
+"COUNTY_NAME",
+"COUNTY_ID",
+"ASSESSOR_SRC",
+"BOUNDARY_SRC",
+"DISCLAIMER",
+"CURRENT_ASOF",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CITY",
+"TAXEXEMPT_TYPE",
+"TAX_DISTRICT",
+"TOTAL_MKT_VALUE",
+"LAND_MKT_VALUE",
+"PARCEL_ACRES",
+"PROP_CLASS",
+"PRIMARY_RES",
+"HOUSE_CNT",
+"SUBDIV_NAME",
+"BLDG_SQFT",
+"BLDG_SQFT_INFO",
+"FLOORS_CNT",
+"FLOORS_INFO",
+"BUILT_YR",
+"EFFBUILT_YR",
+"CONST_MATERIAL",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/jZsUvKlJVFEJWsCV/arcgis/rest/services/Lower_Income_WFL1/FeatureServer/6",
+"Parcels_BoxElder_LIR",
+14896,
+[
+"OBJECTID",
+"COUNTY_NAME",
+"COUNTY_ID",
+"ASSESSOR_SRC",
+"BOUNDARY_SRC",
+"DISCLAIMER",
+"CURRENT_ASOF",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CITY",
+"TAXEXEMPT_TYPE",
+"TAX_DISTRICT",
+"TOTAL_MKT_VALUE",
+"LAND_MKT_VALUE",
+"PARCEL_ACRES",
+"PROP_CLASS",
+"PRIMARY_RES",
+"HOUSE_CNT",
+"SUBDIV_NAME",
+"BLDG_SQFT",
+"BLDG_SQFT_INFO",
+"FLOORS_CNT",
+"FLOORS_INFO",
+"BUILT_YR",
+"EFFBUILT_YR",
+"CONST_MATERIAL",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/jZsUvKlJVFEJWsCV/arcgis/rest/services/Lower_Income_WFL1/FeatureServer/7",
+"Parcels_Garfield_LIR",
+2912,
+[
+"OBJECTID",
+"COUNTY_NAME",
+"COUNTY_ID",
+"ASSESSOR_SRC",
+"BOUNDARY_SRC",
+"DISCLAIMER",
+"CURRENT_ASOF",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CITY",
+"TAXEXEMPT_TYPE",
+"TAX_DISTRICT",
+"TOTAL_MKT_VALUE",
+"LAND_MKT_VALUE",
+"PARCEL_ACRES",
+"PROP_CLASS",
+"PRIMARY_RES",
+"HOUSE_CNT",
+"SUBDIV_NAME",
+"BLDG_SQFT",
+"BLDG_SQFT_INFO",
+"FLOORS_CNT",
+"FLOORS_INFO",
+"BUILT_YR",
+"EFFBUILT_YR",
+"CONST_MATERIAL",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/jZsUvKlJVFEJWsCV/arcgis/rest/services/Lower_Income_WFL1/FeatureServer/8",
+"Parcels_Daggett_LIR",
+3265,
+[
+"OBJECTID",
+"COUNTY_NAME",
+"COUNTY_ID",
+"ASSESSOR_SRC",
+"BOUNDARY_SRC",
+"DISCLAIMER",
+"CURRENT_ASOF",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CITY",
+"TAXEXEMPT_TYPE",
+"TAX_DISTRICT",
+"TOTAL_MKT_VALUE",
+"LAND_MKT_VALUE",
+"PARCEL_ACRES",
+"PROP_CLASS",
+"PRIMARY_RES",
+"HOUSE_CNT",
+"SUBDIV_NAME",
+"BLDG_SQFT",
+"BLDG_SQFT_INFO",
+"FLOORS_CNT",
+"FLOORS_INFO",
+"BUILT_YR",
+"EFFBUILT_YR",
+"CONST_MATERIAL",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/jZsUvKlJVFEJWsCV/arcgis/rest/services/Lower_Income_WFL1/FeatureServer/9",
+"Parcels_Grand_LIR",
+2374,
+[
+"OBJECTID",
+"COUNTY_NAME",
+"COUNTY_ID",
+"ASSESSOR_SRC",
+"BOUNDARY_SRC",
+"DISCLAIMER",
+"CURRENT_ASOF",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CITY",
+"TAXEXEMPT_TYPE",
+"TAX_DISTRICT",
+"TOTAL_MKT_VALUE",
+"LAND_MKT_VALUE",
+"PARCEL_ACRES",
+"PROP_CLASS",
+"PRIMARY_RES",
+"HOUSE_CNT",
+"SUBDIV_NAME",
+"BLDG_SQFT",
+"BLDG_SQFT_INFO",
+"FLOORS_CNT",
+"FLOORS_INFO",
+"BUILT_YR",
+"EFFBUILT_YR",
+"CONST_MATERIAL",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/jZsUvKlJVFEJWsCV/arcgis/rest/services/Lower_Income_WFL1/FeatureServer/10",
+"Parcels_Weber_LIR",
+65869,
+[
+"OBJECTID",
+"COUNTY_NAME",
+"COUNTY_ID",
+"ASSESSOR_SRC",
+"BOUNDARY_SRC",
+"DISCLAIMER",
+"CURRENT_ASOF",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CITY",
+"TAXEXEMPT_TYPE",
+"TAX_DISTRICT",
+"TOTAL_MKT_VALUE",
+"LAND_MKT_VALUE",
+"PARCEL_ACRES",
+"PROP_CLASS",
+"PRIMARY_RES",
+"HOUSE_CNT",
+"SUBDIV_NAME",
+"BLDG_SQFT",
+"BLDG_SQFT_INFO",
+"FLOORS_CNT",
+"FLOORS_INFO",
+"BUILT_YR",
+"EFFBUILT_YR",
+"CONST_MATERIAL",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/jZsUvKlJVFEJWsCV/arcgis/rest/services/Lower_Income_WFL1/FeatureServer/11",
+"Parcels_Washington_LIR",
+68812,
+[
+"OBJECTID",
+"COUNTY_NAME",
+"COUNTY_ID",
+"ASSESSOR_SRC",
+"BOUNDARY_SRC",
+"DISCLAIMER",
+"CURRENT_ASOF",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CITY",
+"TAXEXEMPT_TYPE",
+"TAX_DISTRICT",
+"TOTAL_MKT_VALUE",
+"LAND_MKT_VALUE",
+"PARCEL_ACRES",
+"PROP_CLASS",
+"PRIMARY_RES",
+"HOUSE_CNT",
+"SUBDIV_NAME",
+"BLDG_SQFT",
+"BLDG_SQFT_INFO",
+"FLOORS_CNT",
+"FLOORS_INFO",
+"BUILT_YR",
+"EFFBUILT_YR",
+"CONST_MATERIAL",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"d8d98ee4252f45ebb8a494ad37455fbd": {
+"st": "wy",
+"title": "Nebraska Tornado Tracts_WFL1",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/ROSiDsWkQXhsUAs0/arcgis/rest/services/Nebraska_Tornado_Tracts_WFL1/FeatureServer",
+"owner": "sameyers_BSUMaps",
+"mod": "2023-12",
+"ext": [
+[
+-104.06,
+39.99
+],
+[
+-95.31,
+43.0
+]
+],
+"snip": "Tornado Tracts running through Nebraska",
+"layers": [
+[
+"https://services1.arcgis.com/ROSiDsWkQXhsUAs0/arcgis/rest/services/Nebraska_Tornado_Tracts_WFL1/FeatureServer/12",
+"Tornado_Tracks",
+2472,
+[
+"OBJECTID",
+"om",
+"yr",
+"mo",
+"dy",
+"date",
+"time",
+"tz",
+"st",
+"stf",
+"stn",
+"mag",
+"inj",
+"fat",
+"loss",
+"closs",
+"slat",
+"slon",
+"elat",
+"elon",
+"len",
+"wid",
+"fc",
+"Month_Calc",
+"Date_Calc",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/ROSiDsWkQXhsUAs0/arcgis/rest/services/Nebraska_Tornado_Tracts_WFL1/FeatureServer/10",
+"Nebraska_Urban",
+44,
+[
+"OBJECTID",
+"UA_ID",
+"NAME",
+"LSAD",
+"LSAD_DESC",
+"POP2010",
+"POP10_SQMI",
+"HSE_UNITS",
+"SQMI",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/ROSiDsWkQXhsUAs0/arcgis/rest/services/Nebraska_Tornado_Tracts_WFL1/FeatureServer/8",
+"Nebraska_counties",
+93,
+[
+"OBJECTID",
+"NAME",
+"STATE_NAME",
+"STATE_FIPS",
+"CNTY_FIPS",
+"FIPS",
+"POPULATION",
+"POP_SQMI",
+"POP2010",
+"POP10_SQMI",
+"WHITE",
+"BLACK",
+"AMERI_ES",
+"ASIAN",
+"HAWN_PI",
+"HISPANIC",
+"OTHER",
+"MULT_RACE",
+"MALES",
+"FEMALES",
+"AGE_UNDER5",
+"AGE_5_9",
+"AGE_10_14",
+"AGE_15_19",
+"AGE_20_24",
+"AGE_25_34",
+"AGE_35_44",
+"AGE_45_54",
+"AGE_55_64",
+"AGE_65_74",
+"AGE_75_84",
+"AGE_85_UP",
+"MED_AGE",
+"MED_AGE_M",
+"MED_AGE_F",
+"HOUSEHOLDS",
+"AVE_HH_SZ",
+"HSEHLD_1_M",
+"HSEHLD_1_F",
+"MARHH_CHD",
+"MARHH_NO_C",
+"MHH_CHILD",
+"FHH_CHILD",
+"FAMILIES",
+"AVE_FAM_SZ"
+]
+],
+[
+"https://services1.arcgis.com/ROSiDsWkQXhsUAs0/arcgis/rest/services/Nebraska_Tornado_Tracts_WFL1/FeatureServer/0",
+"Nebraska",
+1,
+[
+"OBJECTID",
+"STATE_NAME",
+"STATE_FIPS",
+"SUB_REGION",
+"STATE_ABBR",
+"POPULATION",
+"POP_SQMI",
+"POP2010",
+"POP10_SQMI",
+"WHITE",
+"BLACK",
+"AMERI_ES",
+"ASIAN",
+"HAWN_PI",
+"HISPANIC",
+"OTHER",
+"MULT_RACE",
+"MALES",
+"FEMALES",
+"AGE_UNDER5",
+"AGE_5_9",
+"AGE_10_14",
+"AGE_15_19",
+"AGE_20_24",
+"AGE_25_34",
+"AGE_35_44",
+"AGE_45_54",
+"AGE_55_64",
+"AGE_65_74",
+"AGE_75_84",
+"AGE_85_UP",
+"MED_AGE",
+"MED_AGE_M",
+"MED_AGE_F",
+"HOUSEHOLDS",
+"AVE_HH_SZ",
+"HSEHLD_1_M",
+"HSEHLD_1_F",
+"MARHH_CHD",
+"MARHH_NO_C",
+"MHH_CHILD",
+"FHH_CHILD",
+"FAMILIES",
+"AVE_FAM_SZ",
+"HSE_UNITS"
+]
+],
+[
+"https://services1.arcgis.com/ROSiDsWkQXhsUAs0/arcgis/rest/services/Nebraska_Tornado_Tracts_WFL1/FeatureServer/4",
+"Powerplants_Nebraska",
+123,
+[
+"OBJECTID_1",
+"OBJECTID",
+"Plant_Code",
+"Plant_Name",
+"Utility_ID",
+"Utility_Na",
+"sector_nam",
+"Street_Add",
+"City",
+"County",
+"State",
+"Zip",
+"PrimSource",
+"source_des",
+"tech_desc",
+"Install_MW",
+"Total_MW",
+"Bat_MW",
+"Bio_MW",
+"Coal_MW",
+"Geo_MW",
+"Hydro_MW",
+"HydroPS_MW",
+"NG_MW",
+"Nuclear_MW",
+"Crude_MW",
+"Solar_MW",
+"Wind_MW",
+"Other_MW",
+"Source",
+"Period",
+"Longitude",
+"Latitude"
+]
+]
+]
+},
+"730c9a207e7f45fd8ae1a975b2d5be9f": {
+"st": "wy",
+"title": "grantsville_WFL1",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/2exN3kG1f2h7coIQ/arcgis/rest/services/grantsville_WFL1/FeatureServer",
+"owner": "u1345335@utah.edu_UofU",
+"mod": "2025-09",
+"ext": [
+[
+-114.05,
+37.0
+],
+[
+-109.31,
+42.0
+]
+],
+"snip": "",
+"layers": [
+[
+"https://services1.arcgis.com/2exN3kG1f2h7coIQ/arcgis/rest/services/grantsville_WFL1/FeatureServer/0",
+"Parcels_Grantsville",
+7635,
+[
+"OBJECTID",
+"COUNTY_NAM",
+"COUNTY_ID",
+"ASSESSOR_S",
+"BOUNDARY_S",
+"DISCLAIMER",
+"CURRENT_AS",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CIT",
+"TAXEXEMPT_",
+"TAX_DISTRI",
+"TOTAL_MKT_",
+"LAND_MKT_V",
+"PARCEL_ACR",
+"PROP_CLASS",
+"PRIMARY_RE",
+"HOUSE_CNT",
+"SUBDIV_NAM",
+"BLDG_SQFT",
+"BLDG_SQFT_",
+"FLOORS_CNT",
+"FLOORS_INF",
+"BUILT_YR",
+"EFFBUILT_Y",
+"CONST_MATE",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/2exN3kG1f2h7coIQ/arcgis/rest/services/grantsville_WFL1/FeatureServer/1",
+"Grantsville",
+1,
+[
+"OBJECTID",
+"COUNTYNBR",
+"NAME",
+"COUNTYSEAT",
+"SHORTDESC",
+"UPDATED",
+"FIPS",
+"ENTITYNBR",
+"SALESTAXID",
+"IMSCOLOR",
+"MINNAME",
+"POPLASTCEN",
+"POPLASTEST",
+"UGRCODE",
+"GNIS",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/2exN3kG1f2h7coIQ/arcgis/rest/services/grantsville_WFL1/FeatureServer/2",
+"Parcels_Tooele_LIR",
+44682,
+[
+"FID",
+"COUNTY_NAM",
+"COUNTY_ID",
+"ASSESSOR_S",
+"BOUNDARY_S",
+"DISCLAIMER",
+"CURRENT_AS",
+"PARCEL_ID",
+"SERIAL_NUM",
+"PARCEL_ADD",
+"PARCEL_CIT",
+"TAXEXEMPT_",
+"TAX_DISTRI",
+"TOTAL_MKT_",
+"LAND_MKT_V",
+"PARCEL_ACR",
+"PROP_CLASS",
+"PRIMARY_RE",
+"HOUSE_CNT",
+"SUBDIV_NAM",
+"BLDG_SQFT",
+"BLDG_SQFT_",
+"FLOORS_CNT",
+"FLOORS_INF",
+"BUILT_YR",
+"EFFBUILT_Y",
+"CONST_MATE",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/2exN3kG1f2h7coIQ/arcgis/rest/services/grantsville_WFL1/FeatureServer/3",
+"Municipalities",
+259,
+[
+"FID",
+"COUNTYNBR",
+"NAME",
+"COUNTYSEAT",
+"SHORTDESC",
+"UPDATED",
+"FIPS",
+"ENTITYNBR",
+"SALESTAXID",
+"IMSCOLOR",
+"MINNAME",
+"POPLASTCEN",
+"POPLASTEST",
+"UGRCODE",
+"GNIS",
+"GlobalID",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"486b469b119443218da62c39874a3a0b": {
+"st": "wy",
+"title": "Comm_Ind_MultiUnit_NewConst_Vacant_NoRemodels_ValChange_2023_Final",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/4Y5FNypV9g2Wgf92/arcgis/rest/services/Comm_Ind_MultiUnit_NewConst_Vacant_NoRemodels_ValChange_2023_Final/FeatureServer",
+"owner": "clarkjs",
+"mod": "2023-04",
+"ext": [
+[
+-106.2,
+40.26
+],
+[
+-104.94,
+41.0
+]
+],
+"snip": "Commerial, Industrial, Vacant etc. parcels for use in Value Change 2023 App",
+"layers": [
+[
+"https://services.arcgis.com/4Y5FNypV9g2Wgf92/arcgis/rest/services/Comm_Ind_MultiUnit_NewConst_Vacant_NoRemodels_ValChange_2023_Final/FeatureServer/0",
+"Comm_Ind_MultiUnit_NewConst_Vacant_NoRemodels_ValChange_2023_Final",
+54801,
+[
+"OBJECTID",
+"PARCELNUM",
+"LOCADDRESS",
+"NAME",
+"ACCTTYPE",
+"LOCCITY",
+"SUBNAME",
+"BLDGS",
+"NETACRES",
+"SALEDT",
+"SALEP",
+"TMADJSALEP",
+"PROPTYPE",
+"BLTASDESC",
+"OCCDESC",
+"YRBLT",
+"PERCOMP",
+"SF",
+"QUALITY",
+"ACCOUNTN_1",
+"ACTUAL2023",
+"ACTUAL2022",
+"CERTCODE",
+"VALCHG",
+"PERCCHG",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"c613aa1482f34d93a790006a1b959b24": {
+"st": "wy",
+"title": "Comm_Ind_MultiUnit_NewConst_Vacant_ValChange_2025_Final",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/4Y5FNypV9g2Wgf92/arcgis/rest/services/Comm_Ind_MultiUnit_NewConst_Vacant_ValChange_2025_Final/FeatureServer",
+"owner": "clarkjs",
+"mod": "2025-04",
+"ext": [
+[
+-106.2,
+40.26
+],
+[
+-104.94,
+41.0
+]
+],
+"snip": "Commerial, Industrial, Vacant etc. parcels for use in Value Change 2025 App",
+"layers": [
+[
+"https://services.arcgis.com/4Y5FNypV9g2Wgf92/arcgis/rest/services/Comm_Ind_MultiUnit_NewConst_Vacant_ValChange_2025_Final/FeatureServer/0",
+"Comm_Ind_MultiUnit_NewConst_Vacant_ValChange_2025_Final",
+50292,
+[
+"OBJECTID_1",
+"OBJECTID",
+"PARCELNUM",
+"LOCADDRESS",
+"NAME",
+"ACCTTYPE",
+"LOCCITY",
+"SUBNAME",
+"SCHEDNUM",
+"BLDGS",
+"NETACRES",
+"SALEDT",
+"SALEP",
+"TMADJSALEP",
+"PROPTYPE",
+"BLTASDESC",
+"OCCDESC",
+"YRBLT",
+"PERCOMP",
+"SF",
+"QUALITY",
+"ACCOUNTNO",
+"ACTUAL2024",
+"ACTUAL2025",
+"CERTCODE",
+"VALCHG",
+"PERCCHG",
+"SCHEDNUM_1",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"b09406f26e2c46d18d3da31624cf468d": {
+"st": "wy",
+"title": "Comm_Ind_Vacant_Value_Change_Parcels_to_AGO_2021_Final",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/4Y5FNypV9g2Wgf92/arcgis/rest/services/Comm_Ind_Vacant_Value_Change_Parcels_to_AGO_2021_Final/FeatureServer",
+"owner": "clarkjs",
+"mod": "2021-05",
+"ext": [
+[
+-106.2,
+40.26
+],
+[
+-104.94,
+41.0
+]
+],
+"snip": "Commerial, Industrial, Vacant etc. parcels for use in Value Change 2021 App",
+"layers": [
+[
+"https://services.arcgis.com/4Y5FNypV9g2Wgf92/arcgis/rest/services/Comm_Ind_Vacant_Value_Change_Parcels_to_AGO_2021_Final/FeatureServer/0",
+"Comm_Ind_MultiUnit_NewConst_Vacant_NoRemodels_ValChange_Final_OCCDESC_Query_2021_Final",
+50189,
+[
+"OBJECTID",
+"PARCELNUM",
+"LOCADDRESS",
+"ACCTTYPE",
+"LOCCITY",
+"SUBNAME",
+"ACCOUNTNO",
+"BLDGS",
+"NETACRES",
+"SALEDT",
+"SALEP",
+"TMADJSALEP",
+"PROPTYPE",
+"BLTASDESC",
+"OCCDESC",
+"YRBLT",
+"SF",
+"QUALITY",
+"ACTUAL2021",
+"ACTUAL2020",
+"CERTCODE",
+"VALCHG",
+"PERCCHG",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"2d00ec38a106401bb7b1ecbc667fd1b2": {
+"st": "wy",
+"title": "Air Quality Index Layers_WFL1",
+"type": "Feature Service",
+"url": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/Air_Quality_Index_Layers_WFL1/FeatureServer",
+"owner": "The_City_and_County_of_Denver",
+"mod": "2025-08",
+"ext": [
+[
+-109.06,
+36.99
+],
+[
+-102.04,
+41.01
+]
+],
+"snip": "Air Quality Index Layers",
+"layers": [
+[
+"https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/Air_Quality_Index_Layers_WFL1/FeatureServer/1",
+"Denver Neighborhoods - reference",
+78,
+[
+"OBJECTID",
+"NBHD_NAME",
+"TTL_POPULATION_ALL",
+"HISPANIC_OR_LATINO",
+"WHITE",
+"BLACK",
+"NATIVE_AMERICAN",
+"ASIAN",
+"HAWAIIAN_PI",
+"OTHER_RACE",
+"TWO_OR_MORE",
+"PCT_HISPANIC",
+"PCT_WHITE",
+"PCT_BLACK",
+"PCT_NATIVEAM",
+"PCT_ASIAN",
+"PCT_HAWAIIANPI",
+"PCT_OTHERRACE",
+"PCT_TWOORMORE_RACES",
+"MALE",
+"FEMALE",
+"AGE_LESS_5",
+"AGE_5_TO_9",
+"AGE_10_TO_14",
+"AGE_15_TO_17",
+"AGE_0_TO_9",
+"AGE_10_TO_19",
+"AGE_20_TO_29",
+"AGE_30_TO_39",
+"AGE_40_TO_49",
+"AGE_50_TO_59",
+"AGE_60_TO_69",
+"AGE_70_TO_79",
+"AGE_80_PLUS",
+"AGELESS18",
+"AGE65PLUS",
+"PCT_AGELESS18",
+"PCT_AGE65PLUS",
+"MEDIAN_AGE_ALL",
+"MEDIAN_AGE_MALE",
+"MEDIAN_AGE_FEMALE",
+"TTL_AGE_3_PLUS_ENRSTATUS",
+"ENROLLED_IN_SCHOOL",
+"NURSERY_OR_PRESCHOOL",
+"KINDERGARTEN"
+]
+],
+[
+"https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/Air_Quality_Index_Layers_WFL1/FeatureServer/2",
+"Denver Census Tracts - reference",
+144,
+[
+"OBJECTID",
+"STFID",
+"STFID_NUM",
+"TRACTCE10",
+"ALAND10",
+"AWATER10",
+"LOGRECNO",
+"GEO_NAME",
+"TTL_POPULATION_ALL",
+"TTL_POPULATION_ALL_MOE",
+"HISPANIC_OR_LATINO",
+"HISPANIC_OR_LATINO_MOE",
+"WHITE",
+"WHITE_MOE",
+"BLACK",
+"BLACK_MOE",
+"NATIVE_AMERICAN",
+"NATIVE_AMERICAN_MOE",
+"ASIAN",
+"ASIAN_MOE",
+"HAWAIIAN_PI",
+"HAWAIIAN_PI_MOE",
+"OTHER_RACE",
+"OTHER_RACE_MOE",
+"TWO_OR_MORE",
+"TWO_OR_MORE_MOE",
+"PCT_HISPANIC",
+"PCT_WHITE",
+"PCT_BLACK",
+"PCT_NATIVEAM",
+"PCT_ASIAN",
+"PCT_HAWAIIANPI",
+"PCT_OTHERRACE",
+"PCT_TWOORMORE_RACES",
+"MALE",
+"MALE_MOE",
+"FEMALE",
+"FEMALE_MOE",
+"AGE_LESS_5",
+"AGE_5_TO_9",
+"AGE_10_TO_14",
+"AGE_15_TO_17",
+"AGE_0_TO_9",
+"AGE_10_TO_19",
+"AGE_20_TO_29"
+]
+],
+[
+"https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/Air_Quality_Index_Layers_WFL1/FeatureServer/4",
+"CDOTHighways_Buffer_Denver Only",
+580,
+[
+"OBJECTID",
+"FID_CDOTHighways_Buffer",
+"ROUTE",
+"REFPT",
+"ENDREFPT",
+"ROUTESIGN",
+"LABEL",
+"BUFF_DIST",
+"ORIG_FID",
+"FID_Overweight_and_Obese_Adults",
+"FID_Overweight_and_Obese_Adul_1",
+"OBJECTID_1",
+"Census_Tra",
+"Census_T_1",
+"County_Nam",
+"Adult_Popu",
+"Health_Sta",
+"Overweight",
+"Overweig_1",
+"Overweig_2",
+"Overweig_3",
+"Overweig_4",
+"Overweig_5",
+"FID_POP_AMERCMTYSVY20152019TRAC",
+"STFID",
+"STFID_NUM",
+"TRACTCE10",
+"ALAND10",
+"AWATER10",
+"LOGRECNO",
+"GEO_NAME",
+"TTL_POPULATION_ALL",
+"TTL_POPULATION_ALL_MOE",
+"HISPANIC_OR_LATINO",
+"HISPANIC_OR_LATINO_MOE",
+"WHITE",
+"WHITE_MOE",
+"BLACK",
+"BLACK_MOE",
+"NATIVE_AMERICAN",
+"NATIVE_AMERICAN_MOE",
+"ASIAN",
+"ASIAN_MOE",
+"HAWAIIAN_PI",
+"HAWAIIAN_PI_MOE"
+]
+],
+[
+"https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/Air_Quality_Index_Layers_WFL1/FeatureServer/5",
+"IndustrialandAirportZones_Buffer_2.5km",
+84,
+[
+"OBJECTID",
+"ZCODE_VERSION",
+"ZONE_DESCRIPTION",
+"NBHD_CONTEXT",
+"ZONE_DISTRICT_GROUP",
+"ZONE_USE_FORM",
+"ZONE_DISTRICT",
+"ZONE_DIST_TYPE",
+"OVERLAY_DISTRICT",
+"WAIVERS",
+"CONDITIONS",
+"PUD_NUM",
+"PUD_STD_ZONE_DIST",
+"ORD_NUM",
+"ORD_YEAR",
+"PBG",
+"NOTES",
+"PUD_DOCUMENT",
+"BUFF_DIST",
+"ORIG_FID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/Air_Quality_Index_Layers_WFL1/FeatureServer/6",
+"IndustrialandAirportZones",
+84,
+[
+"OBJECTID",
+"ZCODE_VERSION",
+"ZONE_DESCRIPTION",
+"NBHD_CONTEXT",
+"ZONE_DISTRICT_GROUP",
+"ZONE_USE_FORM",
+"ZONE_DISTRICT",
+"ZONE_DIST_TYPE",
+"OVERLAY_DISTRICT",
+"WAIVERS",
+"CONDITIONS",
+"PUD_NUM",
+"PUD_STD_ZONE_DIST",
+"ORD_NUM",
+"ORD_YEAR",
+"PBG",
+"NOTES",
+"PUD_DOCUMENT",
+"GLOBALID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/Air_Quality_Index_Layers_WFL1/FeatureServer/7",
+"Industrial Zoning without Airport - reference",
+80,
+[
+"FID",
+"ZCODE_VERS",
+"ZONE_DESCR",
+"NBHD_CONTE",
+"ZONE_DISTR",
+"ZONE_USE_F",
+"ZONE_DIS_1",
+"ZONE_DIST_",
+"OVERLAY_DI",
+"WAIVERS",
+"CONDITIONS",
+"PUD_NUM",
+"PUD_STD_ZO",
+"ORD_NUM",
+"ORD_YEAR",
+"PBG",
+"NOTES",
+"PUD_DOCUME",
+"GLOBALID",
+"Shape__Are",
+"Shape__Len",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/Air_Quality_Index_Layers_WFL1/FeatureServer/8",
+"IndustrialZoning_Buffer_without Airport - reference",
+80,
+[
+"OBJECTID",
+"ZCODE_VERS",
+"ZONE_DESCR",
+"NBHD_CONTE",
+"ZONE_DISTR",
+"ZONE_USE_F",
+"ZONE_DIS_1",
+"ZONE_DIST_",
+"OVERLAY_DI",
+"WAIVERS",
+"CONDITIONS",
+"PUD_NUM",
+"PUD_STD_ZO",
+"ORD_NUM",
+"ORD_YEAR",
+"PBG",
+"NOTES",
+"PUD_DOCUME",
+"GLOBALID",
+"Shape__Are",
+"Shape__Len",
+"BUFF_DIST",
+"ORIG_FID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/Air_Quality_Index_Layers_WFL1/FeatureServer/9",
+"CDOTHighways_Buffer - reference",
+296,
+[
+"OBJECTID",
+"ROUTE",
+"REFPT",
+"ENDREFPT",
+"ROUTESIGN",
+"LABEL",
+"BUFF_DIST",
+"ORIG_FID",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/Air_Quality_Index_Layers_WFL1/FeatureServer/11",
+"Asthma Prevalence in Adults",
+597,
+[
+"OBJECTID_1",
+"FID_Asthma_Prevalence_in_Adults",
+"OBJECTID",
+"Census_Tra",
+"Census_T_1",
+"County_Nam",
+"Adult_Popu",
+"Health_Sta",
+"Asthma_Cen",
+"Asthma_Est",
+"Asthma_Map",
+"Asthma_Cou",
+"Asthma_M_1",
+"Asthma_Sta",
+"FID_POP_AMERCMTYSVY20152019TRAC",
+"STFID",
+"STFID_NUM",
+"TRACTCE10",
+"ALAND10",
+"AWATER10",
+"LOGRECNO",
+"GEO_NAME",
+"TTL_POPULATION_ALL",
+"TTL_POPULATION_ALL_MOE",
+"HISPANIC_OR_LATINO",
+"HISPANIC_OR_LATINO_MOE",
+"WHITE",
+"WHITE_MOE",
+"BLACK",
+"BLACK_MOE",
+"NATIVE_AMERICAN",
+"NATIVE_AMERICAN_MOE",
+"ASIAN",
+"ASIAN_MOE",
+"HAWAIIAN_PI",
+"HAWAIIAN_PI_MOE",
+"OTHER_RACE",
+"OTHER_RACE_MOE",
+"TWO_OR_MORE",
+"TWO_OR_MORE_MOE",
+"PCT_HISPANIC",
+"PCT_WHITE",
+"PCT_BLACK",
+"PCT_NATIVEAM",
+"PCT_ASIAN"
+]
+],
+[
+"https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/Air_Quality_Index_Layers_WFL1/FeatureServer/12",
+"Diabetes Prevalence in Adults",
+597,
+[
+"OBJECTID_1",
+"FID_Diabetes_in_Adults___CDPHE_",
+"OBJECTID",
+"Census_Tra",
+"Census_T_1",
+"County_Nam",
+"Adult_Popu",
+"Health_Sta",
+"Diabetes_C",
+"Diabetes_E",
+"Diabetes_M",
+"Diabetes_1",
+"Diabetes_2",
+"Diabetes_S",
+"FID_POP_AMERCMTYSVY20152019TRAC",
+"STFID",
+"STFID_NUM",
+"TRACTCE10",
+"ALAND10",
+"AWATER10",
+"LOGRECNO",
+"GEO_NAME",
+"TTL_POPULATION_ALL",
+"TTL_POPULATION_ALL_MOE",
+"HISPANIC_OR_LATINO",
+"HISPANIC_OR_LATINO_MOE",
+"WHITE",
+"WHITE_MOE",
+"BLACK",
+"BLACK_MOE",
+"NATIVE_AMERICAN",
+"NATIVE_AMERICAN_MOE",
+"ASIAN",
+"ASIAN_MOE",
+"HAWAIIAN_PI",
+"HAWAIIAN_PI_MOE",
+"OTHER_RACE",
+"OTHER_RACE_MOE",
+"TWO_OR_MORE",
+"TWO_OR_MORE_MOE",
+"PCT_HISPANIC",
+"PCT_WHITE",
+"PCT_BLACK",
+"PCT_NATIVEAM",
+"PCT_ASIAN"
+]
+],
+[
+"https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/Air_Quality_Index_Layers_WFL1/FeatureServer/13",
+"Overweight and Obese Adults",
+597,
+[
+"OBJECTID_1",
+"FID_Overweight_and_Obese_Adults",
+"OBJECTID",
+"Census_Tra",
+"Census_T_1",
+"County_Nam",
+"Adult_Popu",
+"Health_Sta",
+"Overweight",
+"Overweig_1",
+"Overweig_2",
+"Overweig_3",
+"Overweig_4",
+"Overweig_5",
+"FID_POP_AMERCMTYSVY20152019TRAC",
+"STFID",
+"STFID_NUM",
+"TRACTCE10",
+"ALAND10",
+"AWATER10",
+"LOGRECNO",
+"GEO_NAME",
+"TTL_POPULATION_ALL",
+"TTL_POPULATION_ALL_MOE",
+"HISPANIC_OR_LATINO",
+"HISPANIC_OR_LATINO_MOE",
+"WHITE",
+"WHITE_MOE",
+"BLACK",
+"BLACK_MOE",
+"NATIVE_AMERICAN",
+"NATIVE_AMERICAN_MOE",
+"ASIAN",
+"ASIAN_MOE",
+"HAWAIIAN_PI",
+"HAWAIIAN_PI_MOE",
+"OTHER_RACE",
+"OTHER_RACE_MOE",
+"TWO_OR_MORE",
+"TWO_OR_MORE_MOE",
+"PCT_HISPANIC",
+"PCT_WHITE",
+"PCT_BLACK",
+"PCT_NATIVEAM",
+"PCT_ASIAN"
+]
+],
+[
+"https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/Air_Quality_Index_Layers_WFL1/FeatureServer/14",
+"Percent Age Over 65 Living Alone",
+144,
+[
+"OBJECTID_1",
+"STFID",
+"STFID_NUM",
+"TRACTCE10",
+"ALAND10",
+"AWATER10",
+"LOGRECNO",
+"GEO_NAME",
+"TTL_POPULATION_ALL",
+"TTL_POPULATION_ALL_MOE",
+"HISPANIC_OR_LATINO",
+"HISPANIC_OR_LATINO_MOE",
+"WHITE",
+"WHITE_MOE",
+"BLACK",
+"BLACK_MOE",
+"NATIVE_AMERICAN",
+"NATIVE_AMERICAN_MOE",
+"ASIAN",
+"ASIAN_MOE",
+"HAWAIIAN_PI",
+"HAWAIIAN_PI_MOE",
+"OTHER_RACE",
+"OTHER_RACE_MOE",
+"TWO_OR_MORE",
+"TWO_OR_MORE_MOE",
+"PCT_HISPANIC",
+"PCT_WHITE",
+"PCT_BLACK",
+"PCT_NATIVEAM",
+"PCT_ASIAN",
+"PCT_HAWAIIANPI",
+"PCT_OTHERRACE",
+"PCT_TWOORMORE_RACES",
+"MALE",
+"MALE_MOE",
+"FEMALE",
+"FEMALE_MOE",
+"AGE_LESS_5",
+"AGE_5_TO_9",
+"AGE_10_TO_14",
+"AGE_15_TO_17",
+"AGE_0_TO_9",
+"AGE_10_TO_19",
+"AGE_20_TO_29"
+]
+]
+]
+},
+"48dde6112ecc498292762275e31f2ef4": {
+"st": "wy",
+"title": "Cheyenne WY Fire and Rescue Response",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/Cheyenne_WY_Fire_and_Rescue_Response/FeatureServer",
+"owner": "analyst8_IAFF",
+"mod": "2024-03",
+"ext": [
+[
+-104.89,
+41.07
+],
+[
+-104.68,
+41.19
+]
+],
+"snip": "Cheyenne Fire and Rescue Current and with Proposed Fire Station, Response Capabilities",
+"layers": [
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/Cheyenne_WY_Fire_and_Rescue_Response/FeatureServer/0",
+"FireStations",
+5,
+[
+"OBJECTID",
+"USER_Station_Name_Number",
+"USER_Station_Address",
+"USER_City",
+"USER_Zip_Code",
+"USER_Apparatus",
+"USER_Staffing",
+"Chief",
+"Prop_Staffing",
+"Recom_Staff"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/Cheyenne_WY_Fire_and_Rescue_Response/FeatureServer/1",
+"Proposed_Fire_Stations",
+1,
+[
+"OBJECTID",
+"USER_Station_Name_Number",
+"USER_Station_Address",
+"USER_City",
+"USER_Zip_Code",
+"USER_Apparatus",
+"USER_Staffing",
+"Chief",
+"Prop_Staffing",
+"Recom_Staff"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/Cheyenne_WY_Fire_and_Rescue_Response/FeatureServer/2",
+"Incident Not Covered Current FS",
+11747,
+[
+"OBJECTID",
+"Name",
+"Weight",
+"FacilityID",
+"AllocatedWeight"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/Cheyenne_WY_Fire_and_Rescue_Response/FeatureServer/3",
+"Incident Covered Current FS ",
+7830,
+[
+"OBJECTID",
+"Name",
+"Weight",
+"FacilityID",
+"AllocatedWeight"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/Cheyenne_WY_Fire_and_Rescue_Response/FeatureServer/4",
+"Incident not covered within 4 minutes prop St 8",
+3496,
+[
+"OBJECTID",
+"Name",
+"Weight",
+"FacilityID",
+"AllocatedWeight",
+"Cutoff_TruckTravelTime"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/Cheyenne_WY_Fire_and_Rescue_Response/FeatureServer/5",
+"Incident Covered within 4 minutes prop St 8",
+8251,
+[
+"OBJECTID",
+"Name",
+"Weight",
+"FacilityID",
+"AllocatedWeight",
+"Cutoff_TruckTravelTime"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/Cheyenne_WY_Fire_and_Rescue_Response/FeatureServer/6",
+"Gained_RC_4min_1stDue_Prop_FS7",
+1,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/Cheyenne_WY_Fire_and_Rescue_Response/FeatureServer/7",
+"Gained_RC_4min_1stDue_Prop_FS4",
+1,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/Cheyenne_WY_Fire_and_Rescue_Response/FeatureServer/8",
+"Gained_RC_4min_1stDue_Prop_FS8",
+1,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/Cheyenne_WY_Fire_and_Rescue_Response/FeatureServer/9",
+"Gained_RC_8min_17FF_Prop_FS8_RecomStaff",
+1,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/Cheyenne_WY_Fire_and_Rescue_Response/FeatureServer/10",
+"Gained_RC_8min_17FF_Prop_FS4",
+1,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/Cheyenne_WY_Fire_and_Rescue_Response/FeatureServer/11",
+"Gained_RC_8min_17FF_Prop_FS7",
+1,
+[
+"OBJECTID",
+"Shape__Length"
+]
+]
+]
+},
+"42118fbe26e74d3b99a002b178e35a59": {
+"st": "wy",
+"title": "RC 2024 web Map_WFL1",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/RC_2024_web_Map_WFL1/FeatureServer",
+"owner": "analyst8_IAFF",
+"mod": "2025-07",
+"ext": [
+[
+-105.28,
+41.0
+],
+[
+-104.05,
+41.43
+]
+],
+"snip": "Cheyenne, WY, fire department response coverage from new stations (under construction) and from proposed locations of St 2 and 6.",
+"layers": [
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/RC_2024_web_Map_WFL1/FeatureServer/2",
+"FireStations2024",
+8,
+[
+"OBJECTID",
+"USER_Station_Name_Number",
+"USER_Station_Address",
+"USER_City",
+"USER_Zip_Code",
+"USER_Apparatus",
+"Chief",
+"USER_Staffing",
+"Eng_Staffing",
+"Squad_Staff",
+"Prop_Staffing",
+"Prop_Staf_Scenario2",
+"Recom_Staff_Scenario2",
+"Recom_Staff",
+"Station"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/RC_2024_web_Map_WFL1/FeatureServer/3",
+"RC_4FF_current_FS_2024",
+1,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/RC_2024_web_Map_WFL1/FeatureServer/4",
+"RC_4FF_RecomStaff_current_FS_loc_2024",
+1,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/RC_2024_web_Map_WFL1/FeatureServer/5",
+"RC_4FF_RecomStaff_Prop_FS_loc_2024",
+1,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/RC_2024_web_Map_WFL1/FeatureServer/6",
+"RC_17FF_current_FS_and_staffing_2024",
+1,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/RC_2024_web_Map_WFL1/FeatureServer/7",
+"RC_17FF_current_FS_Recom_staffing_2024",
+1,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/RC_2024_web_Map_WFL1/FeatureServer/8",
+"RC_17FF_current_FS_loc_Recom_staffing_Squad_St5_2024",
+1,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/RC_2024_web_Map_WFL1/FeatureServer/9",
+"RC_17FF_proposed_FS_Recom_staffing_2024",
+1,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/RC_2024_web_Map_WFL1/FeatureServer/10",
+"RC_17FF_Proposed_FS_loc_Recom_staffing_Squad_St5_2024",
+1,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/RC_2024_web_Map_WFL1/FeatureServer/11",
+"Routing Streets",
+1,
+[
+"OBJECTID",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/RC_2024_web_Map_WFL1/FeatureServer/12",
+"Census Demographics",
+74,
+[
+"OBJECTID",
+"AREALAND",
+"AREAWATER",
+"STATE",
+"TRACT",
+"aggregationMethod",
+"HasData",
+"ORIGINAL_OID",
+"sourceCountry",
+"apportionmentConfidence",
+"populationToPolygonSizeRating",
+"AtRisk_ACSHHBPOV_P",
+"KeyUSFacts_VACANT_CY_P",
+"KeyUSFacts_RENTER_CY_P",
+"KeyUSFacts_OWNER_CY_P",
+"KeyUSFacts_TOTHU_CY",
+"KeyUSFacts_POPGRWCYFY",
+"KeyUSFacts_POPGRWCYFY_I",
+"populationtotals_POPDENS_CY",
+"AgeDependency_SENIOR_CY_P",
+"F5yearincrements_POP0_CY_P",
+"disability_ACSHHDIS_P",
+"housingcosts_ACSGRNTI50_P",
+"populationtotals_DPOPDENSCY",
+"KeyUSFacts_DPOP_CY",
+"populationtotals_POPDENS_FY",
+"householdtype_ACSOW101RM_P",
+"householdtype_ACSRT101RM_P",
+"housingunittotals_HAI_CY",
+"KeyUSFacts_TOTPOP_CY",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/RC_2024_web_Map_WFL1/FeatureServer/13",
+"ZoningDistricts_2023",
+596,
+[
+"OBJECTID",
+"Join_Count",
+"TARGET_FID",
+"zoning_",
+"zoning_id",
+"code",
+"zone",
+"image",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"annex_",
+"town",
+"Shape__Area",
+"Shape__Length"
+]
+]
+]
+},
+"4c2a65d1e5e543e5834d67e41aeddc59": {
+"st": "wy",
+"title": "Cheyenne Demographic Clip",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/Cheyenne Demographic Clip/FeatureServer",
+"owner": "analyst8_IAFF",
+"mod": "2024-01",
+"ext": [
+[
+-104.89,
+41.04
+],
+[
+-104.67,
+41.19
+]
+],
+"snip": "Feature layer generated from Overlay Layers",
+"layers": []
+},
+"7fdb8335a2874c38bdc7101eefe7231d": {
+"st": "wy",
+"title": "Cheyenne_Minn_Stoke_Income",
+"type": "Feature Service",
+"url": "https://services7.arcgis.com/6o0M9YyJcHjZF5MP/arcgis/rest/services/Cheyenne_Minn_Stoke_Income/FeatureServer",
+"owner": "hamicb@farmingdale.edu_FarmingdaleSC",
+"mod": "2021-04",
+"ext": [],
+"snip": "Feature layer generated from Join Features",
+"layers": [
+[
+"https://services7.arcgis.com/6o0M9YyJcHjZF5MP/arcgis/rest/services/Cheyenne_Minn_Stoke_Income/FeatureServer/0",
+"Cheyenne_Minn_Stoke_Income",
+0,
+[
+"OBJECTID",
+"Join_Count",
+"TARGET_FID",
+"STUSPS",
+"NAME",
+"American_Factfinder_GEOID",
+"Latitude",
+"Longitude",
+"Total_Population",
+"Total_Population_MOE",
+"Average_Household_Size",
+"Average_Household_Size_MOE",
+"F__Veterans",
+"F__Veterans_MOE",
+"F__Living_Alone",
+"F__Living_Alone_MOE",
+"F__Bachelor_s_Degree",
+"F__Bachelor_s_Degree_MOE",
+"F__Graduate_Degree",
+"F__Graduate_Degree_MOE",
+"F__Households_With_Computer",
+"F__Households_With_Computer_MOE",
+"F__Households_With_Broadband",
+"F__Households_With_Broadband_MO",
+"Foreign_Born_Population",
+"Foreign_Born_Population_MOE",
+"Percent_Foreign_Born",
+"Median_Household_Income",
+"Median_Household_Income_MOE",
+"Mean_Minutes_To_Work",
+"Mean_Minutes_To_Work_MOE",
+"F__Unemployment_Rate",
+"F__Unemployment_Rate_MOE",
+"F__With_Health_Insurance",
+"F__With_Health_Insurance_MOE",
+"Median_Monthly_Mortgage",
+"Median_Monthly_Mortgage_MOE",
+"Median_Monthly_Rent",
+"Median_Monthly_Rent_MOE",
+"F__Vacant_Units",
+"F__Vacant_Units_MOE",
+"F__Pre_War_Units",
+"F__Pre_War_Units_MOE",
+"F__Homeowners",
+"F__Homeowners_MOE"
+]
+]
+]
+},
+"60c33fbee43b48449d1c0750956b0cde": {
+"st": "wy",
+"title": "Building Footprints",
+"type": "Feature Service",
+"url": "https://maps.laramiecounty.com/arcgis/rest/services/features/CountyBaseMapFeatures/MapServer/4",
+"owner": "CLCGISC",
+"mod": "2024-07",
+"ext": [
+[
+-104.86,
+41.1
+],
+[
+-104.7,
+41.19
+]
+],
+"snip": "Building Footprints Cheyenne Laramie County Wyoming",
+"layers": [
+[
+"https://maps.laramiecounty.com/arcgis/rest/services/features/CountyBaseMapFeatures/MapServer/4",
+"Building Footprints",
+67062,
+[
+"objectid",
+"name",
+"name2",
+"agency",
+"height",
+"globalid",
+"ruleid",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"shape",
+"st_area(shape)",
+"st_length(shape)"
+]
+]
+]
+},
+"04cbdfb543e14b61b0016881cc7a7a9b": {
+"st": "wy",
+"title": "Cheyenne Crash Map _Draft__WFL1",
+"type": "Feature Service",
+"url": "https://services3.arcgis.com/HVjI8GKrRtjcQ4Ry/arcgis/rest/services/Cheyenne_Crash_Map__Draft__WFL1/FeatureServer",
+"owner": "dknowles_UWyo",
+"mod": "2026-11",
+"ext": [
+[
+-111.29,
+40.94
+],
+[
+-103.82,
+45.1
+]
+],
+"snip": "This is the draft of a map that includes properties such as:\nCrashes, per year (2010-2019)\nA heat map of those crashes,\nDetailed crosswalk l",
+"layers": [
+[
+"https://services3.arcgis.com/HVjI8GKrRtjcQ4Ry/arcgis/rest/services/Cheyenne_Crash_Map__Draft__WFL1/FeatureServer/0",
+"Cheyenne_Schools",
+35,
+[
+"OBJECTID",
+"School",
+"School_Level",
+"Address",
+"City",
+"Latitude",
+"Longitude"
+]
+],
+[
+"https://services3.arcgis.com/HVjI8GKrRtjcQ4Ry/arcgis/rest/services/Cheyenne_Crash_Map__Draft__WFL1/FeatureServer/1",
+"Pedestrian_Signals",
+2053,
+[
+"OBJECTID",
+"uniqueid",
+"routeid",
+"milemeasure",
+"location",
+"longitude",
+"latitude",
+"elevation",
+"recordedat"
+]
+],
+[
+"https://services3.arcgis.com/HVjI8GKrRtjcQ4Ry/arcgis/rest/services/Cheyenne_Crash_Map__Draft__WFL1/FeatureServer/2",
+"Building_Footprints_Schools",
+38,
+[
+"FID",
+"OBJECTID_1",
+"name",
+"name2",
+"agency",
+"height",
+"globalid",
+"ruleid",
+"created_us",
+"created_da",
+"last_edite",
+"last_edi_1",
+"st_areasha",
+"st_lengths",
+"OBJECTID_2",
+"Join_Count",
+"TARGET_FID",
+"id",
+"route",
+"from_rm",
+"to_rm",
+"sl_directi",
+"side",
+"district",
+"speed_limi",
+"speed_li_1",
+"speed_li_2",
+"acceptance",
+"installed_",
+"m10_date",
+"comments",
+"Shape_Leng",
+"Shape_Le_1",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/HVjI8GKrRtjcQ4Ry/arcgis/rest/services/Cheyenne_Crash_Map__Draft__WFL1/FeatureServer/3",
+"Sidewalks",
+4836,
+[
+"OBJECTID",
+"uniqueid",
+"routeid",
+"beginmile",
+"endmile",
+"location",
+"width_ft",
+"length_ft",
+"gaps",
+"protrusions",
+"connectstofacility",
+"sidewalkgap",
+"material",
+"sidewalkseparation",
+"lighting",
+"beglongitude",
+"beglatitude",
+"begelevation",
+"endlongitude",
+"endlatitude",
+"endelevation",
+"recordedat",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/HVjI8GKrRtjcQ4Ry/arcgis/rest/services/Cheyenne_Crash_Map__Draft__WFL1/FeatureServer/4",
+"Crosswalks",
+2554,
+[
+"OBJECTID",
+"uniqueid",
+"routeid",
+"beginmile",
+"endmile",
+"location",
+"length_ft",
+"area_sqft",
+"marked",
+"median",
+"material",
+"beglongitude",
+"beglatitude",
+"begelevation",
+"endlongitude",
+"endlatitude",
+"endelevation",
+"recordedat",
+"Shape__Area",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/HVjI8GKrRtjcQ4Ry/arcgis/rest/services/Cheyenne_Crash_Map__Draft__WFL1/FeatureServer/5",
+"SpeedLimits",
+2482,
+[
+"OBJECTID",
+"id",
+"route",
+"from_rm",
+"to_rm",
+"sl_direction",
+"side",
+"district",
+"speed_limit",
+"speed_limit_status",
+"speed_limit_type",
+"acceptance_type",
+"installed_date",
+"m10_date",
+"comments",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/HVjI8GKrRtjcQ4Ry/arcgis/rest/services/Cheyenne_Crash_Map__Draft__WFL1/FeatureServer/6",
+"FunctionalClassifications",
+18303,
+[
+"OBJECTID",
+"routeid",
+"beginpoint",
+"endpoint",
+"fromdate",
+"todate",
+"fsystemnumeric",
+"fsystemtext",
+"fsystemdate",
+"fsystemcomments",
+"stateid",
+"dataitem",
+"eventid",
+"globalid",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/HVjI8GKrRtjcQ4Ry/arcgis/rest/services/Cheyenne_Crash_Map__Draft__WFL1/FeatureServer/7",
+"AADT",
+82885,
+[
+"OBJECTID",
+"aadt_volume",
+"traffic_year",
+"from_rm",
+"route",
+"to_rm",
+"truck_aadt",
+"Shape__Length"
+]
+],
+[
+"https://services3.arcgis.com/HVjI8GKrRtjcQ4Ry/arcgis/rest/services/Cheyenne_Crash_Map__Draft__WFL1/FeatureServer/8",
+"Cheyenne_Crashes_Cleaned",
+18914,
+[
+"FID",
+"OBJECTID",
+"YEAR",
+"TIME",
+"TIMENUM",
+"BLOCK",
+"SCH_BUS",
+"PED",
+"BIKE",
+"INJURY",
+"FATAL",
+"IN_ZONE"
+]
+],
+[
+"https://services3.arcgis.com/HVjI8GKrRtjcQ4Ry/arcgis/rest/services/Cheyenne_Crash_Map__Draft__WFL1/FeatureServer/10",
+"2010",
+1966,
+[
+"FID",
+"OBJECTID",
+"YEAR",
+"TIME",
+"TIMENUM",
+"BLOCK",
+"SCH_BUS",
+"PED",
+"BIKE",
+"INJURY",
+"FATAL",
+"IN_ZONE"
+]
+],
+[
+"https://services3.arcgis.com/HVjI8GKrRtjcQ4Ry/arcgis/rest/services/Cheyenne_Crash_Map__Draft__WFL1/FeatureServer/11",
+"2011",
+1996,
+[
+"FID",
+"OBJECTID",
+"YEAR",
+"TIME",
+"TIMENUM",
+"BLOCK",
+"SCH_BUS",
+"PED",
+"BIKE",
+"INJURY",
+"FATAL",
+"IN_ZONE"
+]
+],
+[
+"https://services3.arcgis.com/HVjI8GKrRtjcQ4Ry/arcgis/rest/services/Cheyenne_Crash_Map__Draft__WFL1/FeatureServer/12",
+"2012",
+1631,
+[
+"FID",
+"OBJECTID",
+"YEAR",
+"TIME",
+"TIMENUM",
+"BLOCK",
+"SCH_BUS",
+"PED",
+"BIKE",
+"INJURY",
+"FATAL",
+"IN_ZONE"
+]
+]
+]
+},
+"a1932bcb485341ad85c8aa06166228e7": {
+"st": "wy",
+"title": "Hogadon Basin Site Features (Feature Layer)",
+"type": "Feature Service",
+"url": "https://services.arcgis.com/sF6mYFdZFl3Y1kjj/arcgis/rest/services/Hogadon_site_features/FeatureServer",
+"owner": "bgovernanti_CityofCasper",
+"mod": "2026-11",
+"ext": [
+[
+-106.35,
+42.74
+],
+[
+-106.34,
+42.75
+]
+],
+"snip": "Rarely edited Hogadon Basin Ski Area site features: light poles, the facility address point, building footprints, and the parking lot.",
+"layers": [
+[
+"https://services.arcgis.com/sF6mYFdZFl3Y1kjj/arcgis/rest/services/Hogadon_site_features/FeatureServer/0",
+"Address",
+1,
+[
+"OBJECTID",
+"ADDRID",
+"ADDRESS",
+"STREET_NUM",
+"FRACTION",
+"BL_ADDR",
+"CITY",
+"JURISDICTI",
+"STATE",
+"ZIPCODE",
+"ADDRTYPE",
+"NAME",
+"COMMENT_",
+"Sub_Type",
+"GlobalID",
+"ADALIAS1",
+"ADALIAS2",
+"NMALIAS",
+"Address_Status",
+"SOURCE",
+"Latitude",
+"Longitude",
+"StreetLabel",
+"Dir",
+"StreetName",
+"StreetType",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date"
+]
+],
+[
+"https://services.arcgis.com/sF6mYFdZFl3Y1kjj/arcgis/rest/services/Hogadon_site_features/FeatureServer/1",
+"Light_Poles",
+58,
+[
+"OBJECTID",
+"PoleID",
+"PoleCondition",
+"PoleConditionComment",
+"PoleHeight",
+"Manufacturer",
+"Installer",
+"FieldLabel",
+"PoleType",
+"PoleUse",
+"PoleMaterial",
+"Responsible",
+"LuminaireID",
+"RockyMtPowerID",
+"Elevation",
+"Source",
+"SourceA",
+"created_date",
+"created_user",
+"last_edited_date",
+"last_edited_user",
+"GlobalID"
+]
+],
+[
+"https://services.arcgis.com/sF6mYFdZFl3Y1kjj/arcgis/rest/services/Hogadon_site_features/FeatureServer/2",
+"Buildings",
+12,
+[
+"OBJECTID",
+"BUILDINGID",
+"GlobalID",
+"Elevation",
+"Structure_Type",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"SOURCE",
+"SHAPE__Area",
+"SHAPE__Length",
+"Height"
+]
+],
+[
+"https://services.arcgis.com/sF6mYFdZFl3Y1kjj/arcgis/rest/services/Hogadon_site_features/FeatureServer/3",
+"Parking_Lot",
+4,
+[
+"OBJECTID",
+"TYPE",
+"GlobalID",
+"OffStreetPolyID",
+"created_user",
+"created_date",
+"last_edited_user",
+"last_edited_date",
+"MATERIAL",
+"Source",
+"SourceA",
+"SHAPE__Area",
+"SHAPE__Length"
+]
+]
+]
+},
+"de3440b7f0c34f1f81e611f36baf18e0": {
+"st": "wy",
+"title": "City of Evanston, WY Buildings",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/Do88DoK2xjTUCXd1/arcgis/rest/services/Evanston_WY_Buildings/FeatureServer",
+"owner": "dkensok_osm",
+"mod": "2021-10",
+"ext": [
+[
+-111.01,
+41.23
+],
+[
+-110.93,
+41.29
+]
+],
+"snip": "This layer contains building footprints for Evanston, Wyoming that have been prepared to be added to OpenStreetMap.",
+"layers": [
+[
+"https://services6.arcgis.com/Do88DoK2xjTUCXd1/arcgis/rest/services/Evanston_WY_Buildings/FeatureServer/0",
+"Evanston_WY_Buildings",
+7751,
+[
+"OBJECTID",
+"building",
+"source"
+]
+]
+]
+},
+"e9c63bd0f58f4234b80668d060a2be25": {
+"st": "wy",
+"title": "NewHousing",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/BOyjo7Mr9GJrhrDr/arcgis/rest/services/NewHousing/FeatureServer",
+"owner": "rruiz_NGF",
+"mod": "2026-10",
+"ext": [
+[
+-107.26,
+41.79
+],
+[
+-107.25,
+41.79
+]
+],
+"snip": "Housing for new Rawlins development",
+"layers": [
+[
+"https://services6.arcgis.com/BOyjo7Mr9GJrhrDr/arcgis/rest/services/NewHousing/FeatureServer/0",
+"NewHousing",
+260,
+[
+"OBJECTID",
+"BuildingName",
+"BuildingType",
+"BuildingUseType",
+"FacilityID",
+"FacilityConstructionType",
+"OpStatusCode",
+"Levels",
+"buildingidpk",
+"AreaSizeSQFT",
+"PerimeterSizeLinearFT",
+"CenterpointLatitude",
+"CenterpointLongitude",
+"FacilityGrossSqFT",
+"FacilityConditionIndex",
+"BuildingNumber",
+"RealPropertyUniqueID",
+"CampusID",
+"CampusName",
+"CountryCode",
+"BuildingHeight",
+"People1",
+"People2",
+"People3",
+"MorningOccupancy",
+"EveningOccupancy",
+"AfternoonOccupancy",
+"NightOccupancy",
+"MaxOccupancy",
+"RoofCondition",
+"InteriorCondition",
+"FoundationCondition",
+"PlumbingCondition",
+"ElectricalCondition",
+"HVACCondition",
+"RoofAge",
+"InteriorAge",
+"FoundationAge",
+"PlumbingAge",
+"ElectricalAge",
+"HVACAge",
+"FacilityAge",
+"LastRoofInspection",
+"LastInteriorInspection",
+"LastFoundationInspection"
+]
+]
+]
+},
+"8f291ef40c39436f8b054c5610633da3": {
+"st": "wy",
+"title": "BuildingsWithAttachmentsForExpBuilderView",
+"type": "Feature Service",
+"url": "https://services6.arcgis.com/BOyjo7Mr9GJrhrDr/arcgis/rest/services/BuildingsWithAttachmentsForExpBuilderView/FeatureServer",
+"owner": "vanderson_NGF",
+"mod": "2021-09",
+"ext": [
+[
+-107.26,
+41.78
+],
+[
+-107.19,
+41.8
+]
+],
+"snip": "Buildings layer for the Building List element and photo gallery in the Fort Rawlins Experience Builder application.",
+"layers": [
+[
+"https://services6.arcgis.com/BOyjo7Mr9GJrhrDr/arcgis/rest/services/BuildingsWithAttachmentsForExpBuilderView/FeatureServer/0",
+"BuildingsWithAttachments",
+1076,
+[
+"OBJECTID",
+"BuildingName",
+"BuildingType",
+"BuildingUseType",
+"FacilityID",
+"FacilityConstructionType",
+"OpStatusCode",
+"Levels",
+"buildingidpk",
+"AreaSizeSQFT",
+"PerimeterSizeLinearFT",
+"CenterpointLatitude",
+"CenterpointLongitude",
+"FacilityGrossSqFT",
+"FacilityConditionIndex",
+"BuildingNumber",
+"RealPropertyUniqueID",
+"CampusID",
+"CampusName",
+"CountryCode",
+"BuildingHeight",
+"People1",
+"People2",
+"People3",
+"MorningOccupancy",
+"EveningOccupancy",
+"AfternoonOccupancy",
+"NightOccupancy",
+"MaxOccupancy",
+"RoofCondition",
+"InteriorCondition",
+"FoundationCondition",
+"PlumbingCondition",
+"ElectricalCondition",
+"HVACCondition",
+"RoofAge",
+"InteriorAge",
+"FoundationAge",
+"PlumbingAge",
+"ElectricalAge",
+"HVACAge",
+"FacilityAge",
+"LastRoofInspection",
+"LastInteriorInspection",
+"LastFoundationInspection"
+]
+]
+]
+}
+}

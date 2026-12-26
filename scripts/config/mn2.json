@@ -1,0 +1,30 @@
+{
+"layers": [
+{
+"name": "mn_mpls",
+"url": "https://services.arcgis.com/afSMGVsC7QlRK1kZ/arcgis/rest/services/Condemned_by_Boarding/FeatureServer/0",
+"where": "1=1",
+"fields": [
+"FID",
+"Address",
+"VBR_Date",
+"CONB",
+"CON1",
+"RA"
+]
+},
+{
+"name": "mn_mpls2",
+"url": "https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/Vacant_and_Condemned_property/FeatureServer/0",
+"where": "1=1",
+"fields": [
+"ObjectId",
+"Address",
+"Day_of_VBR",
+"Day_of_CONB",
+"Day_of_CON1",
+"Day_of_RA"
+]
+}
+]
+}

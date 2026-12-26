@@ -112,3 +112,17 @@ for q in C.get("search", []):
 for c in C.get("layers", []):
     try: layer(c)
     except Exception as e: print(c["name"], "ERROR", repr(e)[:200], flush=True)
+
+for f in C.get("tiger", []):  # US Census street address ranges for one county (5-digit code), so addresses can be looked up offline
+    import io, zipfile, subprocess; subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "pyshp"], check=False); import shapefile
+    for y in ("2025", "2024"):
+        try: b = urllib.request.urlopen(urllib.request.Request(f"https://www2.census.gov/geo/tiger/TIGER{y}/ADDRFEAT/tl_{y}_{f}_addrfeat.zip", headers={"User-Agent": "vapormaps-import/1.0"}), timeout=300).read(); break
+        except Exception as e: print("  fail tiger", f, y, repr(e)[:120], flush=True); b = b""
+    if not b: continue
+    z = zipfile.ZipFile(io.BytesIO(b)); g = {k: io.BytesIO(z.read(next(n for n in z.namelist() if n.endswith("." + k)))) for k in ("shp", "shx", "dbf")}; o = []
+    for sr in shapefile.Reader(**g).iterShapeRecords():
+        r = sr.record.as_dict(); P = sr.shape.points
+        if len(P) > 6: P = P[::max(1, len(P) // 5)] + [P[-1]]
+        o.append([r["FULLNAME"]] + [r.get(k) or "" for k in ("LFROMHN", "LTOHN", "RFROMHN", "RTOHN", "ZIPL", "ZIPR")] + [[[round(a, 5), round(c, 5)] for a, c in P]])
+    with gzip.open(f"{OUT}/tig_{f}.json.gz", "wt") as h: json.dump(o, h, separators=(",", ":"))
+    print("tiger", f, len(o), flush=True)

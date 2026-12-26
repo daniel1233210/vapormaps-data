@@ -114,7 +114,7 @@ for c in C.get("layers", []):
     except Exception as e: print(c["name"], "ERROR", repr(e)[:200], flush=True)
 
 for f in C.get("tiger", []):  # US Census street address ranges for one county (5-digit code), so addresses can be looked up offline
-    import io, zipfile, subprocess; subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "pyshp"], check=False); import shapefile
+    import io, zipfile, subprocess; subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--target", "/tmp/pyl", "pyshp"], check=False); sys.path.insert(0, "/tmp/pyl"); import shapefile
     for y in ("2025", "2024"):
         try: b = urllib.request.urlopen(urllib.request.Request(f"https://www2.census.gov/geo/tiger/TIGER{y}/ADDRFEAT/tl_{y}_{f}_addrfeat.zip", headers={"User-Agent": "vapormaps-import/1.0"}), timeout=300).read(); break
         except Exception as e: print("  fail tiger", f, y, repr(e)[:120], flush=True); b = b""

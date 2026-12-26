@@ -1,0 +1,7 @@
+{
+"describe": [
+"https://services.arcgis.com/i14SLLmXo7Hn9vNc/arcgis/rest/services/LCCS_Housing_Data/FeatureServer/2",
+"https://services1.arcgis.com/84FpxbPitJq31AWu/arcgis/rest/services/Addresses_2022/FeatureServer/3",
+"https://services2.arcgis.com/r6iFVcMJeA4kB4GC/arcgis/rest/services/DerelictBuildings_dashboard/FeatureServer/0"
+]
+}

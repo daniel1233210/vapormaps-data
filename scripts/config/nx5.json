@@ -1,0 +1,17 @@
+{"distinct":[
+["https://services2.arcgis.com/uGo7PKALPg93ZiO2/arcgis/rest/services/Code_Enforcement_Cases/FeatureServer/0","GAL_PER_SUB_TYPE"],
+["https://services2.arcgis.com/uGo7PKALPg93ZiO2/arcgis/rest/services/Code_Enforcement_Cases/FeatureServer/0","GAL_PER_CATEGORY"],
+["https://services2.arcgis.com/kXGqZY4GIOcEYxoF/arcgis/rest/services/Code_Enforcement_Violations_View/FeatureServer/1","ViolationType"],
+["https://services2.arcgis.com/2rIG17xLqeJd2jOX/arcgis/rest/services/CodeEnforcementData/FeatureServer/1","RcSubtype"]],
+"layers":[
+{"name":"tx_midland","url":"https://services.arcgis.com/0H6bQdxd9223gQB5/arcgis/rest/services/Dilapidated_Buildings/FeatureServer/0","fields":["Address","Date","Downtown"]},
+{"name":"tx_madh","url":"https://services5.arcgis.com/FyvlHTnrGrMFAbTq/arcgis/rest/services/Madisonville_Dilapidated_Vacant_Single_Family/FeatureServer/0","fields":["REV_Address","REV_City"]},
+{"name":"tx_madc","url":"https://services5.arcgis.com/FyvlHTnrGrMFAbTq/arcgis/rest/services/Madisonville_Dilapidated_Vacant_Commercial/FeatureServer/0","fields":["REV_Address","REV_City"]},
+{"name":"tn_vac","url":"https://services1.arcgis.com/UTZTmZoX2rsa9yFA/arcgis/rest/services/VACANT_STRUCTURES_7_24_24/FeatureServer/0","fields":["DATE","ADDRESS","City","OCCUPIED","CODE_COLOR"]},
+{"name":"ga_demotax","url":"https://services2.arcgis.com/hKwZvjnqryeqGRIt/arcgis/rest/services/Demolition_Tax_Map_WFL1/FeatureServer/2","fields":["Match_addr","City","Type"]},
+{"name":"ga_vbp3","url":"https://services7.arcgis.com/snkPZPJHBqHjJ0On/arcgis/rest/services/Vacant_and_Blighted_Properties_v3/FeatureServer/0","fields":["Address","WAR"]},
+{"name":"ga_dem1","url":"https://services1.arcgis.com/UKYQy2KtG5YhYPTp/arcgis/rest/services/Demolition_Data/FeatureServer/2","fields":["USER_Address"]},
+{"name":"ga_dem2","url":"https://services1.arcgis.com/UKYQy2KtG5YhYPTp/arcgis/rest/services/Demolition_Data/FeatureServer/4","fields":["USER_Address"]},
+{"name":"ga_ppce","url":"https://services.arcgis.com/ptvDyBs1KkcwzQNJ/arcgis/rest/services/Generalized_Open_Demolition_PPCE_Open_View/FeatureServer/24","fields":["Case_Number","Address","City"]},
+{"name":"ga_inrem","url":"https://services5.arcgis.com/5RxyIIJ9boPdptdo/arcgis/rest/services/In_Rem_Demolition_Activities/FeatureServer/0","fields":["Address","Type"]}
+]}

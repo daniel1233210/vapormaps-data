@@ -1,0 +1,2 @@
+{"describe":["https://services2.arcgis.com/YXGc5lG6eRCB6XBL/arcgis/rest/services/Condemned_Parcels/FeatureServer/0","https://services2.arcgis.com/YXGc5lG6eRCB6XBL/arcgis/rest/services/Planned_Demolitions/FeatureServer/0"],
+"distinct":[["https://services2.arcgis.com/YXGc5lG6eRCB6XBL/arcgis/rest/services/Planned_Demolitions/FeatureServer/0","Demolition___Incomplete"],["https://services2.arcgis.com/YXGc5lG6eRCB6XBL/arcgis/rest/services/Condemned_Parcels/FeatureServer/0","addr_city"]]}

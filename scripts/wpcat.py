@@ -17,7 +17,7 @@ for name, roots in C.items():
             d = get("action=query&list=categorymembers&cmlimit=500&cmtype=page|subcat&cmtitle=" + urllib.parse.quote(c) + cont)
             for m in d.get("query", {}).get("categorymembers", []):
                 if m["ns"] == 14:
-                    if dep < 4 and not re.search(r"(?i)populated places established|films|songs|history of", m["title"]): todo.append((m["title"], dep + 1))
+                    if dep < 5 and not re.search(r"(?i)populated places established|films|songs|history of|in the United States|Holocaust|genocide", m["title"]): todo.append((m["title"], dep + 1))
                 elif m["ns"] == 0: pages.setdefault(m["pageid"], (m["title"], c))
             if "continue" not in d: break
             cont = "&cmcontinue=" + urllib.parse.quote(d["continue"]["cmcontinue"])

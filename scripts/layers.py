@@ -126,3 +126,12 @@ for f in C.get("tiger", []):  # US Census street address ranges for one county (
         o.append([r["FULLNAME"]] + [r.get(k) or "" for k in ("LFROMHN", "LTOHN", "RFROMHN", "RTOHN", "ZIPL", "ZIPR")] + [[[round(a, 5), round(c, 5)] for a, c in P]])
     with gzip.open(f"{OUT}/tig_{f}.json.gz", "wt") as h: json.dump(o, h, separators=(",", ":"))
     print("tiger", f, len(o), flush=True)
+
+if C.get("geonames"):  # places over 500 people (GeoNames, CC BY): name, region, country code, lat, lon, population
+    import io, zipfile; g = lambda u: urllib.request.urlopen(urllib.request.Request("https://download.geonames.org/export/dump/" + u, headers={"User-Agent": "vapormaps-import/1.0"}), timeout=300).read()
+    A = {r[0]: r[1] for r in (l.split("\t") for l in g("admin1CodesASCII.txt").decode().split("\n")) if len(r) > 1}; o = []
+    for l in zipfile.ZipFile(io.BytesIO(g("cities500.zip"))).read("cities500.txt").decode().split("\n"):
+        r = l.split("\t")
+        if len(r) > 14 and r[8] != "US": o.append([r[1], A.get(r[8] + "." + r[10], ""), r[8], round(float(r[4]), 4), round(float(r[5]), 4), int(r[14] or 0)])
+    with gzip.open(f"{OUT}/geonames.json.gz", "wt") as h: json.dump(o, h, ensure_ascii=False, separators=(",", ":"))
+    print("geonames ids", len(o), flush=True)

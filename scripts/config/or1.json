@@ -1,0 +1,17 @@
+{
+"layers": [
+{
+"name": "or_sal",
+"url": "https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Blight_To_Bright/FeatureServer/0",
+"where": "1=1",
+"fields": [
+"OBJECTID",
+"PROPERTYADDRESS",
+"STATUS",
+"DECLARATIONDATE",
+"ABATEMENTSTAGEDESC",
+"ABATEMENTCOMPLETED"
+]
+}
+]
+}
